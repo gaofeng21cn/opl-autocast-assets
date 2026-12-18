@@ -1,0 +1,48 @@
+{
+  "asset_id": "indigo_dye_vat_blue_calico_riveted_jeans",
+  "revision": "7030f9a02a708ff4461c",
+  "sha256": "7030f9a02a708ff4461cf0fe894f8dabe555769176e1dc84d2041828f33c9d52",
+  "size_bytes": 470362,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    56,
+    26,
+    738,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "靛蓝发酵大陶缸、黄绿转蓝印花布竹晾架、蓼蓝枝与红铜铆钉牛仔裤",
+    "en-US": "Indigo Fermentation Clay Vat, Yellow-Green to Indigo Floral Cloth on Bamboo Rack, Indigo Sprig & Copper-Riveted Denim Jeans"
+  },
+  "visual_meaning": "厌氧发酵靛蓝与牛仔工装全球史：表现染缸微生物还原黄绿靛白、出缸氧化变蓝的蓝印花布技艺及1873年红铜铆钉牛仔裤演进",
+  "must_not_imply": "传统印染工艺与服饰人类学剪纸示意，不构成商业品牌标识",
+  "tags": [
+    "indigo",
+    "vat_fermentation",
+    "blue_calico",
+    "denim_jeans",
+    "copper_rivets",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/7030f9a02a708ff4461cf0fe894f8dabe555769176e1dc84d2041828f33c9d52.webp",
+  "qa_board_path": "qa/boards/indigo_dye_vat_blue_calico_riveted_jeans_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

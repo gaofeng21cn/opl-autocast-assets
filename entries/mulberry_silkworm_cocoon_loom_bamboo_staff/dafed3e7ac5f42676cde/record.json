@@ -1,0 +1,48 @@
+{
+  "asset_id": "mulberry_silkworm_cocoon_loom_bamboo_staff",
+  "revision": "dafed3e7ac5f42676cde",
+  "sha256": "dafed3e7ac5f42676cdeef34172fbb860de3a1a032dabe3f3506165beb2b1d0c",
+  "size_bytes": 546746,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    67,
+    768,
+    727
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "桑叶蚕茧竹匾、古式木织机丝梭、绯红织金丝绸卷与藏蚕卵空心竹杖",
+    "en-US": "Mulberry Leaf & Silkworm Cocoon Tray, Wooden Loom with Silk Shuttle, Crimson Brocade Roll & Hollow Bamboo Staff with Eggs"
+  },
+  "visual_meaning": "东方桑蚕长丝垄断与跨洲传播：表现千米连续蚕丝蛋白、丝路绢帛硬通货及公元552年拜占庭空心竹手杖窃蚕卵历史事件",
+  "must_not_imply": "纺织技术史与丝绸贸易人类学剪纸示意，不代表现代蚕桑养殖规程",
+  "tags": [
+    "silk",
+    "sericulture",
+    "wooden_loom",
+    "byzantine_espionage",
+    "silk_road",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/dafed3e7ac5f42676cdeef34172fbb860de3a1a032dabe3f3506165beb2b1d0c.webp",
+  "qa_board_path": "qa/boards/mulberry_silkworm_cocoon_loom_bamboo_staff_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

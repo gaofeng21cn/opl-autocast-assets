@@ -1,0 +1,48 @@
+{
+  "asset_id": "flax_linen_wool_spindle_nylon_parachute",
+  "revision": "a5217000a6069a363966",
+  "sha256": "a5217000a6069a36396671d5caeb21c621979a32956d7257ce7ae5b310563238",
+  "size_bytes": 440592,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    62,
+    26,
+    732,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "蓝花亚麻束与木纺锤、绵羊毛团竹篓与铁剪刀、高分子拉丝烧杯及降落伞",
+    "en-US": "Blue-Flowering Flax Bundle & Wooden Spindle, Sheep Wool Basket & Iron Shears, Nylon Filament Beaker & Vintage Canopy Parachute"
+  },
+  "visual_meaning": "五千年天然与合成纤维总谱：串联古埃及亚麻、欧亚羊毛纺锤剪刀与1935年合成高分子尼龙降落伞，完成现代衣橱文明总收束",
+  "must_not_imply": "材料科学与服饰人类学通识剪纸示意",
+  "tags": [
+    "flax_linen",
+    "sheep_wool",
+    "drop_spindle",
+    "nylon_polymer",
+    "parachute",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/a5217000a6069a36396671d5caeb21c621979a32956d7257ce7ae5b310563238.webp",
+  "qa_board_path": "qa/boards/flax_linen_wool_spindle_nylon_parachute_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

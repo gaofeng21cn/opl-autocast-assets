@@ -1,0 +1,48 @@
+{
+  "asset_id": "tyrian_murex_shells_purple_toga_flask",
+  "revision": "5e8f1ef9354e99b87436",
+  "sha256": "5e8f1ef9354e99b87436da6c15278359f11d9edb1030f0be2ed152eefc564d4c",
+  "size_bytes": 354448,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    68,
+    26,
+    726,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "地中海带刺骨螺壳、金边帝王骨螺紫托加长袍与苯胺紫化学烧瓶",
+    "en-US": "Spiny Mediterranean Murex Shells, Gold-Trimmed Tyrian Purple Imperial Toga on Stand & Mauveine Chemistry Flask"
+  },
+  "visual_meaning": "腓尼基推罗骨螺紫与权力色彩规训：表现万螺提一克二溴靛蓝的帝王禁色传统，以及1856年珀金煤焦油苯胺紫开启合成染料时代",
+  "must_not_imply": "色彩人类学与化学史剪纸示意，不代表现代化工实验安全操作规范",
+  "tags": [
+    "tyrian_purple",
+    "murex_snail",
+    "phoenician",
+    "porphyrogenitus",
+    "mauveine",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/5e8f1ef9354e99b87436da6c15278359f11d9edb1030f0be2ed152eefc564d4c.webp",
+  "qa_board_path": "qa/boards/tyrian_murex_shells_purple_toga_flask_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

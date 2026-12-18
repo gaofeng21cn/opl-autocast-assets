@@ -1,0 +1,48 @@
+{
+  "asset_id": "cotton_boll_indian_chintz_spinning_jenny",
+  "revision": "e0a72fb23fe496c485b5",
+  "sha256": "e0a72fb23fe496c485b51e35854b610fb50a9bee68ccfed872928b2647deaab3",
+  "size_bytes": 534138,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    55,
+    768,
+    739
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "吐絮雪白棉桃枝、印度卡利卡特印花棉布卷与多锭木制珍妮纺纱机",
+    "en-US": "Fluffy White Cotton Boll Branch, Colorful Indian Chintz Calico Roll & Multi-Spindle Wooden Spinning Jenny Wheel"
+  },
+  "visual_meaning": "全球棉花帝国与第一次工业革命：表现印度印花棉布风靡欧洲引发禁令，倒逼英国珍妮纺纱机机械化并重塑现代棉质衣橱",
+  "must_not_imply": "工业革命技术史与全球贸易史剪纸示意",
+  "tags": [
+    "cotton",
+    "indian_chintz",
+    "calico_acts",
+    "spinning_jenny",
+    "industrial_revolution",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/e0a72fb23fe496c485b51e35854b610fb50a9bee68ccfed872928b2647deaab3.webp",
+  "qa_board_path": "qa/boards/cotton_boll_indian_chintz_spinning_jenny_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

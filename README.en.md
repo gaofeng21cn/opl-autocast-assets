@@ -36,9 +36,9 @@ Organized under `collections/taxonomy.json` across five cross-disciplinary categ
 | Category | Representative Cutouts & Stage Role |
 | --- | --- |
 | **Mythology & Classical Antiquity** (`mythology_antiquity`) | Prometheus torch, Pandora closed/hope pithos (`1:1` reveal pair), Athena owl & scroll, Apollo golden lyre, Medusa mirror shield, Trojan horse, Yggdrasil, Ma'at feather scale |
-| **Civilization Architecture & Manuscripts** (`civilization_architecture`) | Knossos fresco, Linear B clay tablet, Uruk Ishtar Gate, Mesopotamian ziggurat & flood tablet, Egyptian Nile pylon, Phoenician cedar ship, Tea-Horse Road caravan, Neolithic cheese strainer |
-| **Cosmos, Geography & Natural Science** (`cosmos_nature`) | Chaos-to-cosmos vortex, Thera caldera & tsunami, Andean tubers basket, terraced chili peppers, tomato vine & pewter pasta plate |
-| **Engineering Mechanisms & Mobility** (`mechanisms_artifacts`) | Indian Ocean monsoon dhow & compass, Manila galleon, Canton tea clipper, Atlantic salt-cod schooner, Appert canning jar & citrus, Mocha coffee roaster, nixtamalized maize metate |
+| **Civilization Architecture & Manuscripts** (`civilization_architecture`) | Knossos fresco, Linear B clay tablet, Uruk Ishtar Gate, Mesopotamian ziggurat & flood tablet, Egyptian Nile pylon, Phoenician cedar ship, Tea-Horse Road caravan, Neolithic cheese strainer, indigo fermentation vat & blue calico rack |
+| **Cosmos, Geography & Natural Science** (`cosmos_nature`) | Chaos-to-cosmos vortex, Thera caldera & tsunami, Andean tubers basket, terraced chili peppers, tomato vine & pewter pasta plate, Tyrian murex & imperial toga, prickly-pear cochineal & scarlet coat |
+| **Engineering Mechanisms & Mobility** (`mechanisms_artifacts`) | Indian Ocean monsoon dhow & compass, Manila galleon, Canton tea clipper, Atlantic salt-cod schooner, Appert canning jar & citrus, Mocha coffee roaster, silkworm wooden loom & bamboo staff, Spinning Jenny & chintz roll, flax-wool spindle & nylon parachute |
 | **Stage Props & Lyric-Free Theatre Audio** (`stage_props_audio`) | `classical_myth_papercut_v1.wav` — 48 kHz stereo seamless classical lyre & harp loop engineered for `-stream_loop -1` sidechain-ducked longform narration |
 
 ## Getting Started

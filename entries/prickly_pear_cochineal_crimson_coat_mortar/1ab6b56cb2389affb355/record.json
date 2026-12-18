@@ -1,0 +1,48 @@
+{
+  "asset_id": "prickly_pear_cochineal_crimson_coat_mortar",
+  "revision": "1ab6b56cb2389affb355",
+  "sha256": "1ab6b56cb2389affb355159e8a7029d46249ba5ade67c72a7be2f85c6c4a4b37",
+  "size_bytes": 485216,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    44,
+    26,
+    750,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "附白粉胭脂虫的刺梨仙人掌、深绯红胭脂虫研钵与金扣猩红军礼服",
+    "en-US": "Prickly-Pear Cactus with White Cochineal Clusters, Stone Mortar of Carmine Pigment & Gold-Buttoned Scarlet Redcoat"
+  },
+  "visual_meaning": "美洲仙人掌胭脂虫与帝国猩红垄断：表现阿兹特克驯化雌胭脂虫提取高浓胭脂红酸，成为西属美洲仅次于白银的摇钱树并染红欧洲宫廷军服",
+  "must_not_imply": "物种贸易史与天然色素人类学剪纸示意，不构成食品添加剂规范说明",
+  "tags": [
+    "cochineal",
+    "carmine",
+    "prickly_pear",
+    "aztec_tribute",
+    "british_redcoat",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1ab6b56cb2389affb355159e8a7029d46249ba5ade67c72a7be2f85c6c4a4b37.webp",
+  "qa_board_path": "qa/boards/prickly_pear_cochineal_crimson_coat_mortar_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -2242,6 +2242,294 @@
       },
       "payload_path": "payloads/8bf58d05889392ab36c8a01f2b692992d1c6359091fe59edd0661c618519860e.webp",
       "qa_board_path": "qa/boards/sourdough_hearth_loaf_sumerian_beer_straw_jar_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "mulberry_silkworm_cocoon_loom_bamboo_staff",
+      "revision": "dafed3e7ac5f42676cde",
+      "sha256": "dafed3e7ac5f42676cdeef34172fbb860de3a1a032dabe3f3506165beb2b1d0c",
+      "size_bytes": 546746,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        67,
+        768,
+        727
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "桑叶蚕茧竹匾、古式木织机丝梭、绯红织金丝绸卷与藏蚕卵空心竹杖",
+        "en-US": "Mulberry Leaf & Silkworm Cocoon Tray, Wooden Loom with Silk Shuttle, Crimson Brocade Roll & Hollow Bamboo Staff with Eggs"
+      },
+      "visual_meaning": "东方桑蚕长丝垄断与跨洲传播：表现千米连续蚕丝蛋白、丝路绢帛硬通货及公元552年拜占庭空心竹手杖窃蚕卵历史事件",
+      "must_not_imply": "纺织技术史与丝绸贸易人类学剪纸示意，不代表现代蚕桑养殖规程",
+      "tags": [
+        "silk",
+        "sericulture",
+        "wooden_loom",
+        "byzantine_espionage",
+        "silk_road",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/dafed3e7ac5f42676cdeef34172fbb860de3a1a032dabe3f3506165beb2b1d0c.webp",
+      "qa_board_path": "qa/boards/mulberry_silkworm_cocoon_loom_bamboo_staff_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "tyrian_murex_shells_purple_toga_flask",
+      "revision": "5e8f1ef9354e99b87436",
+      "sha256": "5e8f1ef9354e99b87436da6c15278359f11d9edb1030f0be2ed152eefc564d4c",
+      "size_bytes": 354448,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        68,
+        26,
+        726,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "地中海带刺骨螺壳、金边帝王骨螺紫托加长袍与苯胺紫化学烧瓶",
+        "en-US": "Spiny Mediterranean Murex Shells, Gold-Trimmed Tyrian Purple Imperial Toga on Stand & Mauveine Chemistry Flask"
+      },
+      "visual_meaning": "腓尼基推罗骨螺紫与权力色彩规训：表现万螺提一克二溴靛蓝的帝王禁色传统，以及1856年珀金煤焦油苯胺紫开启合成染料时代",
+      "must_not_imply": "色彩人类学与化学史剪纸示意，不代表现代化工实验安全操作规范",
+      "tags": [
+        "tyrian_purple",
+        "murex_snail",
+        "phoenician",
+        "porphyrogenitus",
+        "mauveine",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/5e8f1ef9354e99b87436da6c15278359f11d9edb1030f0be2ed152eefc564d4c.webp",
+      "qa_board_path": "qa/boards/tyrian_murex_shells_purple_toga_flask_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "indigo_dye_vat_blue_calico_riveted_jeans",
+      "revision": "7030f9a02a708ff4461c",
+      "sha256": "7030f9a02a708ff4461cf0fe894f8dabe555769176e1dc84d2041828f33c9d52",
+      "size_bytes": 470362,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        56,
+        26,
+        738,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "靛蓝发酵大陶缸、黄绿转蓝印花布竹晾架、蓼蓝枝与红铜铆钉牛仔裤",
+        "en-US": "Indigo Fermentation Clay Vat, Yellow-Green to Indigo Floral Cloth on Bamboo Rack, Indigo Sprig & Copper-Riveted Denim Jeans"
+      },
+      "visual_meaning": "厌氧发酵靛蓝与牛仔工装全球史：表现染缸微生物还原黄绿靛白、出缸氧化变蓝的蓝印花布技艺及1873年红铜铆钉牛仔裤演进",
+      "must_not_imply": "传统印染工艺与服饰人类学剪纸示意，不构成商业品牌标识",
+      "tags": [
+        "indigo",
+        "vat_fermentation",
+        "blue_calico",
+        "denim_jeans",
+        "copper_rivets",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/7030f9a02a708ff4461cf0fe894f8dabe555769176e1dc84d2041828f33c9d52.webp",
+      "qa_board_path": "qa/boards/indigo_dye_vat_blue_calico_riveted_jeans_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "cotton_boll_indian_chintz_spinning_jenny",
+      "revision": "e0a72fb23fe496c485b5",
+      "sha256": "e0a72fb23fe496c485b51e35854b610fb50a9bee68ccfed872928b2647deaab3",
+      "size_bytes": 534138,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        55,
+        768,
+        739
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "吐絮雪白棉桃枝、印度卡利卡特印花棉布卷与多锭木制珍妮纺纱机",
+        "en-US": "Fluffy White Cotton Boll Branch, Colorful Indian Chintz Calico Roll & Multi-Spindle Wooden Spinning Jenny Wheel"
+      },
+      "visual_meaning": "全球棉花帝国与第一次工业革命：表现印度印花棉布风靡欧洲引发禁令，倒逼英国珍妮纺纱机机械化并重塑现代棉质衣橱",
+      "must_not_imply": "工业革命技术史与全球贸易史剪纸示意",
+      "tags": [
+        "cotton",
+        "indian_chintz",
+        "calico_acts",
+        "spinning_jenny",
+        "industrial_revolution",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/e0a72fb23fe496c485b51e35854b610fb50a9bee68ccfed872928b2647deaab3.webp",
+      "qa_board_path": "qa/boards/cotton_boll_indian_chintz_spinning_jenny_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "prickly_pear_cochineal_crimson_coat_mortar",
+      "revision": "1ab6b56cb2389affb355",
+      "sha256": "1ab6b56cb2389affb355159e8a7029d46249ba5ade67c72a7be2f85c6c4a4b37",
+      "size_bytes": 485216,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        44,
+        26,
+        750,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "附白粉胭脂虫的刺梨仙人掌、深绯红胭脂虫研钵与金扣猩红军礼服",
+        "en-US": "Prickly-Pear Cactus with White Cochineal Clusters, Stone Mortar of Carmine Pigment & Gold-Buttoned Scarlet Redcoat"
+      },
+      "visual_meaning": "美洲仙人掌胭脂虫与帝国猩红垄断：表现阿兹特克驯化雌胭脂虫提取高浓胭脂红酸，成为西属美洲仅次于白银的摇钱树并染红欧洲宫廷军服",
+      "must_not_imply": "物种贸易史与天然色素人类学剪纸示意，不构成食品添加剂规范说明",
+      "tags": [
+        "cochineal",
+        "carmine",
+        "prickly_pear",
+        "aztec_tribute",
+        "british_redcoat",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/1ab6b56cb2389affb355159e8a7029d46249ba5ade67c72a7be2f85c6c4a4b37.webp",
+      "qa_board_path": "qa/boards/prickly_pear_cochineal_crimson_coat_mortar_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "flax_linen_wool_spindle_nylon_parachute",
+      "revision": "a5217000a6069a363966",
+      "sha256": "a5217000a6069a36396671d5caeb21c621979a32956d7257ce7ae5b310563238",
+      "size_bytes": 440592,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        62,
+        26,
+        732,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "蓝花亚麻束与木纺锤、绵羊毛团竹篓与铁剪刀、高分子拉丝烧杯及降落伞",
+        "en-US": "Blue-Flowering Flax Bundle & Wooden Spindle, Sheep Wool Basket & Iron Shears, Nylon Filament Beaker & Vintage Canopy Parachute"
+      },
+      "visual_meaning": "五千年天然与合成纤维总谱：串联古埃及亚麻、欧亚羊毛纺锤剪刀与1935年合成高分子尼龙降落伞，完成现代衣橱文明总收束",
+      "must_not_imply": "材料科学与服饰人类学通识剪纸示意",
+      "tags": [
+        "flax_linen",
+        "sheep_wool",
+        "drop_spindle",
+        "nylon_polymer",
+        "parachute",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/a5217000a6069a36396671d5caeb21c621979a32956d7257ce7ae5b310563238.webp",
+      "qa_board_path": "qa/boards/flax_linen_wool_spindle_nylon_parachute_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
     }
