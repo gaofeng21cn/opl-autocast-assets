@@ -1,0 +1,48 @@
+{
+  "asset_id": "cronus_scythe_hourglass",
+  "revision": "2e5e41ed2814e843bdf5",
+  "sha256": "2e5e41ed2814e843bdf59ecac30131bf2d6d5c411b1dade43737781b423cb0d4",
+  "size_bytes": 352156,
+  "width": 798,
+  "height": 798,
+  "alpha_bounds": [
+    133,
+    24,
+    664,
+    774
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "泰坦克洛诺斯弯镰与宿命沙漏",
+    "en-US": "Titan Cronus Crescent Sickle & Destiny Hourglass"
+  },
+  "visual_meaning": "表现第二代泰坦神王克洛诺斯推翻乌拉诺斯及陷入被子女取代的时间宿命恐惧",
+  "must_not_imply": "神话权力更迭象征道具",
+  "tags": [
+    "greek_mythology",
+    "cronus",
+    "titan",
+    "scythe",
+    "hourglass",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2e5e41ed2814e843bdf59ecac30131bf2d6d5c411b1dade43737781b423cb0d4.webp",
+  "qa_board_path": "qa/boards/cronus_scythe_hourglass_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

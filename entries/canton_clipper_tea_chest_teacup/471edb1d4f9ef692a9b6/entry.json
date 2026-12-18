@@ -1,0 +1,48 @@
+{
+  "asset_id": "canton_clipper_tea_chest_teacup",
+  "revision": "471edb1d4f9ef692a9b6",
+  "sha256": "471edb1d4f9ef692a9b631a81aa4d9a68afd58df21f8fcf4a6ceea315d3aef14",
+  "size_bytes": 504106,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "高桅飞剪茶船、外销木茶箱、甘蔗方糖与青花茶杯",
+    "en-US": "Three-Masted Tea Clipper Ship, Export Wooden Tea Chest, Sugarcane Cubes & Porcelain Teacup"
+  },
+  "visual_meaning": "茶叶与蔗糖全球合流：表现中国外销茶叶经飞剪船远渡重洋，与种植园蔗糖组合成工业革命工人的高能糖茶饮食闭环",
+  "must_not_imply": "全球贸易与饮食人类学经典意象，不构成糖分摄入建议",
+  "tags": [
+    "tea_clipper",
+    "sweetness_and_power",
+    "tea_chest",
+    "sugarcane",
+    "global_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/471edb1d4f9ef692a9b631a81aa4d9a68afd58df21f8fcf4a6ceea315d3aef14.webp",
+  "qa_board_path": "qa/boards/canton_clipper_tea_chest_teacup_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,48 @@
+{
+  "asset_id": "zeus_thunderbolt_aegis",
+  "revision": "dd44075d5d86832231d9",
+  "sha256": "dd44075d5d86832231d952460f36ac98c8cc94116fac78f05f70436914800d3d",
+  "size_bytes": 671906,
+  "width": 809,
+  "height": 809,
+  "alpha_bounds": [
+    31,
+    24,
+    777,
+    785
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "宙斯黄金雷霆与橄榄桂冠神盾",
+    "en-US": "Zeus Golden Thunderbolt & Aegis Shield"
+  },
+  "visual_meaning": "表现宙斯在十年泰坦之战获胜、执掌雷霆神权及降下神罚的威严象征",
+  "must_not_imply": "古典神权徽章纸件",
+  "tags": [
+    "greek_mythology",
+    "zeus",
+    "thunderbolt",
+    "aegis",
+    "shield",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/dd44075d5d86832231d952460f36ac98c8cc94116fac78f05f70436914800d3d.webp",
+  "qa_board_path": "qa/boards/zeus_thunderbolt_aegis_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

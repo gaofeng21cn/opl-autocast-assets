@@ -1,0 +1,31 @@
+{
+  "schema": "opl.autocast_assets.taxonomy.v1",
+  "style_default": "papercut_theatre",
+  "categories": [
+    {
+      "id": "mythology_antiquity",
+      "title": { "zh-CN": "神话传说与古典器物", "en-US": "Mythology & Classical Antiquity" },
+      "description": "古希腊与世界神话神祇符号、祭坛、陶瓮（Pithos）、火炬与宇宙创世立体剪纸原件"
+    },
+    {
+      "id": "civilization_architecture",
+      "title": { "zh-CN": "古典建筑与文献地标", "en-US": "Civilization Architecture & Manuscripts" },
+      "description": "神庙、石砌火塘、羊皮卷轴、印章与城市人文立体剪纸原件"
+    },
+    {
+      "id": "cosmos_nature",
+      "title": { "zh-CN": "自然地理与天体演化", "en-US": "Cosmos, Geography & Natural Science" },
+      "description": "天体星轨、山海地形、生态与自然现象多层卡纸原件"
+    },
+    {
+      "id": "mechanisms_artifacts",
+      "title": { "zh-CN": "工程机械与交通器物", "en-US": "Engineering Mechanisms & Mobility" },
+      "description": "航空器、航海星盘、机械齿轮与技术原理示意纸件"
+    },
+    {
+      "id": "stage_props_audio",
+      "title": { "zh-CN": "剧场舞台道具与无词配乐", "en-US": "Stage Props & Lyric-Free Theatre Audio" },
+      "description": "纸剧场通用画架、章节牌、翻页拟音与无词古典竖琴/木吉他循环背景配乐"
+    }
+  ]
+}

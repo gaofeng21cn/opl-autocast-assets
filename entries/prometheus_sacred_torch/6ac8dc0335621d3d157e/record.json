@@ -1,0 +1,48 @@
+{
+  "asset_id": "prometheus_sacred_torch",
+  "revision": "6ac8dc0335621d3d157e",
+  "sha256": "6ac8dc0335621d3d157e9ffc9d51a897298f8f0700c4fc571d7f570a538e9243",
+  "size_bytes": 272966,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    220,
+    19,
+    640,
+    841
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "先知普罗米修斯高举大茴香秆天火",
+    "en-US": "Titan Prometheus Bearing Sacred Fire in Giant Fennel Stalk"
+  },
+  "visual_meaning": "表现普罗米修斯以空心干燥大茴香秆（narthex）从天界引燃并盗取火种赐予人类",
+  "must_not_imply": "2.5头身立体剪纸剧场神话角色纸件",
+  "tags": [
+    "greek_mythology",
+    "prometheus",
+    "fire",
+    "fennel_stalk",
+    "character",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/6ac8dc0335621d3d157e9ffc9d51a897298f8f0700c4fc571d7f570a538e9243.webp",
+  "qa_board_path": "qa/boards/prometheus_sacred_torch_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

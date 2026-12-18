@@ -1,0 +1,49 @@
+{
+  "asset_id": "mesopotamia_ziggurat_ark_tablet",
+  "revision": "f9b4d2c89f695626b277",
+  "sha256": "f9b4d2c89f695626b277a09a2b056a54343ba3e903367917305733579a3ac4b8",
+  "size_bytes": 567534,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    49,
+    43,
+    761,
+    774
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "两河流域阶梯塔庙（Ziggurat）、涂沥青圆形芦苇方舟与大洪水楔形泥板",
+    "en-US": "Mesopotamian Stepped Ziggurat, Pitch-Coated Reed Coracle Ark & Cuneiform Flood Tablet"
+  },
+  "visual_meaning": "表现苏美尔与巴比伦大洪水神话考古底本：阶梯神庙、古巴比伦泥板记载的圆形涂沥青芦苇方舟与两河春季暴洪记忆",
+  "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "mesopotamia",
+    "gilgamesh",
+    "ziggurat",
+    "flood_myth",
+    "coracle_ark",
+    "cuneiform",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/f9b4d2c89f695626b277a09a2b056a54343ba3e903367917305733579a3ac4b8.webp",
+  "qa_board_path": "qa/boards/mesopotamia_ziggurat_ark_tablet_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

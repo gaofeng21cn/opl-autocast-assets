@@ -1,0 +1,49 @@
+{
+  "asset_id": "medusa_mirror_labyrinth_shield",
+  "revision": "d60230c40289e65ace8a",
+  "sha256": "d60230c40289e65ace8a161e2f61458aa6dcbbbe663b876a21cf27945b7a602d",
+  "size_bytes": 479518,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    24,
+    109,
+    812,
+    642
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "珀耳修斯青铜镜盾与克里特迷宫金线团",
+    "en-US": "Perseus Bronze Mirror Shield & Cretan Labyrinth Thread"
+  },
+  "visual_meaning": "表现英雄时代以智慧战胜恐惧：珀耳修斯借青铜镜盾反射斩美杜莎、忒修斯循阿里阿德涅线团走出克里特迷宫",
+  "must_not_imply": "古典英雄智谋与迷宫母题象征纸件",
+  "tags": [
+    "greek_mythology",
+    "perseus",
+    "theseus",
+    "labyrinth",
+    "shield",
+    "ariadne",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d60230c40289e65ace8a161e2f61458aa6dcbbbe663b876a21cf27945b7a602d.webp",
+  "qa_board_path": "qa/boards/medusa_mirror_labyrinth_shield_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

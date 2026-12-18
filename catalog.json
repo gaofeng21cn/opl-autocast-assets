@@ -1,0 +1,2268 @@
+{
+  "schema": "opl.autocast_assets.catalog.v1",
+  "package_id": "opl-autocast-assets",
+  "version": "0.8.0",
+  "default_style_id": "papercut_theatre",
+  "paired_reveal_sets": [
+    {
+      "pair_id": "pandora_pithos_closed_to_hope",
+      "from_asset_id": "pandora_pithos_closed",
+      "to_asset_id": "pandora_pithos_hope",
+      "jar_body_alpha_iou": 0.9973
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "chaos_cosmos_vortex",
+      "revision": "7d8ebc9feed3caf63393",
+      "sha256": "7d8ebc9feed3caf63393b144e9f818afc3c34fa295c28e4198e2fb701e03ad2f",
+      "size_bytes": 557436,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        24,
+        26,
+        770,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "卡俄斯创世星旋与盖亚大地圆盘",
+        "en-US": "Chaos, Gaia & Uranus Cosmological Disk"
+      },
+      "visual_meaning": "希腊神话创世开篇：表现混沌卡俄斯、大地母神盖亚与星空乌拉诺斯的分层宇宙诞生",
+      "must_not_imply": "神话宇宙观视觉隐喻，不代表现代天体物理结构",
+      "tags": [
+        "greek_mythology",
+        "chaos",
+        "gaia",
+        "uranus",
+        "cosmos",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/7d8ebc9feed3caf63393b144e9f818afc3c34fa295c28e4198e2fb701e03ad2f.webp",
+      "qa_board_path": "qa/boards/chaos_cosmos_vortex_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "mount_olympus_acropolis",
+      "revision": "cd97a1d9d9bbe8732a9d",
+      "sha256": "cd97a1d9d9bbe8732a9d0f0335e73065b4a21165b29ab873480921eb8f3c2ce7",
+      "size_bytes": 362672,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        22,
+        139,
+        838,
+        720
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "奥林匹斯云端多立克圣殿",
+        "en-US": "Mount Olympus Cloud Doric Temple"
+      },
+      "visual_meaning": "表现第三代奥林匹斯诸神秩序的确立与天界云端神殿",
+      "must_not_imply": "古典神话建筑意象纸件，非特定考古遗址实测复原图",
+      "tags": [
+        "greek_mythology",
+        "olympus",
+        "temple",
+        "zeus",
+        "architecture",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/cd97a1d9d9bbe8732a9d0f0335e73065b4a21165b29ab873480921eb8f3c2ce7.webp",
+      "qa_board_path": "qa/boards/mount_olympus_acropolis_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "cronus_scythe_hourglass",
+      "revision": "2e5e41ed2814e843bdf5",
+      "sha256": "2e5e41ed2814e843bdf59ecac30131bf2d6d5c411b1dade43737781b423cb0d4",
+      "size_bytes": 352156,
+      "width": 798,
+      "height": 798,
+      "alpha_bounds": [
+        133,
+        24,
+        664,
+        774
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "泰坦克洛诺斯弯镰与宿命沙漏",
+        "en-US": "Titan Cronus Crescent Sickle & Destiny Hourglass"
+      },
+      "visual_meaning": "表现第二代泰坦神王克洛诺斯推翻乌拉诺斯及陷入被子女取代的时间宿命恐惧",
+      "must_not_imply": "神话权力更迭象征道具",
+      "tags": [
+        "greek_mythology",
+        "cronus",
+        "titan",
+        "scythe",
+        "hourglass",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/2e5e41ed2814e843bdf59ecac30131bf2d6d5c411b1dade43737781b423cb0d4.webp",
+      "qa_board_path": "qa/boards/cronus_scythe_hourglass_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "zeus_thunderbolt_aegis",
+      "revision": "dd44075d5d86832231d9",
+      "sha256": "dd44075d5d86832231d952460f36ac98c8cc94116fac78f05f70436914800d3d",
+      "size_bytes": 671906,
+      "width": 809,
+      "height": 809,
+      "alpha_bounds": [
+        31,
+        24,
+        777,
+        785
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "宙斯黄金雷霆与橄榄桂冠神盾",
+        "en-US": "Zeus Golden Thunderbolt & Aegis Shield"
+      },
+      "visual_meaning": "表现宙斯在十年泰坦之战获胜、执掌雷霆神权及降下神罚的威严象征",
+      "must_not_imply": "古典神权徽章纸件",
+      "tags": [
+        "greek_mythology",
+        "zeus",
+        "thunderbolt",
+        "aegis",
+        "shield",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/dd44075d5d86832231d952460f36ac98c8cc94116fac78f05f70436914800d3d.webp",
+      "qa_board_path": "qa/boards/zeus_thunderbolt_aegis_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "prometheus_sacred_torch",
+      "revision": "6ac8dc0335621d3d157e",
+      "sha256": "6ac8dc0335621d3d157e9ffc9d51a897298f8f0700c4fc571d7f570a538e9243",
+      "size_bytes": 272966,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        220,
+        19,
+        640,
+        841
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "先知普罗米修斯高举大茴香秆天火",
+        "en-US": "Titan Prometheus Bearing Sacred Fire in Giant Fennel Stalk"
+      },
+      "visual_meaning": "表现普罗米修斯以空心干燥大茴香秆（narthex）从天界引燃并盗取火种赐予人类",
+      "must_not_imply": "2.5头身立体剪纸剧场神话角色纸件",
+      "tags": [
+        "greek_mythology",
+        "prometheus",
+        "fire",
+        "fennel_stalk",
+        "character",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/6ac8dc0335621d3d157e9ffc9d51a897298f8f0700c4fc571d7f570a538e9243.webp",
+      "qa_board_path": "qa/boards/prometheus_sacred_torch_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "human_clay_hearth",
+      "revision": "2b84d40c7edd44b29be7",
+      "sha256": "2b84d40c7edd44b29be7f4f7bef0d06432d109b016597b36c7b73b301c48481d",
+      "size_bytes": 309734,
+      "width": 677,
+      "height": 677,
+      "alpha_bounds": [
+        24,
+        56,
+        653,
+        621
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "人间石砌火塘、陶罐与冶金锤",
+        "en-US": "Human Hearth Fire, Terracotta Amphora & Bronze Hammer"
+      },
+      "visual_meaning": "表现天火降临人间后驱散黑暗，开启陶器烧制、青铜冶金与人类技艺文明",
+      "must_not_imply": "古典技术文明象征组合纸件",
+      "tags": [
+        "greek_mythology",
+        "civilization",
+        "hearth",
+        "fire",
+        "amphora",
+        "metallurgy",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/2b84d40c7edd44b29be7f4f7bef0d06432d109b016597b36c7b73b301c48481d.webp",
+      "qa_board_path": "qa/boards/human_clay_hearth_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "pandora_pithos_closed",
+      "revision": "6e8724ed02f60a777714",
+      "sha256": "6e8724ed02f60a777714b84263de70bd95655856c7ee25ee926513afd317b0f5",
+      "size_bytes": 304292,
+      "width": 712,
+      "height": 712,
+      "alpha_bounds": [
+        191,
+        122,
+        686,
+        712
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "封口完好的潘多拉古希腊双耳大陶瓮（Pithos）",
+        "en-US": "Sealed Greek Terracotta Pithos Storage Jar of Pandora"
+      },
+      "visual_meaning": "考据级原典道具：赫西俄德《工作与时日》原文为储粮大陶瓮 pithos（非伊拉斯谟误译的木盒），与开启态 1:1 叠化",
+      "must_not_imply": "须与 pandora_pithos_hope 成对用于 drawAspectMatchedReveal 1:1 叠化",
+      "tags": [
+        "greek_mythology",
+        "pandora",
+        "pithos",
+        "jar",
+        "paired_reveal",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/6e8724ed02f60a777714b84263de70bd95655856c7ee25ee926513afd317b0f5.webp",
+      "qa_board_path": "qa/boards/pandora_pithos_closed_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "pandora_pithos_hope",
+      "revision": "58947d38e06835d5e11d",
+      "sha256": "58947d38e06835d5e11dfd725ebfe1f9b9074fce2d23bee9977fb67274c1bc9b",
+      "size_bytes": 334890,
+      "width": 712,
+      "height": 712,
+      "alpha_bounds": [
+        191,
+        45,
+        686,
+        712
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "瓮盖微启、留存金色希望微光的潘多拉大陶瓮",
+        "en-US": "Opened Pithos Jar of Pandora with Golden Butterfly of Hope"
+      },
+      "visual_meaning": "表现灾厄飞散后潘多拉合盖，瓮口留存温暖希望（Elpis）的收束高潮，与封口态 1:1 锁轮廓叠化",
+      "must_not_imply": "须与 pandora_pithos_closed 保持一致画布比例用于 1:1 叠化",
+      "tags": [
+        "greek_mythology",
+        "pandora",
+        "pithos",
+        "hope",
+        "elpis",
+        "paired_reveal",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/58947d38e06835d5e11dfd725ebfe1f9b9074fce2d23bee9977fb67274c1bc9b.webp",
+      "qa_board_path": "qa/boards/pandora_pithos_hope_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "caucasus_chain_cliff",
+      "revision": "7cb469c4a3cae3dd295c",
+      "sha256": "7cb469c4a3cae3dd295cffed6c9a6b30a2a978b93ccb3c008fa3d5390f8a4fcc",
+      "size_bytes": 451192,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        58,
+        22,
+        801,
+        838
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "高加索险峰青铜铁链与不灭星火",
+        "en-US": "Mount Caucasus Crag Bound in Bronze Chains with Ember"
+      },
+      "visual_meaning": "表现普罗米修斯因盗火承受宙斯高加索悬崖锁链神罚却依然不屈",
+      "must_not_imply": "戏剧象征山石锁链纸件",
+      "tags": [
+        "greek_mythology",
+        "caucasus",
+        "prometheus",
+        "chains",
+        "punishment",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/7cb469c4a3cae3dd295cffed6c9a6b30a2a978b93ccb3c008fa3d5390f8a4fcc.webp",
+      "qa_board_path": "qa/boards/caucasus_chain_cliff_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "athena_owl_scroll",
+      "revision": "758a0b49a3a37fec7595",
+      "sha256": "758a0b49a3a37fec7595af9507b7c55e4341c54984104cddb0640fbba22cf8e2",
+      "size_bytes": 320660,
+      "width": 753,
+      "height": 753,
+      "alpha_bounds": [
+        111,
+        24,
+        641,
+        729
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "雅典娜智慧猫头鹰、橄榄枝与羊皮古卷",
+        "en-US": "Owl of Athena Perched on Olive-Bound Parchment Scroll"
+      },
+      "visual_meaning": "表现古希腊文献原典考据（赫西俄德《神谱》《工作与时日》）、雅典娜技艺赐礼与古典智慧传承",
+      "must_not_imply": "人文历史与古典文献通用象征纸件",
+      "tags": [
+        "greek_mythology",
+        "athena",
+        "owl",
+        "hesiod",
+        "scroll",
+        "humanities",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/758a0b49a3a37fec7595af9507b7c55e4341c54984104cddb0640fbba22cf8e2.webp",
+      "qa_board_path": "qa/boards/athena_owl_scroll_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "poseidon_trident_waves",
+      "revision": "5362fc73f04afeadb87e",
+      "sha256": "5362fc73f04afeadb87e6e3aee2541adf7c2581925dd55a44573eb8c90805f6d",
+      "size_bytes": 348186,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        81,
+        24,
+        698,
+        812
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "海神波塞冬黄金三叉戟与爱琴海卷浪",
+        "en-US": "Poseidon Golden Trident & Aegean Paper Waves"
+      },
+      "visual_meaning": "表现海神波塞冬执掌海洋神权、三兄弟抽签三分宇宙及奥德修斯海上风暴考验",
+      "must_not_imply": "古典海洋神权象征纸件",
+      "tags": [
+        "greek_mythology",
+        "poseidon",
+        "trident",
+        "sea",
+        "olympus",
+        "odyssey",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/5362fc73f04afeadb87e6e3aee2541adf7c2581925dd55a44573eb8c90805f6d.webp",
+      "qa_board_path": "qa/boards/poseidon_trident_waves_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "apollo_golden_lyre_sun",
+      "revision": "b819cf3e5a9037bc2c72",
+      "sha256": "b819cf3e5a9037bc2c72d5992750ee0ce5519e8911ffd9d3b73a92b21ef3d94c",
+      "size_bytes": 576526,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        24,
+        98,
+        812,
+        663
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "阿波罗黄金七弦里拉琴与月桂日轮",
+        "en-US": "Golden Seven-Stringed Greek Lyre, Laurel & Sun Disk"
+      },
+      "visual_meaning": "表现太阳与音乐之神阿波罗的理性礼乐秩序，以及诗人俄耳甫斯弹奏里拉琴感动冥界的诗意力量",
+      "must_not_imply": "古希腊里拉琴与月桂日轮立体剪纸道具",
+      "tags": [
+        "greek_mythology",
+        "apollo",
+        "orpheus",
+        "lyre",
+        "music",
+        "laurel",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/b819cf3e5a9037bc2c72d5992750ee0ce5519e8911ffd9d3b73a92b21ef3d94c.webp",
+      "qa_board_path": "qa/boards/apollo_golden_lyre_sun_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "persephone_pomegranate_wheat",
+      "revision": "ecc3d5bc7346d88868c9",
+      "sha256": "ecc3d5bc7346d88868c9288aa2eb6e3c964f7ff76228492940dcc6cf1d5c459a",
+      "size_bytes": 490502,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        24,
+        51,
+        812,
+        757
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "珀耳塞福涅红石榴六籽、金麦穗与冥界玄钥",
+        "en-US": "Persephone Pomegranate Six Seeds, Golden Wheat & Underworld Key"
+      },
+      "visual_meaning": "表现《荷马颂歌·致德墨忒尔》中珀耳塞福涅吞下石榴籽缔结地上农耕春夏与地下冥界秋冬的四季轮回契约",
+      "must_not_imply": "古希腊农耕四季神话与冥界秩序象征纸件",
+      "tags": [
+        "greek_mythology",
+        "persephone",
+        "demeter",
+        "hades",
+        "pomegranate",
+        "seasons",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/ecc3d5bc7346d88868c9288aa2eb6e3c964f7ff76228492940dcc6cf1d5c459a.webp",
+      "qa_board_path": "qa/boards/persephone_pomegranate_wheat_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "medusa_mirror_labyrinth_shield",
+      "revision": "d60230c40289e65ace8a",
+      "sha256": "d60230c40289e65ace8a161e2f61458aa6dcbbbe663b876a21cf27945b7a602d",
+      "size_bytes": 479518,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        24,
+        109,
+        812,
+        642
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "珀耳修斯青铜镜盾与克里特迷宫金线团",
+        "en-US": "Perseus Bronze Mirror Shield & Cretan Labyrinth Thread"
+      },
+      "visual_meaning": "表现英雄时代以智慧战胜恐惧：珀耳修斯借青铜镜盾反射斩美杜莎、忒修斯循阿里阿德涅线团走出克里特迷宫",
+      "must_not_imply": "古典英雄智谋与迷宫母题象征纸件",
+      "tags": [
+        "greek_mythology",
+        "perseus",
+        "theseus",
+        "labyrinth",
+        "shield",
+        "ariadne",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d60230c40289e65ace8a161e2f61458aa6dcbbbe663b876a21cf27945b7a602d.webp",
+      "qa_board_path": "qa/boards/medusa_mirror_labyrinth_shield_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "heracles_club_lion_pillars",
+      "revision": "782ddb33ba9671d29889",
+      "sha256": "782ddb33ba9671d298894accd5a49e5c9ae5ec62b1d3d8ab0374e538494150e1",
+      "size_bytes": 415722,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        60,
+        24,
+        739,
+        812
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "赫拉克勒斯橄榄木巨棒、涅墨亚狮皮与十二试炼石柱",
+        "en-US": "Heracles Olive-Wood Club, Lion Pelt & Doric Trial Column"
+      },
+      "visual_meaning": "表现大英雄赫拉克勒斯背负苦役完成十二项试炼、替早期人类扫清荒野猛兽的坚毅精神",
+      "must_not_imply": "英雄试炼与古典多立克柱式象征纸件",
+      "tags": [
+        "greek_mythology",
+        "heracles",
+        "twelve_labors",
+        "lion",
+        "column",
+        "hero",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/782ddb33ba9671d298894accd5a49e5c9ae5ec62b1d3d8ab0374e538494150e1.webp",
+      "qa_board_path": "qa/boards/heracles_club_lion_pillars_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "trojan_wooden_horse_galley",
+      "revision": "2fb19855c2228fb2cc13",
+      "sha256": "2fb19855c2228fb2cc13849497d85e06ff931d61f04d92d698118004bfc603a6",
+      "size_bytes": 398206,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        24,
+        142,
+        812,
+        575
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "特洛伊木马与奥德修斯古希腊桨帆船",
+        "en-US": "Trojan Wooden Horse & Odysseus Ancient Greek Galley"
+      },
+      "visual_meaning": "表现特洛伊十年围城的木马终局，以及《奥德赛》中奥德修斯乘船穿越风浪重返伊萨卡人间家园的史诗归途",
+      "must_not_imply": "荷马史诗《伊利亚特》《奥德赛》象征纸件",
+      "tags": [
+        "greek_mythology",
+        "trojan_war",
+        "trojan_horse",
+        "odysseus",
+        "odyssey",
+        "ship",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/2fb19855c2228fb2cc13849497d85e06ff931d61f04d92d698118004bfc603a6.webp",
+      "qa_board_path": "qa/boards/trojan_wooden_horse_galley_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "knossos_labrys_bull_fresco",
+      "revision": "2f0efdc7377f1a08fdb2",
+      "sha256": "2f0efdc7377f1a08fdb2d9641a772401792a386430aa84338d04e8270376e27e",
+      "size_bytes": 503506,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        113,
+        774,
+        633
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "克诺索斯红柱迷宫王宫、双刃圣斧（Labrys）与跳牛壁画",
+        "en-US": "Minoan Palace of Knossos Red Columns, Golden Labrys & Bull-Leaping Fresco"
+      },
+      "visual_meaning": "表现克里特米诺斯海洋文明考古实证：克诺索斯多层红柱宫室、吕底亚语迷宫词源双刃圣斧与跳牛祭祀壁画",
+      "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "greek_mythology",
+        "anthropology",
+        "knossos",
+        "minoan",
+        "labrys",
+        "labyrinth",
+        "bull_leaping",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/2f0efdc7377f1a08fdb2d9641a772401792a386430aa84338d04e8270376e27e.webp",
+      "qa_board_path": "qa/boards/knossos_labrys_bull_fresco_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "linear_b_clay_tablet_seal",
+      "revision": "ba59a73a01687b3e5a82",
+      "sha256": "ba59a73a01687b3e5a822c2139284cc9c3082312eb1a06efae06ab69d57a8817",
+      "size_bytes": 494978,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        77,
+        774,
+        706
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "迈锡尼线形文字B与赫梯楔形文字考古泥板及金印戒",
+        "en-US": "Mycenaean Linear B & Hittite Cuneiform Clay Tablets with Bronze Stylus"
+      },
+      "visual_meaning": "表现青铜时代爱琴海与安纳托利亚文字考古证据：派罗斯/克诺索斯线形文字B祭祀泥板与赫梯帝国 Wilusa 外交档案",
+      "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "greek_mythology",
+        "anthropology",
+        "linear_b",
+        "hittite",
+        "tablet",
+        "archaeology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/ba59a73a01687b3e5a822c2139284cc9c3082312eb1a06efae06ab69d57a8817.webp",
+      "qa_board_path": "qa/boards/linear_b_clay_tablet_seal_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "thera_volcano_caldera_tsunami",
+      "revision": "8289a26c42b2708b6eda",
+      "sha256": "8289a26c42b2708b6edac4cd2f6f18ebb963ca10a1e1e299fb87452c8ba379fc",
+      "size_bytes": 556658,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        50,
+        774,
+        760
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "锡拉岛（圣托里尼）青铜时代超级火山爆发与环形破火山口海啸",
+        "en-US": "Bronze Age Thera Santorini Volcanic Caldera Eruption & Aegean Tsunami"
+      },
+      "visual_meaning": "表现约公元前1600年锡拉岛 VEI-7 级火山爆发与海啸灾难，解码《神谱》泰坦神战与亚特兰蒂斯地质神话记忆",
+      "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "greek_mythology",
+        "anthropology",
+        "geomythology",
+        "thera",
+        "santorini",
+        "volcano",
+        "titanomachy",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/8289a26c42b2708b6edac4cd2f6f18ebb963ca10a1e1e299fb87452c8ba379fc.webp",
+      "qa_board_path": "qa/boards/thera_volcano_caldera_tsunami_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "phoenician_cedar_ship_scrolls",
+      "revision": "8a3b32dca2bbff5cfc7a",
+      "sha256": "8a3b32dca2bbff5cfc7a08c0b099628b961996661350dcfff7ba59c8762e1aa7",
+      "size_bytes": 448310,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        82,
+        774,
+        696
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "腓尼基紫帆雪松商船、双耳陶罐与东地中海文化传播古卷",
+        "en-US": "Phoenician Tyrian-Purple Sail Merchant Ship & Eastern Mediterranean Scroll"
+      },
+      "visual_meaning": "表现东方化时期腓尼基—塞浦路斯海上贸易走廊将近东胡里安—赫梯与两河流域创世史诗及字母表传入古希腊",
+      "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "greek_mythology",
+        "anthropology",
+        "phoenician",
+        "near_east",
+        "kumarbi",
+        "trade",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/8a3b32dca2bbff5cfc7a08c0b099628b961996661350dcfff7ba59c8762e1aa7.webp",
+      "qa_board_path": "qa/boards/phoenician_cedar_ship_scrolls_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "greek_altar_sacrifice_temple",
+      "revision": "a8ece672246059f0a241",
+      "sha256": "a8ece672246059f0a2416f677049f1ba03e54819e8ab3a55d215b313d921a567",
+      "size_bytes": 317318,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        155,
+        43,
+        549,
+        774
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "古希腊城邦大理石圣火祭坛、橄榄花环与公民共餐双耳浅杯",
+        "en-US": "Greek Polis Marble Sacrificial Fire Altar & Civic Banquet Kylix"
+      },
+      "visual_meaning": "表现结构人类学视角下普罗米修斯墨科涅分肉祭祀背后的城邦制度：骨脂浓烟归诸神、熟肉盛宴归平等公民共同体",
+      "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "greek_mythology",
+        "anthropology",
+        "sacrifice",
+        "polis",
+        "altar",
+        "vernant",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/a8ece672246059f0a2416f677049f1ba03e54819e8ab3a55d215b313d921a567.webp",
+      "qa_board_path": "qa/boards/greek_altar_sacrifice_temple_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "gorgoneion_terracotta_shield_mask",
+      "revision": "05512207d6286fa6c91b",
+      "sha256": "05512207d6286fa6c91b43fb93149fad4bc97b4dce07c2eeef0ef0a363c02f02",
+      "size_bytes": 664844,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        45,
+        43,
+        770,
+        774
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "古风时期神庙山花陶彩美杜莎（Gorgoneion）辟邪图腾圆盾章",
+        "en-US": "Archaic Greek Temple Terracotta Gorgoneion Apotropaic Medallion"
+      },
+      "visual_meaning": "表现美杜莎头像在古希腊建筑山花、士兵盾牌与手工业窑炉上“以怖制怖”守护边界的社会规训与仪式辟邪功能",
+      "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "greek_mythology",
+        "anthropology",
+        "medusa",
+        "gorgoneion",
+        "apotropaic",
+        "ritual",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/05512207d6286fa6c91b43fb93149fad4bc97b4dce07c2eeef0ef0a363c02f02.webp",
+      "qa_board_path": "qa/boards/gorgoneion_terracotta_shield_mask_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "mesopotamia_ziggurat_ark_tablet",
+      "revision": "f9b4d2c89f695626b277",
+      "sha256": "f9b4d2c89f695626b277a09a2b056a54343ba3e903367917305733579a3ac4b8",
+      "size_bytes": 567534,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        49,
+        43,
+        761,
+        774
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "两河流域阶梯塔庙（Ziggurat）、涂沥青圆形芦苇方舟与大洪水楔形泥板",
+        "en-US": "Mesopotamian Stepped Ziggurat, Pitch-Coated Reed Coracle Ark & Cuneiform Flood Tablet"
+      },
+      "visual_meaning": "表现苏美尔与巴比伦大洪水神话考古底本：阶梯神庙、古巴比伦泥板记载的圆形涂沥青芦苇方舟与两河春季暴洪记忆",
+      "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "mesopotamia",
+        "gilgamesh",
+        "ziggurat",
+        "flood_myth",
+        "coracle_ark",
+        "cuneiform",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/f9b4d2c89f695626b277a09a2b056a54343ba3e903367917305733579a3ac4b8.webp",
+      "qa_board_path": "qa/boards/mesopotamia_ziggurat_ark_tablet_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "uruk_ishtar_gate_cedar_stele",
+      "revision": "4cdcd8a3ce1a347c4d3d",
+      "sha256": "4cdcd8a3ce1a347c4d3d175501a0a2fcec940223133fbc32c119241064b8aab0",
+      "size_bytes": 475078,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        149,
+        774,
+        562
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "乌鲁克—巴比伦蓝釉雄狮城门、黎巴嫩巨型雪松与青铜伐木斧",
+        "en-US": "Glazed Blue Brick Mesopotamian Lion Gate, Lebanon Cedar Tree & Bronze Felling Axe"
+      },
+      "visual_meaning": "表现《吉尔伽美什史诗》远征雪松林背后的资源地缘政治与乌鲁克夯土釉砖城墙留名的现实主义生死观",
+      "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "mesopotamia",
+        "uruk",
+        "gilgamesh",
+        "cedar_forest",
+        "ishtar_gate",
+        "anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/4cdcd8a3ce1a347c4d3d175501a0a2fcec940223133fbc32c119241064b8aab0.webp",
+      "qa_board_path": "qa/boards/uruk_ishtar_gate_cedar_stele_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "egypt_nile_osiris_horus_pylon",
+      "revision": "1bc6e2a310b89c2aed81",
+      "sha256": "1bc6e2a310b89c2aed81135cd679458f4029c32f1dcc19d47b28524bf0df9c87",
+      "size_bytes": 493866,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        68,
+        774,
+        723
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "古埃及神庙塔门、尼罗河黑土金麦穗、荷鲁斯翼日与生命之符（Ankh）",
+        "en-US": "Ancient Egyptian Sandstone Pylon, Nile Black-Earth Wheat, Winged Sun & Golden Ankh"
+      },
+      "visual_meaning": "表现尼罗河天狼星定期泛滥滋养黑土（Kemet）的农耕周期秩序，以及奥西里斯复生与荷鲁斯法老王权零断档接力",
+      "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "ancient_egypt",
+        "osiris",
+        "horus",
+        "nile",
+        "kemet",
+        "ankh",
+        "pylon",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/1bc6e2a310b89c2aed81135cd679458f4029c32f1dcc19d47b28524bf0df9c87.webp",
+      "qa_board_path": "qa/boards/egypt_nile_osiris_horus_pylon_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "maat_feather_heart_scale_papyrus",
+      "revision": "e75a5454dbf96562f551",
+      "sha256": "e75a5454dbf96562f5516a7c3fa3e0be4c7febb2131e8b55e3b91a00ed09fff9",
+      "size_bytes": 371948,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        88,
+        43,
+        683,
+        774
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "古埃及玛阿特真理羽毛与圣甲虫心脏黄金审判天平及《亡灵书》莎草纸卷",
+        "en-US": "Ancient Egyptian Golden Scale Weighing Heart Scarab Against Feather of Maat & Papyrus Scroll"
+      },
+      "visual_meaning": "表现《亡灵书》第125章冥界道德审判：心脏与玛阿特真理鸵鸟羽称重，维系大型水利灌溉社会的公共伦理契约",
+      "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "ancient_egypt",
+        "maat",
+        "book_of_the_dead",
+        "judgment",
+        "feather",
+        "papyrus",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/e75a5454dbf96562f5516a7c3fa3e0be4c7febb2131e8b55e3b91a00ed09fff9.webp",
+      "qa_board_path": "qa/boards/maat_feather_heart_scale_papyrus_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "norse_yggdrasil_fimbulwinter_sunwolf",
+      "revision": "de1f443bcab762347dc3",
+      "sha256": "de1f443bcab762347dc3fc7654040ebea26ecbad973665d92698f11a36514f3e",
+      "size_bytes": 519124,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        53,
+        43,
+        753,
+        774
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "title": {
+        "zh-CN": "北欧冰霜世界之树尤克特拉希尔、追日巨狼与绳结石碑",
+        "en-US": "Frost-Covered Nordic World Tree Yggdrasil, Sun-Chasing Wolf & Carved Standing Stone"
+      },
+      "visual_meaning": "表现公元536年北半球火山尘幕无夏之年气候巨灾如何凝结为北欧神话连续三年严寒的芬布尔之冬与诸神黄昏末日记忆",
+      "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "norse_mythology",
+        "yggdrasil",
+        "ragnarok",
+        "fimbulwinter",
+        "536_ce",
+        "volcanic_winter",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/de1f443bcab762347dc3fc7654040ebea26ecbad973665d92698f11a36514f3e.webp",
+      "qa_board_path": "qa/boards/norse_yggdrasil_fimbulwinter_sunwolf_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "viking_drakkar_odin_rune_well",
+      "revision": "d120d034e30e9b89338c",
+      "sha256": "d120d034e30e9b89338c6656a258f1a398b2d4208247585f4d0bdd6f07c9bf95",
+      "size_bytes": 434772,
+      "width": 860,
+      "height": 860,
+      "alpha_bounds": [
+        43,
+        83,
+        774,
+        693
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "维京橡木龙头长船、圆盾帆索、双渡鸦与密米尔智慧古井",
+        "en-US": "Oak Viking Dragon-Prow Drakkar Longship, Round Shields, Twin Ravens & Well of Mimir"
+      },
+      "visual_meaning": "表现高纬峡湾与北大西洋远洋探险社会中的等价献祭与誓约伦理：奥丁质眼饮密米尔泉求智与维京航海共同体信用",
+      "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+      "tags": [
+        "norse_mythology",
+        "viking",
+        "odin",
+        "mimir",
+        "longship",
+        "ravens",
+        "anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d120d034e30e9b89338c6656a258f1a398b2d4208247585f4d0bdd6f07c9bf95.webp",
+      "qa_board_path": "qa/boards/viking_drakkar_odin_rune_well_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "indian_ocean_dhow_pepper_compass",
+      "revision": "0fd26e57bb49390eef71",
+      "sha256": "0fd26e57bb49390eef71fbc94feec994a4177e0b683b6669885b47876b55c180",
+      "size_bytes": 565784,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        29,
+        768,
+        765
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "印度洋阿拉伯三角帆船、黑红胡椒藤与航海星盘罗盘",
+        "en-US": "Arabian Monsoon Lateen Dhow, Peppercorn Vine & Brass Maritime Compass"
+      },
+      "visual_meaning": "印度洋季风航线与香料贸易：表现阿拉伯三角帆顺季风航行、马拉巴尔胡椒藤与航海罗盘定位",
+      "must_not_imply": "历史航海与香料贸易剪纸示意，不代表现代精密测绘海图",
+      "tags": [
+        "monsoon",
+        "dhow",
+        "black_pepper",
+        "compass",
+        "maritime_route",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/0fd26e57bb49390eef71fbc94feec994a4177e0b683b6669885b47876b55c180.webp",
+      "qa_board_path": "qa/boards/indian_ocean_dhow_pepper_compass_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "chili_pepper_terraces_porcelain_bowl",
+      "revision": "1a1583854ecd9df170e5",
+      "sha256": "1a1583854ecd9df170e5e4d6fab59fc6a69e616fb868b17b07b624f34a9f8905",
+      "size_bytes": 551858,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        34,
+        768,
+        760
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "明代青花盆栽朝天番椒、山地石阶与红油粗陶碗",
+        "en-US": "Ming Blue-and-White Potted Chili Pepper Plant, Mountain Terraces & Red Chili Oil Bowl"
+      },
+      "visual_meaning": "美洲辣椒入华演化：从明代江南文人观赏盆栽“番椒”向西南山地缺盐代咸红油饮食的味觉逆袭",
+      "must_not_imply": "饮食人类学物种传播示意，不构成膳食营养或医疗建议",
+      "tags": [
+        "chili_pepper",
+        "columbian_exchange",
+        "blue_and_white_porcelain",
+        "food_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/1a1583854ecd9df170e5e4d6fab59fc6a69e616fb868b17b07b624f34a9f8905.webp",
+      "qa_board_path": "qa/boards/chili_pepper_terraces_porcelain_bowl_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "andean_potato_sweet_potato_basket",
+      "revision": "cfa19630ca47c4423206",
+      "sha256": "cfa19630ca47c4423206ddc47bd8e033a6f62fcffe10c131e0d7ab4ad61dced8",
+      "size_bytes": 594010,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        28,
+        768,
+        765
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "安第斯高山石砌梯田与马铃薯番薯丰收竹篓",
+        "en-US": "Andean Stepped Stone Terraces & Bamboo Harvest Basket of Potatoes and Sweet Potatoes"
+      },
+      "visual_meaning": "美洲高产块茎全球扩散：表现安第斯梯田驯化的马铃薯与番薯如何支撑欧亚山地垦殖与人口倍增",
+      "must_not_imply": "农业史与历史人口学剪纸意象，不代表特定现代农艺规程",
+      "tags": [
+        "potato",
+        "sweet_potato",
+        "andean_terraces",
+        "columbian_exchange",
+        "population_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/cfa19630ca47c4423206ddc47bd8e033a6f62fcffe10c131e0d7ab4ad61dced8.webp",
+      "qa_board_path": "qa/boards/andean_potato_sweet_potato_basket_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "manila_galleon_potosi_silver_pesos",
+      "revision": "d2b10b98b439c556c756",
+      "sha256": "d2b10b98b439c556c7563dbec60ff6bd54b983bd7f73616db2290d941625d390",
+      "size_bytes": 506962,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        62,
+        768,
+        731
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "西班牙马尼拉大帆船、波托西银山矿道与双柱八里尔银元",
+        "en-US": "Spanish Manila Galleon, Cerro Rico of Potosí Silver Mine & Pillar Silver Pesos"
+      },
+      "visual_meaning": "跨太平洋白银丝绸大循环：表现波托西银山开采、双柱银元铸造与阿卡普尔科—马尼拉大帆船贸易连接明清白银税制",
+      "must_not_imply": "早期全球化货币贸易史视觉隐喻，不构成金融投资参考",
+      "tags": [
+        "manila_galleon",
+        "potosi_silver",
+        "spanish_dollar",
+        "pacific_trade",
+        "single_whip_law",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d2b10b98b439c556c7563dbec60ff6bd54b983bd7f73616db2290d941625d390.webp",
+      "qa_board_path": "qa/boards/manila_galleon_potosi_silver_pesos_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "mocha_coffee_pot_roaster_cup",
+      "revision": "13082119ae5292b46cd4",
+      "sha256": "13082119ae5292b46cd4fb7c47ae0231971d4da213eed001d0f22075eeee2673",
+      "size_bytes": 532556,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        39,
+        768,
+        755
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "红海摩卡雕花长嘴铜咖啡壶、红果铁焙盘与青花咖啡杯",
+        "en-US": "Ornate Brass Mocha Coffee Pot, Coffee Cherry Branch, Iron Bean Roaster & Porcelain Cup"
+      },
+      "visual_meaning": "咖啡跨海传播与现代公共时间：表现从红海摩卡港烘焙咖啡豆到欧陆“便士大学”咖啡馆唤醒现代理性作息",
+      "must_not_imply": "饮品文化与社会史剪纸示意，不构成咖啡因摄入医学建议",
+      "tags": [
+        "coffee",
+        "mocha_pot",
+        "penny_university",
+        "public_sphere",
+        "modern_time",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/13082119ae5292b46cd4fb7c47ae0231971d4da213eed001d0f22075eeee2673.webp",
+      "qa_board_path": "qa/boards/mocha_coffee_pot_roaster_cup_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "canton_clipper_tea_chest_teacup",
+      "revision": "471edb1d4f9ef692a9b6",
+      "sha256": "471edb1d4f9ef692a9b631a81aa4d9a68afd58df21f8fcf4a6ceea315d3aef14",
+      "size_bytes": 504106,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        27,
+        26,
+        766,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "高桅飞剪茶船、外销木茶箱、甘蔗方糖与青花茶杯",
+        "en-US": "Three-Masted Tea Clipper Ship, Export Wooden Tea Chest, Sugarcane Cubes & Porcelain Teacup"
+      },
+      "visual_meaning": "茶叶与蔗糖全球合流：表现中国外销茶叶经飞剪船远渡重洋，与种植园蔗糖组合成工业革命工人的高能糖茶饮食闭环",
+      "must_not_imply": "全球贸易与饮食人类学经典意象，不构成糖分摄入建议",
+      "tags": [
+        "tea_clipper",
+        "sweetness_and_power",
+        "tea_chest",
+        "sugarcane",
+        "global_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/471edb1d4f9ef692a9b631a81aa4d9a68afd58df21f8fcf4a6ceea315d3aef14.webp",
+      "qa_board_path": "qa/boards/canton_clipper_tea_chest_teacup_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "nutmeg_banda_voc_ship_island",
+      "revision": "f4281a96d8413bc5d7ea",
+      "sha256": "f4281a96d8413bc5d7ea174f4a908a801653861cd00cb2865219325a4f641fdc",
+      "size_bytes": 522836,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        31,
+        26,
+        763,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "裂开红豆蔻衣的肉豆蔻果、班达火山群岛与荷兰商船",
+        "en-US": "Split Nutmeg Fruit with Crimson Mace, Banda Volcanic Spice Island & Dutch Merchant Ship"
+      },
+      "visual_meaning": "香料群岛地缘争夺：表现全球唯一肉豆蔻与红豆蔻衣产地班达火山岛，以及1667年《布雷达条约》英荷以岚岛换曼哈顿的香料贸易豪赌",
+      "must_not_imply": "香料贸易史与历史地理剪纸意象，不构成药用防病建议",
+      "tags": [
+        "nutmeg",
+        "mace",
+        "banda_islands",
+        "manhattan_trade",
+        "voc_ship",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/f4281a96d8413bc5d7ea174f4a908a801653861cd00cb2865219325a4f641fdc.webp",
+      "qa_board_path": "qa/boards/nutmeg_banda_voc_ship_island_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "tomato_vine_pewter_pasta_plate",
+      "revision": "fdcb7dffaaa78def5ace",
+      "sha256": "fdcb7dffaaa78def5acebf2700fc52a9bcc58bde19ff32df2199406d9e653a4f",
+      "size_bytes": 693738,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        35,
+        768,
+        758
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "红黄传家宝番茄藤、古典锡铅合金盘与那不勒斯红酱意面",
+        "en-US": "Heirloom Tomato Vine, Antique Grey Pewter Plate & Neapolitan Tomato Basil Spaghetti Plate"
+      },
+      "visual_meaning": "美洲番茄入欧百年沉冤与菜系重塑：对比贵族高铅锡盘溶铅中毒冤案与那不勒斯平民陶盘番茄红酱意面诞生",
+      "must_not_imply": "饮食史与器物化学史示意，不代表现代食品安全检测规程",
+      "tags": [
+        "tomato",
+        "pewter_lead",
+        "neapolitan_pasta",
+        "columbian_exchange",
+        "food_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/fdcb7dffaaa78def5acebf2700fc52a9bcc58bde19ff32df2199406d9e653a4f.webp",
+      "qa_board_path": "qa/boards/tomato_vine_pewter_pasta_plate_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "maize_cob_nixtamal_stone_metate",
+      "revision": "bd534a824e78a43eef55",
+      "sha256": "bd534a824e78a43eef553a6d89cede858f3096afec38befd8c6e10fd27ea9720",
+      "size_bytes": 602586,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        36,
+        768,
+        758
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "印第安彩玉米棒、草木灰石灰碱化陶锅与中美洲三足石磨盘",
+        "en-US": "Indigenous Multicolored Maize Cobs, Limewater Nixtamalization Clay Pot & Volcanic Stone Metate"
+      },
+      "visual_meaning": "中美洲玉米碱化古法与营养人类学：表现石灰水与草木灰烹煮释放结合态烟酸（防糙皮病）的原住民饮食智慧",
+      "must_not_imply": "饮食人类学与营养史剪纸示意，不替代临床营养诊疗",
+      "tags": [
+        "maize",
+        "nixtamalization",
+        "pellagra",
+        "metate",
+        "indigenous_wisdom",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/bd534a824e78a43eef553a6d89cede858f3096afec38befd8c6e10fd27ea9720.webp",
+      "qa_board_path": "qa/boards/maize_cob_nixtamal_stone_metate_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "aztec_cacao_pod_frother_chocolate",
+      "revision": "93e49481756d8977b4ec",
+      "sha256": "93e49481756d8977b4ec2c8ca5ef10083bd28ff5358c883b30991f59b86383fc",
+      "size_bytes": 609384,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        27,
+        26,
+        767,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "剖开可可果荚、阿兹特克彩绘高脚泡沫杯、木搅泡棒与黑巧板",
+        "en-US": "Sliced Cacao Pod, Aztec Geometric Goblet of Frothy Spiced Cacao, Wooden Molinillo & Chocolate Squares"
+      },
+      "visual_meaning": "可可从神饮货币到现代工业甜食：表现阿兹特克无糖辣椒苦可可礼仪、木棒打出泡沫到现代固体巧克力的跨洋演变",
+      "must_not_imply": "历史文化与食品工业演变示意，不构成膳食建议",
+      "tags": [
+        "cacao",
+        "aztec_chocolate",
+        "molinillo",
+        "florentine_codex",
+        "industrial_chocolate",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/93e49481756d8977b4ec2c8ca5ef10083bd28ff5358c883b30991f59b86383fc.webp",
+      "qa_board_path": "qa/boards/aztec_cacao_pod_frother_chocolate_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "atlantic_salt_cod_rum_barrel_schooner",
+      "revision": "7db4e30d1ecc017e83cc",
+      "sha256": "7db4e30d1ecc017e83cc6e53c6d80d044392385d2f5a9e1174dc6d1e483edbe9",
+      "size_bytes": 554014,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        30,
+        768,
+        764
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "北大西洋双桅渔船、木码头盐渍风干鳕鱼、海盐晶堆与橡木朗姆酒桶",
+        "en-US": "North Atlantic Two-Masted Fishing Schooner, Salted Dried Codfish, Sea Salt Pile & Oak Rum Barrel"
+      },
+      "visual_meaning": "大西洋远洋防腐蛋白质与液体热量网：表现纽芬兰大浅滩盐渍风干鳕鱼（巴卡略）与加勒比糖蜜蒸馏朗姆酒支撑的跨洋航运网络",
+      "must_not_imply": "海洋贸易史与饮食保存史视觉隐喻，不构成饮酒或高盐饮食建议",
+      "tags": [
+        "salt_cod",
+        "bacalhau",
+        "newfoundland",
+        "rum_barrel",
+        "atlantic_trade",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/7db4e30d1ecc017e83cc6e53c6d80d044392385d2f5a9e1174dc6d1e483edbe9.webp",
+      "qa_board_path": "qa/boards/atlantic_salt_cod_rum_barrel_schooner_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "citrus_lemon_sauerkraut_appert_jar",
+      "revision": "c7e2f8ddf9e27ac64665",
+      "sha256": "c7e2f8ddf9e27ac64665842f2c8d95e88372826ecbc2fdb6d5ebb98b6dd824e5",
+      "size_bytes": 578462,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        30,
+        768,
+        763
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "鲜切黄柠檬青柠、发酵酸菜木桶、阿佩尔密封玻璃罐头与黄铜六分仪",
+        "en-US": "Fresh Lemons and Limes, Fermented Sauerkraut Barrel, Wire-Clamped Glass Preservation Jar & Brass Sextant"
+      },
+      "visual_meaning": "远洋坏血病破案与现代食品保鲜诞生：表现1747年林德柑橘对照试验、库克船长酸菜抗坏血病与阿佩尔密封玻璃罐头革命",
+      "must_not_imply": "航海医学史与食品保鲜史通识示意，不替代现代临床诊疗指南",
+      "tags": [
+        "scurvy",
+        "james_lind",
+        "lemon_citrus",
+        "sauerkraut",
+        "appert_canning",
+        "sextant",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/c7e2f8ddf9e27ac64665842f2c8d95e88372826ecbc2fdb6d5ebb98b6dd824e5.webp",
+      "qa_board_path": "qa/boards/citrus_lemon_sauerkraut_appert_jar_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "zigong_bamboo_salt_derrick_cauldron",
+      "revision": "cbea4f477eaa7096a5d8",
+      "sha256": "cbea4f477eaa7096a5d84b562f8aa5ec9d3a0c0d4b1cdec7bf3f5efedb87e756",
+      "size_bytes": 374890,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        46,
+        26,
+        748,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "自贡竹木天车井架、青竹输卤笕、煎盐铁锅、雪白盐篓与官印盐引",
+        "en-US": "Zigong Bamboo Salt-Well Derrick, Bamboo Brine Pipe, Boiling Iron Cauldron, White Salt Basket & Stamped Salt License"
+      },
+      "visual_meaning": "内陆井盐工程与帝国盐税专卖：表现四川卓筒井竹木天车深钻汲卤、竹笕输卤煎盐与盐引专卖财政制度",
+      "must_not_imply": "历史工程与盐税财政史剪纸示意，不构成膳食钠摄入建议",
+      "tags": [
+        "salt_monopoly",
+        "zigong_salt_well",
+        "bamboo_derrick",
+        "salt_tax",
+        "tiangong_kaiwu",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/cbea4f477eaa7096a5d84b562f8aa5ec9d3a0c0d4b1cdec7bf3f5efedb87e756.webp",
+      "qa_board_path": "qa/boards/zigong_bamboo_salt_derrick_cauldron_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "tea_horse_caravan_compressed_brick_butter_churn",
+      "revision": "e24cc39a7302c970ce64",
+      "sha256": "e24cc39a7302c970ce64a007ed6277fac2bd8caa8af16bf7d97c76791fbc4b1c",
+      "size_bytes": 425280,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        101,
+        768,
+        693
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "茶马古道石阶驮茶骡马、竹箬紧压黑茶砖、酥油茶桶与藏式铜茶壶",
+        "en-US": "Tea Horse Road Packhorse with Bamboo-Wrapped Brick Tea, Tibetan Butter-Tea Churn, Copper Teapot & Pressed Tea Cake"
+      },
+      "visual_meaning": "内陆高寒茶马古道与游牧营养生命线：表现川滇紧压砖茶经骡马帮翻越横断山脉，与高原酥油茶及战马互市构成的陆路网络",
+      "must_not_imply": "历史贸易通道与饮食人类学剪纸示意，不构成医疗营养建议",
+      "tags": [
+        "tea_horse_road",
+        "brick_tea",
+        "butter_tea",
+        "caravan",
+        "fermented_dark_tea",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/e24cc39a7302c970ce64a007ed6277fac2bd8caa8af16bf7d97c76791fbc4b1c.webp",
+      "qa_board_path": "qa/boards/tea_horse_caravan_compressed_brick_butter_churn_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "soy_sauce_courtyard_bamboo_vats_koji_beans",
+      "revision": "bf75cae249912fb6f034",
+      "sha256": "bf75cae249912fb6f034c6dc55a5ded4220e49976235bdec04cea2718957e4cc",
+      "size_bytes": 440542,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        65,
+        768,
+        729
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "竹编斗笠露天大酱缸、黄绿米曲霉大豆曲盘、鲜豆荚与青花酱油执壶",
+        "en-US": "Bamboo-Hat Terracotta Soy Sauce Vats, Koji-Dusted Soybean Tray, Fresh Soybean Pods & Blue-and-White Soy Sauce Ewer"
+      },
+      "visual_meaning": "东方米曲霉发酵与植物鲜味革命：表现东亚季风湿热环境下以米曲霉酶解大豆蛋白、露天日晒夜露酿造酱油谷氨酸鲜味",
+      "must_not_imply": "发酵饮食史与微生物人类学剪纸示意，不代表工业酿造质控标准",
+      "tags": [
+        "soy_sauce",
+        "koji_mold",
+        "aspergillus_oryzae",
+        "umami",
+        "qimin_yaoshu",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/bf75cae249912fb6f034c6dc55a5ded4220e49976235bdec04cea2718957e4cc.webp",
+      "qa_board_path": "qa/boards/soy_sauce_courtyard_bamboo_vats_koji_beans_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "aged_cheese_wheels_neolithic_strainer_churn",
+      "revision": "e5ec63363acce3e004ea",
+      "sha256": "e5ec63363acce3e004eaf6bc2ca318535d260f4f63af964bddb26bbc45edc258",
+      "size_bytes": 337180,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        50,
+        768,
+        744
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "多孔陈年硬质奶酪轮、蓝纹奶酪切块、新石器多孔红陶滤乳器与木搅拌桶",
+        "en-US": "Aged Perforated Hard Cheese Wheel, Blue-Veined Cheese Wedge, Neolithic Pierced Clay Strainer & Wooden Churn"
+      },
+      "visual_meaning": "西方凝乳酶脱乳糖智慧与乳脂文明：表现新石器时代牧民以凝乳酶和多孔陶滤器滤除乳清乳糖、将鲜奶转化为越冬硬奶酪",
+      "must_not_imply": "历史考古与饮食人类学剪纸示意，不构成乳糖不耐受临床诊疗建议",
+      "tags": [
+        "cheese",
+        "lactase_persistence",
+        "neolithic_strainer",
+        "rennet",
+        "dairy_fermentation",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/e5ec63363acce3e004eaf6bc2ca318535d260f4f63af964bddb26bbc45edc258.webp",
+      "qa_board_path": "qa/boards/aged_cheese_wheels_neolithic_strainer_churn_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "roman_garum_amphora_mosaic_southeast_fish_vat",
+      "revision": "13dd9387b6f8265269c3",
+      "sha256": "13dd9387b6f8265269c3c18738892483fefb4c2737a7a0e21f46f75afc7b248e",
+      "size_bytes": 407120,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        141,
+        768,
+        652
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "古罗马双耳鱼露陶罐、庞贝银鳀鱼马赛克砖、海盐腌鱼池与东南亚竹箍鱼露瓮",
+        "en-US": "Roman Two-Handled Garum Amphora, Pompeii Anchovy Mosaic Tile, Stone Salt-Fish Basin & Bamboo-Hooped Fish Sauce Vat"
+      },
+      "visual_meaning": "欧亚沿海鱼露双生史与词源回旋镖：表现古罗马加鲁姆鱼露工坊与东南亚季风沿海鱼露传统，及闽南“膎汁”向番茄酱Ketchup的演变",
+      "must_not_imply": "古代贸易与调味品历史人类学示意，不构成高盐调味膳食建议",
+      "tags": [
+        "garum",
+        "fish_sauce",
+        "pompeii_mosaic",
+        "ketchup_etymology",
+        "umami_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/13dd9387b6f8265269c3c18738892483fefb4c2737a7a0e21f46f75afc7b248e.webp",
+      "qa_board_path": "qa/boards/roman_garum_amphora_mosaic_southeast_fish_vat_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "sourdough_hearth_loaf_sumerian_beer_straw_jar",
+      "revision": "8bf58d05889392ab36c8",
+      "sha256": "8bf58d05889392ab36c8a01f2b692992d1c6359091fe59edd0661c618519860e",
+      "size_bytes": 444176,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        71,
+        768,
+        723
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "石炉十字裂纹气孔酸面包、金芒大麦穗、石臼与苏美尔芦苇吸管共饮麦酒瓮",
+        "en-US": "Scored Sourdough Hearth Loaf, Golden Bearded Barley, Stone Mortar & Sumerian Communal Beer Jar with Reed Straws"
+      },
+      "visual_meaning": "新石器定居农业与酿酒酵母双生革命：表现酵母菌同步催化发酵面包与大麦啤酒、净化水源并凝聚早期城邦共同体，收束三季餐桌总谱",
+      "must_not_imply": "考古人类学与发酵文明史剪纸示意，不构成饮酒建议",
+      "tags": [
+        "sourdough_bread",
+        "sumerian_beer",
+        "yeast_fermentation",
+        "natufian_archaeology",
+        "trilogy_finale",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/8bf58d05889392ab36c8a01f2b692992d1c6359091fe59edd0661c618519860e.webp",
+      "qa_board_path": "qa/boards/sourdough_hearth_loaf_sumerian_beer_straw_jar_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    }
+  ],
+  "audio": [
+    {
+      "audio_id": "classical_myth_papercut_v1",
+      "category": "stage_props_audio",
+      "kind": "bgm_loop",
+      "title": {
+        "zh-CN": "古典竖琴与里拉琴纸剧场无词配乐",
+        "en-US": "Classical Lyre & Harp Paper-Theatre Loop"
+      },
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_seconds": 48.0,
+      "lyric_free": true,
+      "loopable": true,
+      "payload_path": "assets/audio/bgm/classical_myth_papercut_v1.wav",
+      "sha256": "6e8f17b94ae5192910b3444ee79307c7aca08cb3354f5de423f20c26a35003d4",
+      "size_bytes": 9216044
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "asset_id": "soy_sauce_courtyard_bamboo_vats_koji_beans",
+  "revision": "bf75cae249912fb6f034",
+  "sha256": "bf75cae249912fb6f034c6dc55a5ded4220e49976235bdec04cea2718957e4cc",
+  "size_bytes": 440542,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    65,
+    768,
+    729
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "竹编斗笠露天大酱缸、黄绿米曲霉大豆曲盘、鲜豆荚与青花酱油执壶",
+    "en-US": "Bamboo-Hat Terracotta Soy Sauce Vats, Koji-Dusted Soybean Tray, Fresh Soybean Pods & Blue-and-White Soy Sauce Ewer"
+  },
+  "visual_meaning": "东方米曲霉发酵与植物鲜味革命：表现东亚季风湿热环境下以米曲霉酶解大豆蛋白、露天日晒夜露酿造酱油谷氨酸鲜味",
+  "must_not_imply": "发酵饮食史与微生物人类学剪纸示意，不代表工业酿造质控标准",
+  "tags": [
+    "soy_sauce",
+    "koji_mold",
+    "aspergillus_oryzae",
+    "umami",
+    "qimin_yaoshu",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/bf75cae249912fb6f034c6dc55a5ded4220e49976235bdec04cea2718957e4cc.webp",
+  "qa_board_path": "qa/boards/soy_sauce_courtyard_bamboo_vats_koji_beans_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

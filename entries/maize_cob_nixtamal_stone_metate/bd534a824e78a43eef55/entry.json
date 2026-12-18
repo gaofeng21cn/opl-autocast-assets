@@ -1,0 +1,48 @@
+{
+  "asset_id": "maize_cob_nixtamal_stone_metate",
+  "revision": "bd534a824e78a43eef55",
+  "sha256": "bd534a824e78a43eef553a6d89cede858f3096afec38befd8c6e10fd27ea9720",
+  "size_bytes": 602586,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    36,
+    768,
+    758
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "印第安彩玉米棒、草木灰石灰碱化陶锅与中美洲三足石磨盘",
+    "en-US": "Indigenous Multicolored Maize Cobs, Limewater Nixtamalization Clay Pot & Volcanic Stone Metate"
+  },
+  "visual_meaning": "中美洲玉米碱化古法与营养人类学：表现石灰水与草木灰烹煮释放结合态烟酸（防糙皮病）的原住民饮食智慧",
+  "must_not_imply": "饮食人类学与营养史剪纸示意，不替代临床营养诊疗",
+  "tags": [
+    "maize",
+    "nixtamalization",
+    "pellagra",
+    "metate",
+    "indigenous_wisdom",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/bd534a824e78a43eef553a6d89cede858f3096afec38befd8c6e10fd27ea9720.webp",
+  "qa_board_path": "qa/boards/maize_cob_nixtamal_stone_metate_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

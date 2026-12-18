@@ -1,0 +1,48 @@
+{
+  "asset_id": "tea_horse_caravan_compressed_brick_butter_churn",
+  "revision": "e24cc39a7302c970ce64",
+  "sha256": "e24cc39a7302c970ce64a007ed6277fac2bd8caa8af16bf7d97c76791fbc4b1c",
+  "size_bytes": 425280,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    101,
+    768,
+    693
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "茶马古道石阶驮茶骡马、竹箬紧压黑茶砖、酥油茶桶与藏式铜茶壶",
+    "en-US": "Tea Horse Road Packhorse with Bamboo-Wrapped Brick Tea, Tibetan Butter-Tea Churn, Copper Teapot & Pressed Tea Cake"
+  },
+  "visual_meaning": "内陆高寒茶马古道与游牧营养生命线：表现川滇紧压砖茶经骡马帮翻越横断山脉，与高原酥油茶及战马互市构成的陆路网络",
+  "must_not_imply": "历史贸易通道与饮食人类学剪纸示意，不构成医疗营养建议",
+  "tags": [
+    "tea_horse_road",
+    "brick_tea",
+    "butter_tea",
+    "caravan",
+    "fermented_dark_tea",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/e24cc39a7302c970ce64a007ed6277fac2bd8caa8af16bf7d97c76791fbc4b1c.webp",
+  "qa_board_path": "qa/boards/tea_horse_caravan_compressed_brick_butter_churn_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

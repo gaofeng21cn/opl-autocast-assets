@@ -1,0 +1,49 @@
+{
+  "asset_id": "maat_feather_heart_scale_papyrus",
+  "revision": "e75a5454dbf96562f551",
+  "sha256": "e75a5454dbf96562f5516a7c3fa3e0be4c7febb2131e8b55e3b91a00ed09fff9",
+  "size_bytes": 371948,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    88,
+    43,
+    683,
+    774
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "古埃及玛阿特真理羽毛与圣甲虫心脏黄金审判天平及《亡灵书》莎草纸卷",
+    "en-US": "Ancient Egyptian Golden Scale Weighing Heart Scarab Against Feather of Maat & Papyrus Scroll"
+  },
+  "visual_meaning": "表现《亡灵书》第125章冥界道德审判：心脏与玛阿特真理鸵鸟羽称重，维系大型水利灌溉社会的公共伦理契约",
+  "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "ancient_egypt",
+    "maat",
+    "book_of_the_dead",
+    "judgment",
+    "feather",
+    "papyrus",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/e75a5454dbf96562f5516a7c3fa3e0be4c7febb2131e8b55e3b91a00ed09fff9.webp",
+  "qa_board_path": "qa/boards/maat_feather_heart_scale_papyrus_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

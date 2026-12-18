@@ -1,0 +1,48 @@
+{
+  "asset_id": "aztec_cacao_pod_frother_chocolate",
+  "revision": "93e49481756d8977b4ec",
+  "sha256": "93e49481756d8977b4ec2c8ca5ef10083bd28ff5358c883b30991f59b86383fc",
+  "size_bytes": 609384,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    26,
+    767,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "剖开可可果荚、阿兹特克彩绘高脚泡沫杯、木搅泡棒与黑巧板",
+    "en-US": "Sliced Cacao Pod, Aztec Geometric Goblet of Frothy Spiced Cacao, Wooden Molinillo & Chocolate Squares"
+  },
+  "visual_meaning": "可可从神饮货币到现代工业甜食：表现阿兹特克无糖辣椒苦可可礼仪、木棒打出泡沫到现代固体巧克力的跨洋演变",
+  "must_not_imply": "历史文化与食品工业演变示意，不构成膳食建议",
+  "tags": [
+    "cacao",
+    "aztec_chocolate",
+    "molinillo",
+    "florentine_codex",
+    "industrial_chocolate",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/93e49481756d8977b4ec2c8ca5ef10083bd28ff5358c883b30991f59b86383fc.webp",
+  "qa_board_path": "qa/boards/aztec_cacao_pod_frother_chocolate_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

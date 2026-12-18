@@ -1,0 +1,49 @@
+{
+  "asset_id": "norse_yggdrasil_fimbulwinter_sunwolf",
+  "revision": "de1f443bcab762347dc3",
+  "sha256": "de1f443bcab762347dc3fc7654040ebea26ecbad973665d92698f11a36514f3e",
+  "size_bytes": 519124,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    53,
+    43,
+    753,
+    774
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "北欧冰霜世界之树尤克特拉希尔、追日巨狼与绳结石碑",
+    "en-US": "Frost-Covered Nordic World Tree Yggdrasil, Sun-Chasing Wolf & Carved Standing Stone"
+  },
+  "visual_meaning": "表现公元536年北半球火山尘幕无夏之年气候巨灾如何凝结为北欧神话连续三年严寒的芬布尔之冬与诸神黄昏末日记忆",
+  "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "norse_mythology",
+    "yggdrasil",
+    "ragnarok",
+    "fimbulwinter",
+    "536_ce",
+    "volcanic_winter",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/de1f443bcab762347dc3fc7654040ebea26ecbad973665d92698f11a36514f3e.webp",
+  "qa_board_path": "qa/boards/norse_yggdrasil_fimbulwinter_sunwolf_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

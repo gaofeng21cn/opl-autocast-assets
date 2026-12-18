@@ -1,0 +1,48 @@
+{
+  "asset_id": "chaos_cosmos_vortex",
+  "revision": "7d8ebc9feed3caf63393",
+  "sha256": "7d8ebc9feed3caf63393b144e9f818afc3c34fa295c28e4198e2fb701e03ad2f",
+  "size_bytes": 557436,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    24,
+    26,
+    770,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "卡俄斯创世星旋与盖亚大地圆盘",
+    "en-US": "Chaos, Gaia & Uranus Cosmological Disk"
+  },
+  "visual_meaning": "希腊神话创世开篇：表现混沌卡俄斯、大地母神盖亚与星空乌拉诺斯的分层宇宙诞生",
+  "must_not_imply": "神话宇宙观视觉隐喻，不代表现代天体物理结构",
+  "tags": [
+    "greek_mythology",
+    "chaos",
+    "gaia",
+    "uranus",
+    "cosmos",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/7d8ebc9feed3caf63393b144e9f818afc3c34fa295c28e4198e2fb701e03ad2f.webp",
+  "qa_board_path": "qa/boards/chaos_cosmos_vortex_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

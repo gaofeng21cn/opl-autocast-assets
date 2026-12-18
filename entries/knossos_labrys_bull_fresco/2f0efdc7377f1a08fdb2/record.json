@@ -1,0 +1,50 @@
+{
+  "asset_id": "knossos_labrys_bull_fresco",
+  "revision": "2f0efdc7377f1a08fdb2",
+  "sha256": "2f0efdc7377f1a08fdb2d9641a772401792a386430aa84338d04e8270376e27e",
+  "size_bytes": 503506,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    113,
+    774,
+    633
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "克诺索斯红柱迷宫王宫、双刃圣斧（Labrys）与跳牛壁画",
+    "en-US": "Minoan Palace of Knossos Red Columns, Golden Labrys & Bull-Leaping Fresco"
+  },
+  "visual_meaning": "表现克里特米诺斯海洋文明考古实证：克诺索斯多层红柱宫室、吕底亚语迷宫词源双刃圣斧与跳牛祭祀壁画",
+  "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "greek_mythology",
+    "anthropology",
+    "knossos",
+    "minoan",
+    "labrys",
+    "labyrinth",
+    "bull_leaping",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2f0efdc7377f1a08fdb2d9641a772401792a386430aa84338d04e8270376e27e.webp",
+  "qa_board_path": "qa/boards/knossos_labrys_bull_fresco_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

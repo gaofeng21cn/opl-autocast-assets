@@ -1,0 +1,49 @@
+{
+  "asset_id": "trojan_wooden_horse_galley",
+  "revision": "2fb19855c2228fb2cc13",
+  "sha256": "2fb19855c2228fb2cc13849497d85e06ff931d61f04d92d698118004bfc603a6",
+  "size_bytes": 398206,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    24,
+    142,
+    812,
+    575
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "特洛伊木马与奥德修斯古希腊桨帆船",
+    "en-US": "Trojan Wooden Horse & Odysseus Ancient Greek Galley"
+  },
+  "visual_meaning": "表现特洛伊十年围城的木马终局，以及《奥德赛》中奥德修斯乘船穿越风浪重返伊萨卡人间家园的史诗归途",
+  "must_not_imply": "荷马史诗《伊利亚特》《奥德赛》象征纸件",
+  "tags": [
+    "greek_mythology",
+    "trojan_war",
+    "trojan_horse",
+    "odysseus",
+    "odyssey",
+    "ship",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2fb19855c2228fb2cc13849497d85e06ff931d61f04d92d698118004bfc603a6.webp",
+  "qa_board_path": "qa/boards/trojan_wooden_horse_galley_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

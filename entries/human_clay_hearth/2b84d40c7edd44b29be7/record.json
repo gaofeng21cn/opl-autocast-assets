@@ -1,0 +1,49 @@
+{
+  "asset_id": "human_clay_hearth",
+  "revision": "2b84d40c7edd44b29be7",
+  "sha256": "2b84d40c7edd44b29be7f4f7bef0d06432d109b016597b36c7b73b301c48481d",
+  "size_bytes": 309734,
+  "width": 677,
+  "height": 677,
+  "alpha_bounds": [
+    24,
+    56,
+    653,
+    621
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "人间石砌火塘、陶罐与冶金锤",
+    "en-US": "Human Hearth Fire, Terracotta Amphora & Bronze Hammer"
+  },
+  "visual_meaning": "表现天火降临人间后驱散黑暗，开启陶器烧制、青铜冶金与人类技艺文明",
+  "must_not_imply": "古典技术文明象征组合纸件",
+  "tags": [
+    "greek_mythology",
+    "civilization",
+    "hearth",
+    "fire",
+    "amphora",
+    "metallurgy",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2b84d40c7edd44b29be7f4f7bef0d06432d109b016597b36c7b73b301c48481d.webp",
+  "qa_board_path": "qa/boards/human_clay_hearth_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

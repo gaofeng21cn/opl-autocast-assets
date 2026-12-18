@@ -1,0 +1,49 @@
+{
+  "asset_id": "apollo_golden_lyre_sun",
+  "revision": "b819cf3e5a9037bc2c72",
+  "sha256": "b819cf3e5a9037bc2c72d5992750ee0ce5519e8911ffd9d3b73a92b21ef3d94c",
+  "size_bytes": 576526,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    24,
+    98,
+    812,
+    663
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "阿波罗黄金七弦里拉琴与月桂日轮",
+    "en-US": "Golden Seven-Stringed Greek Lyre, Laurel & Sun Disk"
+  },
+  "visual_meaning": "表现太阳与音乐之神阿波罗的理性礼乐秩序，以及诗人俄耳甫斯弹奏里拉琴感动冥界的诗意力量",
+  "must_not_imply": "古希腊里拉琴与月桂日轮立体剪纸道具",
+  "tags": [
+    "greek_mythology",
+    "apollo",
+    "orpheus",
+    "lyre",
+    "music",
+    "laurel",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/b819cf3e5a9037bc2c72d5992750ee0ce5519e8911ffd9d3b73a92b21ef3d94c.webp",
+  "qa_board_path": "qa/boards/apollo_golden_lyre_sun_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

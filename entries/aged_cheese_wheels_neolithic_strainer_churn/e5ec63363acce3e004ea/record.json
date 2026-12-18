@@ -1,0 +1,48 @@
+{
+  "asset_id": "aged_cheese_wheels_neolithic_strainer_churn",
+  "revision": "e5ec63363acce3e004ea",
+  "sha256": "e5ec63363acce3e004eaf6bc2ca318535d260f4f63af964bddb26bbc45edc258",
+  "size_bytes": 337180,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    50,
+    768,
+    744
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "多孔陈年硬质奶酪轮、蓝纹奶酪切块、新石器多孔红陶滤乳器与木搅拌桶",
+    "en-US": "Aged Perforated Hard Cheese Wheel, Blue-Veined Cheese Wedge, Neolithic Pierced Clay Strainer & Wooden Churn"
+  },
+  "visual_meaning": "西方凝乳酶脱乳糖智慧与乳脂文明：表现新石器时代牧民以凝乳酶和多孔陶滤器滤除乳清乳糖、将鲜奶转化为越冬硬奶酪",
+  "must_not_imply": "历史考古与饮食人类学剪纸示意，不构成乳糖不耐受临床诊疗建议",
+  "tags": [
+    "cheese",
+    "lactase_persistence",
+    "neolithic_strainer",
+    "rennet",
+    "dairy_fermentation",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/e5ec63363acce3e004eaf6bc2ca318535d260f4f63af964bddb26bbc45edc258.webp",
+  "qa_board_path": "qa/boards/aged_cheese_wheels_neolithic_strainer_churn_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,49 @@
+{
+  "asset_id": "athena_owl_scroll",
+  "revision": "758a0b49a3a37fec7595",
+  "sha256": "758a0b49a3a37fec7595af9507b7c55e4341c54984104cddb0640fbba22cf8e2",
+  "size_bytes": 320660,
+  "width": 753,
+  "height": 753,
+  "alpha_bounds": [
+    111,
+    24,
+    641,
+    729
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "雅典娜智慧猫头鹰、橄榄枝与羊皮古卷",
+    "en-US": "Owl of Athena Perched on Olive-Bound Parchment Scroll"
+  },
+  "visual_meaning": "表现古希腊文献原典考据（赫西俄德《神谱》《工作与时日》）、雅典娜技艺赐礼与古典智慧传承",
+  "must_not_imply": "人文历史与古典文献通用象征纸件",
+  "tags": [
+    "greek_mythology",
+    "athena",
+    "owl",
+    "hesiod",
+    "scroll",
+    "humanities",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/758a0b49a3a37fec7595af9507b7c55e4341c54984104cddb0640fbba22cf8e2.webp",
+  "qa_board_path": "qa/boards/athena_owl_scroll_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,48 @@
+{
+  "asset_id": "mount_olympus_acropolis",
+  "revision": "cd97a1d9d9bbe8732a9d",
+  "sha256": "cd97a1d9d9bbe8732a9d0f0335e73065b4a21165b29ab873480921eb8f3c2ce7",
+  "size_bytes": 362672,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    22,
+    139,
+    838,
+    720
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "奥林匹斯云端多立克圣殿",
+    "en-US": "Mount Olympus Cloud Doric Temple"
+  },
+  "visual_meaning": "表现第三代奥林匹斯诸神秩序的确立与天界云端神殿",
+  "must_not_imply": "古典神话建筑意象纸件，非特定考古遗址实测复原图",
+  "tags": [
+    "greek_mythology",
+    "olympus",
+    "temple",
+    "zeus",
+    "architecture",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/cd97a1d9d9bbe8732a9d0f0335e73065b4a21165b29ab873480921eb8f3c2ce7.webp",
+  "qa_board_path": "qa/boards/mount_olympus_acropolis_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

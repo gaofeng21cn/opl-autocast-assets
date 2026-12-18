@@ -1,0 +1,49 @@
+{
+  "asset_id": "pandora_pithos_hope",
+  "revision": "58947d38e06835d5e11d",
+  "sha256": "58947d38e06835d5e11dfd725ebfe1f9b9074fce2d23bee9977fb67274c1bc9b",
+  "size_bytes": 334890,
+  "width": 712,
+  "height": 712,
+  "alpha_bounds": [
+    191,
+    45,
+    686,
+    712
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "瓮盖微启、留存金色希望微光的潘多拉大陶瓮",
+    "en-US": "Opened Pithos Jar of Pandora with Golden Butterfly of Hope"
+  },
+  "visual_meaning": "表现灾厄飞散后潘多拉合盖，瓮口留存温暖希望（Elpis）的收束高潮，与封口态 1:1 锁轮廓叠化",
+  "must_not_imply": "须与 pandora_pithos_closed 保持一致画布比例用于 1:1 叠化",
+  "tags": [
+    "greek_mythology",
+    "pandora",
+    "pithos",
+    "hope",
+    "elpis",
+    "paired_reveal",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/58947d38e06835d5e11dfd725ebfe1f9b9074fce2d23bee9977fb67274c1bc9b.webp",
+  "qa_board_path": "qa/boards/pandora_pithos_hope_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

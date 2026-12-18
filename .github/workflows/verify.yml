@@ -1,0 +1,20 @@
+name: Verify assets and discovery
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify catalog, SHA-256 payloads, links, and zero-leak guardrails
+        run: |
+          python3 tools/verify_catalog.py
+          python3 tools/query_assets.py --verify

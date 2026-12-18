@@ -1,0 +1,48 @@
+{
+  "asset_id": "zigong_bamboo_salt_derrick_cauldron",
+  "revision": "cbea4f477eaa7096a5d8",
+  "sha256": "cbea4f477eaa7096a5d84b562f8aa5ec9d3a0c0d4b1cdec7bf3f5efedb87e756",
+  "size_bytes": 374890,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    46,
+    26,
+    748,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "自贡竹木天车井架、青竹输卤笕、煎盐铁锅、雪白盐篓与官印盐引",
+    "en-US": "Zigong Bamboo Salt-Well Derrick, Bamboo Brine Pipe, Boiling Iron Cauldron, White Salt Basket & Stamped Salt License"
+  },
+  "visual_meaning": "内陆井盐工程与帝国盐税专卖：表现四川卓筒井竹木天车深钻汲卤、竹笕输卤煎盐与盐引专卖财政制度",
+  "must_not_imply": "历史工程与盐税财政史剪纸示意，不构成膳食钠摄入建议",
+  "tags": [
+    "salt_monopoly",
+    "zigong_salt_well",
+    "bamboo_derrick",
+    "salt_tax",
+    "tiangong_kaiwu",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/cbea4f477eaa7096a5d84b562f8aa5ec9d3a0c0d4b1cdec7bf3f5efedb87e756.webp",
+  "qa_board_path": "qa/boards/zigong_bamboo_salt_derrick_cauldron_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

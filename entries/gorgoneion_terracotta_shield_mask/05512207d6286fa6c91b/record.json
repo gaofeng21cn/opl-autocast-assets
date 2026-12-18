@@ -1,0 +1,49 @@
+{
+  "asset_id": "gorgoneion_terracotta_shield_mask",
+  "revision": "05512207d6286fa6c91b",
+  "sha256": "05512207d6286fa6c91b43fb93149fad4bc97b4dce07c2eeef0ef0a363c02f02",
+  "size_bytes": 664844,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    45,
+    43,
+    770,
+    774
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "古风时期神庙山花陶彩美杜莎（Gorgoneion）辟邪图腾圆盾章",
+    "en-US": "Archaic Greek Temple Terracotta Gorgoneion Apotropaic Medallion"
+  },
+  "visual_meaning": "表现美杜莎头像在古希腊建筑山花、士兵盾牌与手工业窑炉上“以怖制怖”守护边界的社会规训与仪式辟邪功能",
+  "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "greek_mythology",
+    "anthropology",
+    "medusa",
+    "gorgoneion",
+    "apotropaic",
+    "ritual",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/05512207d6286fa6c91b43fb93149fad4bc97b4dce07c2eeef0ef0a363c02f02.webp",
+  "qa_board_path": "qa/boards/gorgoneion_terracotta_shield_mask_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

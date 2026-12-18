@@ -1,0 +1,49 @@
+{
+  "asset_id": "poseidon_trident_waves",
+  "revision": "5362fc73f04afeadb87e",
+  "sha256": "5362fc73f04afeadb87e6e3aee2541adf7c2581925dd55a44573eb8c90805f6d",
+  "size_bytes": 348186,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    81,
+    24,
+    698,
+    812
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "海神波塞冬黄金三叉戟与爱琴海卷浪",
+    "en-US": "Poseidon Golden Trident & Aegean Paper Waves"
+  },
+  "visual_meaning": "表现海神波塞冬执掌海洋神权、三兄弟抽签三分宇宙及奥德修斯海上风暴考验",
+  "must_not_imply": "古典海洋神权象征纸件",
+  "tags": [
+    "greek_mythology",
+    "poseidon",
+    "trident",
+    "sea",
+    "olympus",
+    "odyssey",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/5362fc73f04afeadb87e6e3aee2541adf7c2581925dd55a44573eb8c90805f6d.webp",
+  "qa_board_path": "qa/boards/poseidon_trident_waves_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

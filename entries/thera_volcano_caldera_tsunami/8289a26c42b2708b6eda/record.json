@@ -1,0 +1,50 @@
+{
+  "asset_id": "thera_volcano_caldera_tsunami",
+  "revision": "8289a26c42b2708b6eda",
+  "sha256": "8289a26c42b2708b6edac4cd2f6f18ebb963ca10a1e1e299fb87452c8ba379fc",
+  "size_bytes": 556658,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    50,
+    774,
+    760
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "锡拉岛（圣托里尼）青铜时代超级火山爆发与环形破火山口海啸",
+    "en-US": "Bronze Age Thera Santorini Volcanic Caldera Eruption & Aegean Tsunami"
+  },
+  "visual_meaning": "表现约公元前1600年锡拉岛 VEI-7 级火山爆发与海啸灾难，解码《神谱》泰坦神战与亚特兰蒂斯地质神话记忆",
+  "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "greek_mythology",
+    "anthropology",
+    "geomythology",
+    "thera",
+    "santorini",
+    "volcano",
+    "titanomachy",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/8289a26c42b2708b6edac4cd2f6f18ebb963ca10a1e1e299fb87452c8ba379fc.webp",
+  "qa_board_path": "qa/boards/thera_volcano_caldera_tsunami_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

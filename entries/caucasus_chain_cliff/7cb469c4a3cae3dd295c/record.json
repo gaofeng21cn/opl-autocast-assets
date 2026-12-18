@@ -1,0 +1,48 @@
+{
+  "asset_id": "caucasus_chain_cliff",
+  "revision": "7cb469c4a3cae3dd295c",
+  "sha256": "7cb469c4a3cae3dd295cffed6c9a6b30a2a978b93ccb3c008fa3d5390f8a4fcc",
+  "size_bytes": 451192,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    58,
+    22,
+    801,
+    838
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "高加索险峰青铜铁链与不灭星火",
+    "en-US": "Mount Caucasus Crag Bound in Bronze Chains with Ember"
+  },
+  "visual_meaning": "表现普罗米修斯因盗火承受宙斯高加索悬崖锁链神罚却依然不屈",
+  "must_not_imply": "戏剧象征山石锁链纸件",
+  "tags": [
+    "greek_mythology",
+    "caucasus",
+    "prometheus",
+    "chains",
+    "punishment",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/7cb469c4a3cae3dd295cffed6c9a6b30a2a978b93ccb3c008fa3d5390f8a4fcc.webp",
+  "qa_board_path": "qa/boards/caucasus_chain_cliff_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

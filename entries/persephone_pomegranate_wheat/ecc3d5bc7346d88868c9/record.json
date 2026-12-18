@@ -1,0 +1,49 @@
+{
+  "asset_id": "persephone_pomegranate_wheat",
+  "revision": "ecc3d5bc7346d88868c9",
+  "sha256": "ecc3d5bc7346d88868c9288aa2eb6e3c964f7ff76228492940dcc6cf1d5c459a",
+  "size_bytes": 490502,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    24,
+    51,
+    812,
+    757
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "珀耳塞福涅红石榴六籽、金麦穗与冥界玄钥",
+    "en-US": "Persephone Pomegranate Six Seeds, Golden Wheat & Underworld Key"
+  },
+  "visual_meaning": "表现《荷马颂歌·致德墨忒尔》中珀耳塞福涅吞下石榴籽缔结地上农耕春夏与地下冥界秋冬的四季轮回契约",
+  "must_not_imply": "古希腊农耕四季神话与冥界秩序象征纸件",
+  "tags": [
+    "greek_mythology",
+    "persephone",
+    "demeter",
+    "hades",
+    "pomegranate",
+    "seasons",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ecc3d5bc7346d88868c9288aa2eb6e3c964f7ff76228492940dcc6cf1d5c459a.webp",
+  "qa_board_path": "qa/boards/persephone_pomegranate_wheat_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

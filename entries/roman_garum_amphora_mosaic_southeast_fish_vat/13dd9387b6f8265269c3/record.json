@@ -1,0 +1,48 @@
+{
+  "asset_id": "roman_garum_amphora_mosaic_southeast_fish_vat",
+  "revision": "13dd9387b6f8265269c3",
+  "sha256": "13dd9387b6f8265269c3c18738892483fefb4c2737a7a0e21f46f75afc7b248e",
+  "size_bytes": 407120,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    141,
+    768,
+    652
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "古罗马双耳鱼露陶罐、庞贝银鳀鱼马赛克砖、海盐腌鱼池与东南亚竹箍鱼露瓮",
+    "en-US": "Roman Two-Handled Garum Amphora, Pompeii Anchovy Mosaic Tile, Stone Salt-Fish Basin & Bamboo-Hooped Fish Sauce Vat"
+  },
+  "visual_meaning": "欧亚沿海鱼露双生史与词源回旋镖：表现古罗马加鲁姆鱼露工坊与东南亚季风沿海鱼露传统，及闽南“膎汁”向番茄酱Ketchup的演变",
+  "must_not_imply": "古代贸易与调味品历史人类学示意，不构成高盐调味膳食建议",
+  "tags": [
+    "garum",
+    "fish_sauce",
+    "pompeii_mosaic",
+    "ketchup_etymology",
+    "umami_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/13dd9387b6f8265269c3c18738892483fefb4c2737a7a0e21f46f75afc7b248e.webp",
+  "qa_board_path": "qa/boards/roman_garum_amphora_mosaic_southeast_fish_vat_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

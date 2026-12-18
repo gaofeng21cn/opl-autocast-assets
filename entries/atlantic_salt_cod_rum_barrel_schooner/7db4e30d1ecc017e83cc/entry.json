@@ -1,0 +1,48 @@
+{
+  "asset_id": "atlantic_salt_cod_rum_barrel_schooner",
+  "revision": "7db4e30d1ecc017e83cc",
+  "sha256": "7db4e30d1ecc017e83cc6e53c6d80d044392385d2f5a9e1174dc6d1e483edbe9",
+  "size_bytes": 554014,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    30,
+    768,
+    764
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "北大西洋双桅渔船、木码头盐渍风干鳕鱼、海盐晶堆与橡木朗姆酒桶",
+    "en-US": "North Atlantic Two-Masted Fishing Schooner, Salted Dried Codfish, Sea Salt Pile & Oak Rum Barrel"
+  },
+  "visual_meaning": "大西洋远洋防腐蛋白质与液体热量网：表现纽芬兰大浅滩盐渍风干鳕鱼（巴卡略）与加勒比糖蜜蒸馏朗姆酒支撑的跨洋航运网络",
+  "must_not_imply": "海洋贸易史与饮食保存史视觉隐喻，不构成饮酒或高盐饮食建议",
+  "tags": [
+    "salt_cod",
+    "bacalhau",
+    "newfoundland",
+    "rum_barrel",
+    "atlantic_trade",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/7db4e30d1ecc017e83cc6e53c6d80d044392385d2f5a9e1174dc6d1e483edbe9.webp",
+  "qa_board_path": "qa/boards/atlantic_salt_cod_rum_barrel_schooner_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

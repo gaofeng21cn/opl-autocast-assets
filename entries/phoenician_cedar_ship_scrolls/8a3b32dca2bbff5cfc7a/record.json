@@ -1,0 +1,49 @@
+{
+  "asset_id": "phoenician_cedar_ship_scrolls",
+  "revision": "8a3b32dca2bbff5cfc7a",
+  "sha256": "8a3b32dca2bbff5cfc7a08c0b099628b961996661350dcfff7ba59c8762e1aa7",
+  "size_bytes": 448310,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    82,
+    774,
+    696
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "腓尼基紫帆雪松商船、双耳陶罐与东地中海文化传播古卷",
+    "en-US": "Phoenician Tyrian-Purple Sail Merchant Ship & Eastern Mediterranean Scroll"
+  },
+  "visual_meaning": "表现东方化时期腓尼基—塞浦路斯海上贸易走廊将近东胡里安—赫梯与两河流域创世史诗及字母表传入古希腊",
+  "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "greek_mythology",
+    "anthropology",
+    "phoenician",
+    "near_east",
+    "kumarbi",
+    "trade",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/8a3b32dca2bbff5cfc7a08c0b099628b961996661350dcfff7ba59c8762e1aa7.webp",
+  "qa_board_path": "qa/boards/phoenician_cedar_ship_scrolls_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

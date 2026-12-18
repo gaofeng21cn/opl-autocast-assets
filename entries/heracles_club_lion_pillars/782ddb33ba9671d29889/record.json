@@ -1,0 +1,49 @@
+{
+  "asset_id": "heracles_club_lion_pillars",
+  "revision": "782ddb33ba9671d29889",
+  "sha256": "782ddb33ba9671d298894accd5a49e5c9ae5ec62b1d3d8ab0374e538494150e1",
+  "size_bytes": 415722,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    60,
+    24,
+    739,
+    812
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "赫拉克勒斯橄榄木巨棒、涅墨亚狮皮与十二试炼石柱",
+    "en-US": "Heracles Olive-Wood Club, Lion Pelt & Doric Trial Column"
+  },
+  "visual_meaning": "表现大英雄赫拉克勒斯背负苦役完成十二项试炼、替早期人类扫清荒野猛兽的坚毅精神",
+  "must_not_imply": "英雄试炼与古典多立克柱式象征纸件",
+  "tags": [
+    "greek_mythology",
+    "heracles",
+    "twelve_labors",
+    "lion",
+    "column",
+    "hero",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/782ddb33ba9671d298894accd5a49e5c9ae5ec62b1d3d8ab0374e538494150e1.webp",
+  "qa_board_path": "qa/boards/heracles_club_lion_pillars_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

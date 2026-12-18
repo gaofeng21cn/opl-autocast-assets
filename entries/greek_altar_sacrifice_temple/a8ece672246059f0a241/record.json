@@ -1,0 +1,49 @@
+{
+  "asset_id": "greek_altar_sacrifice_temple",
+  "revision": "a8ece672246059f0a241",
+  "sha256": "a8ece672246059f0a2416f677049f1ba03e54819e8ab3a55d215b313d921a567",
+  "size_bytes": 317318,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    155,
+    43,
+    549,
+    774
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "古希腊城邦大理石圣火祭坛、橄榄花环与公民共餐双耳浅杯",
+    "en-US": "Greek Polis Marble Sacrificial Fire Altar & Civic Banquet Kylix"
+  },
+  "visual_meaning": "表现结构人类学视角下普罗米修斯墨科涅分肉祭祀背后的城邦制度：骨脂浓烟归诸神、熟肉盛宴归平等公民共同体",
+  "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "greek_mythology",
+    "anthropology",
+    "sacrifice",
+    "polis",
+    "altar",
+    "vernant",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/a8ece672246059f0a2416f677049f1ba03e54819e8ab3a55d215b313d921a567.webp",
+  "qa_board_path": "qa/boards/greek_altar_sacrifice_temple_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

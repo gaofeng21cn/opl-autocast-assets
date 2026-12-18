@@ -1,0 +1,48 @@
+{
+  "asset_id": "pandora_pithos_closed",
+  "revision": "6e8724ed02f60a777714",
+  "sha256": "6e8724ed02f60a777714b84263de70bd95655856c7ee25ee926513afd317b0f5",
+  "size_bytes": 304292,
+  "width": 712,
+  "height": 712,
+  "alpha_bounds": [
+    191,
+    122,
+    686,
+    712
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "title": {
+    "zh-CN": "封口完好的潘多拉古希腊双耳大陶瓮（Pithos）",
+    "en-US": "Sealed Greek Terracotta Pithos Storage Jar of Pandora"
+  },
+  "visual_meaning": "考据级原典道具：赫西俄德《工作与时日》原文为储粮大陶瓮 pithos（非伊拉斯谟误译的木盒），与开启态 1:1 叠化",
+  "must_not_imply": "须与 pandora_pithos_hope 成对用于 drawAspectMatchedReveal 1:1 叠化",
+  "tags": [
+    "greek_mythology",
+    "pandora",
+    "pithos",
+    "jar",
+    "paired_reveal",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/6e8724ed02f60a777714b84263de70bd95655856c7ee25ee926513afd317b0f5.webp",
+  "qa_board_path": "qa/boards/pandora_pithos_closed_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

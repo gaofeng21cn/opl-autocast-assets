@@ -1,0 +1,49 @@
+{
+  "asset_id": "linear_b_clay_tablet_seal",
+  "revision": "ba59a73a01687b3e5a82",
+  "sha256": "ba59a73a01687b3e5a822c2139284cc9c3082312eb1a06efae06ab69d57a8817",
+  "size_bytes": 494978,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    77,
+    774,
+    706
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "迈锡尼线形文字B与赫梯楔形文字考古泥板及金印戒",
+    "en-US": "Mycenaean Linear B & Hittite Cuneiform Clay Tablets with Bronze Stylus"
+  },
+  "visual_meaning": "表现青铜时代爱琴海与安纳托利亚文字考古证据：派罗斯/克诺索斯线形文字B祭祀泥板与赫梯帝国 Wilusa 外交档案",
+  "must_not_imply": "神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "greek_mythology",
+    "anthropology",
+    "linear_b",
+    "hittite",
+    "tablet",
+    "archaeology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ba59a73a01687b3e5a822c2139284cc9c3082312eb1a06efae06ab69d57a8817.webp",
+  "qa_board_path": "qa/boards/linear_b_clay_tablet_seal_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
