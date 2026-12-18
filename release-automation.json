@@ -1,0 +1,25 @@
+{
+  "strategy": "daily_patch",
+  "prepare": [],
+  "verify": [
+    [
+      "python3",
+      "tools/query_assets.py",
+      "--verify"
+    ],
+    [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ]
+  ],
+  "version_files": [
+    {
+      "path": "plugin.json",
+      "kind": "json"
+    }
+  ]
+}
