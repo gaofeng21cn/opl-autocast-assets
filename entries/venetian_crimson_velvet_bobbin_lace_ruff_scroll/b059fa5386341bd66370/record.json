@@ -1,0 +1,48 @@
+{
+  "asset_id": "venetian_crimson_velvet_bobbin_lace_ruff_scroll",
+  "revision": "b059fa5386341bd66370",
+  "sha256": "b059fa5386341bd66370b40424cd54f0c1e795e7f83a01c7ad031fdf25e079ee",
+  "size_bytes": 478796,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    37,
+    768,
+    758
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "威尼斯织金割绒丝绒披风、佛兰德斯梭芯蕾丝拉夫领与蜡封禁奢羊皮卷轴",
+    "en-US": "Venetian Crimson Cut-Pile Velvet Cloak, Flemish Bobbin-Lace Ruff Collar & Wax-Sealed Sumptuary Decree Scroll"
+  },
+  "visual_meaning": "文艺复兴禁奢法令与服饰等级秩序：表现威尼斯割绒丝绒、佛兰德斯亚麻梭芯蕾丝拉夫领与按爵位限定衣料的禁奢法典卷轴",
+  "must_not_imply": "服饰社会史与历史法制人类学剪纸示意，不构成现代法律条文解释",
+  "tags": [
+    "venetian_velvet",
+    "bobbin_lace",
+    "ruff_collar",
+    "sumptuary_law",
+    "renaissance_textiles",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/b059fa5386341bd66370b40424cd54f0c1e795e7f83a01c7ad031fdf25e079ee.webp",
+  "qa_board_path": "qa/boards/venetian_crimson_velvet_bobbin_lace_ruff_scroll_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

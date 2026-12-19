@@ -1,0 +1,48 @@
+{
+  "asset_id": "arsenic_emerald_gown_whalebone_corset_apothecary",
+  "revision": "043e684beb0b51dcb8d1",
+  "sha256": "043e684beb0b51dcb8d149485ad908c8da3b66b0af25ca76ca314d02f1c5a844",
+  "size_bytes": 437600,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    51,
+    26,
+    742,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "维多利亚翡翠绿褶裥晚礼服、象牙白鲸须紧身胸衣与铜砷绿颜料玻璃药罐",
+    "en-US": "Victorian Arsenic-Emerald Pleated Ballgown, Ivory Whalebone Corset & Copper-Arsenite Pigment Apothecary Jar"
+  },
+  "visual_meaning": "十九世纪工业化学色彩与身体规训：表现巴黎绿与舍勒绿铜砷颜料染制的煤气灯舞裙毒理风险，以及北极捕鲸业支撑的鲸须束胸衣审美制度",
+  "must_not_imply": "服饰毒理史与物质文化人类学剪纸示意，不构成医学诊断建议",
+  "tags": [
+    "scheeles_green",
+    "paris_green",
+    "victorian_gown",
+    "whalebone_corset",
+    "fashion_toxicology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/043e684beb0b51dcb8d149485ad908c8da3b66b0af25ca76ca314d02f1c5a844.webp",
+  "qa_board_path": "qa/boards/arsenic_emerald_gown_whalebone_corset_apothecary_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

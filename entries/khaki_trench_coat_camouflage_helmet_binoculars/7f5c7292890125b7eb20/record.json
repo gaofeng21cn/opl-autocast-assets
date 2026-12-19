@@ -1,0 +1,48 @@
+{
+  "asset_id": "khaki_trench_coat_camouflage_helmet_binoculars",
+  "revision": "7f5c7292890125b7eb20",
+  "sha256": "7f5c7292890125b7eb20480072029d72a07b7d88c4d3bbf8849096d56988a38c",
+  "size_bytes": 308444,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    30,
+    26,
+    764,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "双排扣卡其华达呢战壕风衣、立体主义手绘迷彩钢盔、茶泥色卡染钵与黄铜野战望远镜",
+    "en-US": "Khaki Gabardine Trench Coat, Cubist Hand-Painted Camouflage Helmet, Dye Swatch Bowl & Brass Field Binoculars"
+  },
+  "visual_meaning": "现代战场光学隐身与军装平民化：表现无烟火药时代从鲜艳军礼服转向茶泥卡其色、防水透气华达呢战壕风衣与立体主义光学迷彩的演进",
+  "must_not_imply": "军事服饰史与纺织材料演进剪纸示意",
+  "tags": [
+    "khaki",
+    "gabardine",
+    "trench_coat",
+    "cubist_camouflage",
+    "textile_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/7f5c7292890125b7eb20480072029d72a07b7d88c4d3bbf8849096d56988a38c.webp",
+  "qa_board_path": "qa/boards/khaki_trench_coat_camouflage_helmet_binoculars_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

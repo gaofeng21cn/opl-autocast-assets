@@ -1,0 +1,48 @@
+{
+  "asset_id": "jacquard_punched_card_loom_binary_brocade",
+  "revision": "425f79a81b4f896c3cd8",
+  "sha256": "425f79a81b4f896c3cd8b67b5f382649ee6c965e4a687c476f520cf1ef9cfdb0",
+  "size_bytes": 581830,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    68,
+    26,
+    725,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "雅卡尔木质提花机头、链式穿孔硬纸卡矩阵与靛蓝织金花卉锦缎卷",
+    "en-US": "Jacquard Wooden Loom Head, Accordion Chain of Punched Cards & Indigo-Gold Floral Silk Brocade Roll"
+  },
+  "visual_meaning": "纺织穿孔卡与早期计算机编码起源：表现1804年雅卡尔提花织机以穿孔有无控制经线升降，启发巴贝奇分析机与现代二进制程序存储",
+  "must_not_imply": "计算技术史与纺织机械原理通识剪纸示意",
+  "tags": [
+    "jacquard_loom",
+    "punched_cards",
+    "binary_computing",
+    "silk_brocade",
+    "computing_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/425f79a81b4f896c3cd8b67b5f382649ee6c965e4a687c476f520cf1ef9cfdb0.webp",
+  "qa_board_path": "qa/boards/jacquard_punched_card_loom_binary_brocade_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

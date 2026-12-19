@@ -1,0 +1,48 @@
+{
+  "asset_id": "beaver_pelt_tricorn_top_hat_mercury_jar",
+  "revision": "2c48b479ee2b3a84f240",
+  "sha256": "2c48b479ee2b3a84f240088ac52a250ed5f41a7b7c9310d678d48001f2c44518",
+  "size_bytes": 383376,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    95,
+    750,
+    696
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "柳木绷框北美河狸毛皮、黑毡三角帽与高顶礼帽及硝酸汞琥珀药瓶与制毡弓刷",
+    "en-US": "Hoop-Stretched Beaver Pelt, Felt Tricorn & Top Hat, Amber Mercury Apothecary Jar & Hatter Bow Brush"
+  },
+  "visual_meaning": "北美毛皮贸易与制帽职业毒理史：表现河狸底绒毛毡礼帽热潮驱动内陆水系探险，以及硝酸汞毡化工艺引发的帽匠职业汞中毒史实",
+  "must_not_imply": "历史贸易与职业卫生史剪纸示意，不构成野生动物制品交易或化学品操作指引",
+  "tags": [
+    "beaver_pelt",
+    "fur_trade",
+    "felt_top_hat",
+    "mercury_carroting",
+    "occupational_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2c48b479ee2b3a84f240088ac52a250ed5f41a7b7c9310d678d48001f2c44518.webp",
+  "qa_board_path": "qa/boards/beaver_pelt_tricorn_top_hat_mercury_jar_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

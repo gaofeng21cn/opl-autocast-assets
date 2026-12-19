@@ -1,0 +1,48 @@
+{
+  "asset_id": "treadle_sewing_machine_shipping_container_tshirt_globe",
+  "revision": "480a0df238a9c446abc6",
+  "sha256": "480a0df238a9c446abc649e0844fa70c8ebecfb3c5f7dbe697f8567a2958e091",
+  "size_bytes": 393704,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    113,
+    768,
+    681
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "铸铁雕花脚踏缝纫机、跨洋成衣集装箱、折叠棉T恤捆包与航线经纬地球仪",
+    "en-US": "Cast-Iron Treadle Sewing Machine, Ocean Shipping Container, Folded T-Shirt Bales & Stitched-Route Terrestrial Globe"
+  },
+  "visual_meaning": "成衣标准化生产与快时尚全球循环：串联1851年脚踏缝纫机普及、跨国成衣集装箱贸易与全球二手旧衣跨洋流转的现代衣橱闭环",
+  "must_not_imply": "全球供应链与当代物质文化人类学剪纸示意",
+  "tags": [
+    "sewing_machine",
+    "shipping_container",
+    "fast_fashion",
+    "global_supply_chain",
+    "secondhand_textiles",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/480a0df238a9c446abc649e0844fa70c8ebecfb3c5f7dbe697f8567a2958e091.webp",
+  "qa_board_path": "qa/boards/treadle_sewing_machine_shipping_container_tshirt_globe_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
