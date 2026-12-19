@@ -1,0 +1,48 @@
+{
+  "asset_id": "vesalius_anatomical_folio_skeleton_magnifying_quill",
+  "revision": "1d47469f44aecf2d9909",
+  "sha256": "1d47469f44aecf2d99091ff9d06da2b17646c70b2bcf092d3e39b5da28f62163",
+  "size_bytes": 437848,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    64,
+    768,
+    729
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "维萨里《人体构造》木刻骨骼解剖大开本、立体胸廓骨骼纸雕、黄铜分规与鹅毛笔",
+    "en-US": "Vesalius De Humani Corporis Fabrica Folio, Layered Ribcage Skeleton Cutout, Brass Dividers & Quill"
+  },
+  "visual_meaning": "近代实证人体解剖学诞生：表现1543年帕多瓦大学维萨里亲手执刀校正盖伦动物解剖谬误并刊印木刻解剖大开本图谱",
+  "must_not_imply": "文艺复兴医学印刷史与解剖教学史剪纸示意，非现代临床解剖测量图谱",
+  "tags": [
+    "andreas_vesalius",
+    "fabrica_1543",
+    "renaissance_anatomy",
+    "woodcut_atlas",
+    "medical_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1d47469f44aecf2d99091ff9d06da2b17646c70b2bcf092d3e39b5da28f62163.webp",
+  "qa_board_path": "qa/boards/vesalius_anatomical_folio_skeleton_magnifying_quill_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

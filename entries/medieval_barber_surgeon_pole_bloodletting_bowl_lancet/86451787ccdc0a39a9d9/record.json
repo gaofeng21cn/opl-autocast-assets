@@ -1,0 +1,48 @@
+{
+  "asset_id": "medieval_barber_surgeon_pole_bloodletting_bowl_lancet",
+  "revision": "86451787ccdc0a39a9d9",
+  "sha256": "86451787ccdc0a39a9d94e2b40abdfbbbae11d22259229e7d465deff115c3403",
+  "size_bytes": 453204,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    26,
+    768,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "欧洲理发外科红白蓝螺旋灯柱、黄铜缺口放血碗与柳叶放血刀匣",
+    "en-US": "Barber-Surgeon Red-White-Blue Spiral Pole, Notched Brass Bleeding Bowl & Lancet Case"
+  },
+  "visual_meaning": "体液学说与外科行业分化史：表现红白蓝旋转灯柱的动脉静脉绷带渊源、颈部弧形缺口黄铜接血碗与柳叶放血刀匣",
+  "must_not_imply": "欧洲医学社会史与器物史剪纸示意，严禁模仿古代放血疗法",
+  "tags": [
+    "barber_surgeon",
+    "barber_pole",
+    "humoral_theory",
+    "bleeding_bowl",
+    "lancet",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/86451787ccdc0a39a9d94e2b40abdfbbbae11d22259229e7d465deff115c3403.webp",
+  "qa_board_path": "qa/boards/medieval_barber_surgeon_pole_bloodletting_bowl_lancet_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

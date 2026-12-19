@@ -1,0 +1,48 @@
+{
+  "asset_id": "laennec_rolled_paper_wooden_stethoscope_pocket_watch",
+  "revision": "aaefd271de46093f91ff",
+  "sha256": "aaefd271de46093f91ff92bd936d5510f0a377f9c1230641ff5a245a1c66d71f",
+  "size_bytes": 336502,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    137,
+    768,
+    657
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "雷奈克麻绳扎紧卷纸听诊筒、黄杨木车削单耳听诊器、脉搏怀表与出诊皮包",
+    "en-US": "Laennec Twine-Tied Rolled Paper Cylinder, Turned Boxwood Monoaural Stethoscope, Pocket Watch & Doctor Bag"
+  },
+  "visual_meaning": "临床听诊发明与身体内部声学地图：表现1816年巴黎雷奈克医师以紧卷纸筒隔衣听清心肺搏动，进而车削出人类首支空心木质单耳听诊器",
+  "must_not_imply": "近代临床诊断器械发明史剪纸示意，不替代现代心血管听诊与超声检查",
+  "tags": [
+    "rene_laennec",
+    "monoaural_stethoscope",
+    "auscultation",
+    "medical_diagnostics",
+    "pocket_watch",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/aaefd271de46093f91ff92bd936d5510f0a377f9c1230641ff5a245a1c66d71f.webp",
+  "qa_board_path": "qa/boards/laennec_rolled_paper_wooden_stethoscope_pocket_watch_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

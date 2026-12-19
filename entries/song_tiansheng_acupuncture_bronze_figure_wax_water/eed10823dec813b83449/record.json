@@ -1,0 +1,48 @@
+{
+  "asset_id": "song_tiansheng_acupuncture_bronze_figure_wax_water",
+  "revision": "eed10823dec813b83449",
+  "sha256": "eed10823dec813b834490a6702e63ac0caec21e7dc16026e468eed1f54aea455",
+  "size_bytes": 245706,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    204,
+    26,
+    589,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "北宋王惟一天圣针灸铜人经络穴位立像、青瓷注水执壶、蜂蜡饼与竹针筒",
+    "en-US": "Northern Song Tiansheng Bronze Acupuncture Figure, Celadon Water Ewer, Beeswax Cake & Needle Tube"
+  },
+  "visual_meaning": "中国古代医学标准化与盲测考核：表现1027年北宋铸造中空经络铜人，外封黄蜡、内注清水，针中穴位则水出的国家医官实操考试制度",
+  "must_not_imply": "中国医学教育史与科技考古剪纸示意，不构成针灸临床操作处方",
+  "tags": [
+    "tiansheng_bronze_figure",
+    "wang_weiyi",
+    "song_dynasty",
+    "acupuncture_exam",
+    "medical_standardization",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/eed10823dec813b834490a6702e63ac0caec21e7dc16026e468eed1f54aea455.webp",
+  "qa_board_path": "qa/boards/song_tiansheng_acupuncture_bronze_figure_wax_water_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

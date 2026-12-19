@@ -1,0 +1,48 @@
+{
+  "asset_id": "morton_ether_glass_inhaler_dome_surgical_lamp",
+  "revision": "a164a8f4f237e4e0cf2f",
+  "sha256": "a164a8f4f237e4e0cf2f9a0a85954eaa38d7ca2300a8df278573378c0742fb76",
+  "size_bytes": 440722,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    60,
+    26,
+    734,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "1846莫顿双口乙醚玻璃球海绵吸入器、古典手术剧场黄铜反光灯与绿绒器械盘",
+    "en-US": "1846 Morton Two-Necked Glass Ether Sponge Inhaler, Brass Operating-Theatre Reflector Lamp & Instrument Tray"
+  },
+  "visual_meaning": "现代无痛外科麻醉纪元开启：表现1846年波士顿乙醚穹顶公开演示双颈玻璃球海绵挥发吸入器，终结按秒抢时间的清醒截肢时代",
+  "must_not_imply": "近代麻醉学史与外科剧场史剪纸示意，不构成现代临床麻醉操作规程",
+  "tags": [
+    "ether_dome_1846",
+    "william_morton",
+    "anesthesia_history",
+    "glass_inhaler",
+    "surgical_theatre",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/a164a8f4f237e4e0cf2f9a0a85954eaa38d7ca2300a8df278573378c0742fb76.webp",
+  "qa_board_path": "qa/boards/morton_ether_glass_inhaler_dome_surgical_lamp_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

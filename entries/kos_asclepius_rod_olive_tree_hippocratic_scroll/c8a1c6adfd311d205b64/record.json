@@ -1,0 +1,48 @@
+{
+  "asset_id": "kos_asclepius_rod_olive_tree_hippocratic_scroll",
+  "revision": "c8a1c6adfd311d205b64",
+  "sha256": "c8a1c6adfd311d205b646909c2ad59f5dcb5ddca9530db572134e88eb40bb0a8",
+  "size_bytes": 515248,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    52,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "科斯岛千年橄榄树、阿斯克勒庇俄斯单蛇医杖与希波克拉底羊皮病历卷轴",
+    "en-US": "Ancient Olive Tree of Kos, Rod of Asclepius Single-Serpent Staff & Hippocratic Case-History Scroll"
+  },
+  "visual_meaning": "医学人类学与临床病历起源：表现古希腊科斯岛橄榄树讲学、阿斯克勒庇俄斯单蛇木杖（区别于商业双蛇杖）与《流行病论》自然主义病历古卷",
+  "must_not_imply": "医学史与文化人类学剪纸示意，不构成现代临床诊疗建议",
+  "tags": [
+    "asclepius_rod",
+    "hippocrates",
+    "kos_island",
+    "medical_anthropology",
+    "case_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/c8a1c6adfd311d205b646909c2ad59f5dcb5ddca9530db572134e88eb40bb0a8.webp",
+  "qa_board_path": "qa/boards/kos_asclepius_rod_olive_tree_hippocratic_scroll_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -3496,6 +3496,300 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/arctic_sea_ice_ethnobotany_herbarium/0b2a140ec9763f7797e3/record.json"
+    },
+    {
+      "asset_id": "kos_asclepius_rod_olive_tree_hippocratic_scroll",
+      "revision": "c8a1c6adfd311d205b64",
+      "sha256": "c8a1c6adfd311d205b646909c2ad59f5dcb5ddca9530db572134e88eb40bb0a8",
+      "size_bytes": 515248,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        52,
+        26,
+        741,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "科斯岛千年橄榄树、阿斯克勒庇俄斯单蛇医杖与希波克拉底羊皮病历卷轴",
+        "en-US": "Ancient Olive Tree of Kos, Rod of Asclepius Single-Serpent Staff & Hippocratic Case-History Scroll"
+      },
+      "visual_meaning": "医学人类学与临床病历起源：表现古希腊科斯岛橄榄树讲学、阿斯克勒庇俄斯单蛇木杖（区别于商业双蛇杖）与《流行病论》自然主义病历古卷",
+      "must_not_imply": "医学史与文化人类学剪纸示意，不构成现代临床诊疗建议",
+      "tags": [
+        "asclepius_rod",
+        "hippocrates",
+        "kos_island",
+        "medical_anthropology",
+        "case_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/c8a1c6adfd311d205b646909c2ad59f5dcb5ddca9530db572134e88eb40bb0a8.webp",
+      "qa_board_path": "qa/boards/kos_asclepius_rod_olive_tree_hippocratic_scroll_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/kos_asclepius_rod_olive_tree_hippocratic_scroll/c8a1c6adfd311d205b64/record.json"
+    },
+    {
+      "asset_id": "medieval_barber_surgeon_pole_bloodletting_bowl_lancet",
+      "revision": "86451787ccdc0a39a9d9",
+      "sha256": "86451787ccdc0a39a9d94e2b40abdfbbbae11d22259229e7d465deff115c3403",
+      "size_bytes": 453204,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        26,
+        768,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "欧洲理发外科红白蓝螺旋灯柱、黄铜缺口放血碗与柳叶放血刀匣",
+        "en-US": "Barber-Surgeon Red-White-Blue Spiral Pole, Notched Brass Bleeding Bowl & Lancet Case"
+      },
+      "visual_meaning": "体液学说与外科行业分化史：表现红白蓝旋转灯柱的动脉静脉绷带渊源、颈部弧形缺口黄铜接血碗与柳叶放血刀匣",
+      "must_not_imply": "欧洲医学社会史与器物史剪纸示意，严禁模仿古代放血疗法",
+      "tags": [
+        "barber_surgeon",
+        "barber_pole",
+        "humoral_theory",
+        "bleeding_bowl",
+        "lancet",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/86451787ccdc0a39a9d94e2b40abdfbbbae11d22259229e7d465deff115c3403.webp",
+      "qa_board_path": "qa/boards/medieval_barber_surgeon_pole_bloodletting_bowl_lancet_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/medieval_barber_surgeon_pole_bloodletting_bowl_lancet/86451787ccdc0a39a9d9/record.json"
+    },
+    {
+      "asset_id": "vesalius_anatomical_folio_skeleton_magnifying_quill",
+      "revision": "1d47469f44aecf2d9909",
+      "sha256": "1d47469f44aecf2d99091ff9d06da2b17646c70b2bcf092d3e39b5da28f62163",
+      "size_bytes": 437848,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        64,
+        768,
+        729
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "维萨里《人体构造》木刻骨骼解剖大开本、立体胸廓骨骼纸雕、黄铜分规与鹅毛笔",
+        "en-US": "Vesalius De Humani Corporis Fabrica Folio, Layered Ribcage Skeleton Cutout, Brass Dividers & Quill"
+      },
+      "visual_meaning": "近代实证人体解剖学诞生：表现1543年帕多瓦大学维萨里亲手执刀校正盖伦动物解剖谬误并刊印木刻解剖大开本图谱",
+      "must_not_imply": "文艺复兴医学印刷史与解剖教学史剪纸示意，非现代临床解剖测量图谱",
+      "tags": [
+        "andreas_vesalius",
+        "fabrica_1543",
+        "renaissance_anatomy",
+        "woodcut_atlas",
+        "medical_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/1d47469f44aecf2d99091ff9d06da2b17646c70b2bcf092d3e39b5da28f62163.webp",
+      "qa_board_path": "qa/boards/vesalius_anatomical_folio_skeleton_magnifying_quill_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/vesalius_anatomical_folio_skeleton_magnifying_quill/1d47469f44aecf2d9909/record.json"
+    },
+    {
+      "asset_id": "song_tiansheng_acupuncture_bronze_figure_wax_water",
+      "revision": "eed10823dec813b83449",
+      "sha256": "eed10823dec813b834490a6702e63ac0caec21e7dc16026e468eed1f54aea455",
+      "size_bytes": 245706,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        204,
+        26,
+        589,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "北宋王惟一天圣针灸铜人经络穴位立像、青瓷注水执壶、蜂蜡饼与竹针筒",
+        "en-US": "Northern Song Tiansheng Bronze Acupuncture Figure, Celadon Water Ewer, Beeswax Cake & Needle Tube"
+      },
+      "visual_meaning": "中国古代医学标准化与盲测考核：表现1027年北宋铸造中空经络铜人，外封黄蜡、内注清水，针中穴位则水出的国家医官实操考试制度",
+      "must_not_imply": "中国医学教育史与科技考古剪纸示意，不构成针灸临床操作处方",
+      "tags": [
+        "tiansheng_bronze_figure",
+        "wang_weiyi",
+        "song_dynasty",
+        "acupuncture_exam",
+        "medical_standardization",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/eed10823dec813b834490a6702e63ac0caec21e7dc16026e468eed1f54aea455.webp",
+      "qa_board_path": "qa/boards/song_tiansheng_acupuncture_bronze_figure_wax_water_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/song_tiansheng_acupuncture_bronze_figure_wax_water/eed10823dec813b83449/record.json"
+    },
+    {
+      "asset_id": "laennec_rolled_paper_wooden_stethoscope_pocket_watch",
+      "revision": "aaefd271de46093f91ff",
+      "sha256": "aaefd271de46093f91ff92bd936d5510f0a377f9c1230641ff5a245a1c66d71f",
+      "size_bytes": 336502,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        137,
+        768,
+        657
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "雷奈克麻绳扎紧卷纸听诊筒、黄杨木车削单耳听诊器、脉搏怀表与出诊皮包",
+        "en-US": "Laennec Twine-Tied Rolled Paper Cylinder, Turned Boxwood Monoaural Stethoscope, Pocket Watch & Doctor Bag"
+      },
+      "visual_meaning": "临床听诊发明与身体内部声学地图：表现1816年巴黎雷奈克医师以紧卷纸筒隔衣听清心肺搏动，进而车削出人类首支空心木质单耳听诊器",
+      "must_not_imply": "近代临床诊断器械发明史剪纸示意，不替代现代心血管听诊与超声检查",
+      "tags": [
+        "rene_laennec",
+        "monoaural_stethoscope",
+        "auscultation",
+        "medical_diagnostics",
+        "pocket_watch",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/aaefd271de46093f91ff92bd936d5510f0a377f9c1230641ff5a245a1c66d71f.webp",
+      "qa_board_path": "qa/boards/laennec_rolled_paper_wooden_stethoscope_pocket_watch_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/laennec_rolled_paper_wooden_stethoscope_pocket_watch/aaefd271de46093f91ff/record.json"
+    },
+    {
+      "asset_id": "morton_ether_glass_inhaler_dome_surgical_lamp",
+      "revision": "a164a8f4f237e4e0cf2f",
+      "sha256": "a164a8f4f237e4e0cf2f9a0a85954eaa38d7ca2300a8df278573378c0742fb76",
+      "size_bytes": 440722,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        60,
+        26,
+        734,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "1846莫顿双口乙醚玻璃球海绵吸入器、古典手术剧场黄铜反光灯与绿绒器械盘",
+        "en-US": "1846 Morton Two-Necked Glass Ether Sponge Inhaler, Brass Operating-Theatre Reflector Lamp & Instrument Tray"
+      },
+      "visual_meaning": "现代无痛外科麻醉纪元开启：表现1846年波士顿乙醚穹顶公开演示双颈玻璃球海绵挥发吸入器，终结按秒抢时间的清醒截肢时代",
+      "must_not_imply": "近代麻醉学史与外科剧场史剪纸示意，不构成现代临床麻醉操作规程",
+      "tags": [
+        "ether_dome_1846",
+        "william_morton",
+        "anesthesia_history",
+        "glass_inhaler",
+        "surgical_theatre",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/a164a8f4f237e4e0cf2f9a0a85954eaa38d7ca2300a8df278573378c0742fb76.webp",
+      "qa_board_path": "qa/boards/morton_ether_glass_inhaler_dome_surgical_lamp_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/morton_ether_glass_inhaler_dome_surgical_lamp/a164a8f4f237e4e0cf2f/record.json"
     }
   ],
   "audio": [
