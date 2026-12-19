@@ -1,0 +1,48 @@
+{
+  "asset_id": "turkish_agglutinative_ivory_tiles_evil_eye_tulip",
+  "revision": "8c5569a40305d8112033",
+  "sha256": "8c5569a40305d811203399221ad34eda2a7a3cc7449c697cf331e5b093de468a",
+  "size_bytes": 425248,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    62,
+    61,
+    731,
+    737
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "奥斯曼伊兹尼克郁金香彩瓷盘、钴蓝避邪眼与互锁象牙词缀拼块",
+    "en-US": "Ottoman Iznik Tulip Ceramic Plate, Cobalt Nazar Amulet & Interlocking Ivory Suffix Blocks"
+  },
+  "visual_meaning": "黏着语（Agglutinative Morphology）与元音和谐律视觉化：呈现词根与层层互锁词缀滑块的模块化拼接结构及近东人文器物",
+  "must_not_imply": "语言形态学与人文通识剪纸示意，非特定博物馆藏品测绘复刻",
+  "tags": [
+    "agglutinative_morphology",
+    "vowel_harmony",
+    "iznik_tulip_plate",
+    "interlocking_blocks",
+    "linguistic_typology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/8c5569a40305d811203399221ad34eda2a7a3cc7449c697cf331e5b093de468a.webp",
+  "qa_board_path": "qa/boards/turkish_agglutinative_ivory_tiles_evil_eye_tulip_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

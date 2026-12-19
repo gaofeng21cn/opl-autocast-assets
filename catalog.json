@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -4378,6 +4378,202 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars/e0a24045381907838a1f/record.json"
+    },
+    {
+      "asset_id": "turkish_agglutinative_ivory_tiles_evil_eye_tulip",
+      "revision": "8c5569a40305d8112033",
+      "sha256": "8c5569a40305d811203399221ad34eda2a7a3cc7449c697cf331e5b093de468a",
+      "size_bytes": 425248,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        62,
+        61,
+        731,
+        737
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "奥斯曼伊兹尼克郁金香彩瓷盘、钴蓝避邪眼与互锁象牙词缀拼块",
+        "en-US": "Ottoman Iznik Tulip Ceramic Plate, Cobalt Nazar Amulet & Interlocking Ivory Suffix Blocks"
+      },
+      "visual_meaning": "黏着语（Agglutinative Morphology）与元音和谐律视觉化：呈现词根与层层互锁词缀滑块的模块化拼接结构及近东人文器物",
+      "must_not_imply": "语言形态学与人文通识剪纸示意，非特定博物馆藏品测绘复刻",
+      "tags": [
+        "agglutinative_morphology",
+        "vowel_harmony",
+        "iznik_tulip_plate",
+        "interlocking_blocks",
+        "linguistic_typology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/8c5569a40305d811203399221ad34eda2a7a3cc7449c697cf331e5b093de468a.webp",
+      "qa_board_path": "qa/boards/turkish_agglutinative_ivory_tiles_evil_eye_tulip_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/turkish_agglutinative_ivory_tiles_evil_eye_tulip/8c5569a40305d8112033/record.json"
+    },
+    {
+      "asset_id": "voc_spice_ledger_batavia_jar_rangaku_scalpel",
+      "revision": "56409ed41ee87be9dc9e",
+      "sha256": "56409ed41ee87be9dc9e915bad924f31df3056203336c99f384cede412c42cd6",
+      "size_bytes": 468974,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        57,
+        50,
+        736,
+        750
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "航海皮革香料账册、青花发酵鱼露陶瓮、丁香肉豆蔻与兰学外科木匣柳叶刀",
+        "en-US": "Maritime Spice Ledger, Blue-and-White Fermented Sauce Jar, Cloves & Nutmeg, and Rangaku Surgical Scalpel Case"
+      },
+      "visual_meaning": "十七世纪海上香料贸易与跨洋借词环流：串联季风群岛发酵鱼露（鲑汁/Kecap）、荷兰航海账册与江户兰学医学器物词源",
+      "must_not_imply": "历史贸易词源与博物通识剪纸示意，非现代临床手术器械指导图",
+      "tags": [
+        "maritime_loanwords",
+        "spice_trade",
+        "kecap_ketchup",
+        "rangaku_lexicon",
+        "dutch_malay_etymology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/56409ed41ee87be9dc9e915bad924f31df3056203336c99f384cede412c42cd6.webp",
+      "qa_board_path": "qa/boards/voc_spice_ledger_batavia_jar_rangaku_scalpel_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/voc_spice_ledger_batavia_jar_rangaku_scalpel/56409ed41ee87be9dc9e/record.json"
+    },
+    {
+      "asset_id": "tonogenesis_bronze_bell_pitch_contour_quoc_ngu_folio",
+      "revision": "4fba96b3141286221836",
+      "sha256": "4fba96b31412862218361a1054f9c484d7f5d122bb23ea76bd99dac0067aba75",
+      "size_bytes": 452386,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        58,
+        56,
+        736,
+        752
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "古典青铜编钟音律架、黄铜基频声调曲线仪与十七世纪声调符号古籍开本",
+        "en-US": "Ancient Bronze Chime-Bell Rack, Brass Pitch-Contour Wave Apparatus & Seventeenth-Century Tone-Contour Folio"
+      },
+      "visual_meaning": "声调发生学（Tonogenesis）与东亚东南亚音韵演化：呈现尾辅音脱落与清浊声母分化转化为高低升降声调包络的声学机制",
+      "must_not_imply": "历史音韵与声学演化原理剪纸示意，非古乐器实测声学谱图",
+      "tags": [
+        "tonogenesis",
+        "bronze_chime_bells",
+        "pitch_contour",
+        "historical_phonology",
+        "vietnamese_chinese_tones",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/4fba96b31412862218361a1054f9c484d7f5d122bb23ea76bd99dac0067aba75.webp",
+      "qa_board_path": "qa/boards/tonogenesis_bronze_bell_pitch_contour_quoc_ngu_folio_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/tonogenesis_bronze_bell_pitch_contour_quoc_ngu_folio/4fba96b3141286221836/record.json"
+    },
+    {
+      "asset_id": "behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes",
+      "revision": "6d9c8fc9735c93bf39d5",
+      "sha256": "6d9c8fc9735c93bf39d57ed045cea5095799160e8a6705da2ea72b29088020af",
+      "size_bytes": 379512,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        33,
+        43,
+        761,
+        753
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "美索不达米亚八棱楔形文字泥柱、芦苇刻笔摩崖拓卷与四枚火漆密封盲测信封",
+        "en-US": "Mesopotamian Octagonal Cuneiform Clay Prism, Reed Stylus Squeeze Scroll & Four Wax-Sealed Blind-Test Envelopes"
+      },
+      "visual_meaning": "楔形文字破译史与双盲验证：串联贝希斯敦三语摩崖纸浆拓本、亚述八棱泥柱铭文与1857皇家亚洲学会四封火漆密封独立释读大考",
+      "must_not_imply": "古文字学史剪纸示意，泥柱楔形压痕为艺术纹理而非逐字原碑铭文拓片",
+      "tags": [
+        "cuneiform_decipherment",
+        "behistun_inscription",
+        "clay_prism",
+        "reed_stylus",
+        "wax_sealed_envelopes",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/6d9c8fc9735c93bf39d57ed045cea5095799160e8a6705da2ea72b29088020af.webp",
+      "qa_board_path": "qa/boards/behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes/6d9c8fc9735c93bf39d5/record.json"
     }
   ],
   "audio": [

@@ -1,0 +1,48 @@
+{
+  "asset_id": "voc_spice_ledger_batavia_jar_rangaku_scalpel",
+  "revision": "56409ed41ee87be9dc9e",
+  "sha256": "56409ed41ee87be9dc9e915bad924f31df3056203336c99f384cede412c42cd6",
+  "size_bytes": 468974,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    57,
+    50,
+    736,
+    750
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "航海皮革香料账册、青花发酵鱼露陶瓮、丁香肉豆蔻与兰学外科木匣柳叶刀",
+    "en-US": "Maritime Spice Ledger, Blue-and-White Fermented Sauce Jar, Cloves & Nutmeg, and Rangaku Surgical Scalpel Case"
+  },
+  "visual_meaning": "十七世纪海上香料贸易与跨洋借词环流：串联季风群岛发酵鱼露（鲑汁/Kecap）、荷兰航海账册与江户兰学医学器物词源",
+  "must_not_imply": "历史贸易词源与博物通识剪纸示意，非现代临床手术器械指导图",
+  "tags": [
+    "maritime_loanwords",
+    "spice_trade",
+    "kecap_ketchup",
+    "rangaku_lexicon",
+    "dutch_malay_etymology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/56409ed41ee87be9dc9e915bad924f31df3056203336c99f384cede412c42cd6.webp",
+  "qa_board_path": "qa/boards/voc_spice_ledger_batavia_jar_rangaku_scalpel_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,48 @@
+{
+  "asset_id": "tonogenesis_bronze_bell_pitch_contour_quoc_ngu_folio",
+  "revision": "4fba96b3141286221836",
+  "sha256": "4fba96b31412862218361a1054f9c484d7f5d122bb23ea76bd99dac0067aba75",
+  "size_bytes": 452386,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    58,
+    56,
+    736,
+    752
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "古典青铜编钟音律架、黄铜基频声调曲线仪与十七世纪声调符号古籍开本",
+    "en-US": "Ancient Bronze Chime-Bell Rack, Brass Pitch-Contour Wave Apparatus & Seventeenth-Century Tone-Contour Folio"
+  },
+  "visual_meaning": "声调发生学（Tonogenesis）与东亚东南亚音韵演化：呈现尾辅音脱落与清浊声母分化转化为高低升降声调包络的声学机制",
+  "must_not_imply": "历史音韵与声学演化原理剪纸示意，非古乐器实测声学谱图",
+  "tags": [
+    "tonogenesis",
+    "bronze_chime_bells",
+    "pitch_contour",
+    "historical_phonology",
+    "vietnamese_chinese_tones",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/4fba96b31412862218361a1054f9c484d7f5d122bb23ea76bd99dac0067aba75.webp",
+  "qa_board_path": "qa/boards/tonogenesis_bronze_bell_pitch_contour_quoc_ngu_folio_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

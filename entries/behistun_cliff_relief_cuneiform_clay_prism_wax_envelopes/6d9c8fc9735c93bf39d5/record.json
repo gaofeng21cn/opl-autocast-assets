@@ -1,0 +1,48 @@
+{
+  "asset_id": "behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes",
+  "revision": "6d9c8fc9735c93bf39d5",
+  "sha256": "6d9c8fc9735c93bf39d57ed045cea5095799160e8a6705da2ea72b29088020af",
+  "size_bytes": 379512,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    33,
+    43,
+    761,
+    753
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "美索不达米亚八棱楔形文字泥柱、芦苇刻笔摩崖拓卷与四枚火漆密封盲测信封",
+    "en-US": "Mesopotamian Octagonal Cuneiform Clay Prism, Reed Stylus Squeeze Scroll & Four Wax-Sealed Blind-Test Envelopes"
+  },
+  "visual_meaning": "楔形文字破译史与双盲验证：串联贝希斯敦三语摩崖纸浆拓本、亚述八棱泥柱铭文与1857皇家亚洲学会四封火漆密封独立释读大考",
+  "must_not_imply": "古文字学史剪纸示意，泥柱楔形压痕为艺术纹理而非逐字原碑铭文拓片",
+  "tags": [
+    "cuneiform_decipherment",
+    "behistun_inscription",
+    "clay_prism",
+    "reed_stylus",
+    "wax_sealed_envelopes",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/6d9c8fc9735c93bf39d57ed045cea5095799160e8a6705da2ea72b29088020af.webp",
+  "qa_board_path": "qa/boards/behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
