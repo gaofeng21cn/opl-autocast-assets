@@ -1,0 +1,49 @@
+{
+  "asset_id": "murano_mercury_mirror_reading_spectacles_ice_block_tongs",
+  "revision": "5b3df3cc49c9078a8f89",
+  "sha256": "5b3df3cc49c9078a8f89199cbbc9e02656825ad4c33fff1a6058e83f6b00b694",
+  "size_bytes": 376530,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    86,
+    767,
+    706
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "威尼斯雕花鎏金水银镜框、中世纪铆接骨框老花眼镜与锻铁冰钳夹持天然晶冰块",
+    "en-US": "Venetian Gilded Mirror Frame, Medieval Riveted Reading Spectacles & Natural Crystal Ice Block in Iron Tongs"
+  },
+  "visual_meaning": "人类感官延伸与温控睡眠社会史：串联穆拉诺平光玻璃镜催生的现代自我凝视、阅读眼镜延长学者学术寿命与十九世纪跨洋天然冰块贸易",
+  "must_not_imply": "感官文化史与日常生活技术剪纸示意，不构成视光配镜医学建议",
+  "tags": [
+    "murano_mirror",
+    "medieval_spectacles",
+    "ice_trade",
+    "sensory_anthropology",
+    "material_culture",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/5b3df3cc49c9078a8f89199cbbc9e02656825ad4c33fff1a6058e83f6b00b694.webp",
+  "qa_board_path": "qa/boards/murano_mercury_mirror_reading_spectacles_ice_block_tongs_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/murano_mercury_mirror_reading_spectacles_ice_block_tongs/5b3df3cc49c9078a8f89/record.json"
+}

@@ -1,0 +1,49 @@
+{
+  "asset_id": "medieval_chained_codex_academic_mortarboard_movable_type",
+  "revision": "703dd5cc388288bbf9b2",
+  "sha256": "703dd5cc388288bbf9b28272d5a597e232811c2b855ba448a4749fc4c6aac79b",
+  "size_bytes": 462266,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    35,
+    767,
+    757
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "铁链锁书橡木诵经讲台与泥金装饰抄本、黑色方顶学位帽流苏及金属活字排版木盘",
+    "en-US": "Oak Chained-Book Lectern with Illuminated Codex, Black Academic Mortarboard & Metal Movable-Type Tray"
+  },
+  "visual_meaning": "知识制度与大学学术传统人类学：表现中世纪图书馆铁链锁书稀缺时代、中世纪行会学位袍冠礼仪与金属活字印刷带来的知识民主化",
+  "must_not_imply": "大学教育史与书籍印刷史剪纸示意",
+  "tags": [
+    "chained_library",
+    "medieval_university",
+    "academic_mortarboard",
+    "movable_type",
+    "knowledge_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/703dd5cc388288bbf9b28272d5a597e232811c2b855ba448a4749fc4c6aac79b.webp",
+  "qa_board_path": "qa/boards/medieval_chained_codex_academic_mortarboard_movable_type_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/medieval_chained_codex_academic_mortarboard_movable_type/703dd5cc388288bbf9b2/record.json"
+}

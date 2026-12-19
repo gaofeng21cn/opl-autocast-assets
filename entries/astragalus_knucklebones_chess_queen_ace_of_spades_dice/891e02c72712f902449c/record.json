@@ -1,0 +1,49 @@
+{
+  "asset_id": "astragalus_knucklebones_chess_queen_ace_of_spades_dice",
+  "revision": "891e02c72712f902449c",
+  "sha256": "891e02c72712f902449ce25799373f91231a77e8e702eb5dbf67b4fb838142a1",
+  "size_bytes": 418790,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    60,
+    767,
+    733
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "棋盘象牙王后棋子、繁复雕花黑桃王牌、古代占卜羊距骨与双六点骨骰子",
+    "en-US": "Carved Chess Queen on Checkered Board, Filigree Spade Playing Card, Bone Astragali & Pair of Bone Dice"
+  },
+  "visual_meaning": "博弈工具与概率数学起源人类学：串联古人投掷四面羊距骨占卜、文艺复兴国际象棋王后走法剧变、纸牌印花税黑桃图案与帕斯卡概率论诞生",
+  "must_not_imply": "数学史与游戏文化人类学通识剪纸示意，严禁用于任何赌博诱导",
+  "tags": [
+    "astragalus_bones",
+    "chess_queen",
+    "spade_card",
+    "probability_history",
+    "game_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/891e02c72712f902449ce25799373f91231a77e8e702eb5dbf67b4fb838142a1.webp",
+  "qa_board_path": "qa/boards/astragalus_knucklebones_chess_queen_ace_of_spades_dice_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/astragalus_knucklebones_chess_queen_ace_of_spades_dice/891e02c72712f902449c/record.json"
+}

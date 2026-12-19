@@ -1,0 +1,49 @@
+{
+  "asset_id": "empire_state_airship_mast_oval_cabin_window_orange_black_box",
+  "revision": "591a18a0ac0060ca1ace",
+  "sha256": "591a18a0ac0060ca1ace4031cbd96053783438b8acbce68344d4aa9f916fab12",
+  "size_bytes": 324512,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    152,
+    26,
+    641,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "装饰艺术摩天楼飞艇系留尖塔与银色飞艇、圆角椭圆形增压客舱舷窗及国际橙飞行记录仪",
+    "en-US": "Art Deco Skyscraper Airship Mooring Mast, Rounded-Oval Cabin Window Cutaway & Orange Flight Recorder"
+  },
+  "visual_meaning": "人类飞翔技术与航空安全契约演进：对比飞艇摩天楼停泊构想、化解金属疲劳应力集中的圆角客舱舷窗与高可视度橙色黑匣子",
+  "must_not_imply": "航空工程史与安全制度通识剪纸示意，非适航维修技术手册",
+  "tags": [
+    "airship_mast",
+    "oval_aircraft_window",
+    "metal_fatigue",
+    "flight_recorder",
+    "aviation_safety",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/591a18a0ac0060ca1ace4031cbd96053783438b8acbce68344d4aa9f916fab12.webp",
+  "qa_board_path": "qa/boards/empire_state_airship_mast_oval_cabin_window_orange_black_box_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/empire_state_airship_mast_oval_cabin_window_orange_black_box/591a18a0ac0060ca1ace/record.json"
+}

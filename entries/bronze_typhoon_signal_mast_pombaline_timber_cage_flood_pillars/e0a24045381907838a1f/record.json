@@ -1,0 +1,49 @@
+{
+  "asset_id": "bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars",
+  "revision": "e0a24045381907838a1f",
+  "sha256": "e0a24045381907838a1fccc871312e8948b99b10afa421b206f2b37407608578",
+  "size_bytes": 363992,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    152,
+    26,
+    640,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "海岸青铜台风几何风球信号桅杆、里斯本庞巴尔X型抗震木骨墙架与地下巨柱蓄洪神殿",
+    "en-US": "Coastal Typhoon Signal Mast with Cones, Lisbon Pombaline Anti-Seismic Timber Cage & Underground Flood Pillars"
+  },
+  "visual_meaning": "巨灾记忆与韧性城市防灾工程人类学：串联十九世纪港口台风几何信号标、1755里斯本大地震催生的木骨抗震墙架与现代大都市地下调蓄洪柱廊",
+  "must_not_imply": "灾害人类学与防灾建筑史通识剪纸示意，非现行气象预警发布标准图标",
+  "tags": [
+    "typhoon_signal",
+    "pombaline_cage",
+    "seismic_architecture",
+    "underground_flood_cavern",
+    "disaster_resilience",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/e0a24045381907838a1fccc871312e8948b99b10afa421b206f2b37407608578.webp",
+  "qa_board_path": "qa/boards/bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars/e0a24045381907838a1f/record.json"
+}

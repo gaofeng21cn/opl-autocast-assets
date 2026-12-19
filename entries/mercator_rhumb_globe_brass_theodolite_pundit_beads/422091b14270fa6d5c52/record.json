@@ -1,0 +1,49 @@
+{
+  "asset_id": "mercator_rhumb_globe_brass_theodolite_pundit_beads",
+  "revision": "422091b14270fa6d5c52",
+  "sha256": "422091b14270fa6d5c52c1e5e8b8819d4a4067f73f380ff49f627c80f427bbd2",
+  "size_bytes": 507076,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    34,
+    767,
+    759
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "黄铜子午环恒向线地球仪、十九世纪大三角测量黄铜经纬仪与百珠测绘木念珠",
+    "en-US": "Brass-Ring Rhumb-Line Terrestrial Globe, Brass Surveying Theodolite & 100-Bead Counting Strand"
+  },
+  "visual_meaning": "地图投影与大地测绘人类学：表现墨卡托航海等角经纬网格、三角测绘经纬仪与喜马拉雅步测念珠如何共同丈量地球疆域",
+  "must_not_imply": "历史地图学与大地测量工具史剪纸示意，不代表现代法定国界标准地图",
+  "tags": [
+    "mercator_globe",
+    "theodolite",
+    "trigonometrical_survey",
+    "cartography_history",
+    "compass",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/422091b14270fa6d5c52c1e5e8b8819d4a4067f73f380ff49f627c80f427bbd2.webp",
+  "qa_board_path": "qa/boards/mercator_rhumb_globe_brass_theodolite_pundit_beads_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/mercator_rhumb_globe_brass_theodolite_pundit_beads/422091b14270fa6d5c52/record.json"
+}

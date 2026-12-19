@@ -1,0 +1,49 @@
+{
+  "asset_id": "airport_control_tower_magnetic_runway_compass_suitcase",
+  "revision": "14a895b4d8fdbf160abc",
+  "sha256": "14a895b4d8fdbf160abc6e357935b2ad8a0e164f4e64c1d44992ca9bee077655",
+  "size_bytes": 443740,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    47,
+    26,
+    745,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "航空塔台与拱顶航站楼、地磁方位标线跑道、橙白风向袋、罗盘玫瑰与皮革行李箱",
+    "en-US": "Airport Control Tower & Arched Terminal, Magnetic Runway Strip, Windsock, Compass Rose & Travel Suitcase"
+  },
+  "visual_meaning": "现代航空枢纽与阈限过境空间人类学：展现随地磁偏角编号的机场跑道、风向导航设施与全球化中转航站楼的空间秩序",
+  "must_not_imply": "民航机场工程通识与过境空间社会学剪纸示意，非机场航图导航资料",
+  "tags": [
+    "airport_hub",
+    "magnetic_runway",
+    "windsock",
+    "liminal_space",
+    "aviation_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/14a895b4d8fdbf160abc6e357935b2ad8a0e164f4e64c1d44992ca9bee077655.webp",
+  "qa_board_path": "qa/boards/airport_control_tower_magnetic_runway_compass_suitcase_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/airport_control_tower_magnetic_runway_compass_suitcase/14a895b4d8fdbf160abc/record.json"
+}

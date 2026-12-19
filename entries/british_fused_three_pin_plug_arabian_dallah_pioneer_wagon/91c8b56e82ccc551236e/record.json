@@ -1,0 +1,49 @@
+{
+  "asset_id": "british_fused_three_pin_plug_arabian_dallah_pioneer_wagon",
+  "revision": "91c8b56e82ccc551236e",
+  "sha256": "91c8b56e82ccc551236ef7641f66ab8f6b4e3abfcc36e202edf6af816da46468",
+  "size_bytes": 330908,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    171,
+    767,
+    622
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "内置陶瓷保险管的三脚黄铜插头剖面、阿拉伯豆蔻长嘴铜咖啡壶地毯与帆布篷拓荒马车",
+    "en-US": "Cutaway Fused Three-Pin Brass Plug, Arabian Brass Dallah Coffee Pot on Rug & Canvas-Top Frontier Wagon"
+  },
+  "visual_meaning": "制度路径依赖与跨文化社会契约：并置二战战后节铜环形电路催生的带保险丝英标插头、海湾议事厅咖啡待客礼俗与北美边疆大篷车传统",
+  "must_not_imply": "比较制度人类学与器物文化史剪纸示意，不构成电气安装作业规范",
+  "tags": [
+    "three_pin_plug",
+    "path_dependence",
+    "arabian_dallah",
+    "frontier_wagon",
+    "institutional_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/91c8b56e82ccc551236ef7641f66ab8f6b4e3abfcc36e202edf6af816da46468.webp",
+  "qa_board_path": "qa/boards/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon/91c8b56e82ccc551236e/record.json"
+}

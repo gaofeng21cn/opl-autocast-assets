@@ -1,0 +1,49 @@
+{
+  "asset_id": "venice_quarantine_plague_mask_broad_street_pump",
+  "revision": "5916c305db0eed79c778",
+  "sha256": "5916c305db0eed79c778485cd1f677a49d10d2cf9129c26aeba2c52e026adbdd",
+  "size_bytes": 389582,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    32,
+    767,
+    760
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "威尼斯鸟嘴皮革防护面具、火钳熏消蜡封健康通行证与伦敦宽街铸铁水泵",
+    "en-US": "Venetian Beak Mask, Wax-Sealed Health Pass in Iron Tongs & Cast-Iron Street Water Pump"
+  },
+  "visual_meaning": "公共卫生检疫与空间流行病学史：表现威尼斯四十天港口检疫健康通行证制度与1854年伦敦宽街水泵霍乱调查",
+  "must_not_imply": "公共卫生历史与城市流行病学剪纸示意，不构成现代临床传染病防护建议",
+  "tags": [
+    "quarantine",
+    "lazaretto",
+    "broad_street_pump",
+    "john_snow",
+    "public_health_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/5916c305db0eed79c778485cd1f677a49d10d2cf9129c26aeba2c52e026adbdd.webp",
+  "qa_board_path": "qa/boards/venice_quarantine_plague_mask_broad_street_pump_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/venice_quarantine_plague_mask_broad_street_pump/5916c305db0eed79c778/record.json"
+}

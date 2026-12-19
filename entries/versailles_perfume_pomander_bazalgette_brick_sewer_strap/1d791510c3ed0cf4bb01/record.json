@@ -1,0 +1,49 @@
+{
+  "asset_id": "versailles_perfume_pomander_bazalgette_brick_sewer_strap",
+  "revision": "1d791510c3ed0cf4bb01",
+  "sha256": "1d791510c3ed0cf4bb0168833516c8d706d7d9c094e76b43fc447b57ceb6987c",
+  "size_bytes": 424212,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    105,
+    767,
+    688
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "鎏金镂空香球与水晶香水瓶、维多利亚红砖地下排污拱廊及白瓷S型水封弯管",
+    "en-US": "Gilded Filigree Pomander & Perfume Flacon, Red-Brick Sewer Arch & Porcelain S-Trap Water Seal"
+  },
+  "visual_meaning": "城市洁净基础设施与气味社会史：对比近代早期以浓郁香料掩盖异味与十九世纪砖拱下水道及S型水封隔绝病菌的卫生工程革命",
+  "must_not_imply": "市政给排水工程史与日常生活人类学剪纸示意，非现代建筑给排水施工图",
+  "tags": [
+    "pomander",
+    "brick_sewer",
+    "bazalgette",
+    "s_trap_plumbing",
+    "sanitation_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1d791510c3ed0cf4bb0168833516c8d706d7d9c094e76b43fc447b57ceb6987c.webp",
+  "qa_board_path": "qa/boards/versailles_perfume_pomander_bazalgette_brick_sewer_strap_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/versailles_perfume_pomander_bazalgette_brick_sewer_strap/1d791510c3ed0cf4bb01/record.json"
+}

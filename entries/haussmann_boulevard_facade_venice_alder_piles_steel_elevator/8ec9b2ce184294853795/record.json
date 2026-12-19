@@ -1,0 +1,49 @@
+{
+  "asset_id": "haussmann_boulevard_facade_venice_alder_piles_steel_elevator",
+  "revision": "8ec9b2ce184294853795",
+  "sha256": "8ec9b2ce18429485379575ff68b48909b53e68c0ff00743f24490bde2d918af8",
+  "size_bytes": 486016,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    95,
+    26,
+    697,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "巴黎奥斯曼灰岩孟莎顶公寓立面、水下石化桤木群桩地基剖面与铸铁安全电梯轿厢",
+    "en-US": "Haussmann Limestone Mansard Facade, Submerged Petrified Alder Foundation Piles & Safety Elevator Cab"
+  },
+  "visual_meaning": "现代都市空间与垂直建筑技术人类学：串联威尼斯泻湖密植木桩地基、巴黎林荫大道立面规制与安全制动电梯催生的摩天楼秩序",
+  "must_not_imply": "城市建筑史与结构工程通识剪纸示意，不代表工程地质勘察设计图",
+  "tags": [
+    "haussmann_paris",
+    "venice_piles",
+    "safety_elevator",
+    "urban_anthropology",
+    "architectural_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/8ec9b2ce18429485379575ff68b48909b53e68c0ff00743f24490bde2d918af8.webp",
+  "qa_board_path": "qa/boards/haussmann_boulevard_facade_venice_alder_piles_steel_elevator_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/haussmann_boulevard_facade_venice_alder_piles_steel_elevator/8ec9b2ce184294853795/record.json"
+}

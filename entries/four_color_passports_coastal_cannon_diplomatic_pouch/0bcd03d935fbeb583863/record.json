@@ -1,0 +1,49 @@
+{
+  "asset_id": "four_color_passports_coastal_cannon_diplomatic_pouch",
+  "revision": "0bcd03d935fbeb583863",
+  "sha256": "0bcd03d935fbeb583863d86549d6f8992fcdd8c9a99ef3c2a1f5b41d4af74059",
+  "size_bytes": 410556,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    102,
+    767,
+    690
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "红蓝绿黑四色布面几何地球徽章通行证册、海岸青铜火炮海浪与蜡封帆布邮袋",
+    "en-US": "Four-Color Cloth Passport Booklets, Bronze Coastal Cannon Over Sea Waves & Wax-Sealed Mail Pouch"
+  },
+  "visual_meaning": "跨境迁徙与国际通行契约史：表现1920年国际联盟标准化旅行证件四原色体系、大炮射程三海里领海规则与外交信使免检邮袋传统",
+  "must_not_imply": "国际法制史与跨境流动人类学剪纸示意，非任何主权国家现行法定证件样本",
+  "tags": [
+    "passport_history",
+    "cannon_shot_rule",
+    "territorial_waters",
+    "diplomatic_pouch",
+    "border_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/0bcd03d935fbeb583863d86549d6f8992fcdd8c9a99ef3c2a1f5b41d4af74059.webp",
+  "qa_board_path": "qa/boards/four_color_passports_coastal_cannon_diplomatic_pouch_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/four_color_passports_coastal_cannon_diplomatic_pouch/0bcd03d935fbeb583863/record.json"
+}

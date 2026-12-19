@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -3790,6 +3790,594 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/morton_ether_glass_inhaler_dome_surgical_lamp/a164a8f4f237e4e0cf2f/record.json"
+    },
+    {
+      "asset_id": "venice_quarantine_plague_mask_broad_street_pump",
+      "revision": "5916c305db0eed79c778",
+      "sha256": "5916c305db0eed79c778485cd1f677a49d10d2cf9129c26aeba2c52e026adbdd",
+      "size_bytes": 389582,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        32,
+        767,
+        760
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "威尼斯鸟嘴皮革防护面具、火钳熏消蜡封健康通行证与伦敦宽街铸铁水泵",
+        "en-US": "Venetian Beak Mask, Wax-Sealed Health Pass in Iron Tongs & Cast-Iron Street Water Pump"
+      },
+      "visual_meaning": "公共卫生检疫与空间流行病学史：表现威尼斯四十天港口检疫健康通行证制度与1854年伦敦宽街水泵霍乱调查",
+      "must_not_imply": "公共卫生历史与城市流行病学剪纸示意，不构成现代临床传染病防护建议",
+      "tags": [
+        "quarantine",
+        "lazaretto",
+        "broad_street_pump",
+        "john_snow",
+        "public_health_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/5916c305db0eed79c778485cd1f677a49d10d2cf9129c26aeba2c52e026adbdd.webp",
+      "qa_board_path": "qa/boards/venice_quarantine_plague_mask_broad_street_pump_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/venice_quarantine_plague_mask_broad_street_pump/5916c305db0eed79c778/record.json"
+    },
+    {
+      "asset_id": "versailles_perfume_pomander_bazalgette_brick_sewer_strap",
+      "revision": "1d791510c3ed0cf4bb01",
+      "sha256": "1d791510c3ed0cf4bb0168833516c8d706d7d9c094e76b43fc447b57ceb6987c",
+      "size_bytes": 424212,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        105,
+        767,
+        688
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "鎏金镂空香球与水晶香水瓶、维多利亚红砖地下排污拱廊及白瓷S型水封弯管",
+        "en-US": "Gilded Filigree Pomander & Perfume Flacon, Red-Brick Sewer Arch & Porcelain S-Trap Water Seal"
+      },
+      "visual_meaning": "城市洁净基础设施与气味社会史：对比近代早期以浓郁香料掩盖异味与十九世纪砖拱下水道及S型水封隔绝病菌的卫生工程革命",
+      "must_not_imply": "市政给排水工程史与日常生活人类学剪纸示意，非现代建筑给排水施工图",
+      "tags": [
+        "pomander",
+        "brick_sewer",
+        "bazalgette",
+        "s_trap_plumbing",
+        "sanitation_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/1d791510c3ed0cf4bb0168833516c8d706d7d9c094e76b43fc447b57ceb6987c.webp",
+      "qa_board_path": "qa/boards/versailles_perfume_pomander_bazalgette_brick_sewer_strap_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/versailles_perfume_pomander_bazalgette_brick_sewer_strap/1d791510c3ed0cf4bb01/record.json"
+    },
+    {
+      "asset_id": "haussmann_boulevard_facade_venice_alder_piles_steel_elevator",
+      "revision": "8ec9b2ce184294853795",
+      "sha256": "8ec9b2ce18429485379575ff68b48909b53e68c0ff00743f24490bde2d918af8",
+      "size_bytes": 486016,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        95,
+        26,
+        697,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "巴黎奥斯曼灰岩孟莎顶公寓立面、水下石化桤木群桩地基剖面与铸铁安全电梯轿厢",
+        "en-US": "Haussmann Limestone Mansard Facade, Submerged Petrified Alder Foundation Piles & Safety Elevator Cab"
+      },
+      "visual_meaning": "现代都市空间与垂直建筑技术人类学：串联威尼斯泻湖密植木桩地基、巴黎林荫大道立面规制与安全制动电梯催生的摩天楼秩序",
+      "must_not_imply": "城市建筑史与结构工程通识剪纸示意，不代表工程地质勘察设计图",
+      "tags": [
+        "haussmann_paris",
+        "venice_piles",
+        "safety_elevator",
+        "urban_anthropology",
+        "architectural_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/8ec9b2ce18429485379575ff68b48909b53e68c0ff00743f24490bde2d918af8.webp",
+      "qa_board_path": "qa/boards/haussmann_boulevard_facade_venice_alder_piles_steel_elevator_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/haussmann_boulevard_facade_venice_alder_piles_steel_elevator/8ec9b2ce184294853795/record.json"
+    },
+    {
+      "asset_id": "mercator_rhumb_globe_brass_theodolite_pundit_beads",
+      "revision": "422091b14270fa6d5c52",
+      "sha256": "422091b14270fa6d5c52c1e5e8b8819d4a4067f73f380ff49f627c80f427bbd2",
+      "size_bytes": 507076,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        34,
+        767,
+        759
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "黄铜子午环恒向线地球仪、十九世纪大三角测量黄铜经纬仪与百珠测绘木念珠",
+        "en-US": "Brass-Ring Rhumb-Line Terrestrial Globe, Brass Surveying Theodolite & 100-Bead Counting Strand"
+      },
+      "visual_meaning": "地图投影与大地测绘人类学：表现墨卡托航海等角经纬网格、三角测绘经纬仪与喜马拉雅步测念珠如何共同丈量地球疆域",
+      "must_not_imply": "历史地图学与大地测量工具史剪纸示意，不代表现代法定国界标准地图",
+      "tags": [
+        "mercator_globe",
+        "theodolite",
+        "trigonometrical_survey",
+        "cartography_history",
+        "compass",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/422091b14270fa6d5c52c1e5e8b8819d4a4067f73f380ff49f627c80f427bbd2.webp",
+      "qa_board_path": "qa/boards/mercator_rhumb_globe_brass_theodolite_pundit_beads_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/mercator_rhumb_globe_brass_theodolite_pundit_beads/422091b14270fa6d5c52/record.json"
+    },
+    {
+      "asset_id": "four_color_passports_coastal_cannon_diplomatic_pouch",
+      "revision": "0bcd03d935fbeb583863",
+      "sha256": "0bcd03d935fbeb583863d86549d6f8992fcdd8c9a99ef3c2a1f5b41d4af74059",
+      "size_bytes": 410556,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        102,
+        767,
+        690
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "红蓝绿黑四色布面几何地球徽章通行证册、海岸青铜火炮海浪与蜡封帆布邮袋",
+        "en-US": "Four-Color Cloth Passport Booklets, Bronze Coastal Cannon Over Sea Waves & Wax-Sealed Mail Pouch"
+      },
+      "visual_meaning": "跨境迁徙与国际通行契约史：表现1920年国际联盟标准化旅行证件四原色体系、大炮射程三海里领海规则与外交信使免检邮袋传统",
+      "must_not_imply": "国际法制史与跨境流动人类学剪纸示意，非任何主权国家现行法定证件样本",
+      "tags": [
+        "passport_history",
+        "cannon_shot_rule",
+        "territorial_waters",
+        "diplomatic_pouch",
+        "border_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/0bcd03d935fbeb583863d86549d6f8992fcdd8c9a99ef3c2a1f5b41d4af74059.webp",
+      "qa_board_path": "qa/boards/four_color_passports_coastal_cannon_diplomatic_pouch_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/four_color_passports_coastal_cannon_diplomatic_pouch/0bcd03d935fbeb583863/record.json"
+    },
+    {
+      "asset_id": "airport_control_tower_magnetic_runway_compass_suitcase",
+      "revision": "14a895b4d8fdbf160abc",
+      "sha256": "14a895b4d8fdbf160abc6e357935b2ad8a0e164f4e64c1d44992ca9bee077655",
+      "size_bytes": 443740,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        47,
+        26,
+        745,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "航空塔台与拱顶航站楼、地磁方位标线跑道、橙白风向袋、罗盘玫瑰与皮革行李箱",
+        "en-US": "Airport Control Tower & Arched Terminal, Magnetic Runway Strip, Windsock, Compass Rose & Travel Suitcase"
+      },
+      "visual_meaning": "现代航空枢纽与阈限过境空间人类学：展现随地磁偏角编号的机场跑道、风向导航设施与全球化中转航站楼的空间秩序",
+      "must_not_imply": "民航机场工程通识与过境空间社会学剪纸示意，非机场航图导航资料",
+      "tags": [
+        "airport_hub",
+        "magnetic_runway",
+        "windsock",
+        "liminal_space",
+        "aviation_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/14a895b4d8fdbf160abc6e357935b2ad8a0e164f4e64c1d44992ca9bee077655.webp",
+      "qa_board_path": "qa/boards/airport_control_tower_magnetic_runway_compass_suitcase_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/airport_control_tower_magnetic_runway_compass_suitcase/14a895b4d8fdbf160abc/record.json"
+    },
+    {
+      "asset_id": "murano_mercury_mirror_reading_spectacles_ice_block_tongs",
+      "revision": "5b3df3cc49c9078a8f89",
+      "sha256": "5b3df3cc49c9078a8f89199cbbc9e02656825ad4c33fff1a6058e83f6b00b694",
+      "size_bytes": 376530,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        86,
+        767,
+        706
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "威尼斯雕花鎏金水银镜框、中世纪铆接骨框老花眼镜与锻铁冰钳夹持天然晶冰块",
+        "en-US": "Venetian Gilded Mirror Frame, Medieval Riveted Reading Spectacles & Natural Crystal Ice Block in Iron Tongs"
+      },
+      "visual_meaning": "人类感官延伸与温控睡眠社会史：串联穆拉诺平光玻璃镜催生的现代自我凝视、阅读眼镜延长学者学术寿命与十九世纪跨洋天然冰块贸易",
+      "must_not_imply": "感官文化史与日常生活技术剪纸示意，不构成视光配镜医学建议",
+      "tags": [
+        "murano_mirror",
+        "medieval_spectacles",
+        "ice_trade",
+        "sensory_anthropology",
+        "material_culture",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/5b3df3cc49c9078a8f89199cbbc9e02656825ad4c33fff1a6058e83f6b00b694.webp",
+      "qa_board_path": "qa/boards/murano_mercury_mirror_reading_spectacles_ice_block_tongs_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/murano_mercury_mirror_reading_spectacles_ice_block_tongs/5b3df3cc49c9078a8f89/record.json"
+    },
+    {
+      "asset_id": "medieval_chained_codex_academic_mortarboard_movable_type",
+      "revision": "703dd5cc388288bbf9b2",
+      "sha256": "703dd5cc388288bbf9b28272d5a597e232811c2b855ba448a4749fc4c6aac79b",
+      "size_bytes": 462266,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        35,
+        767,
+        757
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "铁链锁书橡木诵经讲台与泥金装饰抄本、黑色方顶学位帽流苏及金属活字排版木盘",
+        "en-US": "Oak Chained-Book Lectern with Illuminated Codex, Black Academic Mortarboard & Metal Movable-Type Tray"
+      },
+      "visual_meaning": "知识制度与大学学术传统人类学：表现中世纪图书馆铁链锁书稀缺时代、中世纪行会学位袍冠礼仪与金属活字印刷带来的知识民主化",
+      "must_not_imply": "大学教育史与书籍印刷史剪纸示意",
+      "tags": [
+        "chained_library",
+        "medieval_university",
+        "academic_mortarboard",
+        "movable_type",
+        "knowledge_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/703dd5cc388288bbf9b28272d5a597e232811c2b855ba448a4749fc4c6aac79b.webp",
+      "qa_board_path": "qa/boards/medieval_chained_codex_academic_mortarboard_movable_type_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/medieval_chained_codex_academic_mortarboard_movable_type/703dd5cc388288bbf9b2/record.json"
+    },
+    {
+      "asset_id": "empire_state_airship_mast_oval_cabin_window_orange_black_box",
+      "revision": "591a18a0ac0060ca1ace",
+      "sha256": "591a18a0ac0060ca1ace4031cbd96053783438b8acbce68344d4aa9f916fab12",
+      "size_bytes": 324512,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        152,
+        26,
+        641,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "装饰艺术摩天楼飞艇系留尖塔与银色飞艇、圆角椭圆形增压客舱舷窗及国际橙飞行记录仪",
+        "en-US": "Art Deco Skyscraper Airship Mooring Mast, Rounded-Oval Cabin Window Cutaway & Orange Flight Recorder"
+      },
+      "visual_meaning": "人类飞翔技术与航空安全契约演进：对比飞艇摩天楼停泊构想、化解金属疲劳应力集中的圆角客舱舷窗与高可视度橙色黑匣子",
+      "must_not_imply": "航空工程史与安全制度通识剪纸示意，非适航维修技术手册",
+      "tags": [
+        "airship_mast",
+        "oval_aircraft_window",
+        "metal_fatigue",
+        "flight_recorder",
+        "aviation_safety",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/591a18a0ac0060ca1ace4031cbd96053783438b8acbce68344d4aa9f916fab12.webp",
+      "qa_board_path": "qa/boards/empire_state_airship_mast_oval_cabin_window_orange_black_box_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/empire_state_airship_mast_oval_cabin_window_orange_black_box/591a18a0ac0060ca1ace/record.json"
+    },
+    {
+      "asset_id": "british_fused_three_pin_plug_arabian_dallah_pioneer_wagon",
+      "revision": "91c8b56e82ccc551236e",
+      "sha256": "91c8b56e82ccc551236ef7641f66ab8f6b4e3abfcc36e202edf6af816da46468",
+      "size_bytes": 330908,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        171,
+        767,
+        622
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "内置陶瓷保险管的三脚黄铜插头剖面、阿拉伯豆蔻长嘴铜咖啡壶地毯与帆布篷拓荒马车",
+        "en-US": "Cutaway Fused Three-Pin Brass Plug, Arabian Brass Dallah Coffee Pot on Rug & Canvas-Top Frontier Wagon"
+      },
+      "visual_meaning": "制度路径依赖与跨文化社会契约：并置二战战后节铜环形电路催生的带保险丝英标插头、海湾议事厅咖啡待客礼俗与北美边疆大篷车传统",
+      "must_not_imply": "比较制度人类学与器物文化史剪纸示意，不构成电气安装作业规范",
+      "tags": [
+        "three_pin_plug",
+        "path_dependence",
+        "arabian_dallah",
+        "frontier_wagon",
+        "institutional_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/91c8b56e82ccc551236ef7641f66ab8f6b4e3abfcc36e202edf6af816da46468.webp",
+      "qa_board_path": "qa/boards/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon/91c8b56e82ccc551236e/record.json"
+    },
+    {
+      "asset_id": "astragalus_knucklebones_chess_queen_ace_of_spades_dice",
+      "revision": "891e02c72712f902449c",
+      "sha256": "891e02c72712f902449ce25799373f91231a77e8e702eb5dbf67b4fb838142a1",
+      "size_bytes": 418790,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        60,
+        767,
+        733
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "棋盘象牙王后棋子、繁复雕花黑桃王牌、古代占卜羊距骨与双六点骨骰子",
+        "en-US": "Carved Chess Queen on Checkered Board, Filigree Spade Playing Card, Bone Astragali & Pair of Bone Dice"
+      },
+      "visual_meaning": "博弈工具与概率数学起源人类学：串联古人投掷四面羊距骨占卜、文艺复兴国际象棋王后走法剧变、纸牌印花税黑桃图案与帕斯卡概率论诞生",
+      "must_not_imply": "数学史与游戏文化人类学通识剪纸示意，严禁用于任何赌博诱导",
+      "tags": [
+        "astragalus_bones",
+        "chess_queen",
+        "spade_card",
+        "probability_history",
+        "game_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/891e02c72712f902449ce25799373f91231a77e8e702eb5dbf67b4fb838142a1.webp",
+      "qa_board_path": "qa/boards/astragalus_knucklebones_chess_queen_ace_of_spades_dice_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/astragalus_knucklebones_chess_queen_ace_of_spades_dice/891e02c72712f902449c/record.json"
+    },
+    {
+      "asset_id": "bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars",
+      "revision": "e0a24045381907838a1f",
+      "sha256": "e0a24045381907838a1fccc871312e8948b99b10afa421b206f2b37407608578",
+      "size_bytes": 363992,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        152,
+        26,
+        640,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "海岸青铜台风几何风球信号桅杆、里斯本庞巴尔X型抗震木骨墙架与地下巨柱蓄洪神殿",
+        "en-US": "Coastal Typhoon Signal Mast with Cones, Lisbon Pombaline Anti-Seismic Timber Cage & Underground Flood Pillars"
+      },
+      "visual_meaning": "巨灾记忆与韧性城市防灾工程人类学：串联十九世纪港口台风几何信号标、1755里斯本大地震催生的木骨抗震墙架与现代大都市地下调蓄洪柱廊",
+      "must_not_imply": "灾害人类学与防灾建筑史通识剪纸示意，非现行气象预警发布标准图标",
+      "tags": [
+        "typhoon_signal",
+        "pombaline_cage",
+        "seismic_architecture",
+        "underground_flood_cavern",
+        "disaster_resilience",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/e0a24045381907838a1fccc871312e8948b99b10afa421b206f2b37407608578.webp",
+      "qa_board_path": "qa/boards/bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars/e0a24045381907838a1f/record.json"
     }
   ],
   "audio": [
