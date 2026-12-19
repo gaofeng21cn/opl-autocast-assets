@@ -1,0 +1,48 @@
+{
+  "asset_id": "song_jiaozi_woodblock_sycee_silver_dengzi_scale",
+  "revision": "0742549f44d579f10034",
+  "sha256": "0742549f44d579f10034897ba5713be1c09a0663648dda9f78d96596bf895569",
+  "size_bytes": 609236,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    59,
+    767,
+    734
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "北宋四川铁钱串与交子雕版朱印钞纸、船形银元宝碎银、铁剪刀及木盒象牙杆戥子秤",
+    "en-US": "Song Iron Coin String, Woodblock Paper Note with Red Seal, Silver Sycee Ingot, Iron Shears & Dengzi Scale"
+  },
+  "visual_meaning": "中国古代纸币创新与称量白银体系：表现巴蜀沉重铁钱催生1023年益州官交子雕版纸币，以及明清依靠铁剪剪碎银、手持精密戥子秤称重计成色的市场实践",
+  "must_not_imply": "中国货币财政史与物质文化剪纸示意，不构成古钱币鉴定估价标准",
+  "tags": [
+    "song_jiaozi",
+    "paper_money",
+    "sycee_silver",
+    "dengzi_scale",
+    "monetary_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/0742549f44d579f10034897ba5713be1c09a0663648dda9f78d96596bf895569.webp",
+  "qa_board_path": "qa/boards/song_jiaozi_woodblock_sycee_silver_dengzi_scale_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

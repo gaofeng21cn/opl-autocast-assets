@@ -1,0 +1,48 @@
+{
+  "asset_id": "medieval_verge_escapement_bell_tower_pocket_watch",
+  "revision": "46f11b5620ab21e24fcb",
+  "sha256": "46f11b5620ab21e24fcb417f0052384507b275e376c3f92c47322a23e061651b",
+  "size_bytes": 368142,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    106,
+    26,
+    687,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "中世纪修道院冠轮横杆擒纵机械钟塔、重锤铜钟与工业时代黄铜怀表",
+    "en-US": "Medieval Stone Bell Tower, Iron Verge-and-Foliot Escapement Gearwork & Brass Pocket Watch"
+  },
+  "visual_meaning": "机械擒纵机构与工业时间纪律：表现十三世纪欧洲修道院重锤冠轮擒纵塔钟将流动日影切分为等长滴答，并在工厂时代演变为怀表工时规训",
+  "must_not_imply": "钟表机械史与劳动社会史剪纸示意，不代表钟表维修装配图纸",
+  "tags": [
+    "verge_escapement",
+    "monastery_bell",
+    "mechanical_clock",
+    "pocket_watch",
+    "time_discipline",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/46f11b5620ab21e24fcb417f0052384507b275e376c3f92c47322a23e061651b.webp",
+  "qa_board_path": "qa/boards/medieval_verge_escapement_bell_tower_pocket_watch_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

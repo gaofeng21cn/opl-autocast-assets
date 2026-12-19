@@ -1,0 +1,48 @@
+{
+  "asset_id": "harrison_marine_chronometer_steam_railway_timezone_clock",
+  "revision": "4cea0b187ccaf057bf38",
+  "sha256": "4cea0b187ccaf057bf3876c19f744a455d2e94f3976a4d1e3c09264fe7eff370",
+  "size_bytes": 480344,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    58,
+    26,
+    736,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "木盒万向节哈里森航海经度钟、蒸汽火车头铁轨、双面月台钟与经线地球仪",
+    "en-US": "Gimbaled Brass Marine Chronometer in Mahogany Box, Steam Locomotive, Station Clock & Meridian Globe"
+  },
+  "visual_meaning": "全球经度测绘与现代二十四时区诞生：串联哈里森H4航海天文钟破解远洋经度、十九世纪单轨铁路时刻表错乱催生铁路标准时，直至1884年全球二十四时区网格确立",
+  "must_not_imply": "航海测绘史与现代交通时间标准化剪纸示意",
+  "tags": [
+    "marine_chronometer",
+    "john_harrison",
+    "steam_railway",
+    "standard_timezones",
+    "prime_meridian",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/4cea0b187ccaf057bf3876c19f744a455d2e94f3976a4d1e3c09264fe7eff370.webp",
+  "qa_board_path": "qa/boards/harrison_marine_chronometer_steam_railway_timezone_clock_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

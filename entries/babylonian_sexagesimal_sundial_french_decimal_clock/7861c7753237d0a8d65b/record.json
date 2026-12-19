@@ -1,0 +1,48 @@
+{
+  "asset_id": "babylonian_sexagesimal_sundial_french_decimal_clock",
+  "revision": "7861c7753237d0a8d65b",
+  "sha256": "7861c7753237d0a8d65bb7058d46da94a46453b56820c6d784ae9b1e73bd3ca6",
+  "size_bytes": 405904,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    144,
+    768,
+    650
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "巴比伦六十进制楔形刻度石日晷与法国大革命十进制黄铜台钟",
+    "en-US": "Babylonian Sexagesimal Stone Sundial, Cuneiform Clay Tablet & Decimal Brass Clock"
+  },
+  "visual_meaning": "时间度量人类学开篇：对比两河流域高度可整除的六十进制天象日晷与1793年法国十进制历法台钟实验，揭示时间刻度背后的社会协作惯性",
+  "must_not_imply": "历史天文历法与时间社会学剪纸示意，不代表精密古天文实测仪",
+  "tags": [
+    "babylonian_astronomy",
+    "sexagesimal",
+    "sundial",
+    "decimal_time",
+    "seven_day_week",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/7861c7753237d0a8d65bb7058d46da94a46453b56820c6d784ae9b1e73bd3ca6.webp",
+  "qa_board_path": "qa/boards/babylonian_sexagesimal_sundial_french_decimal_clock_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

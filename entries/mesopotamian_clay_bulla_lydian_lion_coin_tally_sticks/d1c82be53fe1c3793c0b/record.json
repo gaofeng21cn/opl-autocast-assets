@@ -1,0 +1,48 @@
+{
+  "asset_id": "mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks",
+  "revision": "d1c82be53fe1c3793c0b",
+  "sha256": "d1c82be53fe1c3793c0b739035908eae58d9469ede1851116760f6a45fa66086",
+  "size_bytes": 394008,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    136,
+    768,
+    657
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "苏美尔空心记账泥球算筹、吕底亚琥珀金狮纹硬币与英国财政署双联木符木",
+    "en-US": "Uruk Hollow Clay Bulla with Accounting Tokens, Electrum Lion Coin & Split Wooden Tally Sticks"
+  },
+  "visual_meaning": "债务与货币起源考据：串联乌鲁克神庙空心泥球债务算筹、吕底亚琥珀金狮币及中世纪英国财政署刻痕榛木符木，印证信用账本早于金属硬币诞生",
+  "must_not_imply": "经济人类学与货币考古史剪纸示意，不构成现代金融投资建议",
+  "tags": [
+    "clay_bulla",
+    "accounting_tokens",
+    "lydian_coin",
+    "tally_sticks",
+    "debt_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d1c82be53fe1c3793c0b739035908eae58d9469ede1851116760f6a45fa66086.webp",
+  "qa_board_path": "qa/boards/mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

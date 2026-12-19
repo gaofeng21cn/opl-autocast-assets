@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -2818,6 +2818,294 @@
       },
       "payload_path": "payloads/480a0df238a9c446abc649e0844fa70c8ebecfb3c5f7dbe697f8567a2958e091.webp",
       "qa_board_path": "qa/boards/treadle_sewing_machine_shipping_container_tshirt_globe_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "babylonian_sexagesimal_sundial_french_decimal_clock",
+      "revision": "7861c7753237d0a8d65b",
+      "sha256": "7861c7753237d0a8d65bb7058d46da94a46453b56820c6d784ae9b1e73bd3ca6",
+      "size_bytes": 405904,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        144,
+        768,
+        650
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "巴比伦六十进制楔形刻度石日晷与法国大革命十进制黄铜台钟",
+        "en-US": "Babylonian Sexagesimal Stone Sundial, Cuneiform Clay Tablet & Decimal Brass Clock"
+      },
+      "visual_meaning": "时间度量人类学开篇：对比两河流域高度可整除的六十进制天象日晷与1793年法国十进制历法台钟实验，揭示时间刻度背后的社会协作惯性",
+      "must_not_imply": "历史天文历法与时间社会学剪纸示意，不代表精密古天文实测仪",
+      "tags": [
+        "babylonian_astronomy",
+        "sexagesimal",
+        "sundial",
+        "decimal_time",
+        "seven_day_week",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/7861c7753237d0a8d65bb7058d46da94a46453b56820c6d784ae9b1e73bd3ca6.webp",
+      "qa_board_path": "qa/boards/babylonian_sexagesimal_sundial_french_decimal_clock_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks",
+      "revision": "d1c82be53fe1c3793c0b",
+      "sha256": "d1c82be53fe1c3793c0b739035908eae58d9469ede1851116760f6a45fa66086",
+      "size_bytes": 394008,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        136,
+        768,
+        657
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "苏美尔空心记账泥球算筹、吕底亚琥珀金狮纹硬币与英国财政署双联木符木",
+        "en-US": "Uruk Hollow Clay Bulla with Accounting Tokens, Electrum Lion Coin & Split Wooden Tally Sticks"
+      },
+      "visual_meaning": "债务与货币起源考据：串联乌鲁克神庙空心泥球债务算筹、吕底亚琥珀金狮币及中世纪英国财政署刻痕榛木符木，印证信用账本早于金属硬币诞生",
+      "must_not_imply": "经济人类学与货币考古史剪纸示意，不构成现代金融投资建议",
+      "tags": [
+        "clay_bulla",
+        "accounting_tokens",
+        "lydian_coin",
+        "tally_sticks",
+        "debt_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d1c82be53fe1c3793c0b739035908eae58d9469ede1851116760f6a45fa66086.webp",
+      "qa_board_path": "qa/boards/mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "medieval_verge_escapement_bell_tower_pocket_watch",
+      "revision": "46f11b5620ab21e24fcb",
+      "sha256": "46f11b5620ab21e24fcb417f0052384507b275e376c3f92c47322a23e061651b",
+      "size_bytes": 368142,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        106,
+        26,
+        687,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "中世纪修道院冠轮横杆擒纵机械钟塔、重锤铜钟与工业时代黄铜怀表",
+        "en-US": "Medieval Stone Bell Tower, Iron Verge-and-Foliot Escapement Gearwork & Brass Pocket Watch"
+      },
+      "visual_meaning": "机械擒纵机构与工业时间纪律：表现十三世纪欧洲修道院重锤冠轮擒纵塔钟将流动日影切分为等长滴答，并在工厂时代演变为怀表工时规训",
+      "must_not_imply": "钟表机械史与劳动社会史剪纸示意，不代表钟表维修装配图纸",
+      "tags": [
+        "verge_escapement",
+        "monastery_bell",
+        "mechanical_clock",
+        "pocket_watch",
+        "time_discipline",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/46f11b5620ab21e24fcb417f0052384507b275e376c3f92c47322a23e061651b.webp",
+      "qa_board_path": "qa/boards/medieval_verge_escapement_bell_tower_pocket_watch_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "pacioli_double_entry_ledger_voc_share_tulip_bulb",
+      "revision": "d9340dbfbdb0cd895965",
+      "sha256": "d9340dbfbdb0cd89596572207afdef3b1d1221823887756a63f03f47e8faa183",
+      "size_bytes": 463598,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        49,
+        768,
+        744
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "威尼斯左右对称复式记账大账本、鹅毛笔天平、航海蜡封股权契约与碎色郁金香球茎",
+        "en-US": "Venetian Double-Entry Open Ledger, Brass Balance Scale, Wax-Sealed Share Scroll & Striped Tulip"
+      },
+      "visual_meaning": "现代会计理性与早期股份制金融：表现1494年帕乔利总结的威尼斯借贷复式簿记、1602年远洋股份认购契约及1637年荷兰碎色郁金香期货风潮",
+      "must_not_imply": "会计史与金融社会史通识剪纸示意，不构成证券交易或财务审计指南",
+      "tags": [
+        "double_entry_bookkeeping",
+        "luca_pacioli",
+        "joint_stock",
+        "tulip_mania",
+        "economic_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d9340dbfbdb0cd89596572207afdef3b1d1221823887756a63f03f47e8faa183.webp",
+      "qa_board_path": "qa/boards/pacioli_double_entry_ledger_voc_share_tulip_bulb_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "song_jiaozi_woodblock_sycee_silver_dengzi_scale",
+      "revision": "0742549f44d579f10034",
+      "sha256": "0742549f44d579f10034897ba5713be1c09a0663648dda9f78d96596bf895569",
+      "size_bytes": 609236,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        59,
+        767,
+        734
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "北宋四川铁钱串与交子雕版朱印钞纸、船形银元宝碎银、铁剪刀及木盒象牙杆戥子秤",
+        "en-US": "Song Iron Coin String, Woodblock Paper Note with Red Seal, Silver Sycee Ingot, Iron Shears & Dengzi Scale"
+      },
+      "visual_meaning": "中国古代纸币创新与称量白银体系：表现巴蜀沉重铁钱催生1023年益州官交子雕版纸币，以及明清依靠铁剪剪碎银、手持精密戥子秤称重计成色的市场实践",
+      "must_not_imply": "中国货币财政史与物质文化剪纸示意，不构成古钱币鉴定估价标准",
+      "tags": [
+        "song_jiaozi",
+        "paper_money",
+        "sycee_silver",
+        "dengzi_scale",
+        "monetary_history",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/0742549f44d579f10034897ba5713be1c09a0663648dda9f78d96596bf895569.webp",
+      "qa_board_path": "qa/boards/song_jiaozi_woodblock_sycee_silver_dengzi_scale_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "harrison_marine_chronometer_steam_railway_timezone_clock",
+      "revision": "4cea0b187ccaf057bf38",
+      "sha256": "4cea0b187ccaf057bf3876c19f744a455d2e94f3976a4d1e3c09264fe7eff370",
+      "size_bytes": 480344,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        58,
+        26,
+        736,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "木盒万向节哈里森航海经度钟、蒸汽火车头铁轨、双面月台钟与经线地球仪",
+        "en-US": "Gimbaled Brass Marine Chronometer in Mahogany Box, Steam Locomotive, Station Clock & Meridian Globe"
+      },
+      "visual_meaning": "全球经度测绘与现代二十四时区诞生：串联哈里森H4航海天文钟破解远洋经度、十九世纪单轨铁路时刻表错乱催生铁路标准时，直至1884年全球二十四时区网格确立",
+      "must_not_imply": "航海测绘史与现代交通时间标准化剪纸示意",
+      "tags": [
+        "marine_chronometer",
+        "john_harrison",
+        "steam_railway",
+        "standard_timezones",
+        "prime_meridian",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/4cea0b187ccaf057bf3876c19f744a455d2e94f3976a4d1e3c09264fe7eff370.webp",
+      "qa_board_path": "qa/boards/harrison_marine_chronometer_steam_railway_timezone_clock_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
     }

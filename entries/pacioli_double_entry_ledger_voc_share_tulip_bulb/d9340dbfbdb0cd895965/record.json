@@ -1,0 +1,48 @@
+{
+  "asset_id": "pacioli_double_entry_ledger_voc_share_tulip_bulb",
+  "revision": "d9340dbfbdb0cd895965",
+  "sha256": "d9340dbfbdb0cd89596572207afdef3b1d1221823887756a63f03f47e8faa183",
+  "size_bytes": 463598,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    49,
+    768,
+    744
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "威尼斯左右对称复式记账大账本、鹅毛笔天平、航海蜡封股权契约与碎色郁金香球茎",
+    "en-US": "Venetian Double-Entry Open Ledger, Brass Balance Scale, Wax-Sealed Share Scroll & Striped Tulip"
+  },
+  "visual_meaning": "现代会计理性与早期股份制金融：表现1494年帕乔利总结的威尼斯借贷复式簿记、1602年远洋股份认购契约及1637年荷兰碎色郁金香期货风潮",
+  "must_not_imply": "会计史与金融社会史通识剪纸示意，不构成证券交易或财务审计指南",
+  "tags": [
+    "double_entry_bookkeeping",
+    "luca_pacioli",
+    "joint_stock",
+    "tulip_mania",
+    "economic_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d9340dbfbdb0cd89596572207afdef3b1d1221823887756a63f03f47e8faa183.webp",
+  "qa_board_path": "qa/boards/pacioli_double_entry_ledger_voc_share_tulip_bulb_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
