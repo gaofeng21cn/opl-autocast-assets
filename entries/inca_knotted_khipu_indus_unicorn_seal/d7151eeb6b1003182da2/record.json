@@ -1,0 +1,48 @@
+{
+  "asset_id": "inca_knotted_khipu_indus_unicorn_seal",
+  "revision": "d7151eeb6b1003182da2",
+  "sha256": "d7151eeb6b1003182da26abe14eb30fc00611d14866b6337c656835207507483",
+  "size_bytes": 370768,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    45,
+    768,
+    748
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "安第斯印加彩色打结绳索（Khipu）木架与印度河流域独角兽滑石印章泥封",
+    "en-US": "Andean Inca Multicolored Knotted Khipu Cord Frame & Indus Valley Steatite Unicorn Stamp Seal"
+  },
+  "visual_meaning": "非平面书写系统与世界未解古文字前沿：并置安第斯三维十进制彩绳结绳记事与哈拉帕滑石动物印章及红陶泥封",
+  "must_not_imply": "比较文字学与考古信息载体剪纸示意，不代表已定论的印度河印章音值释读",
+  "tags": [
+    "inca_khipu",
+    "indus_script",
+    "undeciphered_scripts",
+    "steatite_seal",
+    "writing_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d7151eeb6b1003182da26abe14eb30fc00611d14866b6337c656835207507483.webp",
+  "qa_board_path": "qa/boards/inca_knotted_khipu_indus_unicorn_seal_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

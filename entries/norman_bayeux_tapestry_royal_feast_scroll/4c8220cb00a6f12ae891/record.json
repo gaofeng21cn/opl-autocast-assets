@@ -1,0 +1,48 @@
+{
+  "asset_id": "norman_bayeux_tapestry_royal_feast_scroll",
+  "revision": "4c8220cb00a6f12ae891",
+  "sha256": "4c8220cb00a6f12ae891ec5ee82a280886faac3f8faa3d17a07573035e6680af",
+  "size_bytes": 338246,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    75,
+    768,
+    718
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "诺曼征服贝叶骑士绣卷、木栏牧牛与王室银盖烤肉盛宴台",
+    "en-US": "Norman Bayeux-Style Knight Tapestry Stand, Pasture Ox Pen & Silver Cloche Roast Feast"
+  },
+  "visual_meaning": "中世纪语言阶层断层与双语分流：对比古英语农牧词（牧栏活牛）与盎格鲁-诺曼法语宫廷餐饮词（银盘熟牛肉与封印契卷）的社会分工",
+  "must_not_imply": "历史社会语言学与中古双语词汇分层剪纸示意，不代表特定历史战役写实复原",
+  "tags": [
+    "norman_conquest",
+    "bayeux_tapestry",
+    "cow_vs_beef",
+    "historical_linguistics",
+    "bilingual_register",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/4c8220cb00a6f12ae891ec5ee82a280886faac3f8faa3d17a07573035e6680af.webp",
+  "qa_board_path": "qa/boards/norman_bayeux_tapestry_royal_feast_scroll_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

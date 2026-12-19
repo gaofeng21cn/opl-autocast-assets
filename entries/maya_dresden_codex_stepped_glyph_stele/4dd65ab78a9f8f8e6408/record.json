@@ -1,0 +1,48 @@
+{
+  "asset_id": "maya_dresden_codex_stepped_glyph_stele",
+  "revision": "4dd65ab78a9f8f8e6408",
+  "sha256": "4dd65ab78a9f8f8e6408c55b3c40a7f06a209a904b12940725b057da5c86635a",
+  "size_bytes": 366978,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    52,
+    768,
+    741
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "玛雅嵌玉阶梯铭文石碑、折叠树皮纸《德累斯顿抄本》与翡翠面具笔筒",
+    "en-US": "Maya Jade-Inlaid Stepped Glyph Stele, Accordion Bark-Paper Dresden Codex, Jade Mask & Scribe Brushes"
+  },
+  "visual_meaning": "中美洲玛雅意音文字破译：表现折叠无花果树皮纸抄本、古典期神庙铭文石碑与书吏毛笔共同承载的语素-音节混合书写系统",
+  "must_not_imply": "古文字学与中美洲考古人类学剪纸示意，装饰纹样非特定历史铭文逐字拓本",
+  "tags": [
+    "maya_script",
+    "dresden_codex",
+    "knorozov_decipherment",
+    "logosyllabic_writing",
+    "mesoamerica",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/4dd65ab78a9f8f8e6408c55b3c40a7f06a209a904b12940725b057da5c86635a.webp",
+  "qa_board_path": "qa/boards/maya_dresden_codex_stepped_glyph_stele_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

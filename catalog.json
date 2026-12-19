@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -3106,6 +3106,198 @@
       },
       "payload_path": "payloads/4cea0b187ccaf057bf3876c19f744a455d2e94f3976a4d1e3c09264fe7eff370.webp",
       "qa_board_path": "qa/boards/harrison_marine_chronometer_steam_railway_timezone_clock_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "norman_bayeux_tapestry_royal_feast_scroll",
+      "revision": "4c8220cb00a6f12ae891",
+      "sha256": "4c8220cb00a6f12ae891ec5ee82a280886faac3f8faa3d17a07573035e6680af",
+      "size_bytes": 338246,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        75,
+        768,
+        718
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "诺曼征服贝叶骑士绣卷、木栏牧牛与王室银盖烤肉盛宴台",
+        "en-US": "Norman Bayeux-Style Knight Tapestry Stand, Pasture Ox Pen & Silver Cloche Roast Feast"
+      },
+      "visual_meaning": "中世纪语言阶层断层与双语分流：对比古英语农牧词（牧栏活牛）与盎格鲁-诺曼法语宫廷餐饮词（银盘熟牛肉与封印契卷）的社会分工",
+      "must_not_imply": "历史社会语言学与中古双语词汇分层剪纸示意，不代表特定历史战役写实复原",
+      "tags": [
+        "norman_conquest",
+        "bayeux_tapestry",
+        "cow_vs_beef",
+        "historical_linguistics",
+        "bilingual_register",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/4c8220cb00a6f12ae891ec5ee82a280886faac3f8faa3d17a07573035e6680af.webp",
+      "qa_board_path": "qa/boards/norman_bayeux_tapestry_royal_feast_scroll_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "indo_european_spoked_chariot_language_tree",
+      "revision": "fae320086051f0009467",
+      "sha256": "fae320086051f0009467d4247e3ef00ef7dc416845d8e1905d41129085b1d789",
+      "size_bytes": 467430,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        50,
+        26,
+        744,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "欧亚草原辐条双轮木战车、分支橡树谱系与石雕车轮马勒",
+        "en-US": "Eurasian Steppe Spoked Two-Wheeled Chariot, Branching Language Oak Tree & Stone Wheel Token"
+      },
+      "visual_meaning": "印欧语系扩散与格林音变定律：表现青铜时代草原辐条轮战车、马具共同词根与语系谱系树分化演化",
+      "must_not_imply": "比较语言学谱系树与考古交通史剪纸隐喻，不代表单一遗传血统决定论",
+      "tags": [
+        "indo_european",
+        "grimms_law",
+        "spoked_chariot",
+        "language_family_tree",
+        "steppe_archaeology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/fae320086051f0009467d4247e3ef00ef7dc416845d8e1905d41129085b1d789.webp",
+      "qa_board_path": "qa/boards/indo_european_spoked_chariot_language_tree_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "maya_dresden_codex_stepped_glyph_stele",
+      "revision": "4dd65ab78a9f8f8e6408",
+      "sha256": "4dd65ab78a9f8f8e6408c55b3c40a7f06a209a904b12940725b057da5c86635a",
+      "size_bytes": 366978,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        52,
+        768,
+        741
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "玛雅嵌玉阶梯铭文石碑、折叠树皮纸《德累斯顿抄本》与翡翠面具笔筒",
+        "en-US": "Maya Jade-Inlaid Stepped Glyph Stele, Accordion Bark-Paper Dresden Codex, Jade Mask & Scribe Brushes"
+      },
+      "visual_meaning": "中美洲玛雅意音文字破译：表现折叠无花果树皮纸抄本、古典期神庙铭文石碑与书吏毛笔共同承载的语素-音节混合书写系统",
+      "must_not_imply": "古文字学与中美洲考古人类学剪纸示意，装饰纹样非特定历史铭文逐字拓本",
+      "tags": [
+        "maya_script",
+        "dresden_codex",
+        "knorozov_decipherment",
+        "logosyllabic_writing",
+        "mesoamerica",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/4dd65ab78a9f8f8e6408c55b3c40a7f06a209a904b12940725b057da5c86635a.webp",
+      "qa_board_path": "qa/boards/maya_dresden_codex_stepped_glyph_stele_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "inca_knotted_khipu_indus_unicorn_seal",
+      "revision": "d7151eeb6b1003182da2",
+      "sha256": "d7151eeb6b1003182da26abe14eb30fc00611d14866b6337c656835207507483",
+      "size_bytes": 370768,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        45,
+        768,
+        748
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "安第斯印加彩色打结绳索（Khipu）木架与印度河流域独角兽滑石印章泥封",
+        "en-US": "Andean Inca Multicolored Knotted Khipu Cord Frame & Indus Valley Steatite Unicorn Stamp Seal"
+      },
+      "visual_meaning": "非平面书写系统与世界未解古文字前沿：并置安第斯三维十进制彩绳结绳记事与哈拉帕滑石动物印章及红陶泥封",
+      "must_not_imply": "比较文字学与考古信息载体剪纸示意，不代表已定论的印度河印章音值释读",
+      "tags": [
+        "inca_khipu",
+        "indus_script",
+        "undeciphered_scripts",
+        "steatite_seal",
+        "writing_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d7151eeb6b1003182da26abe14eb30fc00611d14866b6337c656835207507483.webp",
+      "qa_board_path": "qa/boards/inca_knotted_khipu_indus_unicorn_seal_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
     }
