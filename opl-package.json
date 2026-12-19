@@ -2,7 +2,7 @@
   "schema_version": "opl.package.v2",
   "identity": {
     "id": "opl-autocast-assets",
-    "version": "0.12.0",
+    "version": "0.13.0",
     "intent": "extension",
     "name": {
       "zh-CN": "OPL AutoCast Assets",
@@ -13,8 +13,8 @@
       "en-US": "Reusable 2.5D papercut-theatre cutouts and lyric-free stage audio library for general-science, mythology, and humanities animations."
     },
     "description": {
-      "zh-CN": "覆盖神话古典器物、文明建筑与文献、自然地理与天体、工程机械与航海交通及无词剧场配乐五大分类。收录 68 件经多底色零溢色质检的无损 RGBA 立体剪纸原件（含 0.9973 IoU 锁轮廓 1:1 叠化对）与 48kHz 无缝循环古典里拉琴剧场配乐，支持按精确 SHA-256 版本检索与一键导入单集工程。",
-      "en-US": "Spans 5 categories across classical antiquity, civilization landmarks, cosmos & geography, engineering & maritime artifacts, and lyric-free stage music. Ships 68 tri-background-verified lossless RGBA 2.5D cardstock cutouts (including 0.9973-IoU silhouette-locked cross-dissolve pairs) and a 48 kHz seamless acoustic lyre loop, indexed by exact SHA-256 revision."
+      "zh-CN": "覆盖神话古典器物、文明建筑与文献、自然地理与天体、工程机械与航海交通及无词剧场配乐五大分类。收录 72 件经多底色零溢色质检的无损 RGBA 立体剪纸原件（含 0.9973 IoU 锁轮廓 1:1 叠化对）与 48kHz 无缝循环古典里拉琴剧场配乐，支持按精确 SHA-256 版本检索与一键导入单集工程。",
+      "en-US": "Spans 5 categories across classical antiquity, civilization landmarks, cosmos & geography, engineering & maritime artifacts, and lyric-free stage music. Ships 72 tri-background-verified lossless RGBA 2.5D cardstock cutouts (including 0.9973-IoU silhouette-locked cross-dissolve pairs) and a 48 kHz seamless acoustic lyre loop, indexed by exact SHA-256 revision."
     },
     "publisher": "one-person-lab",
     "license": "Apache-2.0",

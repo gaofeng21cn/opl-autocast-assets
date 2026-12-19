@@ -1,0 +1,48 @@
+{
+  "asset_id": "arctic_sea_ice_ethnobotany_herbarium",
+  "revision": "0b2a140ec9763f7797e3",
+  "sha256": "0b2a140ec9763f7797e315856bfdde7914a3b67ac3136eacda27f3c841445a1d",
+  "size_bytes": 272212,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    145,
+    767,
+    648
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "极地海冰水道浮木导航刻图与热带雨林药用植物标本册",
+    "en-US": "Arctic Sea-Ice Pressure-Ridge Driftwood Map & Rainforest Ethnobotanical Herbarium Folio"
+  },
+  "visual_meaning": "濒危母语承载的人类生态分类与生存知识库：左半展现极地海冰裂隙与浮木触觉地图，右半展现原住民药用植物标本与放大镜",
+  "must_not_imply": "生态语言学与民族植物学分类剪纸示意，不构成临床草药处方建议",
+  "tags": [
+    "endangered_languages",
+    "arctic_sea_ice",
+    "ethnobotany",
+    "indigenous_knowledge",
+    "language_revitalization",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/0b2a140ec9763f7797e315856bfdde7914a3b67ac3136eacda27f3c841445a1d.webp",
+  "qa_board_path": "qa/boards/arctic_sea_ice_ethnobotany_herbarium_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

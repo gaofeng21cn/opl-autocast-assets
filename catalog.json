@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -3300,6 +3300,202 @@
       "qa_board_path": "qa/boards/inca_knotted_khipu_indus_unicorn_seal_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "vigesimal_tally_body_counting_scroll",
+      "revision": "3bc85b0b6742b5edbdf5",
+      "sha256": "3bc85b0b6742b5edbdf5c225dcef45237961e35dd96086875f1d8e35a4022ef0",
+      "size_bytes": 328934,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        38,
+        26,
+        755,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "二十进制竹算筹束、人体手臂27位计数羊皮卷与木算盘",
+        "en-US": "Vigesimal Bundled Bamboo Tally Rods, 27-Point Body-Part Counting Scroll & Wooden Abacus"
+      },
+      "visual_meaning": "人类自然语言数词形态学与身体计数法：并置二十进制算筹捆束、大洋洲手臂关节点位计数卷轴与十进制算盘支架",
+      "must_not_imply": "语言人类学计数系统演化剪纸示意，非特定部族图腾或古算书原件拓片",
+      "tags": [
+        "numeral_systems",
+        "vigesimal",
+        "body_part_counting",
+        "tally_rods",
+        "linguistic_anthropology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/3bc85b0b6742b5edbdf5c225dcef45237961e35dd96086875f1d8e35a4022ef0.webp",
+      "qa_board_path": "qa/boards/vigesimal_tally_body_counting_scroll_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/vigesimal_tally_body_counting_scroll/3bc85b0b6742b5edbdf5/record.json"
+    },
+    {
+      "asset_id": "hunminjeongeum_vocal_anatomy_woodblock",
+      "revision": "9c437642e0fac4732808",
+      "sha256": "9c437642e0fac47328086e51e6e9a326dd101a0e0faa44c882c138e63e7dc4fa",
+      "size_bytes": 321270,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        47,
+        767,
+        745
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "口腔发音器官多层解剖图谱、梨木雕版毛笔与线装古籍",
+        "en-US": "Layered Vocal-Tract Articulatory Diagram Stand, Carved Pearwood Printing Block & Thread-Bound Codex"
+      },
+      "visual_meaning": "特征文字（Featural Script）与东亚书写系统：呈现唇舌齿喉发音部位解剖剖面、几何笔画象形结构与木刻线装典籍",
+      "must_not_imply": "语音解剖与文字设计原理剪纸示意，非《训民正音解例本》原书页面复刻",
+      "tags": [
+        "featural_script",
+        "hunminjeongeum",
+        "articulatory_phonetics",
+        "woodblock_printing",
+        "east_asian_scripts",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/9c437642e0fac47328086e51e6e9a326dd101a0e0faa44c882c138e63e7dc4fa.webp",
+      "qa_board_path": "qa/boards/hunminjeongeum_vocal_anatomy_woodblock_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/hunminjeongeum_vocal_anatomy_woodblock/9c437642e0fac4732808/record.json"
+    },
+    {
+      "asset_id": "yoruba_talking_drum_acoustic_canyon",
+      "revision": "e95ae2a498d062676940",
+      "sha256": "e95ae2a498d06267694059a64ffa26c86716271739e830c542af58304ca06f4f",
+      "size_bytes": 345432,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        54,
+        767,
+        739
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "西非双面沙漏张力“说话鼓”、火山峡谷地貌与黄铜音叉声波弧",
+        "en-US": "West African Hourglass Tension Talking Drum, Volcanic Canyon Ridge & Brass Tuning-Fork Soundwaves"
+      },
+      "visual_meaning": "非嗓音远程语言通信与声调共振峰物理机制：并置约鲁巴皮绳调音沙漏鼓、峡谷口哨语地形与三层谐波频率轨迹",
+      "must_not_imply": "语言声学与跨文化远程通信器物剪纸示意，非礼仪祭祀场景复原",
+      "tags": [
+        "talking_drum",
+        "whistled_language",
+        "silbo_gomero",
+        "acoustic_formants",
+        "tonal_languages",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/e95ae2a498d06267694059a64ffa26c86716271739e830c542af58304ca06f4f.webp",
+      "qa_board_path": "qa/boards/yoruba_talking_drum_acoustic_canyon_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/yoruba_talking_drum_acoustic_canyon/e95ae2a498d062676940/record.json"
+    },
+    {
+      "asset_id": "arctic_sea_ice_ethnobotany_herbarium",
+      "revision": "0b2a140ec9763f7797e3",
+      "sha256": "0b2a140ec9763f7797e315856bfdde7914a3b67ac3136eacda27f3c841445a1d",
+      "size_bytes": 272212,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        145,
+        767,
+        648
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "cosmos_nature",
+      "title": {
+        "zh-CN": "极地海冰水道浮木导航刻图与热带雨林药用植物标本册",
+        "en-US": "Arctic Sea-Ice Pressure-Ridge Driftwood Map & Rainforest Ethnobotanical Herbarium Folio"
+      },
+      "visual_meaning": "濒危母语承载的人类生态分类与生存知识库：左半展现极地海冰裂隙与浮木触觉地图，右半展现原住民药用植物标本与放大镜",
+      "must_not_imply": "生态语言学与民族植物学分类剪纸示意，不构成临床草药处方建议",
+      "tags": [
+        "endangered_languages",
+        "arctic_sea_ice",
+        "ethnobotany",
+        "indigenous_knowledge",
+        "language_revitalization",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/0b2a140ec9763f7797e315856bfdde7914a3b67ac3136eacda27f3c841445a1d.webp",
+      "qa_board_path": "qa/boards/arctic_sea_ice_ethnobotany_herbarium_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/arctic_sea_ice_ethnobotany_herbarium/0b2a140ec9763f7797e3/record.json"
     }
   ],
   "audio": [

@@ -1,0 +1,48 @@
+{
+  "asset_id": "vigesimal_tally_body_counting_scroll",
+  "revision": "3bc85b0b6742b5edbdf5",
+  "sha256": "3bc85b0b6742b5edbdf5c225dcef45237961e35dd96086875f1d8e35a4022ef0",
+  "size_bytes": 328934,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    38,
+    26,
+    755,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "二十进制竹算筹束、人体手臂27位计数羊皮卷与木算盘",
+    "en-US": "Vigesimal Bundled Bamboo Tally Rods, 27-Point Body-Part Counting Scroll & Wooden Abacus"
+  },
+  "visual_meaning": "人类自然语言数词形态学与身体计数法：并置二十进制算筹捆束、大洋洲手臂关节点位计数卷轴与十进制算盘支架",
+  "must_not_imply": "语言人类学计数系统演化剪纸示意，非特定部族图腾或古算书原件拓片",
+  "tags": [
+    "numeral_systems",
+    "vigesimal",
+    "body_part_counting",
+    "tally_rods",
+    "linguistic_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/3bc85b0b6742b5edbdf5c225dcef45237961e35dd96086875f1d8e35a4022ef0.webp",
+  "qa_board_path": "qa/boards/vigesimal_tally_body_counting_scroll_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

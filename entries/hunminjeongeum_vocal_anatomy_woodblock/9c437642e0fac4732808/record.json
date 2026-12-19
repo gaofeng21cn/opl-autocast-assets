@@ -1,0 +1,48 @@
+{
+  "asset_id": "hunminjeongeum_vocal_anatomy_woodblock",
+  "revision": "9c437642e0fac4732808",
+  "sha256": "9c437642e0fac47328086e51e6e9a326dd101a0e0faa44c882c138e63e7dc4fa",
+  "size_bytes": 321270,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    47,
+    767,
+    745
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "口腔发音器官多层解剖图谱、梨木雕版毛笔与线装古籍",
+    "en-US": "Layered Vocal-Tract Articulatory Diagram Stand, Carved Pearwood Printing Block & Thread-Bound Codex"
+  },
+  "visual_meaning": "特征文字（Featural Script）与东亚书写系统：呈现唇舌齿喉发音部位解剖剖面、几何笔画象形结构与木刻线装典籍",
+  "must_not_imply": "语音解剖与文字设计原理剪纸示意，非《训民正音解例本》原书页面复刻",
+  "tags": [
+    "featural_script",
+    "hunminjeongeum",
+    "articulatory_phonetics",
+    "woodblock_printing",
+    "east_asian_scripts",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/9c437642e0fac47328086e51e6e9a326dd101a0e0faa44c882c138e63e7dc4fa.webp",
+  "qa_board_path": "qa/boards/hunminjeongeum_vocal_anatomy_woodblock_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
