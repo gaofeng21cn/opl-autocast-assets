@@ -1,0 +1,48 @@
+{
+  "asset_id": "panini_palm_leaf_sutra_devanagari_phonetic_grid",
+  "revision": "5e79801850421b322f6b",
+  "sha256": "5e79801850421b322f6b8b5ec697c23bd44e25d3046adb8273f830b8767f7a0d",
+  "size_bytes": 400120,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    56,
+    86,
+    737,
+    707
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "古印度朱绳贝叶经束、五乘五口腔声道赤陶字模盘与零号圆印竹笔",
+    "en-US": "Tied Palm-Leaf Sutra Bundle, 5x5 Vocal-Tract Terracotta Matrix Tray & Circular Zero-Ring Seal"
+  },
+  "visual_meaning": "巴尼尼《八章书》形式生成语法规则、空位零语素（lopa）与天城文按口腔发音部位排序的五乘五声学矩阵视觉化",
+  "must_not_imply": "语言学史与语音矩阵通识剪纸示意，非特定宗教法器或馆藏贝叶经原件复刻",
+  "tags": [
+    "panini_grammar",
+    "abugida_matrix",
+    "palm_leaf_manuscript",
+    "formal_linguistics",
+    "phonetics",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/5e79801850421b322f6b8b5ec697c23bd44e25d3046adb8273f830b8767f7a0d.webp",
+  "qa_board_path": "qa/boards/panini_palm_leaf_sutra_devanagari_phonetic_grid_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

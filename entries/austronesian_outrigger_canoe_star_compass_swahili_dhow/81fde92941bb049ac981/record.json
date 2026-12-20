@@ -1,0 +1,48 @@
+{
+  "asset_id": "austronesian_outrigger_canoe_star_compass_swahili_dhow",
+  "revision": "81fde92941bb049ac981",
+  "sha256": "81fde92941bb049ac9818e6d1f85f8b6e740359555222d4e1e462757653b77e7",
+  "size_bytes": 407038,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    66,
+    56,
+    727,
+    737
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "太平洋蟹爪帆双边架独木舟、货贝星象罗盘与印度洋季风帆船航灯罗盘",
+    "en-US": "Pacific Crab-Claw Sail Outrigger Canoe, Cowrie Star-Navigation Ring & Monsoon Dhow Lantern Compass"
+  },
+  "visual_meaning": "南岛语系跨洋扩散（从台湾至太平洋与马达加斯加）与东非斯瓦希里季风海岸语言接触网络视觉化",
+  "must_not_imply": "航海语言人类学通识剪纸示意，非特定民族造船工程测绘图纸",
+  "tags": [
+    "austronesian_voyaging",
+    "outrigger_canoe",
+    "star_compass",
+    "swahili_monsoon",
+    "language_dispersal",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/81fde92941bb049ac9818e6d1f85f8b6e740359555222d4e1e462757653b77e7.webp",
+  "qa_board_path": "qa/boards/austronesian_outrigger_canoe_star_compass_swahili_dhow_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

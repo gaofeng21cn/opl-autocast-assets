@@ -1,0 +1,48 @@
+{
+  "asset_id": "ashoka_sandstone_pillar_bactrian_coins_brahmi_tree",
+  "revision": "52d01332c09a0f95559a",
+  "sha256": "52d01332c09a0f95559a9d8df719e09ea4002b3a4e89f2f8e72ddba2f0e81627",
+  "size_bytes": 390244,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    97,
+    56,
+    696,
+    737
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "孔雀王朝莲钟砂岩石柱、巴克特里亚双语古币与金色菩提叶文字家谱树",
+    "en-US": "Mauryan Lotus-Bell Sandstone Pillar, Bilingual Coins & Golden Bodhi-Leaf Script Family Tree"
+  },
+  "visual_meaning": "1837年普林塞普凭双语古币与布施铭文破译阿育王婆罗米字母，揭示南亚与东南亚诸文字共同母体家谱视觉化",
+  "must_not_imply": "古文字破译史与文字演化家谱通识剪纸示意，非特定国家级徽章或文物原件测绘",
+  "tags": [
+    "brahmi_decipherment",
+    "ashoka_pillar",
+    "bilingual_coins",
+    "asian_scripts_tree",
+    "epigraphy",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/52d01332c09a0f95559a9d8df719e09ea4002b3a4e89f2f8e72ddba2f0e81627.webp",
+  "qa_board_path": "qa/boards/ashoka_sandstone_pillar_bactrian_coins_brahmi_tree_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

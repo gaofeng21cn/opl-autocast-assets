@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -4574,6 +4574,202 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes/6d9c8fc9735c93bf39d5/record.json"
+    },
+    {
+      "asset_id": "arabic_triliteral_brass_astrolabe_algebra_codex",
+      "revision": "9562fec72cc969626537",
+      "sha256": "9562fec72cc969626537f4d7ca16f32c9b4764c68cd5837c49e340366a333d69",
+      "size_bytes": 530352,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        74,
+        56,
+        718,
+        737
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "巴格达黄铜星盘、三环青金石词根旋转轮与几何代数学手稿",
+        "en-US": "Baghdad Golden Paper Astrolabe, Three-Ring Lapis Root Dial & Geometric Algebra Codex"
+      },
+      "visual_meaning": "闪米特三辅音非线性词根铸模（Triliteral Root-and-Pattern Morphology）与阿拉伯科学借词（al-jabr / al-）跨文明传播视觉化",
+      "must_not_imply": "语言形态学与科学史通识剪纸示意，非特定馆藏古星盘或手稿测绘复刻",
+      "tags": [
+        "arabic_roots",
+        "templatic_morphology",
+        "astrolabe",
+        "algebra_loanwords",
+        "linguistic_typology",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/9562fec72cc969626537f4d7ca16f32c9b4764c68cd5837c49e340366a333d69.webp",
+      "qa_board_path": "qa/boards/arabic_triliteral_brass_astrolabe_algebra_codex_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/arabic_triliteral_brass_astrolabe_algebra_codex/9562fec72cc969626537/record.json"
+    },
+    {
+      "asset_id": "panini_palm_leaf_sutra_devanagari_phonetic_grid",
+      "revision": "5e79801850421b322f6b",
+      "sha256": "5e79801850421b322f6b8b5ec697c23bd44e25d3046adb8273f830b8767f7a0d",
+      "size_bytes": 400120,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        56,
+        86,
+        737,
+        707
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "古印度朱绳贝叶经束、五乘五口腔声道赤陶字模盘与零号圆印竹笔",
+        "en-US": "Tied Palm-Leaf Sutra Bundle, 5x5 Vocal-Tract Terracotta Matrix Tray & Circular Zero-Ring Seal"
+      },
+      "visual_meaning": "巴尼尼《八章书》形式生成语法规则、空位零语素（lopa）与天城文按口腔发音部位排序的五乘五声学矩阵视觉化",
+      "must_not_imply": "语言学史与语音矩阵通识剪纸示意，非特定宗教法器或馆藏贝叶经原件复刻",
+      "tags": [
+        "panini_grammar",
+        "abugida_matrix",
+        "palm_leaf_manuscript",
+        "formal_linguistics",
+        "phonetics",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/5e79801850421b322f6b8b5ec697c23bd44e25d3046adb8273f830b8767f7a0d.webp",
+      "qa_board_path": "qa/boards/panini_palm_leaf_sutra_devanagari_phonetic_grid_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/panini_palm_leaf_sutra_devanagari_phonetic_grid/5e79801850421b322f6b/record.json"
+    },
+    {
+      "asset_id": "austronesian_outrigger_canoe_star_compass_swahili_dhow",
+      "revision": "81fde92941bb049ac981",
+      "sha256": "81fde92941bb049ac9818e6d1f85f8b6e740359555222d4e1e462757653b77e7",
+      "size_bytes": 407038,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        66,
+        56,
+        727,
+        737
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "太平洋蟹爪帆双边架独木舟、货贝星象罗盘与印度洋季风帆船航灯罗盘",
+        "en-US": "Pacific Crab-Claw Sail Outrigger Canoe, Cowrie Star-Navigation Ring & Monsoon Dhow Lantern Compass"
+      },
+      "visual_meaning": "南岛语系跨洋扩散（从台湾至太平洋与马达加斯加）与东非斯瓦希里季风海岸语言接触网络视觉化",
+      "must_not_imply": "航海语言人类学通识剪纸示意，非特定民族造船工程测绘图纸",
+      "tags": [
+        "austronesian_voyaging",
+        "outrigger_canoe",
+        "star_compass",
+        "swahili_monsoon",
+        "language_dispersal",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/81fde92941bb049ac9818e6d1f85f8b6e740359555222d4e1e462757653b77e7.webp",
+      "qa_board_path": "qa/boards/austronesian_outrigger_canoe_star_compass_swahili_dhow_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/austronesian_outrigger_canoe_star_compass_swahili_dhow/81fde92941bb049ac981/record.json"
+    },
+    {
+      "asset_id": "ashoka_sandstone_pillar_bactrian_coins_brahmi_tree",
+      "revision": "52d01332c09a0f95559a",
+      "sha256": "52d01332c09a0f95559a9d8df719e09ea4002b3a4e89f2f8e72ddba2f0e81627",
+      "size_bytes": 390244,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        97,
+        56,
+        696,
+        737
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "孔雀王朝莲钟砂岩石柱、巴克特里亚双语古币与金色菩提叶文字家谱树",
+        "en-US": "Mauryan Lotus-Bell Sandstone Pillar, Bilingual Coins & Golden Bodhi-Leaf Script Family Tree"
+      },
+      "visual_meaning": "1837年普林塞普凭双语古币与布施铭文破译阿育王婆罗米字母，揭示南亚与东南亚诸文字共同母体家谱视觉化",
+      "must_not_imply": "古文字破译史与文字演化家谱通识剪纸示意，非特定国家级徽章或文物原件测绘",
+      "tags": [
+        "brahmi_decipherment",
+        "ashoka_pillar",
+        "bilingual_coins",
+        "asian_scripts_tree",
+        "epigraphy",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/52d01332c09a0f95559a9d8df719e09ea4002b3a4e89f2f8e72ddba2f0e81627.webp",
+      "qa_board_path": "qa/boards/ashoka_sandstone_pillar_bactrian_coins_brahmi_tree_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/ashoka_sandstone_pillar_bactrian_coins_brahmi_tree/52d01332c09a0f95559a/record.json"
     }
   ],
   "audio": [

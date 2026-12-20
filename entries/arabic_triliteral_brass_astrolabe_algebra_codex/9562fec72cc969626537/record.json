@@ -1,0 +1,48 @@
+{
+  "asset_id": "arabic_triliteral_brass_astrolabe_algebra_codex",
+  "revision": "9562fec72cc969626537",
+  "sha256": "9562fec72cc969626537f4d7ca16f32c9b4764c68cd5837c49e340366a333d69",
+  "size_bytes": 530352,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    74,
+    56,
+    718,
+    737
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "巴格达黄铜星盘、三环青金石词根旋转轮与几何代数学手稿",
+    "en-US": "Baghdad Golden Paper Astrolabe, Three-Ring Lapis Root Dial & Geometric Algebra Codex"
+  },
+  "visual_meaning": "闪米特三辅音非线性词根铸模（Triliteral Root-and-Pattern Morphology）与阿拉伯科学借词（al-jabr / al-）跨文明传播视觉化",
+  "must_not_imply": "语言形态学与科学史通识剪纸示意，非特定馆藏古星盘或手稿测绘复刻",
+  "tags": [
+    "arabic_roots",
+    "templatic_morphology",
+    "astrolabe",
+    "algebra_loanwords",
+    "linguistic_typology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/9562fec72cc969626537f4d7ca16f32c9b4764c68cd5837c49e340366a333d69.webp",
+  "qa_board_path": "qa/boards/arabic_triliteral_brass_astrolabe_algebra_codex_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
