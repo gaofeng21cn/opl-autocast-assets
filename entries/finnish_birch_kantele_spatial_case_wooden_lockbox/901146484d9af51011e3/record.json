@@ -1,0 +1,48 @@
+{
+  "asset_id": "finnish_birch_kantele_spatial_case_wooden_lockbox",
+  "revision": "901146484d9af51011e3",
+  "sha256": "901146484d9af51011e308f34545301f9eb9f2cd2eee6a0b8d88270fe05f5851",
+  "size_bytes": 446882,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    34,
+    26,
+    759,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "芬兰桦木雕花五弦坎特勒琴、六向空间格位木鲁班锁盒与白桦桑拿木勺",
+    "en-US": "Carved Birch Five-String Kantele Zither, Six-Way Spatial Case Puzzle Box & Birch Sauna Ladle"
+  },
+  "visual_meaning": "乌拉尔语系芬兰语十五格（内三格与外三格三维空间方位格）精密形态机制，以及波罗的海森林如极地冰箱般完整封存两千年前古日耳曼借词原貌",
+  "must_not_imply": "乌拉尔语系形态学与历史借词通识剪纸示意，非传统民族乐器制作施工图纸",
+  "tags": [
+    "uralic_languages",
+    "finnish_cases",
+    "kantele",
+    "spatial_morphology",
+    "loanword_preservation",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/901146484d9af51011e308f34545301f9eb9f2cd2eee6a0b8d88270fe05f5851.webp",
+  "qa_board_path": "qa/boards/finnish_birch_kantele_spatial_case_wooden_lockbox_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

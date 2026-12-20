@@ -1,0 +1,48 @@
+{
+  "asset_id": "sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel",
+  "revision": "2bb050356aa540b4e6ce",
+  "sha256": "2bb050356aa540b4e6ce9acb8dab8bc912cb6ace8bf0c4abccfe8a809a5ae29d",
+  "size_bytes": 424086,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    62,
+    767,
+    731
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "素可泰莲座四面兰甘亨砂岩石碑、五声调三辅音组黄铜柚木转轮与金刻笔",
+    "en-US": "Sukhothai Four-Sided Sandstone Stele on Lotus Base, Five-Tone Brass-Teak Dial Wheel & Golden Stylus"
+  },
+  "visual_meaning": "1283年兰甘亨泰文创制传统、高中低三类辅音乘长短元音与清浊韵尾推演五声调的书写状态机，以及东南亚大陆语言联盟趋同演化",
+  "must_not_imply": "东南亚文字学与声调推演原理剪纸示意，石碑纹样为艺术化示意而非碑文逐字拓片",
+  "tags": [
+    "thai_script",
+    "ramkhamhaeng_stele",
+    "consonant_class_tones",
+    "southeast_asian_sprachbund",
+    "tonal_orthography",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2bb050356aa540b4e6ce9acb8dab8bc912cb6ace8bf0c4abccfe8a809a5ae29d.webp",
+  "qa_board_path": "qa/boards/sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

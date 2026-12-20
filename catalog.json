@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v1",
   "package_id": "opl-autocast-assets",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -4770,6 +4770,202 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/ashoka_sandstone_pillar_bactrian_coins_brahmi_tree/52d01332c09a0f95559a/record.json"
+    },
+    {
+      "asset_id": "greek_abecedarium_amphora_hebrew_revival_lexicon_desk",
+      "revision": "d855b70d78dac4509ead",
+      "sha256": "d855b70d78dac4509ead72873bf54b071f4b1182a850e475fe9db994d0c9d8d3",
+      "size_bytes": 428566,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        42,
+        767,
+        751
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "古希腊元音字母双耳赤陶罐、胡桃木词源索引卡箱与橄榄枝蘸水铜笔",
+        "en-US": "Archaic Greek Vowel-Alphabet Amphora, Walnut Lexicon Card Box, Olive Sprig & Brass Nib Pen"
+      },
+      "visual_meaning": "古希腊借腓尼基辅音增创独立元音字母（Α Ε Ι Ο Υ）的书写飞跃，以及沉睡两千年古典语言经现代词典卡片工程复活为日常母语的人文历程",
+      "must_not_imply": "历史文字学与语言复兴史通识剪纸示意，非特定馆藏古希腊陶瓶铭文逐字拓本",
+      "tags": [
+        "greek_alphabet",
+        "vowel_invention",
+        "language_revival",
+        "lexicography",
+        "amphora",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/d855b70d78dac4509ead72873bf54b071f4b1182a850e475fe9db994d0c9d8d3.webp",
+      "qa_board_path": "qa/boards/greek_abecedarium_amphora_hebrew_revival_lexicon_desk_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/greek_abecedarium_amphora_hebrew_revival_lexicon_desk/d855b70d78dac4509ead/record.json"
+    },
+    {
+      "asset_id": "finnish_birch_kantele_spatial_case_wooden_lockbox",
+      "revision": "901146484d9af51011e3",
+      "sha256": "901146484d9af51011e308f34545301f9eb9f2cd2eee6a0b8d88270fe05f5851",
+      "size_bytes": 446882,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        34,
+        26,
+        759,
+        767
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "title": {
+        "zh-CN": "芬兰桦木雕花五弦坎特勒琴、六向空间格位木鲁班锁盒与白桦桑拿木勺",
+        "en-US": "Carved Birch Five-String Kantele Zither, Six-Way Spatial Case Puzzle Box & Birch Sauna Ladle"
+      },
+      "visual_meaning": "乌拉尔语系芬兰语十五格（内三格与外三格三维空间方位格）精密形态机制，以及波罗的海森林如极地冰箱般完整封存两千年前古日耳曼借词原貌",
+      "must_not_imply": "乌拉尔语系形态学与历史借词通识剪纸示意，非传统民族乐器制作施工图纸",
+      "tags": [
+        "uralic_languages",
+        "finnish_cases",
+        "kantele",
+        "spatial_morphology",
+        "loanword_preservation",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/901146484d9af51011e308f34545301f9eb9f2cd2eee6a0b8d88270fe05f5851.webp",
+      "qa_board_path": "qa/boards/finnish_birch_kantele_spatial_case_wooden_lockbox_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/finnish_birch_kantele_spatial_case_wooden_lockbox/901146484d9af51011e3/record.json"
+    },
+    {
+      "asset_id": "sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel",
+      "revision": "2bb050356aa540b4e6ce",
+      "sha256": "2bb050356aa540b4e6ce9acb8dab8bc912cb6ace8bf0c4abccfe8a809a5ae29d",
+      "size_bytes": 424086,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        62,
+        767,
+        731
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "素可泰莲座四面兰甘亨砂岩石碑、五声调三辅音组黄铜柚木转轮与金刻笔",
+        "en-US": "Sukhothai Four-Sided Sandstone Stele on Lotus Base, Five-Tone Brass-Teak Dial Wheel & Golden Stylus"
+      },
+      "visual_meaning": "1283年兰甘亨泰文创制传统、高中低三类辅音乘长短元音与清浊韵尾推演五声调的书写状态机，以及东南亚大陆语言联盟趋同演化",
+      "must_not_imply": "东南亚文字学与声调推演原理剪纸示意，石碑纹样为艺术化示意而非碑文逐字拓片",
+      "tags": [
+        "thai_script",
+        "ramkhamhaeng_stele",
+        "consonant_class_tones",
+        "southeast_asian_sprachbund",
+        "tonal_orthography",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/2bb050356aa540b4e6ce9acb8dab8bc912cb6ace8bf0c4abccfe8a809a5ae29d.webp",
+      "qa_board_path": "qa/boards/sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel/2bb050356aa540b4e6ce/record.json"
+    },
+    {
+      "asset_id": "hattusa_hittite_cuneiform_tablet_saussure_prism",
+      "revision": "ae7480cbe6a61faac20b",
+      "sha256": "ae7480cbe6a61faac20b61b4537888c38aa04d230b41aa7a473d1cf5804182a3",
+      "size_bytes": 473980,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        100,
+        767,
+        693
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "title": {
+        "zh-CN": "哈图沙赫梯楔形文字泥板、狮门石灰岩浮雕与折射三束光谱的比较语言学水晶棱镜",
+        "en-US": "Hattusa Hittite Cuneiform Clay Tablet, Lion-Gate Relief & Crystal Prism Refracting Three Beams Over Notebook"
+      },
+      "visual_meaning": "1878年索绪尔纯凭代数对称推演出原始印欧语失落喉音系数，半世纪后经安纳托利亚哈图沙出土赫梯语楔形文字泥板实证吻合的科学预言",
+      "must_not_imply": "历史比较语言学喉音理论与安纳托利亚考古通识剪纸示意，泥板楔形压痕非特定单块原碑拓片",
+      "tags": [
+        "laryngeal_theory",
+        "saussure_memoire",
+        "hittite_cuneiform",
+        "hattusa_lion_gate",
+        "comparative_linguistics",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.94
+          }
+        }
+      },
+      "payload_path": "payloads/ae7480cbe6a61faac20b61b4537888c38aa04d230b41aa7a473d1cf5804182a3.webp",
+      "qa_board_path": "qa/boards/hattusa_hittite_cuneiform_tablet_saussure_prism_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/hattusa_hittite_cuneiform_tablet_saussure_prism/ae7480cbe6a61faac20b/record.json"
     }
   ],
   "audio": [

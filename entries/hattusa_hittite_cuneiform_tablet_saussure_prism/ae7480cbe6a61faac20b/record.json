@@ -1,0 +1,48 @@
+{
+  "asset_id": "hattusa_hittite_cuneiform_tablet_saussure_prism",
+  "revision": "ae7480cbe6a61faac20b",
+  "sha256": "ae7480cbe6a61faac20b61b4537888c38aa04d230b41aa7a473d1cf5804182a3",
+  "size_bytes": 473980,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    100,
+    767,
+    693
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "哈图沙赫梯楔形文字泥板、狮门石灰岩浮雕与折射三束光谱的比较语言学水晶棱镜",
+    "en-US": "Hattusa Hittite Cuneiform Clay Tablet, Lion-Gate Relief & Crystal Prism Refracting Three Beams Over Notebook"
+  },
+  "visual_meaning": "1878年索绪尔纯凭代数对称推演出原始印欧语失落喉音系数，半世纪后经安纳托利亚哈图沙出土赫梯语楔形文字泥板实证吻合的科学预言",
+  "must_not_imply": "历史比较语言学喉音理论与安纳托利亚考古通识剪纸示意，泥板楔形压痕非特定单块原碑拓片",
+  "tags": [
+    "laryngeal_theory",
+    "saussure_memoire",
+    "hittite_cuneiform",
+    "hattusa_lion_gate",
+    "comparative_linguistics",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ae7480cbe6a61faac20b61b4537888c38aa04d230b41aa7a473d1cf5804182a3.webp",
+  "qa_board_path": "qa/boards/hattusa_hittite_cuneiform_tablet_saussure_prism_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

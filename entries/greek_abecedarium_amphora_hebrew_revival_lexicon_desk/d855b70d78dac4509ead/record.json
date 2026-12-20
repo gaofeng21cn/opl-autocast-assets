@@ -1,0 +1,48 @@
+{
+  "asset_id": "greek_abecedarium_amphora_hebrew_revival_lexicon_desk",
+  "revision": "d855b70d78dac4509ead",
+  "sha256": "d855b70d78dac4509ead72873bf54b071f4b1182a850e475fe9db994d0c9d8d3",
+  "size_bytes": 428566,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    42,
+    767,
+    751
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "古希腊元音字母双耳赤陶罐、胡桃木词源索引卡箱与橄榄枝蘸水铜笔",
+    "en-US": "Archaic Greek Vowel-Alphabet Amphora, Walnut Lexicon Card Box, Olive Sprig & Brass Nib Pen"
+  },
+  "visual_meaning": "古希腊借腓尼基辅音增创独立元音字母（Α Ε Ι Ο Υ）的书写飞跃，以及沉睡两千年古典语言经现代词典卡片工程复活为日常母语的人文历程",
+  "must_not_imply": "历史文字学与语言复兴史通识剪纸示意，非特定馆藏古希腊陶瓶铭文逐字拓本",
+  "tags": [
+    "greek_alphabet",
+    "vowel_invention",
+    "language_revival",
+    "lexicography",
+    "amphora",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d855b70d78dac4509ead72873bf54b071f4b1182a850e475fe9db994d0c9d8d3.webp",
+  "qa_board_path": "qa/boards/greek_abecedarium_amphora_hebrew_revival_lexicon_desk_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
