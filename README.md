@@ -24,7 +24,7 @@ OPL AutoCast Assets 是面向跨学科通识创作者、教育工作者与人文
 
 | 1:1 锁轮廓状态叠化（潘多拉大陶瓮） | 古典文明与考古器物（克诺索斯壁画） | 远洋航线与物种交换（马尼拉大帆船） |
 | :---: | :---: | :---: |
-| ![潘多拉封口陶瓮三底色质检板](qa/boards/pandora_pithos_closed_qa.jpg) | ![克诺索斯双刃斧与跳牛壁画质检板](qa/boards/knossos_labrys_bull_fresco_qa.jpg) | ![马尼拉大帆船与波托西银币质检板](qa/boards/manila_galleon_potosi_silver_pesos_qa.jpg) |
+| ![潘多拉封口陶瓮三底色质检板](assets/showcase/pandora_pithos_closed_qa.webp) | ![克诺索斯双刃斧与跳牛壁画质检板](assets/showcase/knossos_labrys_bull_fresco_qa.webp) | ![马尼拉大帆船与波托西银币质检板](assets/showcase/manila_galleon_potosi_silver_pesos_qa.webp) |
 | `0.9973 IoU` 外轮廓锁定原位叠化 | 内闭合孔洞消溢色无损透明 WebP | 三底色（象牙白 / 深青 / 暗木）零彩边验证 |
 
 [素材覆盖与分类清单](docs/asset-coverage.md) · [内容寻址存储与导入](docs/media-storage.md) · [治理与审看边界](docs/governance-and-review.md)

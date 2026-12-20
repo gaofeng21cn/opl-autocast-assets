@@ -24,7 +24,7 @@ OPL AutoCast Assets is the public **2.5D Layered Cardstock Papercut Theatre (`pa
 
 | 1:1 Silhouette-Locked Reveal Pair | Classical & Archaeological Props | Maritime Trade & Botanical Exchange |
 | :---: | :---: | :---: |
-| ![Pandora pithos closed QA board](qa/boards/pandora_pithos_closed_qa.jpg) | ![Knossos labrys & bull fresco QA board](qa/boards/knossos_labrys_bull_fresco_qa.jpg) | ![Manila galleon & Potosi silver QA board](qa/boards/manila_galleon_potosi_silver_pesos_qa.jpg) |
+| ![Pandora pithos closed QA board](assets/showcase/pandora_pithos_closed_qa.webp) | ![Knossos labrys & bull fresco QA board](assets/showcase/knossos_labrys_bull_fresco_qa.webp) | ![Manila galleon & Potosi silver QA board](assets/showcase/manila_galleon_potosi_silver_pesos_qa.webp) |
 | `0.9973 IoU` locked cross-dissolve silhouette | Lossless RGBA WebP with clean inner apertures | Tri-background (ivory / deep teal / walnut) verified |
 
 [Asset Coverage](docs/asset-coverage.md) · [Content-Addressed Storage](docs/media-storage.md) · [Governance & Review](docs/governance-and-review.md)
