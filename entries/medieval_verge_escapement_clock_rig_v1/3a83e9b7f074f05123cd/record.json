@@ -1,0 +1,61 @@
+{
+  "asset_id": "medieval_verge_escapement_clock_rig_v1",
+  "revision": "3a83e9b7f074f05123cd",
+  "sha256": "3a83e9b7f074f05123cd8f2be83e53be9e8531eb36fb4857551e54708f21f8e1",
+  "size_bytes": 176270,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "中世纪修道院冠轮横杆擒纵机械钟与自动机齿轮骨架",
+    "en-US": "Medieval Verge-and-Foliot Escapement Clockwork Rig"
+  },
+  "visual_meaning": "中世纪修道院冠轮横杆擒纵机械钟与自动机齿轮骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "escapement",
+    "clockwork",
+    "monastery",
+    "automata",
+    "golem",
+    "chronometer",
+    "bell",
+    "擒纵",
+    "机械钟",
+    "修道院",
+    "发条",
+    "自动机",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/medieval_verge_escapement_clock_rig_v1/3a83e9b7f074f05123cd/rig.json",
+    "pose_board_path": "qa/rigs/medieval_verge_escapement_clock_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/3a83e9b7f074f05123cd8f2be83e53be9e8531eb36fb4857551e54708f21f8e1.webp",
+  "qa_board_path": "qa/boards/medieval_verge_escapement_clock_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,59 @@
+{
+  "asset_id": "arctic_sea_ice_inuktitut_snow_knife",
+  "revision": "67108eb0d7c29907132b",
+  "sha256": "67108eb0d7c29907132bd0d8e389ef605651d8955b0937a8ca1ede068aefc3b4",
+  "size_bytes": 54566,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    280,
+    26,
+    514,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "北极海冰猎人骨雕测冰刀与植物标本页",
+    "en-US": "Arctic Sea-Ice Bone Snow Knife & Herbarium Sheet"
+  },
+  "visual_meaning": "北极海冰猎人骨雕测冰刀与植物标本页（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "arctic_sea_ice",
+    "ethnobotany",
+    "endangered_languages",
+    "nicaraguan_sign",
+    "creole",
+    "北极海冰",
+    "濒危语言",
+    "克里奥尔语",
+    "手语",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/67108eb0d7c29907132bd0d8e389ef605651d8955b0937a8ca1ede068aefc3b4.webp",
+  "qa_board_path": "qa/boards/arctic_sea_ice_inuktitut_snow_knife_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

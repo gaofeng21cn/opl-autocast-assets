@@ -1,0 +1,59 @@
+{
+  "asset_id": "pitch_sealed_reed_foundling_basket_state",
+  "revision": "58e757cccef6c8a6a56d",
+  "sha256": "58e757cccef6c8a6a56de68b4dc2753ab1b09c13a2761ed17dcc75e47aa51fa1",
+  "size_bytes": 192688,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "涂沥青漂流芦苇弃婴筐",
+    "en-US": "Pitch-Coated Floating Reed Basket"
+  },
+  "visual_meaning": "涂沥青漂流芦苇弃婴筐（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "sargon",
+    "romulus",
+    "houji",
+    "substitute_king",
+    "aeneas",
+    "mandate_of_heaven",
+    "kingship",
+    "芦苇筐",
+    "萨尔贡",
+    "王权",
+    "天命",
+    "封神",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "reed_basket_to_imperial_crown_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/58e757cccef6c8a6a56de68b4dc2753ab1b09c13a2761ed17dcc75e47aa51fa1.webp",
+  "qa_board_path": "qa/boards/pitch_sealed_reed_foundling_basket_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

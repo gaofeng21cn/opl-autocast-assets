@@ -1,0 +1,59 @@
+{
+  "asset_id": "chaco_canyon_1054_supernova_crescent_petroglyph",
+  "revision": "2c70b47944c1d660d07f",
+  "sha256": "2c70b47944c1d660d07f4a7958070fce677d19fe4d962f23c468a4c9fae04266",
+  "size_bytes": 230008,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "1054蟹状星云客星新月与掌印岩画石板",
+    "en-US": "1054 Crab Supernova Crescent & Handprint Petroglyph Slab"
+  },
+  "visual_meaning": "1054蟹状星云客星新月与掌印岩画石板（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "crab_nebula",
+    "guest_star",
+    "chaco",
+    "mithras_bull",
+    "thales_eclipse",
+    "蟹状星云",
+    "天关客星",
+    "密特拉刺牛",
+    "泰勒斯日食",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/2c70b47944c1d660d07f4a7958070fce677d19fe4d962f23c468a4c9fae04266.webp",
+  "qa_board_path": "qa/boards/chaco_canyon_1054_supernova_crescent_petroglyph_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

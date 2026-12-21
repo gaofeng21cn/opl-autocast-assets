@@ -1,0 +1,55 @@
+{
+  "asset_id": "zeus_marriages_indo_european_s_3650_initial_state",
+  "revision": "76fdbe258a10edfafe93",
+  "sha256": "76fdbe258a10edfafe9378282707ef57cbfcf93fcf867891c45fcc3e4393b696",
+  "size_bytes": 203228,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "宙斯为何处处留情（表象前态）",
+    "en-US": "Zeus Marriages Indo European Syncretism (Surface State)"
+  },
+  "visual_meaning": "宙斯为何处处留情（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "zeus",
+    "marriages",
+    "indo",
+    "european",
+    "syncretism",
+    "宙斯为何处处留情",
+    "印欧天空神与本土",
+    "女神的信仰兼并",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "zeus_marriages_indo_european_s_3650_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/76fdbe258a10edfafe9378282707ef57cbfcf93fcf867891c45fcc3e4393b696.webp",
+  "qa_board_path": "qa/boards/zeus_marriages_indo_european_s_3650_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "seven_sisters_pleiades_100k_ye_a14b_revealed_state",
+  "revision": "04581b3edbddcf034d8d",
+  "sha256": "04581b3edbddcf034d8de9f9a6894aaf18985e6887e62788454d99ddd0ce7fdd",
+  "size_bytes": 332080,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "跨越十万年的星空神话溯源实验（物证揭示态）",
+    "en-US": "Seven Sisters Pleiades 100k Year Proper (Revealed Evidence State)"
+  },
+  "visual_meaning": "跨越十万年的星空神话溯源实验（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "seven",
+    "sisters",
+    "pleiades",
+    "100k",
+    "year",
+    "proper",
+    "motion",
+    "七姊妹星团为何全",
+    "球都说少了一颗",
+    "跨越十万年的星空",
+    "神话溯源实验",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "seven_sisters_pleiades_100k_ye_a14b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/04581b3edbddcf034d8de9f9a6894aaf18985e6887e62788454d99ddd0ce7fdd.webp",
+  "qa_board_path": "qa/boards/seven_sisters_pleiades_100k_ye_a14b_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

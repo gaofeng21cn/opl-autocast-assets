@@ -1,0 +1,59 @@
+{
+  "asset_id": "goujian_sword_bimetallic_casti_ed69_revealed_state",
+  "revision": "955f7f9a47aa97384497",
+  "sha256": "955f7f9a47aa9738449717e0889cdb28e39d661e4d411ef335402ff9d9baa81d",
+  "size_bytes": 226338,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "双金属复合铸剑神技与铬盐防锈神话真相（物证揭示态）",
+    "en-US": "Goujian Sword Bimetallic Casting Chromium Myth (Revealed Evidence State)"
+  },
+  "visual_meaning": "双金属复合铸剑神技与铬盐防锈神话真相（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "goujian",
+    "sword",
+    "bimetallic",
+    "casting",
+    "chromium",
+    "myth",
+    "越王勾践剑深埋两",
+    "千四百年依然寒光",
+    "割纸",
+    "双金属复合铸剑神",
+    "技与铬盐防锈神话",
+    "真相",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "goujian_sword_bimetallic_casti_ed69_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/955f7f9a47aa9738449717e0889cdb28e39d661e4d411ef335402ff9d9baa81d.webp",
+  "qa_board_path": "qa/boards/goujian_sword_bimetallic_casti_ed69_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

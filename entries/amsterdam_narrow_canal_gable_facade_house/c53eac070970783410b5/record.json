@@ -1,0 +1,61 @@
+{
+  "asset_id": "amsterdam_narrow_canal_gable_facade_house",
+  "revision": "c53eac070970783410b5",
+  "sha256": "c53eac070970783410b5738224d7820d7ef380d5bfb3bccdcd7ca9e1f38c1be1",
+  "size_bytes": 246982,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "阿姆斯特丹窄门面吊钩山墙运河屋与奥蒂斯安全梯",
+    "en-US": "Amsterdam Narrow Gable-Hook Canal House Facade"
+  },
+  "visual_meaning": "阿姆斯特丹窄门面吊钩山墙运河屋与奥蒂斯安全梯（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "amsterdam_gable",
+    "haussmann_paris",
+    "venice_alder_piles",
+    "london_fire_insurance",
+    "edo_spiral_moat",
+    "otis_elevator",
+    "阿姆斯特丹窄屋",
+    "奥斯曼巴黎",
+    "伦敦大火保险牌",
+    "江户螺旋护城河",
+    "安全电梯",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/c53eac070970783410b5738224d7820d7ef380d5bfb3bccdcd7ca9e1f38c1be1.webp",
+  "qa_board_path": "qa/boards/amsterdam_narrow_canal_gable_facade_house_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

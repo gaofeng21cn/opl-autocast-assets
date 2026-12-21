@@ -1,0 +1,62 @@
+{
+  "asset_id": "east_asian_koji_soy_fermentation_vat",
+  "revision": "6edfa3edf27659d91e42",
+  "sha256": "6edfa3edf27659d91e42622303f9d1776f2e9736b43c013434c810e52e64d78c",
+  "size_bytes": 216260,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "东方竹编盖米曲霉酱油酿造大陶缸",
+    "en-US": "Bamboo-Lidded Koji Soy Sauce Fermentation Jar"
+  },
+  "visual_meaning": "东方竹编盖米曲霉酱油酿造大陶缸（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "soy_sauce",
+    "koji",
+    "umami",
+    "garum",
+    "ketchup",
+    "yeast",
+    "beer",
+    "酱油",
+    "米曲霉",
+    "鱼露",
+    "酵母",
+    "啤酒",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6edfa3edf27659d91e42622303f9d1776f2e9736b43c013434c810e52e64d78c.webp",
+  "qa_board_path": "qa/boards/east_asian_koji_soy_fermentation_vat_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

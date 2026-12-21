@@ -1,0 +1,58 @@
+{
+  "asset_id": "baal_zebul_to_beelzebub_ugarit_3acc_initial_state",
+  "revision": "2c70b47944c1d660d07f",
+  "sha256": "2c70b47944c1d660d07f4a7958070fce677d19fe4d962f23c468a4c9fae04266",
+  "size_bytes": 230008,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "恶魔苍蝇王别西卜原本是云端雷神（表象前态）",
+    "en-US": "Baal Zebul To Beelzebub Ugarit Canaanite (Surface State)"
+  },
+  "visual_meaning": "恶魔苍蝇王别西卜原本是云端雷神（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "baal",
+    "zebul",
+    "beelzebub",
+    "ugarit",
+    "canaanite",
+    "storm",
+    "lord",
+    "恶魔苍蝇王别西卜",
+    "原本是云端雷神",
+    "乌加里特泥板为迦",
+    "南主神翻案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "baal_zebul_to_beelzebub_ugarit_3acc_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/2c70b47944c1d660d07f4a7958070fce677d19fe4d962f23c468a4c9fae04266.webp",
+  "qa_board_path": "qa/boards/baal_zebul_to_beelzebub_ugarit_3acc_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

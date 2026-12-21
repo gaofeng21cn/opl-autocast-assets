@@ -44,5 +44,7 @@
   "payload_path": "payloads/cfa19630ca47c4423206ddc47bd8e033a6f62fcffe10c131e0d7ab4ad61dced8.webp",
   "qa_board_path": "qa/boards/andean_potato_sweet_potato_basket_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

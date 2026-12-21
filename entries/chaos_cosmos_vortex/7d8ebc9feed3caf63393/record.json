@@ -44,5 +44,7 @@
   "payload_path": "payloads/7d8ebc9feed3caf63393b144e9f818afc3c34fa295c28e4198e2fb701e03ad2f.webp",
   "qa_board_path": "qa/boards/chaos_cosmos_vortex_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

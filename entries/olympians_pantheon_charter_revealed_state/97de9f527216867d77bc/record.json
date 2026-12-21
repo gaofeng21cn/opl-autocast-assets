@@ -1,0 +1,52 @@
+{
+  "asset_id": "olympians_pantheon_charter_revealed_state",
+  "revision": "97de9f527216867d77bc",
+  "sha256": "97de9f527216867d77bc93fcc7ff4010171542befb2b5e8fa42707734a0f3bed",
+  "size_bytes": 213760,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "奥林匹斯十二主神的谱系与权力版图（物证揭示态）",
+    "en-US": "Olympians Pantheon Charter (Revealed Evidence State)"
+  },
+  "visual_meaning": "奥林匹斯十二主神的谱系与权力版图（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "olympians",
+    "pantheon",
+    "charter",
+    "奥林匹斯十二主神",
+    "的谱系与权力版图",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "olympians_pantheon_charter_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/97de9f527216867d77bc93fcc7ff4010171542befb2b5e8fa42707734a0f3bed.webp",
+  "qa_board_path": "qa/boards/olympians_pantheon_charter_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

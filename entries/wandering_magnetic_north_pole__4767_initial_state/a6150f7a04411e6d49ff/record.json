@@ -1,0 +1,58 @@
+{
+  "asset_id": "wandering_magnetic_north_pole__4767_initial_state",
+  "revision": "a6150f7a04411e6d49ff",
+  "sha256": "a6150f7a04411e6d49ffa22f29759a3968c304ec1ed4bc42609b8888152c9f4d",
+  "size_bytes": 230488,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "机场跑道尽头的巨大数字竟每隔十几年就要重刷改名（表象前态）",
+    "en-US": "Wandering Magnetic North Pole Runway Renumbering (Surface State)"
+  },
+  "visual_meaning": "机场跑道尽头的巨大数字竟每隔十几年就要重刷改名（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "wandering",
+    "magnetic",
+    "north",
+    "pole",
+    "runway",
+    "renumbering",
+    "机场跑道尽头的巨",
+    "大数字竟每隔十几",
+    "年就要重刷改名",
+    "狂奔的地球磁北极",
+    "如何牵动全球民航",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "wandering_magnetic_north_pole__4767_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/a6150f7a04411e6d49ffa22f29759a3968c304ec1ed4bc42609b8888152c9f4d.webp",
+  "qa_board_path": "qa/boards/wandering_magnetic_north_pole__4767_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

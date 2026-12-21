@@ -1,0 +1,61 @@
+{
+  "asset_id": "japan_tenson_korin_izumo_bronz_11fe_articulated_rig_v1",
+  "revision": "59f9e6802be3cb645ffd",
+  "sha256": "59f9e6802be3cb645ffd7787b70360c2af67043edc7c2239456f0729bfa7e2f2",
+  "size_bytes": 92092,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "天孙降临与大国主出云让国可动纸艺机关骨架",
+    "en-US": "Japan Tenson Korin Izumo Bronze Swords Articulated Mechanism Rig"
+  },
+  "visual_meaning": "天孙降临与大国主出云让国（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "japan",
+    "tenson",
+    "korin",
+    "izumo",
+    "bronze",
+    "swords",
+    "compromise",
+    "天孙降临与大国主",
+    "出云让国",
+    "日本海",
+    "把青铜剑窖藏揭开",
+    "的政权兼并案",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/japan_tenson_korin_izumo_bronz_11fe_articulated_rig_v1/59f9e6802be3cb645ffd/rig.json",
+    "pose_board_path": "qa/rigs/japan_tenson_korin_izumo_bronz_11fe_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/59f9e6802be3cb645ffd7787b70360c2af67043edc7c2239456f0729bfa7e2f2.webp",
+  "qa_board_path": "qa/boards/japan_tenson_korin_izumo_bronz_11fe_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

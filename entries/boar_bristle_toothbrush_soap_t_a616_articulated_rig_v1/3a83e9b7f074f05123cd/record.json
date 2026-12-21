@@ -1,0 +1,59 @@
+{
+  "asset_id": "boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1",
+  "revision": "3a83e9b7f074f05123cd",
+  "sha256": "3a83e9b7f074f05123cd8f2be83e53be9e8531eb36fb4857551e54708f21f8e1",
+  "size_bytes": 176270,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "从中国猪鬃牙刷可动纸艺机关骨架",
+    "en-US": "Boar Bristle Toothbrush Soap Tax Water Articulated Mechanism Rig"
+  },
+  "visual_meaning": "从中国猪鬃牙刷（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "boar",
+    "bristle",
+    "toothbrush",
+    "soap",
+    "tax",
+    "water",
+    "chlorination",
+    "从中国猪鬃牙刷",
+    "英国百年肥皂税到",
+    "自来水加氯",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1/3a83e9b7f074f05123cd/rig.json",
+    "pose_board_path": "qa/rigs/boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/3a83e9b7f074f05123cd8f2be83e53be9e8531eb36fb4857551e54708f21f8e1.webp",
+  "qa_board_path": "qa/boards/boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

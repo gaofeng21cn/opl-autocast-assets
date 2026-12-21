@@ -1,0 +1,61 @@
+{
+  "asset_id": "dubai_doha_six_hour_flight_rad_eba2_initial_state",
+  "revision": "ce2a9e344ce0abd512b9",
+  "sha256": "ce2a9e344ce0abd512b95826a847abcad8fab210f19bbd7889060ec45b761741",
+  "size_bytes": 168888,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "寸草不生的波斯湾沙漠如何抢走欧亚非中转霸权（表象前态）",
+    "en-US": "Dubai Doha Six Hour Flight Radius (Surface State)"
+  },
+  "visual_meaning": "寸草不生的波斯湾沙漠如何抢走欧亚非中转霸权（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "dubai",
+    "doha",
+    "six",
+    "hour",
+    "flight",
+    "radius",
+    "desert",
+    "super",
+    "寸草不生的波斯湾",
+    "沙漠如何抢走欧亚",
+    "非中转霸权",
+    "地球",
+    "人口八小时航程圈",
+    "的几何奇迹",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "dubai_doha_six_hour_flight_rad_eba2_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ce2a9e344ce0abd512b95826a847abcad8fab210f19bbd7889060ec45b761741.webp",
+  "qa_board_path": "qa/boards/dubai_doha_six_hour_flight_rad_eba2_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

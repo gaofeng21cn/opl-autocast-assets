@@ -1,0 +1,57 @@
+{
+  "asset_id": "wuzang_shanjing_pre_qin_minera_602f_revealed_state",
+  "revision": "90834f0077019840a987",
+  "sha256": "90834f0077019840a987e82a92e4dad669611094e835bc90175895bb846cb9e4",
+  "size_bytes": 181590,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "剥去怪兽外衣竟是一份先秦矿产勘探图（物证揭示态）",
+    "en-US": "Wuzang Shanjing Pre Qin Mineral Prospecting (Revealed Evidence State)"
+  },
+  "visual_meaning": "剥去怪兽外衣竟是一份先秦矿产勘探图（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "wuzang",
+    "shanjing",
+    "pre",
+    "qin",
+    "mineral",
+    "prospecting",
+    "map",
+    "五藏山经的真实底",
+    "剥去怪兽外衣竟是",
+    "一份先秦矿产勘探",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "wuzang_shanjing_pre_qin_minera_602f_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/90834f0077019840a987e82a92e4dad669611094e835bc90175895bb846cb9e4.webp",
+  "qa_board_path": "qa/boards/wuzang_shanjing_pre_qin_minera_602f_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

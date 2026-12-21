@@ -1,0 +1,59 @@
+{
+  "asset_id": "pre_qin_wuzang_shanjing_mineral_compass_map",
+  "revision": "bd15e3d79c8586a285c6",
+  "sha256": "bd15e3d79c8586a285c6bbd4046023842dd8d4fe0d576233e9efc7201eb9d0aa",
+  "size_bytes": 292066,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "先秦《五藏山经》铜锡矿脉堪舆木牍图",
+    "en-US": "Pre-Qin Classic of Mountains Mineral Prospecting Map"
+  },
+  "visual_meaning": "先秦《五藏山经》铜锡矿脉堪舆木牍图（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "shanhaijing",
+    "wuzang_shanjing",
+    "kuafu",
+    "xingtian",
+    "four_fiends",
+    "五藏山经",
+    "夸父逐日",
+    "刑天",
+    "四凶",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.113
+      }
+    }
+  },
+  "payload_path": "payloads/bd15e3d79c8586a285c6bbd4046023842dd8d4fe0d576233e9efc7201eb9d0aa.webp",
+  "qa_board_path": "qa/boards/pre_qin_wuzang_shanjing_mineral_compass_map_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

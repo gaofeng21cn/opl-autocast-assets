@@ -1,0 +1,98 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "pombaline_seismic_damper_arch_rig_v1",
+  "rig_family": "mechanism_rig",
+  "atlas_asset_id": "pombaline_seismic_damper_arch_rig_v1",
+  "logical_width": 640,
+  "logical_height": 640,
+  "origin": [
+    320,
+    320
+  ],
+  "parts": {
+    "pillar": {
+      "x": 16,
+      "y": 16,
+      "w": 289,
+      "h": 427,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "left_pan": {
+      "x": 321,
+      "y": 16,
+      "w": 132,
+      "h": 180,
+      "pivotX": 0.5,
+      "pivotY": 0.08
+    },
+    "right_pan": {
+      "x": 469,
+      "y": 16,
+      "w": 132,
+      "h": 180,
+      "pivotX": 0.5,
+      "pivotY": 0.08
+    },
+    "cross_beam": {
+      "x": 617,
+      "y": 16,
+      "w": 420,
+      "h": 49,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    }
+  },
+  "nodes": [
+    {
+      "id": "pillar",
+      "part": "pillar",
+      "parentId": null,
+      "x": 320,
+      "y": 334,
+      "zIndex": 1,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "cross_beam",
+      "part": "cross_beam",
+      "parentId": "pillar",
+      "x": 320,
+      "y": 176,
+      "zIndex": 2,
+      "motion": {
+        "kind": "pendulum_damped",
+        "speed": 0.65,
+        "amplitude": 0.22
+      }
+    },
+    {
+      "id": "left_pan",
+      "part": "left_pan",
+      "parentId": "cross_beam",
+      "x": 144,
+      "y": 188,
+      "zIndex": 3,
+      "motion": {
+        "kind": "pendulum_damped",
+        "speed": 0.65,
+        "amplitude": -0.22
+      }
+    },
+    {
+      "id": "right_pan",
+      "part": "right_pan",
+      "parentId": "cross_beam",
+      "x": 496,
+      "y": 188,
+      "zIndex": 3,
+      "motion": {
+        "kind": "pendulum_damped",
+        "speed": 0.65,
+        "amplitude": -0.22
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "asset_id": "wood_ash_nixtamalized_golden_masa_pot",
+  "revision": "9131cc80fb7bbf16dd4a",
+  "sha256": "9131cc80fb7bbf16dd4a68f402c9badab4ec6a4e3eced179b4eecf512081cf9e",
+  "size_bytes": 186246,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    52,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "草木灰石灰碱化释放营养玉米团",
+    "en-US": "Wood-Ash Nixtamalized Golden Masa"
+  },
+  "visual_meaning": "草木灰石灰碱化释放营养玉米团（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "maize",
+    "nixtamalization",
+    "pellagra",
+    "potato",
+    "chili",
+    "tomato",
+    "wheat",
+    "玉米",
+    "碱化",
+    "糙皮病",
+    "土豆",
+    "辣椒",
+    "番茄",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "raw_maize_to_nixtamal_masa_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/9131cc80fb7bbf16dd4a68f402c9badab4ec6a4e3eced179b4eecf512081cf9e.webp",
+  "qa_board_path": "qa/boards/wood_ash_nixtamalized_golden_masa_pot_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

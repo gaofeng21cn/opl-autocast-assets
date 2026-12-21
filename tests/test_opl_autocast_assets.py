@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestOplAutocastAssets(unittest.TestCase):
-    def test_verify_catalog_and_zero_leaks(self) -> None:
+    def test_verify_catalog_v2_and_zero_leaks(self) -> None:
         cp = subprocess.run(
             [sys.executable, str(ROOT / "tools/verify_catalog.py")],
             capture_output=True,
@@ -20,10 +20,13 @@ class TestOplAutocastAssets(unittest.TestCase):
         )
         res = json.loads(cp.stdout)
         self.assertTrue(res["ok"])
-        self.assertGreaterEqual(res["verified_assets"], 46)
+        self.assertGreaterEqual(res["verified_assets"], 500)
+        self.assertGreaterEqual(res["verified_rigs"], 24)
+        self.assertGreaterEqual(res["verified_morph_pairs"], 24)
+        self.assertGreaterEqual(res["verified_assemblies"], 2)
         self.assertGreaterEqual(res["verified_audio"], 1)
 
-    def test_cli_verify_and_query(self) -> None:
+    def test_cli_verify_and_v2_filters(self) -> None:
         cp = subprocess.run(
             [sys.executable, str(ROOT / "tools/query_assets.py"), "--verify"],
             capture_output=True,
@@ -32,19 +35,49 @@ class TestOplAutocastAssets(unittest.TestCase):
         )
         self.assertTrue(json.loads(cp.stdout)["ok"])
 
-        q = subprocess.run(
-            [sys.executable, str(ROOT / "tools/query_assets.py"), "--query", "pithos"],
+        safe_q = subprocess.run(
+            [sys.executable, str(ROOT / "tools/query_assets.py"), "--reuse-safe", "--limit", "200"],
             capture_output=True,
             text=True,
             check=True,
         )
-        qdata = json.loads(q.stdout)
-        self.assertGreaterEqual(qdata["count"], 2)
+        safe_data = json.loads(safe_q.stdout)
+        self.assertGreaterEqual(safe_data["count"], 100)
+        for item in safe_data["assets"]:
+            self.assertNotEqual(item["asset_kind"], "composite_platter")
+            self.assertNotEqual(item["reuse_policy"], "exact_source_episode_only")
 
-    def test_app_review_and_stage_to_project(self) -> None:
+        rigs_q = subprocess.run(
+            [sys.executable, str(ROOT / "tools/query_assets.py"), "--rigs"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        rigs_data = json.loads(rigs_q.stdout)
+        self.assertGreaterEqual(rigs_data["count"], 24)
+
+        mp_q = subprocess.run(
+            [sys.executable, str(ROOT / "tools/query_assets.py"), "--morph-pairs"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        mp_data = json.loads(mp_q.stdout)
+        self.assertGreaterEqual(len(mp_data["pairs"]), 24)
+
+        asm_q = subprocess.run(
+            [sys.executable, str(ROOT / "tools/query_assets.py"), "--assemblies"],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        asm_data = json.loads(asm_q.stdout)
+        self.assertGreaterEqual(len(asm_data["assemblies"]), 2)
+
+    def test_app_review_and_stage_rig_and_morph_to_project(self) -> None:
         rev = subprocess.run(
             [sys.executable, str(ROOT / "tools/query_assets.py"), "--app-review"],
-            input=json.dumps({"asset_id": "pandora_pithos_closed"}),
+            input=json.dumps({"asset_id": "zhang_heng_seismoscope_pendulum_rig_v1"}),
             capture_output=True,
             text=True,
             check=True,
@@ -62,19 +95,79 @@ class TestOplAutocastAssets(unittest.TestCase):
                     "--stage-to-project",
                     str(proj),
                     "--asset-id",
-                    "pandora_pithos_closed",
+                    "zhang_heng_seismoscope_pendulum_rig_v1",
                     "--asset-id",
-                    "pandora_pithos_hope",
+                    "lycurgus_dichroic_cup_emerald_front",
+                    "--asset-id",
+                    "lycurgus_dichroic_cup_ruby_backlit",
                 ],
                 capture_output=True,
                 text=True,
                 check=True,
             )
             sdata = json.loads(st.stdout)
-            self.assertEqual(sdata["staged_count"], 2)
-            self.assertTrue((proj / "assets/imported/pandora_pithos_closed.webp").is_file())
+            self.assertEqual(sdata["staged_count"], 3)
+            self.assertTrue((proj / "assets/imported/zhang_heng_seismoscope_pendulum_rig_v1.webp").is_file())
+            self.assertTrue((proj / "assets/imported/zhang_heng_seismoscope_pendulum_rig_v1.rig.json").is_file())
             manifest = json.loads((proj / "asset_manifest.json").read_text(encoding="utf-8"))
-            self.assertEqual(len(manifest["assets"]), 2)
+            self.assertEqual(len(manifest["assets"]), 3)
+
+    def test_audit_episode_fitness_blocks_platter_bleed_and_plans_bespoke(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            nar_p = Path(td) / "narration.json"
+            nar_p.write_text(
+                json.dumps(
+                    {
+                        "series_id": "ancient_metallurgy_s01",
+                        "episode_id": "01_goujian_sword_and_terracotta_stamps",
+                        "title": "越王勾践双金属青铜剑与秦俑陶工指纹印记",
+                        "beats": [
+                            {"id": "b1", "title": "双金属复合铸剑脊与锋刃", "text": "春秋越王勾践剑采用高铜剑脊与高锡锋刃复合铸造，表面饰菱形暗格纹。"},
+                            {"id": "b2", "title": "物勒工名质量追责体系", "text": "秦代陶俑与青铜兵器刻写工匠姓名与府库戳记，实现逐级质量追溯。"},
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            cp = subprocess.run(
+                [sys.executable, str(ROOT / "tools/audit_episode_fitness.py"), "--narration", str(nar_p)],
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            plan = json.loads(cp.stdout)
+            self.assertEqual(plan["schema"], "opl.autocast.episode_asset_plan.v2")
+            q_ids = [a["asset_id"] for a in plan["fitness_audit"]["qualified_assets"]]
+            self.assertIn("goujian_bimetallic_diamond_bronze_sword", q_ids)
+            for a in plan["fitness_audit"]["qualified_assets"]:
+                self.assertNotEqual(a["asset_kind"], "composite_platter")
+            self.assertGreaterEqual(plan["fitness_audit"]["qualified_reuse_count"], 4)
+
+            novel_p = Path(td) / "novel_narration.json"
+            novel_p.write_text(
+                json.dumps(
+                    {
+                        "series_id": "astrobiology_extremophiles_s01",
+                        "episode_id": "01_europa_subsurface_brine_methanogens",
+                        "title": "木卫二冰下卤水海洋与产甲烷古菌羽流",
+                        "beats": [
+                            {"id": "b1", "title": "冰壳潮汐摩擦热泉", "text": "木星潮汐应力加热硅酸盐海底，驱动冰壳裂隙喷发含氢羽流。"},
+                            {"id": "b2", "title": "无光化学自养代谢环", "text": "极端嗜压产甲烷古菌利用溶解氢与二氧化碳合成有机碳。"},
+                        ],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            cp2 = subprocess.run(
+                [sys.executable, str(ROOT / "tools/audit_episode_fitness.py"), "--narration", str(novel_p)],
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            plan2 = json.loads(cp2.stdout)
+            self.assertGreaterEqual(plan2["bespoke_to_create_count"], 1)
 
 
 if __name__ == "__main__":

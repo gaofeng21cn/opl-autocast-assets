@@ -1,0 +1,63 @@
+{
+  "asset_id": "deva_vs_ahura_indo_iranian_rel_96e6_cutout_01",
+  "revision": "d31a414dad064297d30e",
+  "sha256": "d31a414dad064297d30e1c1b8b607dc839f1127f7f0f279125af6f9083fdf054",
+  "size_bytes": 200802,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    113,
+    26,
+    681,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "为什么印度天神到了波斯全变成恶魔关键物证（单主体立体剪纸）",
+    "en-US": "Deva Vs Ahura Indo Iranian Religious Evidence Cutout #1"
+  },
+  "visual_meaning": "为什么印度天神到了波斯全变成恶魔关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "deva",
+    "ahura",
+    "indo",
+    "iranian",
+    "religious",
+    "schism",
+    "为什么印度天神到",
+    "了波斯全变成恶魔",
+    "提婆与阿修罗的同",
+    "源决裂公案",
+    "为什么印度天",
+    "神到了波斯全",
+    "变成恶魔关键",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/d31a414dad064297d30e1c1b8b607dc839f1127f7f0f279125af6f9083fdf054.webp",
+  "qa_board_path": "qa/boards/deva_vs_ahura_indo_iranian_rel_96e6_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

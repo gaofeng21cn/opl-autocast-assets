@@ -1,0 +1,58 @@
+{
+  "asset_id": "pidgin_creole_nicaraguan_sign__89e3_initial_state",
+  "revision": "82b2feed7053b394eef5",
+  "sha256": "82b2feed7053b394eef568c3d30442c85149fa32aeba908824f9e669e131882b",
+  "size_bytes": 185790,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "从港口贸易黑话到新母语诞生（表象前态）",
+    "en-US": "Pidgin Creole Nicaraguan Sign Language Genesis (Surface State)"
+  },
+  "visual_meaning": "从港口贸易黑话到新母语诞生（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "pidgin",
+    "creole",
+    "nicaraguan",
+    "sign",
+    "language",
+    "genesis",
+    "从港口贸易黑话到",
+    "新母语诞生",
+    "克里奥尔语与尼加",
+    "拉瓜聋校的语法创",
+    "世纪",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "pidgin_creole_nicaraguan_sign__89e3_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/82b2feed7053b394eef568c3d30442c85149fa32aeba908824f9e669e131882b.webp",
+  "qa_board_path": "qa/boards/pidgin_creole_nicaraguan_sign__89e3_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -44,5 +44,8 @@
   "payload_path": "payloads/e95ae2a498d06267694059a64ffa26c86716271739e830c542af58304ca06f4f.webp",
   "qa_board_path": "qa/boards/yoruba_talking_drum_acoustic_canyon_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/yoruba_talking_drum_acoustic_canyon/e95ae2a498d062676940/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

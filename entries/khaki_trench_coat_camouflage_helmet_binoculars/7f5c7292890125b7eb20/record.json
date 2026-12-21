@@ -44,5 +44,7 @@
   "payload_path": "payloads/7f5c7292890125b7eb20480072029d72a07b7d88c4d3bbf8849096d56988a38c.webp",
   "qa_board_path": "qa/boards/khaki_trench_coat_camouflage_helmet_binoculars_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

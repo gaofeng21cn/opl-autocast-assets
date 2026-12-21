@@ -1,0 +1,59 @@
+{
+  "asset_id": "rapa_nui_walking_moai_monolith",
+  "revision": "671fdad98ec27ed0e4e8",
+  "sha256": "671fdad98ec27ed0e4e8f20a057b6399dce1b8e5ac67752b1400fb9040c0cc75",
+  "size_bytes": 218130,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    275,
+    26,
+    518,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "复活节岛红火山渣发髻摩艾行走巨石像",
+    "en-US": "Rapa Nui Walking Moai Monolith with Red Scoria Pukao"
+  },
+  "visual_meaning": "前倾重心与弧形宽底座适应左右绳索摇摆“行走”运输力学的复活节岛摩艾凝灰岩巨石像与普卡奥红石冠原子剪纸。",
+  "must_not_imply": "实验考古绳索摇摆运输力学示意，非神秘外星或超自然搬运。",
+  "tags": [
+    "复活节岛",
+    "摩艾石像",
+    "行走巨石",
+    "实验考古",
+    "波利尼西亚",
+    "普卡奥",
+    "rapa_nui",
+    "moai",
+    "easter_island",
+    "monolith",
+    "experimental_archaeology"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/671fdad98ec27ed0e4e8f20a057b6399dce1b8e5ac67752b1400fb9040c0cc75.webp",
+  "qa_board_path": "qa/boards/rapa_nui_walking_moai_monolith_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

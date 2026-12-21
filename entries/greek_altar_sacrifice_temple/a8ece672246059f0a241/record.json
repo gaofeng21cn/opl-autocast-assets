@@ -45,5 +45,7 @@
   "payload_path": "payloads/a8ece672246059f0a2416f677049f1ba03e54819e8ab3a55d215b313d921a567.webp",
   "qa_board_path": "qa/boards/greek_altar_sacrifice_temple_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -1,0 +1,54 @@
+{
+  "asset_id": "mycenaean_linear_b_clay_tablet_atomic",
+  "revision": "6fe840e491ed9075b999",
+  "sha256": "6fe840e491ed9075b999fbbd17f9998dd1f2a14ec4cf6090c04155527190cbb2",
+  "size_bytes": 457072,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    50,
+    26,
+    743,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "迈锡尼线形文字B行政泥板（无杂物单主体）",
+    "en-US": "Mycenaean Linear B Inscribed Clay Tablet (Atomic Cutout)"
+  },
+  "visual_meaning": "从复合拼盘无损拆出的青铜时代迈锡尼线形文字B记账泥板独立单主体纸件",
+  "must_not_imply": "古文字破译科普剪纸示意，已剥离旁侧金印戒以便跨集纯净复用",
+  "tags": [
+    "linear_b",
+    "mycenaean",
+    "clay_tablet",
+    "epigraphy",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6fe840e491ed9075b999fbbd17f9998dd1f2a14ec4cf6090c04155527190cbb2.webp",
+  "qa_board_path": "qa/boards/mycenaean_linear_b_clay_tablet_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

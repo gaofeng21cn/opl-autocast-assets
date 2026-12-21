@@ -1,0 +1,57 @@
+{
+  "asset_id": "herculaneum_charred_papyrus_carbon_state",
+  "revision": "5e33149b0ea6f1a38cfc",
+  "sha256": "5e33149b0ea6f1a38cfc645b3298eb556f78e1de8ca098d94edb1c298832e6d9",
+  "size_bytes": 274052,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "赫库兰尼姆火山炭化黑纸草卷",
+    "en-US": "Charred Herculaneum Carbon Scroll"
+  },
+  "visual_meaning": "赫库兰尼姆火山炭化黑纸草卷（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "herculaneum",
+    "vesuvius",
+    "pompeii",
+    "papyrus",
+    "xray",
+    "charred_scroll",
+    "赫库兰尼姆",
+    "维苏威",
+    "炭化古卷",
+    "庞贝",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "herculaneum_scroll_xray_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      }
+    }
+  },
+  "payload_path": "payloads/5e33149b0ea6f1a38cfc645b3298eb556f78e1de8ca098d94edb1c298832e6d9.webp",
+  "qa_board_path": "qa/boards/herculaneum_charred_papyrus_carbon_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

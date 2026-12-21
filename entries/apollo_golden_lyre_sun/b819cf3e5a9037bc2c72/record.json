@@ -45,5 +45,7 @@
   "payload_path": "payloads/b819cf3e5a9037bc2c72d5992750ee0ce5519e8911ffd9d3b73a92b21ef3d94c.webp",
   "qa_board_path": "qa/boards/apollo_golden_lyre_sun_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

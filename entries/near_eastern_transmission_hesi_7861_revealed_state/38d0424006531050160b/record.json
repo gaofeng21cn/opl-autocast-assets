@@ -1,0 +1,55 @@
+{
+  "asset_id": "near_eastern_transmission_hesi_7861_revealed_state",
+  "revision": "38d0424006531050160b",
+  "sha256": "38d0424006531050160b58e6668bf4f9937ea36fd77f03bac02be0668c6b8cc1",
+  "size_bytes": 212814,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "赫梯库马比之歌与腓尼基航线（物证揭示态）",
+    "en-US": "Near Eastern Transmission Hesiod (Revealed Evidence State)"
+  },
+  "visual_meaning": "赫梯库马比之歌与腓尼基航线（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "near",
+    "eastern",
+    "transmission",
+    "hesiod",
+    "希腊创世神话来自",
+    "东方",
+    "赫梯库马比之歌与",
+    "腓尼基航线",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "near_eastern_transmission_hesi_7861_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/38d0424006531050160b58e6668bf4f9937ea36fd77f03bac02be0668c6b8cc1.webp",
+  "qa_board_path": "qa/boards/near_eastern_transmission_hesi_7861_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

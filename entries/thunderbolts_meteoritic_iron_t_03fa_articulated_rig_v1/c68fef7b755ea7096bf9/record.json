@@ -1,0 +1,59 @@
+{
+  "asset_id": "thunderbolts_meteoritic_iron_t_03fa_articulated_rig_v1",
+  "revision": "c68fef7b755ea7096bf9",
+  "sha256": "c68fef7b755ea7096bf905fbc3e788ddad99ba927e694ad839c95e03ec4eabd9",
+  "size_bytes": 62108,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "诸神的雷霆神兵来自天外可动纸艺机关骨架",
+    "en-US": "Thunderbolts Meteoritic Iron Tutankhamun Dagger Articulated Mechanism Rig"
+  },
+  "visual_meaning": "诸神的雷霆神兵来自天外（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "thunderbolts",
+    "meteoritic",
+    "iron",
+    "tutankhamun",
+    "dagger",
+    "诸神的雷霆神兵来",
+    "自天外",
+    "图坦卡蒙陨铁匕首",
+    "与铁器时代前夜的",
+    "天铁",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/thunderbolts_meteoritic_iron_t_03fa_articulated_rig_v1/c68fef7b755ea7096bf9/rig.json",
+    "pose_board_path": "qa/rigs/thunderbolts_meteoritic_iron_t_03fa_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/c68fef7b755ea7096bf905fbc3e788ddad99ba927e694ad839c95e03ec4eabd9.webp",
+  "qa_board_path": "qa/boards/thunderbolts_meteoritic_iron_t_03fa_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

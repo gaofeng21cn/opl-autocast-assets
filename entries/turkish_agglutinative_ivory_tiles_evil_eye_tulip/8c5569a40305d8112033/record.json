@@ -44,5 +44,8 @@
   "payload_path": "payloads/8c5569a40305d811203399221ad34eda2a7a3cc7449c697cf331e5b093de468a.webp",
   "qa_board_path": "qa/boards/turkish_agglutinative_ivory_tiles_evil_eye_tulip_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/turkish_agglutinative_ivory_tiles_evil_eye_tulip/8c5569a40305d8112033/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

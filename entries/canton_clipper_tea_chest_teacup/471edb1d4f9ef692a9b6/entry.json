@@ -44,5 +44,7 @@
   "payload_path": "payloads/471edb1d4f9ef692a9b631a81aa4d9a68afd58df21f8fcf4a6ceea315d3aef14.webp",
   "qa_board_path": "qa/boards/canton_clipper_tea_chest_teacup_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

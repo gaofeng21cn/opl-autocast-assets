@@ -1,0 +1,77 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1",
+  "rig_family": "mechanism_rig",
+  "atlas_asset_id": "clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1",
+  "logical_width": 640,
+  "logical_height": 640,
+  "origin": [
+    320,
+    320
+  ],
+  "parts": {
+    "tower": {
+      "x": 16,
+      "y": 16,
+      "w": 187,
+      "h": 409,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "rotor_wheel": {
+      "x": 219,
+      "y": 16,
+      "w": 352,
+      "h": 354,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "suspended_load": {
+      "x": 587,
+      "y": 16,
+      "w": 83,
+      "h": 117,
+      "pivotX": 0.5,
+      "pivotY": 0.15
+    }
+  },
+  "nodes": [
+    {
+      "id": "tower",
+      "part": "tower",
+      "parentId": null,
+      "x": 320,
+      "y": 356,
+      "zIndex": 1,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "rotor_wheel",
+      "part": "rotor_wheel",
+      "parentId": "tower",
+      "x": 320,
+      "y": 216,
+      "zIndex": 2,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": 1.15
+      }
+    },
+    {
+      "id": "suspended_load",
+      "part": "suspended_load",
+      "parentId": "tower",
+      "x": 424,
+      "y": 330,
+      "zIndex": 2,
+      "motion": {
+        "kind": "slide",
+        "speed": 0.65,
+        "dx": 0,
+        "dy": -54
+      }
+    }
+  ]
+}

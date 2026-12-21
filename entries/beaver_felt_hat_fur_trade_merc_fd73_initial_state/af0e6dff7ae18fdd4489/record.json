@@ -1,0 +1,58 @@
+{
+  "asset_id": "beaver_felt_hat_fur_trade_merc_fd73_initial_state",
+  "revision": "af0e6dff7ae18fdd4489",
+  "sha256": "af0e6dff7ae18fdd448906a6179d1c4295baa16697387ca7233aad76971f6b58",
+  "size_bytes": 184820,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "一顶海狸礼帽引发的北美拓荒战（表象前态）",
+    "en-US": "Beaver Felt Hat Fur Trade Mercury (Surface State)"
+  },
+  "visual_meaning": "一顶海狸礼帽引发的北美拓荒战（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "beaver",
+    "felt",
+    "hat",
+    "fur",
+    "trade",
+    "mercury",
+    "hatter",
+    "一顶海狸礼帽引发",
+    "的北美拓荒战",
+    "毛皮帝国与水银疯",
+    "帽匠的神经代价",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "beaver_felt_hat_fur_trade_merc_fd73_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/af0e6dff7ae18fdd448906a6179d1c4295baa16697387ca7233aad76971f6b58.webp",
+  "qa_board_path": "qa/boards/beaver_felt_hat_fur_trade_merc_fd73_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,52 @@
+{
+  "asset_id": "egypt_nile_osiris_horus_pylon",
+  "revision": "1bc6e2a310b89c2aed81",
+  "sha256": "1bc6e2a310b89c2aed81135cd679458f4029c32f1dcc19d47b28524bf0df9c87",
+  "size_bytes": 493866,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    68,
+    774,
+    723
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "古埃及神庙塔门、尼罗河黑土金麦穗、荷鲁斯翼日与生命之符（Ankh）",
+    "en-US": "Ancient Egyptian Sandstone Pylon, Nile Black-Earth Wheat, Winged Sun & Golden Ankh"
+  },
+  "visual_meaning": "表现尼罗河天狼星定期泛滥滋养黑土（Kemet）的农耕周期秩序，以及奥西里斯复生与荷鲁斯法老王权零断档接力",
+  "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "ancient_egypt",
+    "osiris",
+    "horus",
+    "nile",
+    "kemet",
+    "ankh",
+    "pylon",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1bc6e2a310b89c2aed81135cd679458f4029c32f1dcc19d47b28524bf0df9c87.webp",
+  "qa_board_path": "qa/boards/egypt_nile_osiris_horus_pylon_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

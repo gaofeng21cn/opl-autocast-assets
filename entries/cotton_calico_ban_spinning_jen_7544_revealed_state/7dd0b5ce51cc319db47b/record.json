@@ -1,0 +1,58 @@
+{
+  "asset_id": "cotton_calico_ban_spinning_jen_7544_revealed_state",
+  "revision": "7dd0b5ce51cc319db47b",
+  "sha256": "7dd0b5ce51cc319db47b49c838a528f137e48f8c7f5d235d63168548e9b893cc",
+  "size_bytes": 190868,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "印度印花布禁令如何逼出英国蒸汽纺纱机（物证揭示态）",
+    "en-US": "Cotton Calico Ban Spinning Jenny Empire (Revealed Evidence State)"
+  },
+  "visual_meaning": "印度印花布禁令如何逼出英国蒸汽纺纱机（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "cotton",
+    "calico",
+    "ban",
+    "spinning",
+    "jenny",
+    "empire",
+    "一朵棉花撬动工业",
+    "革命",
+    "印度印花布禁令如",
+    "何逼出英国蒸汽纺",
+    "纱机",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "cotton_calico_ban_spinning_jen_7544_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/7dd0b5ce51cc319db47b49c838a528f137e48f8c7f5d235d63168548e9b893cc.webp",
+  "qa_board_path": "qa/boards/cotton_calico_ban_spinning_jen_7544_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,62 @@
+{
+  "asset_id": "vocal_tract_phonetic_wheel_rig_v1",
+  "revision": "19dfe1baac6f50563f35",
+  "sha256": "19dfe1baac6f50563f3502b89822264353749c1a336cec2af11da1a61f47abd1",
+  "size_bytes": 176206,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "训民正音口腔发音器官剖面与声调音轮可动骨架",
+    "en-US": "Vocal-Tract Articulatory Levers & Phonetic Tone-Wheel Rig"
+  },
+  "visual_meaning": "训民正音口腔发音器官剖面与声调音轮可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "hunminjeongeum",
+    "panini",
+    "devanagari",
+    "vowel_shift",
+    "tonogenesis",
+    "thai_tone",
+    "bouba_kiki",
+    "phoneme",
+    "训民正音",
+    "巴尼尼",
+    "元音大推移",
+    "声调",
+    "发音",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/vocal_tract_phonetic_wheel_rig_v1/19dfe1baac6f50563f35/rig.json",
+    "pose_board_path": "qa/rigs/vocal_tract_phonetic_wheel_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/19dfe1baac6f50563f3502b89822264353749c1a336cec2af11da1a61f47abd1.webp",
+  "qa_board_path": "qa/boards/vocal_tract_phonetic_wheel_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

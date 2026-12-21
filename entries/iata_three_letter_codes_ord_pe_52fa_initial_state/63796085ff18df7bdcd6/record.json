@@ -1,0 +1,57 @@
+{
+  "asset_id": "iata_three_letter_codes_ord_pe_52fa_initial_state",
+  "revision": "63796085ff18df7bdcd6",
+  "sha256": "63796085ff18df7bdcd6e9cef73691f13154f1ce6c69acd8ea4b2a69aa15963d",
+  "size_bytes": 341222,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "芝加哥代码为何叫ORD（表象前态）",
+    "en-US": "IATA Three Letter Codes Ord Pek (Surface State)"
+  },
+  "visual_meaning": "芝加哥代码为何叫ORD（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "iata",
+    "three",
+    "letter",
+    "codes",
+    "ord",
+    "pek",
+    "yyz",
+    "fossils",
+    "芝加哥代码为何叫",
+    "加拿大全带",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "iata_three_letter_codes_ord_pe_52fa_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/63796085ff18df7bdcd6e9cef73691f13154f1ce6c69acd8ea4b2a69aa15963d.webp",
+  "qa_board_path": "qa/boards/iata_three_letter_codes_ord_pe_52fa_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

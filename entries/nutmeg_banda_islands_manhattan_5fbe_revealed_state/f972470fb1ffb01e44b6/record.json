@@ -1,0 +1,56 @@
+{
+  "asset_id": "nutmeg_banda_islands_manhattan_5fbe_revealed_state",
+  "revision": "f972470fb1ffb01e44b6",
+  "sha256": "f972470fb1ffb01e44b62b33c13a3cdcd751b2575c89990566afcd8dbeb61f44",
+  "size_bytes": 201938,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "班达群岛垄断战与史上最戏剧化的领土交易（物证揭示态）",
+    "en-US": "Nutmeg Banda Islands Manhattan Swap (Revealed Evidence State)"
+  },
+  "visual_meaning": "班达群岛垄断战与史上最戏剧化的领土交易（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "nutmeg",
+    "banda",
+    "islands",
+    "manhattan",
+    "swap",
+    "肉豆蔻换走曼哈顿",
+    "班达群岛垄断战与",
+    "史上最戏剧化的领",
+    "土交易",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "nutmeg_banda_islands_manhattan_5fbe_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/f972470fb1ffb01e44b62b33c13a3cdcd751b2575c89990566afcd8dbeb61f44.webp",
+  "qa_board_path": "qa/boards/nutmeg_banda_islands_manhattan_5fbe_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

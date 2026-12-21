@@ -1,0 +1,59 @@
+{
+  "asset_id": "finnish_kantele_thai_stele_lexicon",
+  "revision": "a938485c62ec66eee030",
+  "sha256": "a938485c62ec66eee03049875ae6d9b94110e772dd08d5ececda1553144c5144",
+  "size_bytes": 231012,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "素可泰泰文声调石碑与乌拉尔桦木琴",
+    "en-US": "Sukhothai Thai Tone Stele & Uralic Birch Kantele"
+  },
+  "visual_meaning": "素可泰泰文声调石碑与乌拉尔桦木琴（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "finnish",
+    "uralic",
+    "thai_tone",
+    "sukhothai",
+    "infant_phoneme",
+    "dialect_continuum",
+    "芬兰语",
+    "泰语声调",
+    "方言连续体",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/a938485c62ec66eee03049875ae6d9b94110e772dd08d5ececda1553144c5144.webp",
+  "qa_board_path": "qa/boards/finnish_kantele_thai_stele_lexicon_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

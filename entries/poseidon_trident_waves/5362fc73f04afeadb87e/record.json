@@ -45,5 +45,7 @@
   "payload_path": "payloads/5362fc73f04afeadb87e6e3aee2541adf7c2581925dd55a44573eb8c90805f6d.webp",
   "qa_board_path": "qa/boards/poseidon_trident_waves_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

@@ -1,0 +1,64 @@
+{
+  "asset_id": "vienna_convention_diplomatic_p_a07d_cutout_01",
+  "revision": "0a543fc442d2d78c516f",
+  "sha256": "0a543fc442d2d78c516f4b5eb2a793dc9e4cc852ab93046dd6e68e62f2af3eec",
+  "size_bytes": 332546,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "大使馆真的算外国领土吗贴上铅封海关绝不能拆的外交邮袋曾装过卡车与钢琴关键物证（单主体立体剪纸）",
+    "en-US": "Vienna Convention Diplomatic Pouch Extraterritorial Myth Evidence Cutout #1"
+  },
+  "visual_meaning": "大使馆真的算外国领土吗贴上铅封海关绝不能拆的外交邮袋曾装过卡车与钢琴关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "vienna",
+    "convention",
+    "diplomatic",
+    "pouch",
+    "extraterritorial",
+    "myth",
+    "大使馆真的算外国",
+    "领土吗贴上铅封海",
+    "关绝不能拆的外交",
+    "邮袋曾装过卡车与",
+    "钢琴",
+    "大使馆真的算",
+    "外国领土吗贴",
+    "上铅封海关绝",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/0a543fc442d2d78c516f4b5eb2a793dc9e4cc852ab93046dd6e68e62f2af3eec.webp",
+  "qa_board_path": "qa/boards/vienna_convention_diplomatic_p_a07d_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

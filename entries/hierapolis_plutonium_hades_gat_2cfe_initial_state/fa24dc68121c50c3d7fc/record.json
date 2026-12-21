@@ -1,0 +1,58 @@
+{
+  "asset_id": "hierapolis_plutonium_hades_gat_2cfe_initial_state",
+  "revision": "fa24dc68121c50c3d7fc",
+  "sha256": "fa24dc68121c50c3d7fc91527424240eeadde2ea73182631f6b69870ad244b14",
+  "size_bytes": 202594,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "牛羊踏入当场倒毙祭司却安然无恙（表象前态）",
+    "en-US": "Hierapolis Plutonium Hades Gate Co2 Fault (Surface State)"
+  },
+  "visual_meaning": "牛羊踏入当场倒毙祭司却安然无恙（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "hierapolis",
+    "plutonium",
+    "hades",
+    "gate",
+    "co2",
+    "fault",
+    "vent",
+    "牛羊踏入当场倒毙",
+    "祭司却安然无恙",
+    "土耳其冥王之门的",
+    "二氧化碳身高差机",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "hierapolis_plutonium_hades_gat_2cfe_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/fa24dc68121c50c3d7fc91527424240eeadde2ea73182631f6b69870ad244b14.webp",
+  "qa_board_path": "qa/boards/hierapolis_plutonium_hades_gat_2cfe_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

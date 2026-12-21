@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/four_color_passports_coastal_cannon_diplomatic_pouch_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/four_color_passports_coastal_cannon_diplomatic_pouch/0bcd03d935fbeb583863/record.json"
+  "entry_path": "entries/four_color_passports_coastal_cannon_diplomatic_pouch/0bcd03d935fbeb583863/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

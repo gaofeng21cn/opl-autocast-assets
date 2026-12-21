@@ -1,0 +1,59 @@
+{
+  "asset_id": "crab_nebula_1054_guest_star_ch_237c_revealed_state",
+  "revision": "38d1204f7f8d614bbde2",
+  "sha256": "38d1204f7f8d614bbde209479b22fe555791064ca65d901bf6b44cb243fe5ba5",
+  "size_bytes": 339700,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "北宋司天监与北美岩画共同目击的超新星（物证揭示态）",
+    "en-US": "Crab Nebula 1054 Guest Star Chaco (Revealed Evidence State)"
+  },
+  "visual_meaning": "北宋司天监与北美岩画共同目击的超新星（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "crab",
+    "nebula",
+    "1054",
+    "guest",
+    "star",
+    "chaco",
+    "petroglyph",
+    "白昼亮过金星的天",
+    "关客星",
+    "北宋司天监与北美",
+    "岩画共同目击的超",
+    "新星",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "crab_nebula_1054_guest_star_ch_237c_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/38d1204f7f8d614bbde209479b22fe555791064ca65d901bf6b44cb243fe5ba5.webp",
+  "qa_board_path": "qa/boards/crab_nebula_1054_guest_star_ch_237c_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

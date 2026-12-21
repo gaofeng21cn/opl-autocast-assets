@@ -1,0 +1,57 @@
+{
+  "asset_id": "semmelweis_chlorinated_lime_ha_f588_revealed_state",
+  "revision": "c3ad2f6bcfe2fe16e0df",
+  "sha256": "c3ad2f6bcfe2fe16e0dfc33c6dfa5fe0d00d3ab2866616b93f8e5511d1334068",
+  "size_bytes": 187080,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "塞梅尔维斯把产妇死亡率砍掉九成却惨死疯人院（物证揭示态）",
+    "en-US": "Semmelweis Chlorinated Lime Handwashing Tragedy (Revealed Evidence State)"
+  },
+  "visual_meaning": "塞梅尔维斯把产妇死亡率砍掉九成却惨死疯人院（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "semmelweis",
+    "chlorinated",
+    "lime",
+    "handwashing",
+    "tragedy",
+    "让医生洗个手为何",
+    "难到被逼疯",
+    "塞梅尔维斯把产妇",
+    "死亡率砍掉九成却",
+    "惨死疯人院",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "semmelweis_chlorinated_lime_ha_f588_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/c3ad2f6bcfe2fe16e0dfc33c6dfa5fe0d00d3ab2866616b93f8e5511d1334068.webp",
+  "qa_board_path": "qa/boards/semmelweis_chlorinated_lime_ha_f588_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

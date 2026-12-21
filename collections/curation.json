@@ -1,0 +1,3195 @@
+{
+  "schema": "opl.autocast_assets.curation.v1",
+  "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
+  "summary": {
+    "total_assets": 530,
+    "by_asset_kind": {
+      "atomic_cutout": 117,
+      "composite_platter": 89,
+      "morph_pair_member": 210,
+      "articulated_rig": 114
+    }
+  },
+  "assets": {
+    "chaos_cosmos_vortex": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "7d8ebc9feed3caf63393"
+    },
+    "mount_olympus_acropolis": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "cd97a1d9d9bbe8732a9d"
+    },
+    "cronus_scythe_hourglass": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "2e5e41ed2814e843bdf5"
+    },
+    "zeus_thunderbolt_aegis": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "dd44075d5d86832231d9"
+    },
+    "prometheus_sacred_torch": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6ac8dc0335621d3d157e"
+    },
+    "human_clay_hearth": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "2b84d40c7edd44b29be7"
+    },
+    "pandora_pithos_closed": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "6e8724ed02f60a777714"
+    },
+    "pandora_pithos_hope": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "58947d38e06835d5e11d"
+    },
+    "caucasus_chain_cliff": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "7cb469c4a3cae3dd295c"
+    },
+    "athena_owl_scroll": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "758a0b49a3a37fec7595"
+    },
+    "poseidon_trident_waves": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5362fc73f04afeadb87e"
+    },
+    "apollo_golden_lyre_sun": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "b819cf3e5a9037bc2c72"
+    },
+    "persephone_pomegranate_wheat": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "ecc3d5bc7346d88868c9"
+    },
+    "medusa_mirror_labyrinth_shield": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d60230c40289e65ace8a"
+    },
+    "heracles_club_lion_pillars": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "782ddb33ba9671d29889"
+    },
+    "trojan_wooden_horse_galley": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "2fb19855c2228fb2cc13"
+    },
+    "knossos_labrys_bull_fresco": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "2f0efdc7377f1a08fdb2"
+    },
+    "linear_b_clay_tablet_seal": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "ba59a73a01687b3e5a82"
+    },
+    "thera_volcano_caldera_tsunami": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "8289a26c42b2708b6eda"
+    },
+    "phoenician_cedar_ship_scrolls": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "8a3b32dca2bbff5cfc7a"
+    },
+    "greek_altar_sacrifice_temple": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "a8ece672246059f0a241"
+    },
+    "gorgoneion_terracotta_shield_mask": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "05512207d6286fa6c91b"
+    },
+    "mesopotamia_ziggurat_ark_tablet": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "f9b4d2c89f695626b277"
+    },
+    "uruk_ishtar_gate_cedar_stele": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "4cdcd8a3ce1a347c4d3d"
+    },
+    "egypt_nile_osiris_horus_pylon": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "1bc6e2a310b89c2aed81"
+    },
+    "maat_feather_heart_scale_papyrus": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "e75a5454dbf96562f551"
+    },
+    "norse_yggdrasil_fimbulwinter_sunwolf": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "de1f443bcab762347dc3"
+    },
+    "viking_drakkar_odin_rune_well": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "d120d034e30e9b89338c"
+    },
+    "indian_ocean_dhow_pepper_compass": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "0fd26e57bb49390eef71"
+    },
+    "chili_pepper_terraces_porcelain_bowl": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "1a1583854ecd9df170e5"
+    },
+    "andean_potato_sweet_potato_basket": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "cfa19630ca47c4423206"
+    },
+    "manila_galleon_potosi_silver_pesos": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "d2b10b98b439c556c756"
+    },
+    "mocha_coffee_pot_roaster_cup": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "13082119ae5292b46cd4"
+    },
+    "canton_clipper_tea_chest_teacup": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "471edb1d4f9ef692a9b6"
+    },
+    "nutmeg_banda_voc_ship_island": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "f4281a96d8413bc5d7ea"
+    },
+    "tomato_vine_pewter_pasta_plate": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "fdcb7dffaaa78def5ace"
+    },
+    "maize_cob_nixtamal_stone_metate": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "bd534a824e78a43eef55"
+    },
+    "aztec_cacao_pod_frother_chocolate": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "93e49481756d8977b4ec"
+    },
+    "atlantic_salt_cod_rum_barrel_schooner": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "7db4e30d1ecc017e83cc"
+    },
+    "citrus_lemon_sauerkraut_appert_jar": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "c7e2f8ddf9e27ac64665"
+    },
+    "zigong_bamboo_salt_derrick_cauldron": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "cbea4f477eaa7096a5d8"
+    },
+    "tea_horse_caravan_compressed_brick_butter_churn": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "e24cc39a7302c970ce64"
+    },
+    "soy_sauce_courtyard_bamboo_vats_koji_beans": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "bf75cae249912fb6f034"
+    },
+    "aged_cheese_wheels_neolithic_strainer_churn": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "e5ec63363acce3e004ea"
+    },
+    "roman_garum_amphora_mosaic_southeast_fish_vat": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "13dd9387b6f8265269c3"
+    },
+    "sourdough_hearth_loaf_sumerian_beer_straw_jar": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "8bf58d05889392ab36c8"
+    },
+    "mulberry_silkworm_cocoon_loom_bamboo_staff": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "dafed3e7ac5f42676cde"
+    },
+    "tyrian_murex_shells_purple_toga_flask": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "5e8f1ef9354e99b87436"
+    },
+    "indigo_dye_vat_blue_calico_riveted_jeans": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "7030f9a02a708ff4461c"
+    },
+    "cotton_boll_indian_chintz_spinning_jenny": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "e0a72fb23fe496c485b5"
+    },
+    "prickly_pear_cochineal_crimson_coat_mortar": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "1ab6b56cb2389affb355"
+    },
+    "flax_linen_wool_spindle_nylon_parachute": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "a5217000a6069a363966"
+    },
+    "venetian_crimson_velvet_bobbin_lace_ruff_scroll": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "b059fa5386341bd66370"
+    },
+    "beaver_pelt_tricorn_top_hat_mercury_jar": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "2c48b479ee2b3a84f240"
+    },
+    "arsenic_emerald_gown_whalebone_corset_apothecary": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "043e684beb0b51dcb8d1"
+    },
+    "khaki_trench_coat_camouflage_helmet_binoculars": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "7f5c7292890125b7eb20"
+    },
+    "jacquard_punched_card_loom_binary_brocade": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "425f79a81b4f896c3cd8"
+    },
+    "treadle_sewing_machine_shipping_container_tshirt_globe": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "480a0df238a9c446abc6"
+    },
+    "babylonian_sexagesimal_sundial_french_decimal_clock": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "7861c7753237d0a8d65b"
+    },
+    "mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "d1c82be53fe1c3793c0b"
+    },
+    "medieval_verge_escapement_bell_tower_pocket_watch": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "46f11b5620ab21e24fcb"
+    },
+    "pacioli_double_entry_ledger_voc_share_tulip_bulb": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "d9340dbfbdb0cd895965"
+    },
+    "song_jiaozi_woodblock_sycee_silver_dengzi_scale": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "0742549f44d579f10034"
+    },
+    "harrison_marine_chronometer_steam_railway_timezone_clock": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "4cea0b187ccaf057bf38"
+    },
+    "norman_bayeux_tapestry_royal_feast_scroll": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "4c8220cb00a6f12ae891"
+    },
+    "indo_european_spoked_chariot_language_tree": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "fae320086051f0009467"
+    },
+    "maya_dresden_codex_stepped_glyph_stele": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "4dd65ab78a9f8f8e6408"
+    },
+    "inca_knotted_khipu_indus_unicorn_seal": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "d7151eeb6b1003182da2"
+    },
+    "vigesimal_tally_body_counting_scroll": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "3bc85b0b6742b5edbdf5"
+    },
+    "hunminjeongeum_vocal_anatomy_woodblock": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "9c437642e0fac4732808"
+    },
+    "yoruba_talking_drum_acoustic_canyon": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "e95ae2a498d062676940"
+    },
+    "arctic_sea_ice_ethnobotany_herbarium": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "0b2a140ec9763f7797e3"
+    },
+    "kos_asclepius_rod_olive_tree_hippocratic_scroll": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "c8a1c6adfd311d205b64"
+    },
+    "medieval_barber_surgeon_pole_bloodletting_bowl_lancet": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "86451787ccdc0a39a9d9"
+    },
+    "vesalius_anatomical_folio_skeleton_magnifying_quill": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "1d47469f44aecf2d9909"
+    },
+    "song_tiansheng_acupuncture_bronze_figure_wax_water": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "eed10823dec813b83449"
+    },
+    "laennec_rolled_paper_wooden_stethoscope_pocket_watch": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "aaefd271de46093f91ff"
+    },
+    "morton_ether_glass_inhaler_dome_surgical_lamp": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "a164a8f4f237e4e0cf2f"
+    },
+    "venice_quarantine_plague_mask_broad_street_pump": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "5916c305db0eed79c778"
+    },
+    "versailles_perfume_pomander_bazalgette_brick_sewer_strap": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "1d791510c3ed0cf4bb01"
+    },
+    "haussmann_boulevard_facade_venice_alder_piles_steel_elevator": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "8ec9b2ce184294853795"
+    },
+    "mercator_rhumb_globe_brass_theodolite_pundit_beads": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "422091b14270fa6d5c52"
+    },
+    "four_color_passports_coastal_cannon_diplomatic_pouch": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "0bcd03d935fbeb583863"
+    },
+    "airport_control_tower_magnetic_runway_compass_suitcase": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "14a895b4d8fdbf160abc"
+    },
+    "murano_mercury_mirror_reading_spectacles_ice_block_tongs": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "5b3df3cc49c9078a8f89"
+    },
+    "medieval_chained_codex_academic_mortarboard_movable_type": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "703dd5cc388288bbf9b2"
+    },
+    "empire_state_airship_mast_oval_cabin_window_orange_black_box": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "591a18a0ac0060ca1ace"
+    },
+    "british_fused_three_pin_plug_arabian_dallah_pioneer_wagon": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "91c8b56e82ccc551236e"
+    },
+    "astragalus_knucklebones_chess_queen_ace_of_spades_dice": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "891e02c72712f902449c"
+    },
+    "bronze_typhoon_signal_mast_pombaline_timber_cage_flood_pillars": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "e0a24045381907838a1f"
+    },
+    "turkish_agglutinative_ivory_tiles_evil_eye_tulip": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "8c5569a40305d8112033"
+    },
+    "voc_spice_ledger_batavia_jar_rangaku_scalpel": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "56409ed41ee87be9dc9e"
+    },
+    "tonogenesis_bronze_bell_pitch_contour_quoc_ngu_folio": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "4fba96b3141286221836"
+    },
+    "behistun_cliff_relief_cuneiform_clay_prism_wax_envelopes": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "6d9c8fc9735c93bf39d5"
+    },
+    "arabic_triliteral_brass_astrolabe_algebra_codex": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "9562fec72cc969626537"
+    },
+    "panini_palm_leaf_sutra_devanagari_phonetic_grid": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "5e79801850421b322f6b"
+    },
+    "austronesian_outrigger_canoe_star_compass_swahili_dhow": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "81fde92941bb049ac981"
+    },
+    "ashoka_sandstone_pillar_bactrian_coins_brahmi_tree": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "52d01332c09a0f95559a"
+    },
+    "greek_abecedarium_amphora_hebrew_revival_lexicon_desk": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "d855b70d78dac4509ead"
+    },
+    "finnish_birch_kantele_spatial_case_wooden_lockbox": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "901146484d9af51011e3"
+    },
+    "sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "2bb050356aa540b4e6ce"
+    },
+    "hattusa_hittite_cuneiform_tablet_saussure_prism": {
+      "asset_kind": "composite_platter",
+      "reuse_policy": "exact_source_episode_only",
+      "status": "approved_direct_use",
+      "revision": "ae7480cbe6a61faac20b"
+    },
+    "mycenaean_linear_b_clay_tablet_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6fe840e491ed9075b999"
+    },
+    "european_barber_surgeon_striped_pole_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "53512efea03a66e8ae74"
+    },
+    "north_american_willow_hoop_beaver_pelt_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "bed926f500d854dce0f6"
+    },
+    "antikythera_bronze_gear_computer_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "813d50a4041a9597296f"
+    },
+    "zhang_heng_seismoscope_pendulum_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "6e09046f491bc6845ca0"
+    },
+    "architeuthis_kraken_giant_squid_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "5647f368baa894e74597"
+    },
+    "lycurgus_dichroic_cup_emerald_front": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "4d819f6e6d2f0dba1979"
+    },
+    "lycurgus_dichroic_cup_ruby_backlit": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "4a44a4486f97f12b97c3"
+    },
+    "goujian_bimetallic_diamond_bronze_sword": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0bf8e4562e67ce8602d9"
+    },
+    "rapa_nui_walking_moai_monolith": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "671fdad98ec27ed0e4e8"
+    },
+    "victorian_beaver_felt_top_hat_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "32e6147f6be6b6506ffb"
+    },
+    "hatter_mercury_nitrate_apothecary_jar_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "f58a0c80e9f92c7f02db"
+    },
+    "barber_surgeon_brass_bloodletting_basin_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6d4259368d70b699a7a8"
+    },
+    "industrial_brass_pocket_watch_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "ab9a3f666171e44a56f6"
+    },
+    "greenwich_meridian_brass_globe_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "dc0ba7207d3fa9b4283e"
+    },
+    "london_broad_street_cholera_pump_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "b0e66e1950407637ef27"
+    },
+    "synthetic_nylon_canopy_parachute_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "176155be5ce70b645b70"
+    },
+    "tall_ship_billowing_sails_galleon_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0178e251cf04e75ef2de"
+    },
+    "polynesian_outrigger_star_canoe_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "35ec376085da3355d3d7"
+    },
+    "eurasian_spoked_bronze_chariot_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "6164f4741b6868313260"
+    },
+    "steam_locomotive_connecting_rod_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "698efa3243b885133c88"
+    },
+    "zeppelin_airship_jet_fuselage_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "344937dd75f002ff327c"
+    },
+    "medieval_verge_escapement_clock_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "3a83e9b7f074f05123cd"
+    },
+    "armillary_precession_astrolabe_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "9e9e07a21a32877db351"
+    },
+    "historical_dengzi_balance_scale_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "e0ea1513775573bc575e"
+    },
+    "jacquard_drawloom_shuttle_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "62a18aaa5681a9e0f973"
+    },
+    "gutenberg_movable_type_press_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "ec6b09fa2accbe2db6ea"
+    },
+    "zigong_bamboo_derrick_pulley_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "b747ea1903f387617dff"
+    },
+    "alembic_distillation_furnace_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "e86d12824b0c679d2ba3"
+    },
+    "brass_optical_microscope_loupe_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c836835aa533996e2575"
+    },
+    "vocal_tract_phonetic_wheel_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "19dfe1baac6f50563f35"
+    },
+    "talking_drum_acoustic_wave_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "99841cbb71a5c5d213f1"
+    },
+    "rosetta_cipher_decipherment_wheel_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "65512f199b5d545c3f4f"
+    },
+    "pombaline_seismic_damper_arch_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c0edeecc5a05e5b609c8"
+    },
+    "dutch_drainage_windmill_gate_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "2cee230762840eaa4ed3"
+    },
+    "archaeological_trench_hoist_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "af4c4a4b32f02b80d68d"
+    },
+    "winged_griffin_fossil_skeleton_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "ad519580ced280e6ff7e"
+    },
+    "nine_tailed_mythic_totem_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "1319f4aeaf3a4057cd24"
+    },
+    "terracotta_warrior_grey_clay_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "1e0bf544d91cdc95a9ff"
+    },
+    "terracotta_warrior_polychrome_lacquer_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "3b54ddf25cfa343739c4"
+    },
+    "herculaneum_charred_papyrus_carbon_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5e33149b0ea6f1a38cfc"
+    },
+    "herculaneum_virtual_unwrapped_greek_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "3acbedd2da00c0f6a990"
+    },
+    "pleistocene_dragon_bone_fossil_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ac575db5d055b92d04a0"
+    },
+    "shang_inscribed_oracle_scapula_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "6fc42e3fea95f0acf97e"
+    },
+    "sealed_sumerian_clay_bulla_envelope": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c0f22674caa93450c972"
+    },
+    "xray_sumerian_bulla_accounting_tokens": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "04d7afb79b6334d2f745"
+    },
+    "gilded_egyptian_sarcophagus_outer_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ef392e2af0cb87134943"
+    },
+    "ct_scan_mummy_heart_scarab_amulets_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "051a80fa475496091986"
+    },
+    "seabed_coral_encrusted_concretion_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e2461f1c35d9ee73f4b6"
+    },
+    "bronze_age_oxhide_copper_cobalt_ingot_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ed50773688749af9b1dc"
+    },
+    "hetian_river_crusted_jade_pebble_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "8803903bfe7cbb6027cd"
+    },
+    "carved_translucent_dragon_jade_bi_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "522c9adc23403ab0d504"
+    },
+    "erupting_sacred_stratovolcano_cone_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "78a1c5a130d06c6e4f44"
+    },
+    "collapsed_sapphire_caldera_crater_lake_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5fd1d10500ccc58da6fb"
+    },
+    "sicilian_dwarf_elephant_nasal_skull_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "827f06362fe3b0d4bd1b"
+    },
+    "bronze_one_eyed_cyclops_giant_mask_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ba293e814544b3da909e"
+    },
+    "proto_sinaitic_horned_ox_alep_glyph": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a3b334f30eccbb9322bb"
+    },
+    "inverted_roman_capital_letter_a_tablet": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "0b7b53670e01e0e11556"
+    },
+    "pitch_sealed_reed_foundling_basket_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "58e757cccef6c8a6a56d"
+    },
+    "imperial_gold_crown_mandate_seal_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a9e0b65c4b7d557d009c"
+    },
+    "inverted_fata_morgana_phantom_ship_mirage": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "377b26da0f47c9dc5fd7"
+    },
+    "refracted_cape_merchant_sailing_vessel": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "fa709ee1dc46d1748e9d"
+    },
+    "anaerobic_yellow_green_leuco_indigo_cloth": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "92939f600d596ba898f5"
+    },
+    "air_oxidized_deep_indigo_denim_cloth": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b459df9e321e91f3b413"
+    },
+    "aztec_frothy_chili_cacao_terracotta_jar": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "bf4ee3fe52d1147d2462"
+    },
+    "molded_dutch_alkalized_milk_chocolate_bar": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f1e54cff4978f6cd2ad8"
+    },
+    "raw_pellagra_bound_niacin_maize_cob": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "6a940d06711d7132c2db"
+    },
+    "wood_ash_nixtamalized_golden_masa_pot": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "9131cc80fb7bbf16dd4a"
+    },
+    "cochineal_scarlet_gold_braid_redcoat": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "37d329755e499ca0f51a"
+    },
+    "smokeless_powder_khaki_cubist_trench_coat": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "48635fab661e3680c33a"
+    },
+    "mercator_giant_greenland_projection_chart": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ffb955a68ee4d16e0f5c"
+    },
+    "equal_area_true_scale_africa_greenland_gore": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "bd6a28aed2841000e446"
+    },
+    "venetian_miasma_herb_beak_mask_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "39a330e306b122b65b45"
+    },
+    "john_snow_broad_street_cholera_dot_grid_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "35ce66d895d2ea745251"
+    },
+    "persian_chaturanga_diagonal_vizier_piece": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "496f2b57e45b78913efe"
+    },
+    "renaissance_all_directional_chess_queen_crown": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "88cd7d13f1035f703a28"
+    },
+    "smoking_tallow_whale_oil_chamber_lamp": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "67bc76e482e2e10c5b3d"
+    },
+    "glowing_filament_glass_incandescent_bulb": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "76eb2dc48b4f369d5d82"
+    },
+    "royal_wax_sealed_parchment_safe_conduct": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "74d3120bc66d904b6327"
+    },
+    "icao_four_color_chip_modern_passport": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c3cedb0b9dddc7ae95c2"
+    },
+    "warring_states_cord_bound_bamboo_slips": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "cfefc2ac83daf0c0b938"
+    },
+    "stitched_rag_paper_scholarly_codex": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "24319b58f91dfcb3c6cc"
+    },
+    "olympian_laurel_charter_stele": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d830552bab752126b058"
+    },
+    "persephone_ruby_pomegranate_fruit": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4e28df5aad91b532e17b"
+    },
+    "minoan_knossos_double_labrys_axe": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "68f8dfb48591369090bd"
+    },
+    "hittite_kumarbi_cuneiform_stele": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e6e1829017300699c575"
+    },
+    "mesopotamian_stepped_ziggurat_tower": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0ee13a3c59fa1dd6ce60"
+    },
+    "egyptian_ostrich_feather_of_maat": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5595f30a6322873cf734"
+    },
+    "nordic_carved_runestone_fimbulwinter": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5da7e5d653bbbf327c43"
+    },
+    "malabar_black_peppercorn_vine_cluster": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0a35f277accf99270119"
+    },
+    "ming_ornamental_crimson_chili_pot": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e9988f263c7abf84c0c4"
+    },
+    "potosi_spanish_piece_of_eight_coin": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "aab308bc5338f947566d"
+    },
+    "mocha_long_spout_brass_coffee_pot": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9a2ed68f2452e58bdfe5"
+    },
+    "north_atlantic_salted_cod_oak_barrel": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "3b6b8ea4b719cc9ac7a8"
+    },
+    "yunnan_compressed_tea_horse_brick": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "078b3ae6cbf5a51a8c20"
+    },
+    "east_asian_koji_soy_fermentation_vat": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6edfa3edf27659d91e42"
+    },
+    "neolithic_pierced_clay_cheese_strainer": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "c8c9c247cd61e42372b7"
+    },
+    "byzantine_hollow_silkworm_bamboo_staff": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "f136366178dae8335860"
+    },
+    "mediterranean_spiny_murex_purple_shell": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "891955aaf8ee53258853"
+    },
+    "indian_block_printed_chintz_cotton_boll": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e836ca876aab7faa4bf7"
+    },
+    "flemish_bobbin_lace_ruff_collar": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "cce4afaa359b0828f5ba"
+    },
+    "bitter_seville_orange_blue_porcelain": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "229ea1d74970e9046dee"
+    },
+    "cardinal_north_rosewood_pocket_compass": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "58204472813065cf7072"
+    },
+    "rosetta_royal_ptolemy_cartouche_stele": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "a4c64809d362c2d26e46"
+    },
+    "anglo_norman_bayeux_feast_shield": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4c3f60f616878535ce11"
+    },
+    "andean_knotted_cord_khipu_register": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "871a3db63a0393820ecb"
+    },
+    "maya_jade_stepped_glyph_codex_stele": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9bad9c4e06c781cc8643"
+    },
+    "arctic_sea_ice_inuktitut_snow_knife": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "67108eb0d7c29907132b"
+    },
+    "behistun_trilingual_wax_seal_prism": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "ed67979af21f4d9b344e"
+    },
+    "ashoka_lion_brahmi_sandstone_pillar": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "1ea08cc6d5c3a3bba018"
+    },
+    "finnish_kantele_thai_stele_lexicon": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "a938485c62ec66eee030"
+    },
+    "babylonian_sexagesimal_sundial_disk": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "38498dd8ad93cd6dee7a"
+    },
+    "lydian_electrum_roaring_lion_stater": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "c3d8c96439e647d3c935"
+    },
+    "venetian_voc_wax_sealed_stock_share": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "3a0f091bee4a4eeabb5c"
+    },
+    "asclepius_serpent_staff_hippocratic_scroll": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "f898220d8e38b7e7821e"
+    },
+    "northern_song_tiansheng_acupuncture_bronze": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "fbc9b14f6b7ea34dd135"
+    },
+    "deir_el_medina_limestone_absence_ostracon": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "012d3eacd73f2896b413"
+    },
+    "roman_pozzolana_marine_concrete_pier": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e4f23215b5b7d58a1c7b"
+    },
+    "sanxingdui_gilded_bronze_sacred_sun_tree": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "a50760e8c86644821346"
+    },
+    "tutankhamun_meteoritic_iron_gold_dagger": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6153167d565e8a422373"
+    },
+    "pre_qin_wuzang_shanjing_mineral_compass_map": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "bd15e3d79c8586a285c6"
+    },
+    "green_sahara_tassili_swimmer_rock_slab": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "49251a78f0b4eabb4b38"
+    },
+    "muisca_el_dorado_gold_votive_raft": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0e11c5ae33b58801b7f4"
+    },
+    "izumo_buried_ritual_bronze_sword_hoard": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "fe5aa7264e5bffffe083"
+    },
+    "angkor_wat_hydraulic_baray_lotus_tower": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e9aa3833ab38b95a0c67"
+    },
+    "helgo_viking_bronze_buddha_lapis_ring": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "a071ce41a9801c178659"
+    },
+    "otzi_alpine_copper_axe_peat_bog_cap": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9ff2e6876f0659a3c469"
+    },
+    "amesbury_archer_beaker_voyager_golden_disc": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "1f7e6bb4391bc6a083e7"
+    },
+    "versailles_pomander_cummings_s_trap_pipe": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6dc1a01048094c72f07e"
+    },
+    "amsterdam_narrow_canal_gable_facade_house": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "c53eac070970783410b5"
+    },
+    "himalayan_pundit_hundred_bead_survey_rosary": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "45edf2ffe4bd151fd908"
+    },
+    "malcom_mclean_corrugated_intermodal_container": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e2461f1c35d9ee73f4b6"
+    },
+    "boston_pine_sawdust_crystal_ice_block": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "77e6baeeb746cfacb731"
+    },
+    "medieval_iron_chained_vellum_library_codex": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0e29aedad2cde3a0b3ae"
+    },
+    "aviation_high_visibility_flight_recorder_box": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "40f977d657c74e888fe2"
+    },
+    "british_bs1363_fused_three_pin_brass_plug": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "bdd8f074b6e4e39fcde0"
+    },
+    "pascal_bone_dice_spade_ace_weiqi_bowl": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e7b848e647d772a89fd9"
+    },
+    "hong_kong_bronze_typhoon_signal_no8_cone": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "38024caf8bac22d8d0f1"
+    },
+    "chaco_canyon_1054_supernova_crescent_petroglyph": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "2c70b47944c1d660d07f"
+    },
+    "luban_interlocking_mortise_tenon_wood_lock": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "c85a43850b152fddbcfb"
+    },
+    "penglai_cinnabar_ganoderma_lucidum_lingzhi": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "163f49def7099806f300"
+    },
+    "delphi_omphalos_stone_tripod_laurel_vapor": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e3cf776752ebb3b4abcd"
+    },
+    "ugarit_baal_lightning_spear_bronze_statuette": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5725d339060f7e4c0c6a"
+    },
+    "strait_of_messina_dugong_seagrass_bioluminescence": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "eb9a44252306d177f6a9"
+    },
+    "chaos_prometheus_pandora_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "61ae23a9b6eeabeef40a"
+    },
+    "chaos_prometheus_pandora_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "09c6e55d20cdc350bea1"
+    },
+    "olympians_pantheon_charter_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "eb18527f43bef4f593de"
+    },
+    "olympians_pantheon_charter_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "870d5b6c3a08637dc6ff"
+    },
+    "olympians_pantheon_charter_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "97de9f527216867d77bc"
+    },
+    "underworld_persephone_orpheus_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "1547b6a7c9a8b06ea781"
+    },
+    "underworld_persephone_orpheus_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "cdbb602e7ae438d8444b"
+    },
+    "underworld_persephone_orpheus_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ab4840f2516e8d20adf6"
+    },
+    "heroes_perseus_theseus_heracle_536a_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0efdb4668e75956f39f9"
+    },
+    "heroes_perseus_theseus_heracle_536a_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d2a3c8b38976ba3b0b32"
+    },
+    "heroes_perseus_theseus_heracle_536a_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "97c8ffaa8c485a53c1c2"
+    },
+    "trojan_war_odyssey_homecoming_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "5e43c8a1613b3bb53ee7"
+    },
+    "trojan_war_odyssey_homecoming_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "67bc76e482e2e10c5b3d"
+    },
+    "trojan_war_odyssey_homecoming_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "76eb2dc48b4f369d5d82"
+    },
+    "knossos_labyrinth_minotaur_arc_081f_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "aa8b81c1f8fe297f851c"
+    },
+    "knossos_labyrinth_minotaur_arc_081f_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "3f8af09257a71aef25e3"
+    },
+    "knossos_labyrinth_minotaur_arc_081f_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "db6efd4c7580a14763ef"
+    },
+    "zeus_marriages_indo_european_s_3650_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "76fdbe258a10edfafe93"
+    },
+    "zeus_marriages_indo_european_s_3650_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "70b9bcca7718af0db852"
+    },
+    "thera_eruption_titanomachy_atl_122c_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "7792f9d176de9523f8ef"
+    },
+    "near_eastern_transmission_hesi_7861_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "751c3c5d6e0922662567"
+    },
+    "near_eastern_transmission_hesi_7861_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "fa24dc68121c50c3d7fc"
+    },
+    "near_eastern_transmission_hesi_7861_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "38d0424006531050160b"
+    },
+    "prometheus_sacrifice_medusa_ap_9e13_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0cef0b2e834e57b5160a"
+    },
+    "prometheus_sacrifice_medusa_ap_9e13_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "79821cb4c8bcef8cdac5"
+    },
+    "prometheus_sacrifice_medusa_ap_9e13_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "fdb8ab36ace62f029232"
+    },
+    "mesopotamia_flood_tablet_tigri_f257_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "734b0d4a4810b3451e85"
+    },
+    "mesopotamia_flood_tablet_tigri_f257_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d97137ee09e8afa401b8"
+    },
+    "gilgamesh_cedar_expedition_mor_48af_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "50589a1cb606dc8a1430"
+    },
+    "gilgamesh_cedar_expedition_mor_48af_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "16b157097591dfc4f8ff"
+    },
+    "gilgamesh_cedar_expedition_mor_48af_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "52127fc45a4bf4317c38"
+    },
+    "egypt_osiris_resurrection_nile_143d_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "86be94c90aa68f60d8b3"
+    },
+    "maat_feather_heart_judgment_et_c1f9_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "b8593776e99ed040f3b3"
+    },
+    "odin_eye_sacrifice_comparative_7439_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "76c54fa3b8d7c993e65f"
+    },
+    "odin_eye_sacrifice_comparative_7439_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ce4d2e293aa6aa3ece12"
+    },
+    "odin_eye_sacrifice_comparative_7439_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c3ad2f6bcfe2fe16e0df"
+    },
+    "chili_pepper_ming_bonsai_to_sa_eb55_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "385f9cb40f756c8ac9e2"
+    },
+    "potato_sweet_potato_demographi_d9ca_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "e28b610d6c578eebe02d"
+    },
+    "potosi_silver_manila_galleon_m_04e1_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "80e73a5932a79efc5e0a"
+    },
+    "potosi_silver_manila_galleon_m_04e1_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e78dfc6ef0d5b17b13af"
+    },
+    "tea_sugar_clippers_global_tabl_8a3a_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4bee3ba17a33a2601d25"
+    },
+    "nutmeg_banda_islands_manhattan_5fbe_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "a2272c283a48c1c5f59d"
+    },
+    "nutmeg_banda_islands_manhattan_5fbe_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "24a9eaf17a635d7a262e"
+    },
+    "nutmeg_banda_islands_manhattan_5fbe_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f972470fb1ffb01e44b6"
+    },
+    "tomato_pewter_lead_neapolitan__a6a7_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "93435056938f9ef2fbde"
+    },
+    "maize_nixtamalization_pellagra_c7fd_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "02f0782979ffafdbf53b"
+    },
+    "atlantic_salt_cod_rum_maritime_6974_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a4cf6566eaf1f64d8f9f"
+    },
+    "atlantic_salt_cod_rum_maritime_6974_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b6d8e453aad3e20c8de7"
+    },
+    "lemon_scurvy_trial_canning_gra_56e6_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "dee8f3feacd27a0e9210"
+    },
+    "lemon_scurvy_trial_canning_gra_56e6_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d4798894453c185d2ef3"
+    },
+    "lemon_scurvy_trial_canning_gra_56e6_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "85c07573e583ba6f2a6a"
+    },
+    "salt_monopoly_bamboo_well_gabe_c208_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ee1d710632ddf8cc9844"
+    },
+    "salt_monopoly_bamboo_well_gabe_c208_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "39ce6da7eb8f6880556f"
+    },
+    "salt_monopoly_bamboo_well_gabe_c208_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "c8e110501f101028fed8"
+    },
+    "tea_horse_road_brick_tea_carav_b68f_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "28f3b2190ac9789960c7"
+    },
+    "tea_horse_road_brick_tea_carav_b68f_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "57cad3033e0bb3a3928a"
+    },
+    "tea_horse_road_brick_tea_carav_b68f_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "18cedad532a6da01e8a5"
+    },
+    "soy_sauce_koji_mold_east_asian_c729_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "61ae23a9b6eeabeef40a"
+    },
+    "soy_sauce_koji_mold_east_asian_c729_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e98607a7e3f1937c87a7"
+    },
+    "soy_sauce_koji_mold_east_asian_c729_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "4ea9d0f42ac7eaad8fbc"
+    },
+    "cheese_lactase_neolithic_strai_74db_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "a1b18204b169d3192233"
+    },
+    "cheese_lactase_neolithic_strai_74db_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "9cf8e3c473f5a32fb860"
+    },
+    "cheese_lactase_neolithic_strai_74db_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "44647b6ba7c62ca6ad51"
+    },
+    "silk_cocoon_monopoly_byzantine_d30a_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b7d28a5f861753fd4fb4"
+    },
+    "silk_cocoon_monopoly_byzantine_d30a_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "8c6bd3eda19968878a87"
+    },
+    "cotton_calico_ban_spinning_jen_7544_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "7e84375275a99ace4908"
+    },
+    "cotton_calico_ban_spinning_jen_7544_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "7dd0b5ce51cc319db47b"
+    },
+    "sumptuary_laws_venetian_velvet_ddc6_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "599012ca005276e29894"
+    },
+    "beaver_felt_hat_fur_trade_merc_fd73_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "5a8deabeb96c8ccb50f2"
+    },
+    "beaver_felt_hat_fur_trade_merc_fd73_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "af0e6dff7ae18fdd4489"
+    },
+    "beaver_felt_hat_fur_trade_merc_fd73_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "54178bb35f51a7735ac2"
+    },
+    "arsenic_emerald_gown_whalebone_7232_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "be0a94311e4156e668ac"
+    },
+    "redcoat_to_khaki_trench_coat_c_62cf_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c0e517757fec3a226ad9"
+    },
+    "jacquard_punched_card_loom_bin_6aed_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "8e6b5f44afd07c9f9a92"
+    },
+    "jacquard_punched_card_loom_bin_6aed_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "7efa122e6e318959d8bc"
+    },
+    "cha_vs_tea_linguistic_routes_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "e501ab11c1cf34ada1c4"
+    },
+    "cha_vs_tea_linguistic_routes_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "7311f563a985effa5427"
+    },
+    "cha_vs_tea_linguistic_routes_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "71fd546cce9de8191cff"
+    },
+    "orange_porcelain_mediterranean_64df_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "3894a9519fa8b56e6983"
+    },
+    "orange_porcelain_mediterranean_64df_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "dbec1c17b5c3d662c76e"
+    },
+    "orange_porcelain_mediterranean_64df_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5b174a31a09200f2ee82"
+    },
+    "homer_wine_dark_sea_color_evol_a18b_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "3915a07380144ea6da57"
+    },
+    "homer_wine_dark_sea_color_evol_a18b_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b0e6a7457b8662a7dd44"
+    },
+    "homer_wine_dark_sea_color_evol_a18b_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "340ed6eb805c445b136f"
+    },
+    "no_left_or_right_cardinal_comp_4885_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "d214c06be761f32fe94e"
+    },
+    "no_left_or_right_cardinal_comp_4885_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d78ea4ff9a561bf8ba10"
+    },
+    "no_left_or_right_cardinal_comp_4885_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b376eefb75e3452548d0"
+    },
+    "sinai_ox_to_alphabet_origins_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "45cff77850725d20cfba"
+    },
+    "sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "3e6145205e04285230a3"
+    },
+    "sexagesimal_babylonian_sundial_8b3d_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f0fd80f0005687b4b460"
+    },
+    "sexagesimal_babylonian_sundial_8b3d_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "0b943253a3cb1f602a42"
+    },
+    "clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "9576c33b4fe3fa556622"
+    },
+    "song_jiaozi_paper_money_sycee__5e00_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "be09ff609e81a969fd5f"
+    },
+    "song_jiaozi_paper_money_sycee__5e00_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5a66a824e8d7a0040a2c"
+    },
+    "harrison_chronometer_railway_c_e54a_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a4cf6566eaf1f64d8f9f"
+    },
+    "harrison_chronometer_railway_c_e54a_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "7d1278867ba2a99f7e35"
+    },
+    "cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "778e80b8d1e7bc8a8154"
+    },
+    "cow_vs_beef_norman_conquest_sp_7f6a_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "ca585b927fffeff7c01f"
+    },
+    "grimms_law_proto_indo_european_15b0_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d47cf566426910821633"
+    },
+    "vertical_time_aymara_accident__a119_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "9a7fe6509ad1d4062609"
+    },
+    "vertical_time_aymara_accident__a119_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "766cc8da660298c137ed"
+    },
+    "cold_war_maya_codex_knorozov_d_07eb_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "1eb8263a854a1890df33"
+    },
+    "cold_war_maya_codex_knorozov_d_07eb_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e07af7b60637873e833e"
+    },
+    "pronouns_of_power_tv_distincti_151c_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "d060c5aa4712fdf75633"
+    },
+    "pronouns_of_power_tv_distincti_151c_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "83485c3710429260d8b8"
+    },
+    "pronouns_of_power_tv_distincti_151c_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "0ffad5122594939414ce"
+    },
+    "whistled_speech_talking_drums__00ee_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "55f6ed0880f14a98a5db"
+    },
+    "whistled_speech_talking_drums__00ee_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ee1530164704a3ce5f02"
+    },
+    "pidgin_creole_nicaraguan_sign__89e3_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "90bd7fcc317618c09f2e"
+    },
+    "pidgin_creole_nicaraguan_sign__89e3_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "82b2feed7053b394eef5"
+    },
+    "pidgin_creole_nicaraguan_sign__89e3_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "67176fa3352a158be57a"
+    },
+    "barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "ee1223d519a912ecf726"
+    },
+    "barber_surgeon_pole_humoral_bl_841d_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c87fda6bf77d76e55b77"
+    },
+    "barber_surgeon_pole_humoral_bl_841d_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e2889c3143959ebb6fac"
+    },
+    "vesalius_padua_gallows_human_a_51e4_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "25ae96fc6e9a69b41407"
+    },
+    "vesalius_padua_gallows_human_a_51e4_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e81a83d07ccb38abce85"
+    },
+    "vesalius_padua_gallows_human_a_51e4_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f9e2ae5caebab826fb77"
+    },
+    "northern_song_tiansheng_bronze_b596_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "cb7e1335fae7feb23fe7"
+    },
+    "laennec_rolled_paper_stethosco_d34f_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "cfefc2ac83daf0c0b938"
+    },
+    "laughing_gas_fairs_to_1846_bos_f902_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c836835aa533996e2575"
+    },
+    "laughing_gas_fairs_to_1846_bos_f902_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c67399ab815ce2c0ceef"
+    },
+    "laughing_gas_fairs_to_1846_bos_f902_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b9b2196ac730c93d883f"
+    },
+    "ea_nasir_copper_complaint_tabl_82d3_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "588f2547da23ba426e3e"
+    },
+    "terracotta_army_fingerprints_q_8b22_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6db6bca6328258fe4ffb"
+    },
+    "pompeii_street_graffiti_social_bac9_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "132ee8f4680b6914e896"
+    },
+    "dunhuang_divorce_deed_cave_han_a54e_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "d144a4d545a54a9cce20"
+    },
+    "goujian_sword_bimetallic_casti_ed69_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "ed1290ed89a9eb3f2d1e"
+    },
+    "goujian_sword_bimetallic_casti_ed69_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "e7ea5fff334cbf25f639"
+    },
+    "goujian_sword_bimetallic_casti_ed69_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "955f7f9a47aa97384497"
+    },
+    "huangdi_chiyou_zhongtiao_coppe_aaf0_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0b92d76a23d394397e16"
+    },
+    "huangdi_chiyou_zhongtiao_coppe_aaf0_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "083fe47ecdda07809abd"
+    },
+    "huangdi_chiyou_zhongtiao_coppe_aaf0_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f7e4b9d75a5060838f93"
+    },
+    "gonggong_buzhou_mountain_terra_7160_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c178ab5e358ad47d0323"
+    },
+    "gonggong_buzhou_mountain_terra_7160_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c3854b72c014594245ad"
+    },
+    "gonggong_buzhou_mountain_terra_7160_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f20d67c159eec6604c03"
+    },
+    "gonggong_buzhou_mountain_terra_7160_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "f17ed3d0af5b387f829d"
+    },
+    "yu_great_flood_lajia_nine_trip_ab22_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c2aab07a4ab60050db41"
+    },
+    "houyi_ten_suns_sanxingdui_sacr_9949_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "babf37accc3db249216f"
+    },
+    "xiwangmu_tiger_teeth_jade_rout_5293_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0cd09ae9087202b0b4cd"
+    },
+    "xiwangmu_tiger_teeth_jade_rout_5293_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "c376baa75524ce05d46f"
+    },
+    "griffin_altai_gold_protocerato_7f61_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f32e08d285cc5eb3a0ac"
+    },
+    "griffin_altai_gold_protocerato_7f61_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5baafbe8f1ec09884738"
+    },
+    "griffin_altai_gold_protocerato_7f61_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "666861e53240d57bf0c0"
+    },
+    "golden_fleece_colchis_alluvial_c5ad_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "93ab7a849d8538606672"
+    },
+    "thunderbolts_meteoritic_iron_t_03fa_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c68fef7b755ea7096bf9"
+    },
+    "thunderbolts_meteoritic_iron_t_03fa_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c4bd9181e52e77d702ec"
+    },
+    "thunderbolts_meteoritic_iron_t_03fa_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "80037a99b3b0e20b43a6"
+    },
+    "four_fiends_demonized_frontier_a3f8_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e9f4033400b824ff7f07"
+    },
+    "kuafu_chasing_sun_gnomon_and_s_d155_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "751c3c5d6e0922662567"
+    },
+    "kuafu_chasing_sun_gnomon_and_s_d155_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "fa24dc68121c50c3d7fc"
+    },
+    "kuafu_chasing_sun_gnomon_and_s_d155_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a4cebcc9246c89bb946d"
+    },
+    "pierced_chest_feathered_folks__c371_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "af0e6dff7ae18fdd4489"
+    },
+    "pierced_chest_feathered_folks__c371_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "26f46f01a96e6d364a73"
+    },
+    "pierced_chest_feathered_folks__c371_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "45bf0f1376bc98a2e6e5"
+    },
+    "nine_tailed_fox_auspicious_tot_a748_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "162f6c02c6a0b75ef1bb"
+    },
+    "nine_tailed_fox_auspicious_tot_a748_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "df6fd437f4911a0fda0a"
+    },
+    "wuzang_shanjing_pre_qin_minera_602f_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c0e517757fec3a226ad9"
+    },
+    "wuzang_shanjing_pre_qin_minera_602f_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "60f5a37b25b6750aa4b1"
+    },
+    "wuzang_shanjing_pre_qin_minera_602f_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "90834f0077019840a987"
+    },
+    "crater_lake_and_submerged_aust_44fc_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6fa2f382a54a64ed7d0b"
+    },
+    "kaali_meteorite_crater_baltic__a02c_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "e501ab11c1cf34ada1c4"
+    },
+    "green_sahara_swimmers_eden_ari_9b13_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c73b458816b77a69a97d"
+    },
+    "green_sahara_swimmers_eden_ari_9b13_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5d3b3e1bc726ad4f7859"
+    },
+    "seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "bf114c704638e94f1e1b"
+    },
+    "seven_sisters_pleiades_100k_ye_a14b_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "07088d23b9219b9f9ca0"
+    },
+    "seven_sisters_pleiades_100k_ye_a14b_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "04581b3edbddcf034d8d"
+    },
+    "moctezuma_quetzalcoatl_post_co_c272_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "98345a61f48a06546581"
+    },
+    "moctezuma_quetzalcoatl_post_co_c272_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a8b66c675cff06a75925"
+    },
+    "rapa_nui_walking_moai_ecocide__716d_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "a2272c283a48c1c5f59d"
+    },
+    "rapa_nui_walking_moai_ecocide__716d_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "24a9eaf17a635d7a262e"
+    },
+    "rapa_nui_walking_moai_ecocide__716d_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ebe5d2a2e7d23bf0c0cf"
+    },
+    "indra_vrtra_sarasvati_paleocha_9c32_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "6608e2ef81ca76ed76e0"
+    },
+    "indra_vrtra_sarasvati_paleocha_9c32_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "929e828aea72462d1e0b"
+    },
+    "indra_vrtra_sarasvati_paleocha_9c32_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "48102a7070eb01633e59"
+    },
+    "indra_vrtra_sarasvati_paleocha_9c32_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "907cfedd4d2a0f3a0cd2"
+    },
+    "deva_vs_ahura_indo_iranian_rel_96e6_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d31a414dad064297d30e"
+    },
+    "king_arthur_post_roman_britain_244c_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "8819cebd1808a378e0aa"
+    },
+    "amazons_scythian_warrior_women_fdb3_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "137d72caeec339cc0b58"
+    },
+    "amazons_scythian_warrior_women_fdb3_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "9d0629b137825ec3f1ef"
+    },
+    "japan_tenson_korin_izumo_bronz_11fe_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "59f9e6802be3cb645ffd"
+    },
+    "japan_tenson_korin_izumo_bronz_11fe_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c6acff3777e713d73e29"
+    },
+    "japan_tenson_korin_izumo_bronz_11fe_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "1efc8c6cd804889168b9"
+    },
+    "assyrian_substitute_king_sacre_7e22_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "fb8ec3781212079b6173"
+    },
+    "mandate_of_heaven_zhou_revolut_4c71_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "85b425be5c276d6e54b8"
+    },
+    "mandate_of_heaven_zhou_revolut_4c71_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d619765a863a80cf3b8c"
+    },
+    "angkor_churning_milk_ocean_lid_b7ed_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "057500b2ebffe994afaf"
+    },
+    "birka_bj581_viking_female_comm_6f34_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "d4306d77be496cb309bf"
+    },
+    "birka_bj581_viking_female_comm_6f34_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "1d06c1bc6104f49bc563"
+    },
+    "birka_bj581_viking_female_comm_6f34_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a8a3ab2234af770c9d40"
+    },
+    "shinichi_fujimura_god_hands_pl_9034_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d2ce68b141a94922b0fe"
+    },
+    "egyptian_401_ushabti_afterlife_1873_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "8a1e08fb2f2c6d9890b8"
+    },
+    "medieval_vampire_burials_sickl_b90b_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "2208b5a831432e919f88"
+    },
+    "medieval_vampire_burials_sickl_b90b_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "4300e69ff4396fa59917"
+    },
+    "medieval_vampire_burials_sickl_b90b_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "da3ae3ab56a91013a508"
+    },
+    "venice_quaranta_giorni_lazaret_96e6_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "d9ec7b5c7caa6c792f1d"
+    },
+    "black_death_labor_scarcity_feu_41e6_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "af4c4a4b32f02b80d68d"
+    },
+    "black_death_labor_scarcity_feu_41e6_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "13dabf1ab6e344cb86fb"
+    },
+    "typhoid_mary_healthy_carrier_p_8e79_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "bdfa2ee847abf4dcc971"
+    },
+    "swill_milk_crisis_pasteurizati_b7ef_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5b071b0ae392683cba3b"
+    },
+    "variolation_cowpox_cold_war_sm_0688_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "bfdff78a2768bd133b22"
+    },
+    "cummings_s_trap_water_seal_flu_82f9_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "284eb6bd5f1201ae81f7"
+    },
+    "cummings_s_trap_water_seal_flu_82f9_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c60a225762a812e788d0"
+    },
+    "cummings_s_trap_water_seal_flu_82f9_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "47b7df0fffe9b8e708b1"
+    },
+    "semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "76c54fa3b8d7c993e65f"
+    },
+    "semmelweis_chlorinated_lime_ha_f588_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ce4d2e293aa6aa3ece12"
+    },
+    "semmelweis_chlorinated_lime_ha_f588_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c3ad2f6bcfe2fe16e0df"
+    },
+    "semmelweis_chlorinated_lime_ha_f588_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "215e47e6453357a1b2b5"
+    },
+    "boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "3a83e9b7f074f05123cd"
+    },
+    "boar_bristle_toothbrush_soap_t_a616_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5c8420ec293ac722dd44"
+    },
+    "haussmann_paris_boulevards_ant_ee4c_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "330466eaaedeae8dbe41"
+    },
+    "haussmann_paris_boulevards_ant_ee4c_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "53c0f6655fe2d4ea0400"
+    },
+    "1666_great_fire_of_london_reje_7a0e_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "4f3ce3a68c66e4d081d9"
+    },
+    "1666_great_fire_of_london_reje_7a0e_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b101b86279290875faa5"
+    },
+    "1666_great_fire_of_london_reje_7a0e_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "8a7c267b1377a7913375"
+    },
+    "marie_tharp_ocean_floor_rift_m_969f_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "cfd59945085d6e0aca09"
+    },
+    "1920_league_of_nations_passpor_de04_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "365cd33a95ef255342a3"
+    },
+    "1920_league_of_nations_passpor_de04_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "227803f9bb6ee7aa3060"
+    },
+    "grotius_free_sea_cannon_shot_r_c0db_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "59f9e6802be3cb645ffd"
+    },
+    "cesar_ritz_ensuite_bathroom_gr_2c96_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "016724543072791846b2"
+    },
+    "vienna_convention_diplomatic_p_a07d_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "7ec997d981871645bd84"
+    },
+    "vienna_convention_diplomatic_p_a07d_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0a543fc442d2d78c516f"
+    },
+    "malcom_mclean_open_source_ship_984e_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "cd736f4ccbda6be3dc72"
+    },
+    "dubai_doha_six_hour_flight_rad_eba2_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "c4f0a5450ee5052c1df4"
+    },
+    "dubai_doha_six_hour_flight_rad_eba2_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "ce2a9e344ce0abd512b9"
+    },
+    "dubai_doha_six_hour_flight_rad_eba2_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a00918696c9ff713e640"
+    },
+    "dubai_doha_six_hour_flight_rad_eba2_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "008e1f838f05736edc15"
+    },
+    "underground_baggage_coaster_rf_7b25_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "866dcdc349be29e1ee19"
+    },
+    "underground_baggage_coaster_rf_7b25_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5674cf649a4d0a5c43c1"
+    },
+    "underground_baggage_coaster_rf_7b25_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "3510bda0f7e510a5fe51"
+    },
+    "iata_three_letter_codes_ord_pe_52fa_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "202b2ffdad0317aac75d"
+    },
+    "iata_three_letter_codes_ord_pe_52fa_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "63796085ff18df7bdcd6"
+    },
+    "iata_three_letter_codes_ord_pe_52fa_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "04c5d8d0a1498a6e8d42"
+    },
+    "wandering_magnetic_north_pole__4767_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a6150f7a04411e6d49ff"
+    },
+    "wandering_magnetic_north_pole__4767_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "01000666be4ef2a10f7e"
+    },
+    "iron_hangars_to_changi_jewel_f_46ed_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0cef0b2e834e57b5160a"
+    },
+    "iron_hangars_to_changi_jewel_f_46ed_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "79821cb4c8bcef8cdac5"
+    },
+    "iron_hangars_to_changi_jewel_f_46ed_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "18fe7e7ade7e884cb666"
+    },
+    "pre_industrial_segmented_bipha_6d62_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "1b325a2e474ea3d6a270"
+    },
+    "hellenes_vs_romioi_modern_gree_9b52_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "92a3d8517eabd8be4b91"
+    },
+    "richardson_64000_human_compute_ba3d_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c60a225762a812e788d0"
+    },
+    "richardson_64000_human_compute_ba3d_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "812fa6a6af1522c78d78"
+    },
+    "grammatical_gender_noun_classe_700c_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d78ea4ff9a561bf8ba10"
+    },
+    "grammatical_gender_noun_classe_700c_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "8be0b297b3a55695a598"
+    },
+    "crab_nebula_1054_guest_star_ch_237c_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c6de729ab848b9eea50f"
+    },
+    "crab_nebula_1054_guest_star_ch_237c_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "38d1204f7f8d614bbde2"
+    },
+    "mithras_tauroctony_precession__1368_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d5e6d7075c929cbd6b3c"
+    },
+    "mithras_tauroctony_precession__1368_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "64efa7beea50717cf6a2"
+    },
+    "thales_585bce_eclipse_halys_ri_59ba_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "1c8761a7c2bb1c403aab"
+    },
+    "thales_585bce_eclipse_halys_ri_59ba_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "4bf6eaf373bbd941ff5b"
+    },
+    "penglai_immortality_herb_ganod_9a88_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "7ec997d981871645bd84"
+    },
+    "shennong_hundred_herbs_tea_det_57aa_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0f5191c566a1c84bafdc"
+    },
+    "shennong_hundred_herbs_tea_det_57aa_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "0c64d0c1394d45649230"
+    },
+    "shennong_hundred_herbs_tea_det_57aa_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "5ef3770a19a5f33beba6"
+    },
+    "phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "d8bd11d9836b849bdd09"
+    },
+    "hierapolis_plutonium_hades_gat_2cfe_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "751c3c5d6e0922662567"
+    },
+    "hierapolis_plutonium_hades_gat_2cfe_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "fa24dc68121c50c3d7fc"
+    },
+    "hierapolis_plutonium_hades_gat_2cfe_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "a4cebcc9246c89bb946d"
+    },
+    "delphi_oracle_pythia_kerna_fau_4f4b_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "57cb5339a1a6095f1075"
+    },
+    "delphi_oracle_pythia_kerna_fau_4f4b_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "9f0b05a49ee170ef3eb8"
+    },
+    "delphi_oracle_pythia_kerna_fau_4f4b_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b10793506fb759ef49a0"
+    },
+    "mount_tai_fengdu_ghost_city_bu_f6d1_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "0147cc8637eb8680e311"
+    },
+    "mount_tai_fengdu_ghost_city_bu_f6d1_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "734b0d4a4810b3451e85"
+    },
+    "mount_tai_fengdu_ghost_city_bu_f6d1_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "4af10211b48750cffc25"
+    },
+    "river_styx_mavroneri_calcite_t_f347_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "162f6c02c6a0b75ef1bb"
+    },
+    "river_styx_mavroneri_calcite_t_f347_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "df6fd437f4911a0fda0a"
+    },
+    "baal_zebul_to_beelzebub_ugarit_3acc_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "588f2547da23ba426e3e"
+    },
+    "baal_zebul_to_beelzebub_ugarit_3acc_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "2c70b47944c1d660d07f"
+    },
+    "baal_zebul_to_beelzebub_ugarit_3acc_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "d49e4fe516512bee8eb1"
+    },
+    "pan_horns_hooves_arcadian_shep_d25d_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "76238e1fa8b00864c315"
+    },
+    "pan_horns_hooves_arcadian_shep_d25d_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "41c52dcfd7e7116c2f85"
+    },
+    "pan_horns_hooves_arcadian_shep_d25d_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "2645341d8fe0bf4244ad"
+    },
+    "pan_horns_hooves_arcadian_shep_d25d_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "44995e73e96e12c82873"
+    },
+    "loki_snorri_edda_christian_his_2585_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "3915a07380144ea6da57"
+    },
+    "loki_snorri_edda_christian_his_2585_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "b0e6a7457b8662a7dd44"
+    },
+    "loki_snorri_edda_christian_his_2585_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "f07e0fe56270bb7d73f6"
+    },
+    "nezha_nalakuvara_silk_road_bud_9048_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "69dd457297811189c11e"
+    },
+    "nezha_nalakuvara_silk_road_bud_9048_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "6e4a5d434a05dc52f4e8"
+    },
+    "nezha_nalakuvara_silk_road_bud_9048_cutout_01": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "adf6aed3dd2edc8332f6"
+    },
+    "saturnalia_sol_invictus_winter_222b_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "14eed174c04de55d1f37"
+    },
+    "peng_giant_bird_kuroshio_migra_cb4c_articulated_rig_v1": {
+      "asset_kind": "articulated_rig",
+      "reuse_policy": "composable_rig",
+      "status": "approved_direct_use",
+      "revision": "dd31c07d405b73ca0711"
+    },
+    "austronesian_outrigger_tagalog_9399_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "c6acff3777e713d73e29"
+    },
+    "austronesian_outrigger_tagalog_9399_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "1efc8c6cd804889168b9"
+    },
+    "thai_consonant_class_tone_engi_0dde_initial_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "55f6ed0880f14a98a5db"
+    },
+    "thai_consonant_class_tone_engi_0dde_revealed_state": {
+      "asset_kind": "morph_pair_member",
+      "reuse_policy": "paired_morph",
+      "status": "approved_direct_use",
+      "revision": "629f78e6d84f5be55cfe"
+    }
+  }
+}

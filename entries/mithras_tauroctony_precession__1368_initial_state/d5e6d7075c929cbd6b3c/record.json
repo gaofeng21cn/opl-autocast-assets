@@ -1,0 +1,57 @@
+{
+  "asset_id": "mithras_tauroctony_precession__1368_initial_state",
+  "revision": "d5e6d7075c929cbd6b3c",
+  "sha256": "d5e6d7075c929cbd6b3cdda0597959199f1418f2530f392094fd3ad330e7e3fe",
+  "size_bytes": 203536,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "密特拉为何非要刺死公牛（表象前态）",
+    "en-US": "Mithras Tauroctony Precession Equinox Shift (Surface State)"
+  },
+  "visual_meaning": "密特拉为何非要刺死公牛（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "mithras",
+    "tauroctony",
+    "precession",
+    "equinox",
+    "shift",
+    "密特拉为何非要刺",
+    "死公牛",
+    "罗马地下神庙浮雕",
+    "里的两万六千年岁",
+    "差密码",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "mithras_tauroctony_precession__1368_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/d5e6d7075c929cbd6b3cdda0597959199f1418f2530f392094fd3ad330e7e3fe.webp",
+  "qa_board_path": "qa/boards/mithras_tauroctony_precession__1368_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

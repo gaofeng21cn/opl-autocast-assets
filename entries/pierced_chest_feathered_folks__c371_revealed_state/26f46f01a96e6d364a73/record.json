@@ -1,0 +1,57 @@
+{
+  "asset_id": "pierced_chest_feathered_folks__c371_revealed_state",
+  "revision": "26f46f01a96e6d364a73",
+  "sha256": "26f46f01a96e6d364a730abfd78f18fe61c8a73407eeb889b7c58e571fc8bcd1",
+  "size_bytes": 199992,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "先秦水手眼里的百越吊床与羽冠（物证揭示态）",
+    "en-US": "Pierced Chest Feathered Folks Maritime Ethnography (Revealed Evidence State)"
+  },
+  "visual_meaning": "先秦水手眼里的百越吊床与羽冠（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "pierced",
+    "chest",
+    "feathered",
+    "folks",
+    "maritime",
+    "ethnography",
+    "贯胸国与羽民国的",
+    "航海误读",
+    "先秦水手眼里的百",
+    "越吊床与羽冠",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "pierced_chest_feathered_folks__c371_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/26f46f01a96e6d364a730abfd78f18fe61c8a73407eeb889b7c58e571fc8bcd1.webp",
+  "qa_board_path": "qa/boards/pierced_chest_feathered_folks__c371_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

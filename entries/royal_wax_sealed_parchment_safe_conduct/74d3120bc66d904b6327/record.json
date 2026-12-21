@@ -1,0 +1,58 @@
+{
+  "asset_id": "royal_wax_sealed_parchment_safe_conduct",
+  "revision": "74d3120bc66d904b6327",
+  "sha256": "74d3120bc66d904b6327a394bda2803bf653320b5eeff614a84bcf0555cafd21",
+  "size_bytes": 292820,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "国王火漆羊皮安全通行诏书",
+    "en-US": "Wax-Sealed Royal Safe-Conduct Scroll"
+  },
+  "visual_meaning": "国王火漆羊皮安全通行诏书（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "passport",
+    "diplomatic_pouch",
+    "territorial_waters",
+    "duty_free",
+    "ritz_hotel",
+    "shipping_container",
+    "护照",
+    "外交邮袋",
+    "领海",
+    "免税店",
+    "集装箱",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "wax_safe_conduct_to_biometric_passport_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      }
+    }
+  },
+  "payload_path": "payloads/74d3120bc66d904b6327a394bda2803bf653320b5eeff614a84bcf0555cafd21.webp",
+  "qa_board_path": "qa/boards/royal_wax_sealed_parchment_safe_conduct_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

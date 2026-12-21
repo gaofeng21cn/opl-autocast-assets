@@ -1,0 +1,59 @@
+{
+  "asset_id": "crab_nebula_1054_guest_star_ch_237c_initial_state",
+  "revision": "c6de729ab848b9eea50f",
+  "sha256": "c6de729ab848b9eea50faae077e13908c2b58e29c8c68b585d11af2de004e96d",
+  "size_bytes": 341132,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "白昼亮过金星的天关客星（表象前态）",
+    "en-US": "Crab Nebula 1054 Guest Star Chaco (Surface State)"
+  },
+  "visual_meaning": "白昼亮过金星的天关客星（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "crab",
+    "nebula",
+    "1054",
+    "guest",
+    "star",
+    "chaco",
+    "petroglyph",
+    "白昼亮过金星的天",
+    "关客星",
+    "北宋司天监与北美",
+    "岩画共同目击的超",
+    "新星",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "crab_nebula_1054_guest_star_ch_237c_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/c6de729ab848b9eea50faae077e13908c2b58e29c8c68b585d11af2de004e96d.webp",
+  "qa_board_path": "qa/boards/crab_nebula_1054_guest_star_ch_237c_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

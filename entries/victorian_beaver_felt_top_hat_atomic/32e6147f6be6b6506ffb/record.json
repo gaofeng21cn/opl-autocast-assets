@@ -1,0 +1,59 @@
+{
+  "asset_id": "victorian_beaver_felt_top_hat_atomic",
+  "revision": "32e6147f6be6b6506ffb",
+  "sha256": "32e6147f6be6b6506ffbf3a2c6a41b6624cb237742e35d0821ddfbd0c9ba1426",
+  "size_bytes": 338044,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    63,
+    768,
+    731
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "维多利亚海狸毛毡高顶礼帽（单主体）",
+    "en-US": "Victorian Beaver-Felt Top Hat (Atomic Cutout)"
+  },
+  "visual_meaning": "维多利亚海狸毛毡高顶礼帽（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "beaver_hat",
+    "felt",
+    "top_hat",
+    "fur_trade",
+    "wardrobe",
+    "victorian",
+    "礼帽",
+    "海狸",
+    "毛皮",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.921
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.079
+      }
+    }
+  },
+  "payload_path": "payloads/32e6147f6be6b6506ffbf3a2c6a41b6624cb237742e35d0821ddfbd0c9ba1426.webp",
+  "qa_board_path": "qa/boards/victorian_beaver_felt_top_hat_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

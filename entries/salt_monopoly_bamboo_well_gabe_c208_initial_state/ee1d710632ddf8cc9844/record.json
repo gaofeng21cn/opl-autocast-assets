@@ -1,0 +1,56 @@
+{
+  "asset_id": "salt_monopoly_bamboo_well_gabe_c208_initial_state",
+  "revision": "ee1d710632ddf8cc9844",
+  "sha256": "ee1d710632ddf8cc9844c40835070ea56884483cf2589d802cf3de6209c563d2",
+  "size_bytes": 168464,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "白色黄金与盐税帝国（表象前态）",
+    "en-US": "Salt Monopoly Bamboo Well Gabelle (Surface State)"
+  },
+  "visual_meaning": "白色黄金与盐税帝国（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "salt",
+    "monopoly",
+    "bamboo",
+    "well",
+    "gabelle",
+    "白色黄金与盐税帝",
+    "从汉代盐铁论到法",
+    "国大革命的盐务断",
+    "头台",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "salt_monopoly_bamboo_well_gabe_c208_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ee1d710632ddf8cc9844c40835070ea56884483cf2589d802cf3de6209c563d2.webp",
+  "qa_board_path": "qa/boards/salt_monopoly_bamboo_well_gabe_c208_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

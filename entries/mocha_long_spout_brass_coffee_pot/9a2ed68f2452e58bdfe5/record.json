@@ -1,0 +1,59 @@
+{
+  "asset_id": "mocha_long_spout_brass_coffee_pot",
+  "revision": "9a2ed68f2452e58bdfe5",
+  "sha256": "9a2ed68f2452e58bdfe5d03a87c86604b3157f098d1052681d7a92f8c58b8b32",
+  "size_bytes": 212926,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "红海摩卡雕花长嘴黄铜咖啡壶",
+    "en-US": "Red Sea Mocha Engraved Brass Coffee Pot"
+  },
+  "visual_meaning": "红海摩卡雕花长嘴黄铜咖啡壶（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "coffee",
+    "mocha",
+    "penny_university",
+    "dallah",
+    "majlis",
+    "咖啡",
+    "摩卡",
+    "便士大学",
+    "阿拉伯咖啡壶",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/9a2ed68f2452e58bdfe5d03a87c86604b3157f098d1052681d7a92f8c58b8b32.webp",
+  "qa_board_path": "qa/boards/mocha_long_spout_brass_coffee_pot_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

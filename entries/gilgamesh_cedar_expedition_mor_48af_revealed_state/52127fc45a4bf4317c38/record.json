@@ -1,0 +1,55 @@
+{
+  "asset_id": "gilgamesh_cedar_expedition_mor_48af_revealed_state",
+  "revision": "52127fc45a4bf4317c38",
+  "sha256": "52127fc45a4bf4317c38014ba33d69ae32e377647521eb71f8761cc30ccb1f19",
+  "size_bytes": 255518,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "雪松远征（物证揭示态）",
+    "en-US": "Gilgamesh Cedar Expedition Mortality Uruk (Revealed Evidence State)"
+  },
+  "visual_meaning": "雪松远征（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "gilgamesh",
+    "cedar",
+    "expedition",
+    "mortality",
+    "uruk",
+    "吉尔伽美什为何求",
+    "不到永生",
+    "雪松远征",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "gilgamesh_cedar_expedition_mor_48af_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/52127fc45a4bf4317c38014ba33d69ae32e377647521eb71f8761cc30ccb1f19.webp",
+  "qa_board_path": "qa/boards/gilgamesh_cedar_expedition_mor_48af_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

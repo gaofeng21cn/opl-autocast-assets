@@ -1,0 +1,59 @@
+{
+  "asset_id": "semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1",
+  "revision": "76c54fa3b8d7c993e65f",
+  "sha256": "76c54fa3b8d7c993e65f34854441e7f863fc8348c1c42bbde7fb408c6756540a",
+  "size_bytes": 175798,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "让医生洗个手为何难到被逼疯可动纸艺机关骨架",
+    "en-US": "Semmelweis Chlorinated Lime Handwashing Tragedy Articulated Mechanism Rig"
+  },
+  "visual_meaning": "让医生洗个手为何难到被逼疯（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "semmelweis",
+    "chlorinated",
+    "lime",
+    "handwashing",
+    "tragedy",
+    "让医生洗个手为何",
+    "难到被逼疯",
+    "塞梅尔维斯把产妇",
+    "死亡率砍掉九成却",
+    "惨死疯人院",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1/76c54fa3b8d7c993e65f/rig.json",
+    "pose_board_path": "qa/rigs/semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/76c54fa3b8d7c993e65f34854441e7f863fc8348c1c42bbde7fb408c6756540a.webp",
+  "qa_board_path": "qa/boards/semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

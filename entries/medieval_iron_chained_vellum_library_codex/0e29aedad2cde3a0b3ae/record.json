@@ -1,0 +1,59 @@
+{
+  "asset_id": "medieval_iron_chained_vellum_library_codex",
+  "revision": "0e29aedad2cde3a0b3ae",
+  "sha256": "0e29aedad2cde3a0b3aeddff796e2fd367d23fda7f45811b67e8e555cb4090be",
+  "size_bytes": 290034,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "中世纪修道院铁链锁扣两百张羊皮大圣经与四方帽",
+    "en-US": "Medieval Iron-Chained Vellum Codex & Mortarboard"
+  },
+  "visual_meaning": "中世纪修道院铁链锁扣两百张羊皮大圣经与四方帽（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "chained_library",
+    "bologna_guild",
+    "mortarboard",
+    "prussian_school",
+    "generative_ai",
+    "铁链图书馆",
+    "博洛尼亚大学",
+    "学位四方帽",
+    "普鲁士学制",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.113
+      }
+    }
+  },
+  "payload_path": "payloads/0e29aedad2cde3a0b3aeddff796e2fd367d23fda7f45811b67e8e555cb4090be.webp",
+  "qa_board_path": "qa/boards/medieval_iron_chained_vellum_library_codex_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

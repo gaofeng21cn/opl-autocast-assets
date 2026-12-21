@@ -1,0 +1,61 @@
+{
+  "asset_id": "andean_knotted_cord_khipu_register",
+  "revision": "871a3db63a0393820ecb",
+  "sha256": "871a3db63a0393820ecb01b4166bb39283e061adba0d6ff2fae0ece5255037b8",
+  "size_bytes": 300298,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "印加帝国彩绳结绳记事奇普 Khipu",
+    "en-US": "Inca Polychrome Knotted-Cord Khipu Register"
+  },
+  "visual_meaning": "印加帝国彩绳结绳记事奇普 Khipu（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "khipu",
+    "inca",
+    "aymara",
+    "vertical_time",
+    "body_counting",
+    "vigesimal",
+    "奇普",
+    "结绳记事",
+    "印加",
+    "艾马拉语",
+    "二十进制",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.113
+      }
+    }
+  },
+  "payload_path": "payloads/871a3db63a0393820ecb01b4166bb39283e061adba0d6ff2fae0ece5255037b8.webp",
+  "qa_board_path": "qa/boards/andean_knotted_cord_khipu_register_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

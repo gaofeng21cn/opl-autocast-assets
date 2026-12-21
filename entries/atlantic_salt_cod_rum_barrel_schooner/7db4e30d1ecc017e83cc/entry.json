@@ -44,5 +44,7 @@
   "payload_path": "payloads/7db4e30d1ecc017e83cc6e53c6d80d044392385d2f5a9e1174dc6d1e483edbe9.webp",
   "qa_board_path": "qa/boards/atlantic_salt_cod_rum_barrel_schooner_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

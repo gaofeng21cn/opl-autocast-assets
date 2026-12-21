@@ -1,0 +1,58 @@
+{
+  "asset_id": "cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1",
+  "revision": "778e80b8d1e7bc8a8154",
+  "sha256": "778e80b8d1e7bc8a8154aae2249dc5ea9dc418299a571aaded71392c68d0bcf0",
+  "size_bytes": 175888,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "牧场叫Cow餐盘叫Beef可动纸艺机关骨架",
+    "en-US": "Cow Vs Beef Norman Conquest Split Articulated Mechanism Rig"
+  },
+  "visual_meaning": "牧场叫Cow餐盘叫Beef（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "cow",
+    "beef",
+    "norman",
+    "conquest",
+    "split",
+    "牧场叫",
+    "餐盘叫",
+    "诺曼征服如何把英",
+    "语劈成两半",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1/778e80b8d1e7bc8a8154/rig.json",
+    "pose_board_path": "qa/rigs/cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/778e80b8d1e7bc8a8154aae2249dc5ea9dc418299a571aaded71392c68d0bcf0.webp",
+  "qa_board_path": "qa/boards/cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

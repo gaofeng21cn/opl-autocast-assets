@@ -44,5 +44,8 @@
   "payload_path": "payloads/9562fec72cc969626537f4d7ca16f32c9b4764c68cd5837c49e340366a333d69.webp",
   "qa_board_path": "qa/boards/arabic_triliteral_brass_astrolabe_algebra_codex_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/arabic_triliteral_brass_astrolabe_algebra_codex/9562fec72cc969626537/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

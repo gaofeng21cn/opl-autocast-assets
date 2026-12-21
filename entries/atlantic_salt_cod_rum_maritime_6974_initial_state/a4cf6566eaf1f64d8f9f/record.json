@@ -1,0 +1,57 @@
+{
+  "asset_id": "atlantic_salt_cod_rum_maritime_6974_initial_state",
+  "revision": "a4cf6566eaf1f64d8f9f",
+  "sha256": "a4cf6566eaf1f64d8f9f99cbbe2d2e77020842200ee6dec118dc7a666e04aef1",
+  "size_bytes": 184466,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "喂饱大西洋的咸鳕鱼与朗姆酒（表象前态）",
+    "en-US": "Atlantic Salt Cod Rum Maritime Rations (Surface State)"
+  },
+  "visual_meaning": "喂饱大西洋的咸鳕鱼与朗姆酒（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "atlantic",
+    "salt",
+    "cod",
+    "rum",
+    "maritime",
+    "rations",
+    "喂饱大西洋的咸鳕",
+    "鱼与朗姆酒",
+    "没有冰箱时代的远",
+    "洋蛋白质网络",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "atlantic_salt_cod_rum_maritime_6974_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/a4cf6566eaf1f64d8f9f99cbbe2d2e77020842200ee6dec118dc7a666e04aef1.webp",
+  "qa_board_path": "qa/boards/atlantic_salt_cod_rum_maritime_6974_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,51 @@
+{
+  "asset_id": "citrus_lemon_sauerkraut_appert_jar",
+  "revision": "c7e2f8ddf9e27ac64665",
+  "sha256": "c7e2f8ddf9e27ac64665842f2c8d95e88372826ecbc2fdb6d5ebb98b6dd824e5",
+  "size_bytes": 578462,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    30,
+    768,
+    763
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "鲜切黄柠檬青柠、发酵酸菜木桶、阿佩尔密封玻璃罐头与黄铜六分仪",
+    "en-US": "Fresh Lemons and Limes, Fermented Sauerkraut Barrel, Wire-Clamped Glass Preservation Jar & Brass Sextant"
+  },
+  "visual_meaning": "远洋坏血病破案与现代食品保鲜诞生：表现1747年林德柑橘对照试验、库克船长酸菜抗坏血病与阿佩尔密封玻璃罐头革命",
+  "must_not_imply": "航海医学史与食品保鲜史通识示意，不替代现代临床诊疗指南",
+  "tags": [
+    "scurvy",
+    "james_lind",
+    "lemon_citrus",
+    "sauerkraut",
+    "appert_canning",
+    "sextant",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/c7e2f8ddf9e27ac64665842f2c8d95e88372826ecbc2fdb6d5ebb98b6dd824e5.webp",
+  "qa_board_path": "qa/boards/citrus_lemon_sauerkraut_appert_jar_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

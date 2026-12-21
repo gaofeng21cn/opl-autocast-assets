@@ -1,0 +1,59 @@
+{
+  "asset_id": "minoan_knossos_double_labrys_axe",
+  "revision": "68f8dfb48591369090bd",
+  "sha256": "68f8dfb48591369090bd652aa3c44871557dad32e23035590bd669f23f37d30b",
+  "size_bytes": 54446,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    280,
+    26,
+    514,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "克诺索斯迷宫青铜双刃圣斧 Labrys",
+    "en-US": "Minoan Bronze Double-Bladed Labrys Axe"
+  },
+  "visual_meaning": "克诺索斯迷宫青铜双刃圣斧 Labrys（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "knossos",
+    "minotaur",
+    "labyrinth",
+    "minoan",
+    "crete",
+    "克诺索斯",
+    "牛头怪",
+    "迷宫",
+    "双刃斧",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/68f8dfb48591369090bd652aa3c44871557dad32e23035590bd669f23f37d30b.webp",
+  "qa_board_path": "qa/boards/minoan_knossos_double_labrys_axe_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

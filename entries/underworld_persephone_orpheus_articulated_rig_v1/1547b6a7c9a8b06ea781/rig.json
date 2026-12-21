@@ -1,0 +1,102 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "underworld_persephone_orpheus_articulated_rig_v1",
+  "rig_family": "mechanism_rig",
+  "atlas_asset_id": "underworld_persephone_orpheus_articulated_rig_v1",
+  "logical_width": 640,
+  "logical_height": 640,
+  "origin": [
+    320,
+    320
+  ],
+  "parts": {
+    "torso_head": {
+      "x": 16,
+      "y": 16,
+      "w": 298,
+      "h": 195,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "far_wing": {
+      "x": 330,
+      "y": 16,
+      "w": 222,
+      "h": 184,
+      "pivotX": 0.22,
+      "pivotY": 0.84
+    },
+    "near_wing": {
+      "x": 568,
+      "y": 16,
+      "w": 222,
+      "h": 184,
+      "pivotX": 0.22,
+      "pivotY": 0.84
+    },
+    "articulated_tail": {
+      "x": 806,
+      "y": 16,
+      "w": 187,
+      "h": 128,
+      "pivotX": 0.88,
+      "pivotY": 0.6
+    }
+  },
+  "nodes": [
+    {
+      "id": "far_wing",
+      "part": "far_wing",
+      "parentId": "torso_head",
+      "x": 286,
+      "y": 266,
+      "zIndex": 0,
+      "motion": {
+        "kind": "flap_wing",
+        "speed": 0.92,
+        "amplitude": 0.28,
+        "phase": 0.35
+      }
+    },
+    {
+      "id": "torso_head",
+      "part": "torso_head",
+      "parentId": null,
+      "x": 330,
+      "y": 338,
+      "zIndex": 1,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.46,
+        "amplitude": 0.045
+      }
+    },
+    {
+      "id": "articulated_tail",
+      "part": "articulated_tail",
+      "parentId": "torso_head",
+      "x": 196,
+      "y": 342,
+      "zIndex": 1,
+      "motion": {
+        "kind": "wave_tentacle",
+        "speed": 0.84,
+        "amplitude": 0.24,
+        "phase": 0.8
+      }
+    },
+    {
+      "id": "near_wing",
+      "part": "near_wing",
+      "parentId": "torso_head",
+      "x": 304,
+      "y": 282,
+      "zIndex": 2,
+      "motion": {
+        "kind": "flap_wing",
+        "speed": 0.92,
+        "amplitude": 0.32
+      }
+    }
+  ]
+}

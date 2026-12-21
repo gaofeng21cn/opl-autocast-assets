@@ -1,0 +1,60 @@
+{
+  "asset_id": "hellenes_vs_romioi_modern_gree_9b52_articulated_rig_v1",
+  "revision": "92a3d8517eabd8be4b91",
+  "sha256": "92a3d8517eabd8be4b91c4dd78a339b8bf1d9cf3a3fa6cba7cac5fac502f3d2a",
+  "size_bytes": 176430,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "全欧洲逼它活成柏拉图可动纸艺机关骨架",
+    "en-US": "Hellenes Vs Romioi Modern Greece Twin Articulated Mechanism Rig"
+  },
+  "visual_meaning": "全欧洲逼它活成柏拉图（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "hellenes",
+    "romioi",
+    "modern",
+    "greece",
+    "twin",
+    "historical",
+    "souls",
+    "全欧洲逼它活成柏",
+    "拉图",
+    "它骨子里却住着拜",
+    "占庭",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/hellenes_vs_romioi_modern_gree_9b52_articulated_rig_v1/92a3d8517eabd8be4b91/rig.json",
+    "pose_board_path": "qa/rigs/hellenes_vs_romioi_modern_gree_9b52_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/92a3d8517eabd8be4b91c4dd78a339b8bf1d9cf3a3fa6cba7cac5fac502f3d2a.webp",
+  "qa_board_path": "qa/boards/hellenes_vs_romioi_modern_gree_9b52_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

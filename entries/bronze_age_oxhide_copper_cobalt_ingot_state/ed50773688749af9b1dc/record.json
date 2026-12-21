@@ -1,0 +1,57 @@
+{
+  "asset_id": "bronze_age_oxhide_copper_cobalt_ingot_state",
+  "revision": "ed50773688749af9b1dc",
+  "sha256": "ed50773688749af9b1dc42e6f8258d16b694e8e0ebb90534e2abc597982108ed",
+  "size_bytes": 316960,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "乌鲁布伦牛皮形纯铜锭与钴蓝玻璃锭",
+    "en-US": "Bronze Age Oxhide Copper & Glass Ingot"
+  },
+  "visual_meaning": "乌鲁布伦牛皮形纯铜锭与钴蓝玻璃锭（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "uluburun",
+    "nanhai",
+    "shipwreck",
+    "oxhide_ingot",
+    "bronze_age",
+    "lapis_lazuli",
+    "沉船",
+    "乌鲁布伦",
+    "南海一号",
+    "牛皮铜锭",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "uluburun_concretion_to_oxhide_ingot_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ed50773688749af9b1dc42e6f8258d16b694e8e0ebb90534e2abc597982108ed.webp",
+  "qa_board_path": "qa/boards/bronze_age_oxhide_copper_cobalt_ingot_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

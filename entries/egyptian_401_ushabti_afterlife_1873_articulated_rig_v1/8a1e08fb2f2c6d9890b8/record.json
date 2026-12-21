@@ -1,0 +1,59 @@
+{
+  "asset_id": "egyptian_401_ushabti_afterlife_1873_articulated_rig_v1",
+  "revision": "8a1e08fb2f2c6d9890b8",
+  "sha256": "8a1e08fb2f2c6d9890b838783fedddf6e7c6302a1c253b41d92b3d260426095d",
+  "size_bytes": 62036,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "法老墓里替主人阴间996的401个沙布提小偶人可动纸艺机关骨架",
+    "en-US": "Egyptian 401 Ushabti Afterlife Slackers Articulated Mechanism Rig"
+  },
+  "visual_meaning": "法老墓里替主人阴间996的401个沙布提小偶人（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "egyptian",
+    "401",
+    "ushabti",
+    "afterlife",
+    "slackers",
+    "法老墓里替主人阴",
+    "个沙布提小偶人",
+    "古埃及贵族如何靠",
+    "量产手办逃避冥界",
+    "修水渠",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/egyptian_401_ushabti_afterlife_1873_articulated_rig_v1/8a1e08fb2f2c6d9890b8/rig.json",
+    "pose_board_path": "qa/rigs/egyptian_401_ushabti_afterlife_1873_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/8a1e08fb2f2c6d9890b838783fedddf6e7c6302a1c253b41d92b3d260426095d.webp",
+  "qa_board_path": "qa/boards/egyptian_401_ushabti_afterlife_1873_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

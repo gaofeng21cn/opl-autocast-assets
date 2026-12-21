@@ -1,0 +1,55 @@
+{
+  "asset_id": "knossos_labyrinth_minotaur_arc_081f_revealed_state",
+  "revision": "db6efd4c7580a14763ef",
+  "sha256": "db6efd4c7580a14763ef35039b84927f28d0668f941092afb030b5b4249ffb10",
+  "size_bytes": 256092,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "克诺索斯王宫与跳牛祭祀（物证揭示态）",
+    "en-US": "Knossos Labyrinth Minotaur Archaeology (Revealed Evidence State)"
+  },
+  "visual_meaning": "克诺索斯王宫与跳牛祭祀（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "knossos",
+    "labyrinth",
+    "minotaur",
+    "archaeology",
+    "牛头怪迷宫的考古",
+    "底牌",
+    "克诺索斯王宫与跳",
+    "牛祭祀",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "knossos_labyrinth_minotaur_arc_081f_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/db6efd4c7580a14763ef35039b84927f28d0668f941092afb030b5b4249ffb10.webp",
+  "qa_board_path": "qa/boards/knossos_labyrinth_minotaur_arc_081f_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

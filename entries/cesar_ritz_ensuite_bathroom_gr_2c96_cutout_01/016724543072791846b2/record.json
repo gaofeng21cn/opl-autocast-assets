@@ -1,0 +1,65 @@
+{
+  "asset_id": "cesar_ritz_ensuite_bathroom_gr_2c96_cutout_01",
+  "revision": "016724543072791846b2",
+  "sha256": "016724543072791846b2d1498c75d4c88bc555a36b15944db2d87b5d0c98b035",
+  "size_bytes": 219792,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "以前住旅馆竟要跟陌生人挤一张床关键物证（单主体立体剪纸）",
+    "en-US": "Cesar Ritz Ensuite Bathroom Grand Hotel Evidence Cutout #1"
+  },
+  "visual_meaning": "以前住旅馆竟要跟陌生人挤一张床关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "cesar",
+    "ritz",
+    "ensuite",
+    "bathroom",
+    "grand",
+    "hotel",
+    "contract",
+    "以前住旅馆竟要跟",
+    "陌生人挤一张床",
+    "丽兹每房独立卫浴",
+    "如何发明现代酒店",
+    "契约",
+    "以前住旅馆竟",
+    "要跟陌生人挤",
+    "一张床关键物",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/016724543072791846b2d1498c75d4c88bc555a36b15944db2d87b5d0c98b035.webp",
+  "qa_board_path": "qa/boards/cesar_ritz_ensuite_bathroom_gr_2c96_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

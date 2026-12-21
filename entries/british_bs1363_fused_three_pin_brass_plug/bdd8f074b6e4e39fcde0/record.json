@@ -1,0 +1,59 @@
+{
+  "asset_id": "british_bs1363_fused_three_pin_brass_plug",
+  "revision": "bdd8f074b6e4e39fcde0",
+  "sha256": "bdd8f074b6e4e39fcde0d4bdb05fff4f3bc4269edb1a53c396a7bb408911883a",
+  "size_bytes": 298238,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "英国 BS1363 内置保险丝三脚黄铜插头与日本禀议朱印",
+    "en-US": "British BS1363 Fused Three-Pin Plug & Ringisho Seal"
+  },
+  "visual_meaning": "英国 BS1363 内置保险丝三脚黄铜插头与日本禀议朱印（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "bs1363_plug",
+    "tokyo_ringisho",
+    "doha_pearl",
+    "hellenes_romioi",
+    "frontier_silicon_valley",
+    "英标三脚插头",
+    "禀议书",
+    "采珠船",
+    "路径依赖",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/bdd8f074b6e4e39fcde0d4bdb05fff4f3bc4269edb1a53c396a7bb408911883a.webp",
+  "qa_board_path": "qa/boards/british_bs1363_fused_three_pin_brass_plug_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

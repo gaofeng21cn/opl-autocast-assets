@@ -1,0 +1,60 @@
+{
+  "asset_id": "four_fiends_demonized_frontier_a3f8_cutout_01",
+  "revision": "e9f4033400b824ff7f07",
+  "sha256": "e9f4033400b824ff7f07df5627edb66ded4a3e52bd76c71e3791212b30ea6fcb",
+  "size_bytes": 303950,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "舜流四凶不是打怪兽关键物证（单主体立体剪纸）",
+    "en-US": "Four Fiends Demonized Frontier Clans Evidence Cutout #1"
+  },
+  "visual_meaning": "舜流四凶不是打怪兽关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "four",
+    "fiends",
+    "demonized",
+    "frontier",
+    "clans",
+    "舜流四凶不是打怪",
+    "混沌穷奇梼杌饕餮",
+    "背后的边疆部族",
+    "舜流四凶不是",
+    "打怪兽关键物",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e9f4033400b824ff7f07df5627edb66ded4a3e52bd76c71e3791212b30ea6fcb.webp",
+  "qa_board_path": "qa/boards/four_fiends_demonized_frontier_a3f8_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

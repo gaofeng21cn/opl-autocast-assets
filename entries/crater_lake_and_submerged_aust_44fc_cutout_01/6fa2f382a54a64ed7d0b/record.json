@@ -1,0 +1,62 @@
+{
+  "asset_id": "crater_lake_and_submerged_aust_44fc_cutout_01",
+  "revision": "6fa2f382a54a64ed7d0b",
+  "sha256": "6fa2f382a54a64ed7d0b747d840e8896c4c14755212baa062a8e7803a0cc49a7",
+  "size_bytes": 332976,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "传唱一万年的遗嘱关键物证（单主体立体剪纸）",
+    "en-US": "Crater Lake And Submerged Australian Coasts Evidence Cutout #1"
+  },
+  "visual_meaning": "传唱一万年的遗嘱关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "crater",
+    "lake",
+    "and",
+    "submerged",
+    "australian",
+    "coasts",
+    "传唱一万年的遗嘱",
+    "巫师湖火山坍塌与",
+    "澳洲海底古海岸线",
+    "记忆",
+    "传唱一万年的",
+    "遗嘱关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6fa2f382a54a64ed7d0b747d840e8896c4c14755212baa062a8e7803a0cc49a7.webp",
+  "qa_board_path": "qa/boards/crater_lake_and_submerged_aust_44fc_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

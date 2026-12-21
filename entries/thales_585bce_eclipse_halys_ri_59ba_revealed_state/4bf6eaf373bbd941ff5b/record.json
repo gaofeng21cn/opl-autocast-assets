@@ -1,0 +1,58 @@
+{
+  "asset_id": "thales_585bce_eclipse_halys_ri_59ba_revealed_state",
+  "revision": "4bf6eaf373bbd941ff5b",
+  "sha256": "4bf6eaf373bbd941ff5b2bdc2bc41e7565899eea2926a8e1c1d352c2835e8c7e",
+  "size_bytes": 331868,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "公元前585年停战神谕与巴比伦沙罗周期（物证揭示态）",
+    "en-US": "Thales 585bce Eclipse Halys River Truce (Revealed Evidence State)"
+  },
+  "visual_meaning": "公元前585年停战神谕与巴比伦沙罗周期（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "thales",
+    "585bce",
+    "eclipse",
+    "halys",
+    "river",
+    "truce",
+    "让两军当场放下长",
+    "矛的日全食",
+    "公元前",
+    "年停战神谕与巴比",
+    "伦沙罗周期",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "thales_585bce_eclipse_halys_ri_59ba_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/4bf6eaf373bbd941ff5b2bdc2bc41e7565899eea2926a8e1c1d352c2835e8c7e.webp",
+  "qa_board_path": "qa/boards/thales_585bce_eclipse_halys_ri_59ba_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "ming_ornamental_crimson_chili_pot",
+  "revision": "e9988f263c7abf84c0c4",
+  "sha256": "e9988f263c7abf84c0c4b982f45425d2827b853d79f057ce7de43402b86fa363",
+  "size_bytes": 183476,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    52,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "明代青花盆栽红辣椒植株",
+    "en-US": "Ming Blue-and-White Potted Crimson Chili Plant"
+  },
+  "visual_meaning": "明代青花盆栽红辣椒植株（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "chili_pepper",
+    "capsaicin",
+    "ming_bonsai",
+    "tomato",
+    "pewter",
+    "辣椒",
+    "明代盆栽",
+    "番茄",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e9988f263c7abf84c0c4b982f45425d2827b853d79f057ce7de43402b86fa363.webp",
+  "qa_board_path": "qa/boards/ming_ornamental_crimson_chili_pot_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

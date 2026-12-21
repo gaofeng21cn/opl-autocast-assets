@@ -1,0 +1,50 @@
+{
+  "asset_id": "manila_galleon_potosi_silver_pesos",
+  "revision": "d2b10b98b439c556c756",
+  "sha256": "d2b10b98b439c556c7563dbec60ff6bd54b983bd7f73616db2290d941625d390",
+  "size_bytes": 506962,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    62,
+    768,
+    731
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "西班牙马尼拉大帆船、波托西银山矿道与双柱八里尔银元",
+    "en-US": "Spanish Manila Galleon, Cerro Rico of Potosí Silver Mine & Pillar Silver Pesos"
+  },
+  "visual_meaning": "跨太平洋白银丝绸大循环：表现波托西银山开采、双柱银元铸造与阿卡普尔科—马尼拉大帆船贸易连接明清白银税制",
+  "must_not_imply": "早期全球化货币贸易史视觉隐喻，不构成金融投资参考",
+  "tags": [
+    "manila_galleon",
+    "potosi_silver",
+    "spanish_dollar",
+    "pacific_trade",
+    "single_whip_law",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d2b10b98b439c556c7563dbec60ff6bd54b983bd7f73616db2290d941625d390.webp",
+  "qa_board_path": "qa/boards/manila_galleon_potosi_silver_pesos_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

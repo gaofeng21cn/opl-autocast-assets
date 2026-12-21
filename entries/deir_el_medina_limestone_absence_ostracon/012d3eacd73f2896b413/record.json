@@ -1,0 +1,58 @@
+{
+  "asset_id": "deir_el_medina_limestone_absence_ostracon",
+  "revision": "012d3eacd73f2896b413",
+  "sha256": "012d3eacd73f2896b4133d9d489c46f93b67adddcf29f7ec9feb3d1174bdddec",
+  "size_bytes": 230366,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "古埃及王陵工匠村请假条石灰岩陶片 Ostracon",
+    "en-US": "Deir el-Medina Workman's Limestone Absence Ostracon"
+  },
+  "visual_meaning": "古埃及王陵工匠村请假条石灰岩陶片 Ostracon（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "deir_el_medina",
+    "ostraca",
+    "pompeii_graffiti",
+    "ea_nasir",
+    "dunhuang_divorce",
+    "工匠请假条",
+    "庞贝涂鸦",
+    "放妻书",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/012d3eacd73f2896b4133d9d489c46f93b67adddcf29f7ec9feb3d1174bdddec.webp",
+  "qa_board_path": "qa/boards/deir_el_medina_limestone_absence_ostracon_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

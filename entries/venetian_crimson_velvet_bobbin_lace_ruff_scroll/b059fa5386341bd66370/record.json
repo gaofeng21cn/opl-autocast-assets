@@ -44,5 +44,7 @@
   "payload_path": "payloads/b059fa5386341bd66370b40424cd54f0c1e795e7f83a01c7ad031fdf25e079ee.webp",
   "qa_board_path": "qa/boards/venetian_crimson_velvet_bobbin_lace_ruff_scroll_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -44,5 +44,7 @@
   "payload_path": "payloads/7cb469c4a3cae3dd295cffed6c9a6b30a2a978b93ccb3c008fa3d5390f8a4fcc.webp",
   "qa_board_path": "qa/boards/caucasus_chain_cliff_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

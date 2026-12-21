@@ -1,0 +1,64 @@
+{
+  "asset_id": "black_death_labor_scarcity_feu_41e6_cutout_01",
+  "revision": "13dabf1ab6e344cb86fb",
+  "sha256": "13dabf1ab6e344cb86fb4fb03507f708ff7d674965b5aa871d60a08cb72a1df1",
+  "size_bytes": 329398,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "黑死病带走三分之一人口之后关键物证（单主体立体剪纸）",
+    "en-US": "Black Death Labor Scarcity Feudalism Collapse Evidence Cutout #1"
+  },
+  "visual_meaning": "黑死病带走三分之一人口之后关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "black",
+    "death",
+    "labor",
+    "scarcity",
+    "feudalism",
+    "collapse",
+    "黑死病带走三分之",
+    "一人口之后",
+    "劳动力稀缺如何意",
+    "外瓦解欧洲千年农",
+    "奴制",
+    "黑死病带走三",
+    "分之一人口之",
+    "后关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/13dabf1ab6e344cb86fb4fb03507f708ff7d674965b5aa871d60a08cb72a1df1.webp",
+  "qa_board_path": "qa/boards/black_death_labor_scarcity_feu_41e6_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

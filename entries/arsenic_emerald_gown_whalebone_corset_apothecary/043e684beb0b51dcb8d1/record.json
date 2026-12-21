@@ -44,5 +44,7 @@
   "payload_path": "payloads/043e684beb0b51dcb8d149485ad908c8da3b66b0af25ca76ca314d02f1c5a844.webp",
   "qa_board_path": "qa/boards/arsenic_emerald_gown_whalebone_corset_apothecary_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -44,5 +44,7 @@
   "payload_path": "payloads/d7151eeb6b1003182da26abe14eb30fc00611d14866b6337c656835207507483.webp",
   "qa_board_path": "qa/boards/inca_knotted_khipu_indus_unicorn_seal_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

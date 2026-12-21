@@ -44,5 +44,8 @@
   "payload_path": "payloads/a164a8f4f237e4e0cf2f9a0a85954eaa38d7ca2300a8df278573378c0742fb76.webp",
   "qa_board_path": "qa/boards/morton_ether_glass_inhaler_dome_surgical_lamp_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/morton_ether_glass_inhaler_dome_surgical_lamp/a164a8f4f237e4e0cf2f/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

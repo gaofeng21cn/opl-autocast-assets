@@ -1,0 +1,60 @@
+{
+  "asset_id": "thai_consonant_class_tone_engi_0dde_revealed_state",
+  "revision": "629f78e6d84f5be55cfe",
+  "sha256": "629f78e6d84f5be55cfea31ca6bed183073f34a8bf869ab55cdb1c770a9a3c3b",
+  "size_bytes": 239476,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "兰甘亨泰文声调推演机与东南亚语言联盟（物证揭示态）",
+    "en-US": "Thai Consonant Class Tone Engine Southeast (Revealed Evidence State)"
+  },
+  "visual_meaning": "兰甘亨泰文声调推演机与东南亚语言联盟（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "thai",
+    "consonant",
+    "class",
+    "tone",
+    "engine",
+    "southeast",
+    "asian",
+    "sprachbund",
+    "把五个声调编码进",
+    "辅音分组里",
+    "兰甘亨泰文声调推",
+    "演机与东南亚语言",
+    "联盟",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "thai_consonant_class_tone_engi_0dde_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/629f78e6d84f5be55cfea31ca6bed183073f34a8bf869ab55cdb1c770a9a3c3b.webp",
+  "qa_board_path": "qa/boards/thai_consonant_class_tone_engi_0dde_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

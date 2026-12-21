@@ -1,0 +1,53 @@
+{
+  "asset_id": "european_barber_surgeon_striped_pole_atomic",
+  "revision": "53512efea03a66e8ae74",
+  "sha256": "53512efea03a66e8ae7420310b8c2dec6edf656d150002f9dd434139249909a1",
+  "size_bytes": 193618,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    263,
+    26,
+    531,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "欧洲理发外科红白蓝螺旋三色灯柱（单主体）",
+    "en-US": "European Barber-Surgeon Red-White-Blue Striped Pole (Atomic Cutout)"
+  },
+  "visual_meaning": "从复合拼盘无损拆出的中世纪至近代早期欧洲理发外科行会标志灯柱单主体纸件",
+  "must_not_imply": "医学史与行会人类学剪纸道具，已剥离放血碗以便独立排版",
+  "tags": [
+    "barber_surgeon",
+    "medical_history",
+    "guild_sign",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/53512efea03a66e8ae7420310b8c2dec6edf656d150002f9dd434139249909a1.webp",
+  "qa_board_path": "qa/boards/european_barber_surgeon_striped_pole_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

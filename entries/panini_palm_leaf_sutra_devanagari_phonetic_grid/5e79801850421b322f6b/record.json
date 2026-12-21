@@ -44,5 +44,8 @@
   "payload_path": "payloads/5e79801850421b322f6b8b5ec697c23bd44e25d3046adb8273f830b8767f7a0d.webp",
   "qa_board_path": "qa/boards/panini_palm_leaf_sutra_devanagari_phonetic_grid_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/panini_palm_leaf_sutra_devanagari_phonetic_grid/5e79801850421b322f6b/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

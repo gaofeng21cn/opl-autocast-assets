@@ -44,5 +44,7 @@
   "payload_path": "payloads/dd44075d5d86832231d952460f36ac98c8cc94116fac78f05f70436914800d3d.webp",
   "qa_board_path": "qa/boards/zeus_thunderbolt_aegis_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

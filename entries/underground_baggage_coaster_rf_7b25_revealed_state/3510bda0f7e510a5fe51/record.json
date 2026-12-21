@@ -1,0 +1,58 @@
+{
+  "asset_id": "underground_baggage_coaster_rf_7b25_revealed_state",
+  "revision": "3510bda0f7e510a5fe51",
+  "sha256": "3510bda0f7e510a5fe51e59d82dd883b33f5c7f32ea2267bd12030b96b4f54c3",
+  "size_bytes": 332186,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "航站楼地下三十公里过山车与射频芯片容错网（物证揭示态）",
+    "en-US": "Underground Baggage Coaster RFID Mishandled Luggage (Revealed Evidence State)"
+  },
+  "visual_meaning": "航站楼地下三十公里过山车与射频芯片容错网（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "underground",
+    "baggage",
+    "coaster",
+    "rfid",
+    "mishandled",
+    "luggage",
+    "你的行李箱被吞进",
+    "传送带后经历了什",
+    "航站楼地下三十公",
+    "里过山车与射频芯",
+    "片容错网",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "underground_baggage_coaster_rf_7b25_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/3510bda0f7e510a5fe51e59d82dd883b33f5c7f32ea2267bd12030b96b4f54c3.webp",
+  "qa_board_path": "qa/boards/underground_baggage_coaster_rf_7b25_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

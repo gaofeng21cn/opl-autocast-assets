@@ -1,0 +1,56 @@
+{
+  "asset_id": "barber_surgeon_pole_humoral_bl_841d_revealed_state",
+  "revision": "e2889c3143959ebb6fac",
+  "sha256": "e2889c3143959ebb6fac728dd487a20e816f21602168c6c9f1b74b4511d49759",
+  "size_bytes": 183668,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "统治西方两千年的四体液说与放血刀（物证揭示态）",
+    "en-US": "Barber Surgeon Pole Humoral Bloodletting (Revealed Evidence State)"
+  },
+  "visual_meaning": "统治西方两千年的四体液说与放血刀（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "barber",
+    "surgeon",
+    "pole",
+    "humoral",
+    "bloodletting",
+    "理发店红蓝白旋转",
+    "柱的血色身世",
+    "统治西方两千年的",
+    "四体液说与放血刀",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "barber_surgeon_pole_humoral_bl_841d_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/e2889c3143959ebb6fac728dd487a20e816f21602168c6c9f1b74b4511d49759.webp",
+  "qa_board_path": "qa/boards/barber_surgeon_pole_humoral_bl_841d_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

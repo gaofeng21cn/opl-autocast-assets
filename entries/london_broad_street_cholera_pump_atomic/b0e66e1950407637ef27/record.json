@@ -1,0 +1,59 @@
+{
+  "asset_id": "london_broad_street_cholera_pump_atomic",
+  "revision": "b0e66e1950407637ef27",
+  "sha256": "b0e66e1950407637ef27d33b5eb04983261d2945d4952d1ccfe5787a9f0e37e8",
+  "size_bytes": 283854,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    108,
+    768,
+    685
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "1854伦敦宽街铸铁公共水泵（单主体）",
+    "en-US": "1854 London Broad Street Cast-Iron Water Pump (Atomic Cutout)"
+  },
+  "visual_meaning": "1854伦敦宽街铸铁公共水泵（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "john_snow",
+    "broad_street",
+    "cholera",
+    "epidemic",
+    "water_pump",
+    "public_health",
+    "霍乱",
+    "宽街水泵",
+    "流行病",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.863
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.136
+      }
+    }
+  },
+  "payload_path": "payloads/b0e66e1950407637ef27d33b5eb04983261d2945d4952d1ccfe5787a9f0e37e8.webp",
+  "qa_board_path": "qa/boards/london_broad_street_cholera_pump_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

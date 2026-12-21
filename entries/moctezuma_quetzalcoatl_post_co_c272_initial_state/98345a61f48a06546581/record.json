@@ -1,0 +1,57 @@
+{
+  "asset_id": "moctezuma_quetzalcoatl_post_co_c272_initial_state",
+  "revision": "98345a61f48a06546581",
+  "sha256": "98345a61f48a06546581c0fce2311a9b4186a0c5638aaeb805f691a8bbc60f61",
+  "size_bytes": 176488,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "蒙特苏马真把科尔特斯当成羽蛇神归来吗（表象前态）",
+    "en-US": "Moctezuma Quetzalcoatl Post Conquest Myth (Surface State)"
+  },
+  "visual_meaning": "蒙特苏马真把科尔特斯当成羽蛇神归来吗（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "moctezuma",
+    "quetzalcoatl",
+    "post",
+    "conquest",
+    "myth",
+    "蒙特苏马真把科尔",
+    "特斯当成羽蛇神归",
+    "来吗",
+    "一场殖民后编造的",
+    "百年谎言",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "moctezuma_quetzalcoatl_post_co_c272_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/98345a61f48a06546581c0fce2311a9b4186a0c5638aaeb805f691a8bbc60f61.webp",
+  "qa_board_path": "qa/boards/moctezuma_quetzalcoatl_post_co_c272_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,61 @@
+{
+  "asset_id": "salt_monopoly_bamboo_well_gabe_c208_cutout_01",
+  "revision": "c8e110501f101028fed8",
+  "sha256": "c8e110501f101028fed8a0d4f8ee44ec0a7e5d4b54620b813acad2bf5ae05bab",
+  "size_bytes": 302582,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "白色黄金与盐税帝国关键物证（单主体立体剪纸）",
+    "en-US": "Salt Monopoly Bamboo Well Gabelle Evidence Cutout #1"
+  },
+  "visual_meaning": "白色黄金与盐税帝国关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "salt",
+    "monopoly",
+    "bamboo",
+    "well",
+    "gabelle",
+    "白色黄金与盐税帝",
+    "从汉代盐铁论到法",
+    "国大革命的盐务断",
+    "头台",
+    "白色黄金与盐",
+    "税帝国关键物",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/c8e110501f101028fed8a0d4f8ee44ec0a7e5d4b54620b813acad2bf5ae05bab.webp",
+  "qa_board_path": "qa/boards/salt_monopoly_bamboo_well_gabe_c208_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

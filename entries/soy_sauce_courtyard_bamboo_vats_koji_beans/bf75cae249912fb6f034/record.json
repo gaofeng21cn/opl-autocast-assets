@@ -44,5 +44,7 @@
   "payload_path": "payloads/bf75cae249912fb6f034c6dc55a5ded4220e49976235bdec04cea2718957e4cc.webp",
   "qa_board_path": "qa/boards/soy_sauce_courtyard_bamboo_vats_koji_beans_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

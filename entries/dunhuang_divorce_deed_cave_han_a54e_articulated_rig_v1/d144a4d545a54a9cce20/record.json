@@ -1,0 +1,60 @@
+{
+  "asset_id": "dunhuang_divorce_deed_cave_han_a54e_articulated_rig_v1",
+  "revision": "d144a4d545a54a9cce20",
+  "sha256": "d144a4d545a54a9cce20494239ff8e852b225a0a2e29fd66c0ae08ed21c22e36",
+  "size_bytes": 176186,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "季终收官从敦煌放妻书到万年岩洞手印可动纸艺机关骨架",
+    "en-US": "Dunhuang Divorce Deed Cave Hand Stencils Articulated Mechanism Rig"
+  },
+  "visual_meaning": "季终收官从敦煌放妻书到万年岩洞手印（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "dunhuang",
+    "divorce",
+    "deed",
+    "cave",
+    "hand",
+    "stencils",
+    "季终收官从敦煌放",
+    "妻书到万年岩洞手",
+    "王朝碑铭终会风化",
+    "唯有普通人的体面",
+    "长存",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/dunhuang_divorce_deed_cave_han_a54e_articulated_rig_v1/d144a4d545a54a9cce20/rig.json",
+    "pose_board_path": "qa/rigs/dunhuang_divorce_deed_cave_han_a54e_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d144a4d545a54a9cce20494239ff8e852b225a0a2e29fd66c0ae08ed21c22e36.webp",
+  "qa_board_path": "qa/boards/dunhuang_divorce_deed_cave_han_a54e_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

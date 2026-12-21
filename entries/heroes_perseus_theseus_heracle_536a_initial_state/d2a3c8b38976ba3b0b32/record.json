@@ -1,0 +1,53 @@
+{
+  "asset_id": "heroes_perseus_theseus_heracle_536a_initial_state",
+  "revision": "d2a3c8b38976ba3b0b32",
+  "sha256": "d2a3c8b38976ba3b0b322c7294cd06dc13ee0a6d156a78d876dd6576c9196e91",
+  "size_bytes": 246100,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "英雄时代（表象前态）",
+    "en-US": "Heroes Perseus Theseus Heracles (Surface State)"
+  },
+  "visual_meaning": "英雄时代（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "heroes",
+    "perseus",
+    "theseus",
+    "heracles",
+    "英雄时代",
+    "镜盾斩妖",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "heroes_perseus_theseus_heracle_536a_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/d2a3c8b38976ba3b0b322c7294cd06dc13ee0a6d156a78d876dd6576c9196e91.webp",
+  "qa_board_path": "qa/boards/heroes_perseus_theseus_heracle_536a_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

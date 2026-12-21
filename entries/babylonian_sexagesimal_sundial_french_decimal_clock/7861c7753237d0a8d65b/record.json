@@ -44,5 +44,7 @@
   "payload_path": "payloads/7861c7753237d0a8d65bb7058d46da94a46453b56820c6d784ae9b1e73bd3ca6.webp",
   "qa_board_path": "qa/boards/babylonian_sexagesimal_sundial_french_decimal_clock_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

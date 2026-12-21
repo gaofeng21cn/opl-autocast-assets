@@ -1,0 +1,55 @@
+{
+  "asset_id": "prometheus_sacrifice_medusa_ap_9e13_initial_state",
+  "revision": "79821cb4c8bcef8cdac5",
+  "sha256": "79821cb4c8bcef8cdac585d12f83869ae4cf376c99acafa18558e0229e34ea91",
+  "size_bytes": 246314,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "祭祀分肉狡计与美杜莎面具（表象前态）",
+    "en-US": "Prometheus Sacrifice Medusa Apotropaic (Surface State)"
+  },
+  "visual_meaning": "祭祀分肉狡计与美杜莎面具（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "prometheus",
+    "sacrifice",
+    "medusa",
+    "apotropaic",
+    "祭祀分肉狡计与美",
+    "杜莎面具",
+    "神话如何为城邦社",
+    "会立规矩",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "prometheus_sacrifice_medusa_ap_9e13_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/79821cb4c8bcef8cdac585d12f83869ae4cf376c99acafa18558e0229e34ea91.webp",
+  "qa_board_path": "qa/boards/prometheus_sacrifice_medusa_ap_9e13_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "cold_war_maya_codex_knorozov_d_07eb_initial_state",
+  "revision": "1eb8263a854a1890df33",
+  "sha256": "1eb8263a854a1890df335ec0bc03fbd26cf998b2d995f39735c9cd57c31d2094",
+  "size_bytes": 230076,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "冷战铁幕后的玛雅破译奇案（表象前态）",
+    "en-US": "Cold War Maya Codex Knorozov Decipherment (Surface State)"
+  },
+  "visual_meaning": "冷战铁幕后的玛雅破译奇案（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "cold",
+    "war",
+    "maya",
+    "codex",
+    "knorozov",
+    "decipherment",
+    "冷战铁幕后的玛雅",
+    "破译奇案",
+    "列宁格勒学者如何",
+    "让丛林石碑开口说",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "cold_war_maya_codex_knorozov_d_07eb_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/1eb8263a854a1890df335ec0bc03fbd26cf998b2d995f39735c9cd57c31d2094.webp",
+  "qa_board_path": "qa/boards/cold_war_maya_codex_knorozov_d_07eb_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "beaver_felt_hat_fur_trade_merc_fd73_revealed_state",
+  "revision": "54178bb35f51a7735ac2",
+  "sha256": "54178bb35f51a7735ac22507adbeaa474e01f81f0e1cd69df5b522efa0ae4355",
+  "size_bytes": 198270,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "毛皮帝国与水银疯帽匠的神经代价（物证揭示态）",
+    "en-US": "Beaver Felt Hat Fur Trade Mercury (Revealed Evidence State)"
+  },
+  "visual_meaning": "毛皮帝国与水银疯帽匠的神经代价（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "beaver",
+    "felt",
+    "hat",
+    "fur",
+    "trade",
+    "mercury",
+    "hatter",
+    "一顶海狸礼帽引发",
+    "的北美拓荒战",
+    "毛皮帝国与水银疯",
+    "帽匠的神经代价",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "beaver_felt_hat_fur_trade_merc_fd73_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/54178bb35f51a7735ac22507adbeaa474e01f81f0e1cd69df5b522efa0ae4355.webp",
+  "qa_board_path": "qa/boards/beaver_felt_hat_fur_trade_merc_fd73_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

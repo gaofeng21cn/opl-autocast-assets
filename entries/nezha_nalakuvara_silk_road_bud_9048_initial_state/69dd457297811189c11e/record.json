@@ -1,0 +1,58 @@
+{
+  "asset_id": "nezha_nalakuvara_silk_road_bud_9048_initial_state",
+  "revision": "69dd457297811189c11e",
+  "sha256": "69dd457297811189c11e68e0f84658c0516e351c9b3ecdd27c5c815bbb5e4d38",
+  "size_bytes": 177268,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "哪吒为何剔骨还父（表象前态）",
+    "en-US": "Nezha Nalakuvara Silk Road Buddhist Guardian (Surface State)"
+  },
+  "visual_meaning": "哪吒为何剔骨还父（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "nezha",
+    "nalakuvara",
+    "silk",
+    "road",
+    "buddhist",
+    "guardian",
+    "localization",
+    "哪吒为何剔骨还父",
+    "印度丝路护法夜叉",
+    "如何在中国完成千",
+    "年本土逆袭",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "nezha_nalakuvara_silk_road_bud_9048_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/69dd457297811189c11e68e0f84658c0516e351c9b3ecdd27c5c815bbb5e4d38.webp",
+  "qa_board_path": "qa/boards/nezha_nalakuvara_silk_road_bud_9048_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

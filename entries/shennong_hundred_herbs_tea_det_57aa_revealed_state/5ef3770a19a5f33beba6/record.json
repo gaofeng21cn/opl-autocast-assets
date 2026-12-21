@@ -1,0 +1,58 @@
+{
+  "asset_id": "shennong_hundred_herbs_tea_det_57aa_revealed_state",
+  "revision": "5ef3770a19a5f33beba6",
+  "sha256": "5ef3770a19a5f33beba690cec9935132d361d6dcf0e759fbe2355c38f45dd704",
+  "size_bytes": 190204,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    52,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "古茶树根与烧开水的生存革命（物证揭示态）",
+    "en-US": "Shennong Hundred Herbs Tea Detox Neolithic (Revealed Evidence State)"
+  },
+  "visual_meaning": "古茶树根与烧开水的生存革命（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "shennong",
+    "hundred",
+    "herbs",
+    "tea",
+    "detox",
+    "neolithic",
+    "boiling",
+    "神农尝百草日遇七",
+    "十二毒得荼而解",
+    "古茶树根与烧开水",
+    "的生存革命",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "shennong_hundred_herbs_tea_det_57aa_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/5ef3770a19a5f33beba690cec9935132d361d6dcf0e759fbe2355c38f45dd704.webp",
+  "qa_board_path": "qa/boards/shennong_hundred_herbs_tea_det_57aa_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon/91c8b56e82ccc551236e/record.json"
+  "entry_path": "entries/british_fused_three_pin_plug_arabian_dallah_pioneer_wagon/91c8b56e82ccc551236e/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -44,5 +44,7 @@
   "payload_path": "payloads/13dd9387b6f8265269c3c18738892483fefb4c2737a7a0e21f46f75afc7b248e.webp",
   "qa_board_path": "qa/boards/roman_garum_amphora_mosaic_southeast_fish_vat_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

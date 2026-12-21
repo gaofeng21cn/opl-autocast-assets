@@ -1,0 +1,60 @@
+{
+  "asset_id": "baal_zebul_to_beelzebub_ugarit_3acc_articulated_rig_v1",
+  "revision": "588f2547da23ba426e3e",
+  "sha256": "588f2547da23ba426e3e8a034f6e7e79dd5d367f7fdabc4787dff640f00e1593",
+  "size_bytes": 176308,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "恶魔苍蝇王别西卜原本是云端雷神可动纸艺机关骨架",
+    "en-US": "Baal Zebul To Beelzebub Ugarit Canaanite Articulated Mechanism Rig"
+  },
+  "visual_meaning": "恶魔苍蝇王别西卜原本是云端雷神（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "baal",
+    "zebul",
+    "beelzebub",
+    "ugarit",
+    "canaanite",
+    "storm",
+    "lord",
+    "恶魔苍蝇王别西卜",
+    "原本是云端雷神",
+    "乌加里特泥板为迦",
+    "南主神翻案",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/baal_zebul_to_beelzebub_ugarit_3acc_articulated_rig_v1/588f2547da23ba426e3e/rig.json",
+    "pose_board_path": "qa/rigs/baal_zebul_to_beelzebub_ugarit_3acc_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/588f2547da23ba426e3e8a034f6e7e79dd5d367f7fdabc4787dff640f00e1593.webp",
+  "qa_board_path": "qa/boards/baal_zebul_to_beelzebub_ugarit_3acc_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

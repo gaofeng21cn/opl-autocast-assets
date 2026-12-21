@@ -44,5 +44,7 @@
   "payload_path": "payloads/0742549f44d579f10034897ba5713be1c09a0663648dda9f78d96596bf895569.webp",
   "qa_board_path": "qa/boards/song_jiaozi_woodblock_sycee_silver_dengzi_scale_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

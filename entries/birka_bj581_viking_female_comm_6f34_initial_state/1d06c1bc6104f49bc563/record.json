@@ -1,0 +1,59 @@
+{
+  "asset_id": "birka_bj581_viking_female_comm_6f34_initial_state",
+  "revision": "1d06c1bc6104f49bc563",
+  "sha256": "1d06c1bc6104f49bc563e5c72ba070ca6e51afce75f547dd4b62fcde0c90d8e5",
+  "size_bytes": 219662,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "维京第一猛将大墓躺的竟是女统帅（表象前态）",
+    "en-US": "Birka Bj581 Viking Female Commander DNA (Surface State)"
+  },
+  "visual_meaning": "维京第一猛将大墓躺的竟是女统帅（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "birka",
+    "bj581",
+    "viking",
+    "female",
+    "commander",
+    "dna",
+    "维京第一猛将大墓",
+    "躺的竟是女统帅",
+    "比尔卡",
+    "号战斧棋盘墓如何",
+    "打脸学界一百四十",
+    "年的性别预设",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "birka_bj581_viking_female_comm_6f34_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/1d06c1bc6104f49bc563e5c72ba070ca6e51afce75f547dd4b62fcde0c90d8e5.webp",
+  "qa_board_path": "qa/boards/birka_bj581_viking_female_comm_6f34_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

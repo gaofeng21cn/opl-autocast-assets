@@ -1,0 +1,59 @@
+{
+  "asset_id": "pascal_bone_dice_spade_ace_weiqi_bowl",
+  "revision": "e7b848e647d772a89fd9",
+  "sha256": "e7b848e647d772a89fd9c736c8cc174a3d10cb87540370a9950bb764b940b9ee",
+  "size_bytes": 315754,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "帕斯卡骨骰、黑桃A税印牌与十九道云子围棋钵",
+    "en-US": "Bone Astragalus Die, Tax-Stamped Ace of Spades & Weiqi Stones"
+  },
+  "visual_meaning": "帕斯卡骨骰、黑桃A税印牌与十九道云子围棋钵（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "pascal_fermat",
+    "ace_of_spades",
+    "weiqi",
+    "mahjong",
+    "monte_carlo",
+    "帕斯卡费马",
+    "黑桃A",
+    "围棋",
+    "蒙特卡洛",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e7b848e647d772a89fd9c736c8cc174a3d10cb87540370a9950bb764b940b9ee.webp",
+  "qa_board_path": "qa/boards/pascal_bone_dice_spade_ace_weiqi_bowl_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

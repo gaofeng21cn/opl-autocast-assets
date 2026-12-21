@@ -45,5 +45,7 @@
   "payload_path": "payloads/8a3b32dca2bbff5cfc7a08c0b099628b961996661350dcfff7ba59c8762e1aa7.webp",
   "qa_board_path": "qa/boards/phoenician_cedar_ship_scrolls_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

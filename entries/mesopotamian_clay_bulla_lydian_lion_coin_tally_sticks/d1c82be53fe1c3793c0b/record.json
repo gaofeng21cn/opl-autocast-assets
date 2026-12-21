@@ -44,5 +44,7 @@
   "payload_path": "payloads/d1c82be53fe1c3793c0b739035908eae58d9469ede1851116760f6a45fa66086.webp",
   "qa_board_path": "qa/boards/mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

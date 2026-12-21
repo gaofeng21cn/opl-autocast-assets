@@ -1,0 +1,57 @@
+{
+  "asset_id": "austronesian_outrigger_tagalog_9399_initial_state",
+  "revision": "c6acff3777e713d73e29",
+  "sha256": "c6acff3777e713d73e29dcbc8612e9f075fbfed545e9a434b4966a76be551da4",
+  "size_bytes": 185400,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "从台湾海峡划到马达加斯加（表象前态）",
+    "en-US": "Austronesian Outrigger Tagalog Trigger Swahili Monsoon (Surface State)"
+  },
+  "visual_meaning": "从台湾海峡划到马达加斯加（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "austronesian",
+    "outrigger",
+    "tagalog",
+    "trigger",
+    "swahili",
+    "monsoon",
+    "从台湾海峡划到马",
+    "达加斯加",
+    "南岛独木舟与东非",
+    "斯瓦希里季风网会",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "austronesian_outrigger_tagalog_9399_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/c6acff3777e713d73e29dcbc8612e9f075fbfed545e9a434b4966a76be551da4.webp",
+  "qa_board_path": "qa/boards/austronesian_outrigger_tagalog_9399_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,55 @@
+{
+  "asset_id": "zeus_marriages_indo_european_s_3650_revealed_state",
+  "revision": "70b9bcca7718af0db852",
+  "sha256": "70b9bcca7718af0db8527343075df4e62cc97019b0a7c766bebf90509957b3a2",
+  "size_bytes": 213612,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "印欧天空神与本土女神的信仰兼并（物证揭示态）",
+    "en-US": "Zeus Marriages Indo European Syncretism (Revealed Evidence State)"
+  },
+  "visual_meaning": "印欧天空神与本土女神的信仰兼并（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "zeus",
+    "marriages",
+    "indo",
+    "european",
+    "syncretism",
+    "宙斯为何处处留情",
+    "印欧天空神与本土",
+    "女神的信仰兼并",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "zeus_marriages_indo_european_s_3650_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/70b9bcca7718af0db8527343075df4e62cc97019b0a7c766bebf90509957b3a2.webp",
+  "qa_board_path": "qa/boards/zeus_marriages_indo_european_s_3650_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

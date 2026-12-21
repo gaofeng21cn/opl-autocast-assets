@@ -1,0 +1,57 @@
+{
+  "asset_id": "indra_vrtra_sarasvati_paleocha_9c32_initial_state",
+  "revision": "929e828aea72462d1e0b",
+  "sha256": "929e828aea72462d1e0b79a6bf52f7bde5ffd4360e3265d470fd66d4938bd7db",
+  "size_bytes": 204104,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "因陀罗劈开巨蛇弗栗多（表象前态）",
+    "en-US": "Indra Vrtra Sarasvati Paleochannel Drying (Surface State)"
+  },
+  "visual_meaning": "因陀罗劈开巨蛇弗栗多（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "indra",
+    "vrtra",
+    "sarasvati",
+    "paleochannel",
+    "drying",
+    "因陀罗劈开巨蛇弗",
+    "栗多",
+    "梨俱吠陀放水神战",
+    "与印度河古河道干",
+    "涸之谜",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "indra_vrtra_sarasvati_paleocha_9c32_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/929e828aea72462d1e0b79a6bf52f7bde5ffd4360e3265d470fd66d4938bd7db.webp",
+  "qa_board_path": "qa/boards/indra_vrtra_sarasvati_paleocha_9c32_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

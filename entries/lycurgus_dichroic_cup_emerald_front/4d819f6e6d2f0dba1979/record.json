@@ -1,0 +1,54 @@
+{
+  "asset_id": "lycurgus_dichroic_cup_emerald_front",
+  "revision": "4d819f6e6d2f0dba1979",
+  "sha256": "4d819f6e6d2f0dba19796486d11575b4813384ccac65ec87bb2977bf5a37dceb",
+  "size_bytes": 690964,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    84,
+    26,
+    709,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "古罗马莱库格斯双色笼杯（正光翡翠绿态）",
+    "en-US": "Roman Lycurgus Dichroic Cage Cup (Front-Lit Jade Emerald)"
+  },
+  "visual_meaning": "正面照明下金银纳米颗粒散射绿光、呈现温润翡翠绿浮雕藤蔓人物的古罗马莱库格斯玻璃笼杯（1:1 锁轮廓前态）。",
+  "must_not_imply": "古代经验性金银掺杂玻璃工艺光学示意，非现代激光纳米制造。",
+  "tags": [
+    "莱库格斯杯",
+    "双色玻璃",
+    "纳米金银",
+    "古罗马工艺",
+    "光学变色",
+    "lycurgus_cup",
+    "dichroic_glass",
+    "plasmon_resonance",
+    "roman_glass"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "lycurgus_dichroic_cup_emerald_to_ruby",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/4d819f6e6d2f0dba19796486d11575b4813384ccac65ec87bb2977bf5a37dceb.webp",
+  "qa_board_path": "qa/boards/lycurgus_dichroic_cup_emerald_front_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

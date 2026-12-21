@@ -1,0 +1,63 @@
+{
+  "asset_id": "zeppelin_airship_jet_fuselage_rig_v1",
+  "revision": "344937dd75f002ff327c",
+  "sha256": "344937dd75f002ff327c41c3fd22b16bbdee4de62701c8f166465f851f6437fa",
+  "size_bytes": 82166,
+  "width": 1081,
+  "height": 221,
+  "alpha_bounds": [
+    20,
+    20,
+    1061,
+    201
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "飞艇螺旋桨与跨洋民航机身尾翼可动骨架",
+    "en-US": "Zeppelin Airship & Transoceanic Aircraft Articulated Rig"
+  },
+  "visual_meaning": "飞艇螺旋桨与跨洋民航机身尾翼可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "airship",
+    "zeppelin",
+    "comet",
+    "concorde",
+    "etops",
+    "airport",
+    "runway",
+    "flight",
+    "black_box",
+    "飞艇",
+    "民航",
+    "机场",
+    "协和客机",
+    "飞行",
+    "papercut_theatre",
+    "articulated_rig",
+    "vehicle_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/zeppelin_airship_jet_fuselage_rig_v1/344937dd75f002ff327c/rig.json",
+    "pose_board_path": "qa/rigs/zeppelin_airship_jet_fuselage_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/344937dd75f002ff327c41c3fd22b16bbdee4de62701c8f166465f851f6437fa.webp",
+  "qa_board_path": "qa/boards/zeppelin_airship_jet_fuselage_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

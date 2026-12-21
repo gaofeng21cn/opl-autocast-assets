@@ -1,0 +1,60 @@
+{
+  "asset_id": "cow_vs_beef_norman_conquest_sp_7f6a_cutout_01",
+  "revision": "ca585b927fffeff7c01f",
+  "sha256": "ca585b927fffeff7c01fce476d0d571fc2c6d988a3477eada465e44f7b842620",
+  "size_bytes": 281078,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "牧场叫Cow餐盘叫Beef关键物证（单主体立体剪纸）",
+    "en-US": "Cow Vs Beef Norman Conquest Split Evidence Cutout #1"
+  },
+  "visual_meaning": "牧场叫Cow餐盘叫Beef关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "cow",
+    "beef",
+    "norman",
+    "conquest",
+    "split",
+    "牧场叫",
+    "餐盘叫",
+    "诺曼征服如何把英",
+    "语劈成两半",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.113
+      }
+    }
+  },
+  "payload_path": "payloads/ca585b927fffeff7c01fce476d0d571fc2c6d988a3477eada465e44f7b842620.webp",
+  "qa_board_path": "qa/boards/cow_vs_beef_norman_conquest_sp_7f6a_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

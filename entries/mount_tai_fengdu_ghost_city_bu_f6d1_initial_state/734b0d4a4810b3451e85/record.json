@@ -1,0 +1,59 @@
+{
+  "asset_id": "mount_tai_fengdu_ghost_city_bu_f6d1_initial_state",
+  "revision": "734b0d4a4810b3451e85",
+  "sha256": "734b0d4a4810b3451e8519e5123f3b6402956aa5b23797e4f0f9ff987231d40d",
+  "size_bytes": 230808,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "中国人的冥府为何从山东泰山搬到了重庆丰都（表象前态）",
+    "en-US": "Mount Tai Fengdu Ghost City Bureaucratized (Surface State)"
+  },
+  "visual_meaning": "中国人的冥府为何从山东泰山搬到了重庆丰都（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "mount",
+    "tai",
+    "fengdu",
+    "ghost",
+    "city",
+    "bureaucratized",
+    "afterlife",
+    "中国人的冥府为何",
+    "从山东泰山搬到了",
+    "重庆丰都",
+    "汉墓户籍简与阴王",
+    "谐音奇案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "mount_tai_fengdu_ghost_city_bu_f6d1_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/734b0d4a4810b3451e8519e5123f3b6402956aa5b23797e4f0f9ff987231d40d.webp",
+  "qa_board_path": "qa/boards/mount_tai_fengdu_ghost_city_bu_f6d1_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

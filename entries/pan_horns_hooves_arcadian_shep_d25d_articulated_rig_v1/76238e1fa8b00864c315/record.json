@@ -1,0 +1,62 @@
+{
+  "asset_id": "pan_horns_hooves_arcadian_shep_d25d_articulated_rig_v1",
+  "revision": "76238e1fa8b00864c315",
+  "sha256": "76238e1fa8b00864c315c7248809434388ef8c11431913773aa1af4887edc1f9",
+  "size_bytes": 62412,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "西方魔鬼为何长着山羊角与羊蹄可动纸艺机关骨架",
+    "en-US": "Pan Horns Hooves Arcadian Shepherd God Articulated Mechanism Rig"
+  },
+  "visual_meaning": "西方魔鬼为何长着山羊角与羊蹄（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "pan",
+    "horns",
+    "hooves",
+    "arcadian",
+    "shepherd",
+    "god",
+    "devil",
+    "image",
+    "西方魔鬼为何长着",
+    "山羊角与羊蹄",
+    "圣经",
+    "从未写过的牧神潘",
+    "视觉夺舍案",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/pan_horns_hooves_arcadian_shep_d25d_articulated_rig_v1/76238e1fa8b00864c315/rig.json",
+    "pose_board_path": "qa/rigs/pan_horns_hooves_arcadian_shep_d25d_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/76238e1fa8b00864c315c7248809434388ef8c11431913773aa1af4887edc1f9.webp",
+  "qa_board_path": "qa/boards/pan_horns_hooves_arcadian_shep_d25d_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

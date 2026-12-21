@@ -1,0 +1,60 @@
+{
+  "asset_id": "mesopotamian_stepped_ziggurat_tower",
+  "revision": "0ee13a3c59fa1dd6ce60",
+  "sha256": "0ee13a3c59fa1dd6ce60f5872d699b71d609b901d605ccca9104dc89e909f0d7",
+  "size_bytes": 246290,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "乌鲁克两河流域阶梯塔庙 Ziggurat",
+    "en-US": "Mesopotamian Stepped Mudbrick Ziggurat"
+  },
+  "visual_meaning": "乌鲁克两河流域阶梯塔庙 Ziggurat（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "ziggurat",
+    "uruk",
+    "gilgamesh",
+    "flood_tablet",
+    "tigris",
+    "babel",
+    "塔庙",
+    "乌鲁克",
+    "吉尔伽美什",
+    "大洪水",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/0ee13a3c59fa1dd6ce60f5872d699b71d609b901d605ccca9104dc89e909f0d7.webp",
+  "qa_board_path": "qa/boards/mesopotamian_stepped_ziggurat_tower_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

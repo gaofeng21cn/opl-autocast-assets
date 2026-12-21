@@ -1,0 +1,59 @@
+{
+  "asset_id": "kaali_meteorite_crater_baltic__a02c_articulated_rig_v1",
+  "revision": "e501ab11c1cf34ada1c4",
+  "sha256": "e501ab11c1cf34ada1c4c4f86c69a77853f5fbc2e9f5268d9e58da0350d7f74e",
+  "size_bytes": 91986,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "太阳坠入森林湖泊的那一天可动纸艺机关骨架",
+    "en-US": "Kaali Meteorite Crater Baltic Sun Fall Articulated Mechanism Rig"
+  },
+  "visual_meaning": "太阳坠入森林湖泊的那一天（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "kaali",
+    "meteorite",
+    "crater",
+    "baltic",
+    "sun",
+    "fall",
+    "太阳坠入森林湖泊",
+    "的那一天",
+    "波罗的海歌谣与卡",
+    "利陨石坑现场破案",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/kaali_meteorite_crater_baltic__a02c_articulated_rig_v1/e501ab11c1cf34ada1c4/rig.json",
+    "pose_board_path": "qa/rigs/kaali_meteorite_crater_baltic__a02c_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/e501ab11c1cf34ada1c4c4f86c69a77853f5fbc2e9f5268d9e58da0350d7f74e.webp",
+  "qa_board_path": "qa/boards/kaali_meteorite_crater_baltic__a02c_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

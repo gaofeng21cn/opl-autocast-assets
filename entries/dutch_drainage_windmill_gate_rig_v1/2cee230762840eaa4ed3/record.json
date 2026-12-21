@@ -1,0 +1,61 @@
+{
+  "asset_id": "dutch_drainage_windmill_gate_rig_v1",
+  "revision": "2cee230762840eaa4ed3",
+  "sha256": "2cee230762840eaa4ed3d291afedebe1af7a57d6b49296f6483a758f9097d8c5",
+  "size_bytes": 62882,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "荷兰围海抽水风车四翼与防洪巨门可动骨架",
+    "en-US": "Dutch Polder Drainage Windmill & Storm-Surge Barrier Rig"
+  },
+  "visual_meaning": "荷兰围海抽水风车四翼与防洪巨门可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "windmill",
+    "dutch",
+    "polder",
+    "storm_surge",
+    "typhoon_signal",
+    "weather_forecast",
+    "venice_piles",
+    "荷兰风车",
+    "围海造田",
+    "八号风球",
+    "防洪",
+    "天气预报",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/dutch_drainage_windmill_gate_rig_v1/2cee230762840eaa4ed3/rig.json",
+    "pose_board_path": "qa/rigs/dutch_drainage_windmill_gate_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/2cee230762840eaa4ed3d291afedebe1af7a57d6b49296f6483a758f9097d8c5.webp",
+  "qa_board_path": "qa/boards/dutch_drainage_windmill_gate_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

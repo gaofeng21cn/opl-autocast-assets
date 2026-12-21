@@ -1,0 +1,55 @@
+{
+  "asset_id": "underworld_persephone_orpheus_articulated_rig_v1",
+  "revision": "1547b6a7c9a8b06ea781",
+  "sha256": "1547b6a7c9a8b06ea781c753c3172f44bbea39f04d97a01dd74c4f3eb919291b",
+  "size_bytes": 70276,
+  "width": 1009,
+  "height": 227,
+  "alpha_bounds": [
+    20,
+    20,
+    989,
+    207
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "冥界秩序可动纸艺机关骨架",
+    "en-US": "Underworld Persephone Orpheus Articulated Mechanism Rig"
+  },
+  "visual_meaning": "冥界秩序（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "underworld",
+    "persephone",
+    "orpheus",
+    "冥界秩序",
+    "石榴籽与俄耳甫斯",
+    "的回眸",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/underworld_persephone_orpheus_articulated_rig_v1/1547b6a7c9a8b06ea781/rig.json",
+    "pose_board_path": "qa/rigs/underworld_persephone_orpheus_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1547b6a7c9a8b06ea781c753c3172f44bbea39f04d97a01dd74c4f3eb919291b.webp",
+  "qa_board_path": "qa/boards/underworld_persephone_orpheus_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

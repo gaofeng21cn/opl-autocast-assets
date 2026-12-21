@@ -1,0 +1,60 @@
+{
+  "asset_id": "egyptian_ostrich_feather_of_maat",
+  "revision": "5595f30a6322873cf734",
+  "sha256": "5595f30a6322873cf734e0fc55ded27ce9cd802498a15e0e700bcebc0e42185c",
+  "size_bytes": 54888,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    280,
+    26,
+    514,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "古埃及真理女神玛阿特洁白鸵鸟羽",
+    "en-US": "Sacred White Ostrich Feather of Ma'at"
+  },
+  "visual_meaning": "古埃及真理女神玛阿特洁白鸵鸟羽（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "maat",
+    "feather",
+    "heart_judgment",
+    "osiris",
+    "nile",
+    "pharaoh",
+    "玛阿特",
+    "羽毛审判",
+    "奥西里斯",
+    "尼罗河",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/5595f30a6322873cf734e0fc55ded27ce9cd802498a15e0e700bcebc0e42185c.webp",
+  "qa_board_path": "qa/boards/egyptian_ostrich_feather_of_maat_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

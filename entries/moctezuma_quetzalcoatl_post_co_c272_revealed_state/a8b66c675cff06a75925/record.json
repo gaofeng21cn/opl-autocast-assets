@@ -1,0 +1,57 @@
+{
+  "asset_id": "moctezuma_quetzalcoatl_post_co_c272_revealed_state",
+  "revision": "a8b66c675cff06a75925",
+  "sha256": "a8b66c675cff06a75925c982857ef9bd243c6df04d08a69789ce112ccb334276",
+  "size_bytes": 191236,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "一场殖民后编造的百年谎言（物证揭示态）",
+    "en-US": "Moctezuma Quetzalcoatl Post Conquest Myth (Revealed Evidence State)"
+  },
+  "visual_meaning": "一场殖民后编造的百年谎言（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "moctezuma",
+    "quetzalcoatl",
+    "post",
+    "conquest",
+    "myth",
+    "蒙特苏马真把科尔",
+    "特斯当成羽蛇神归",
+    "来吗",
+    "一场殖民后编造的",
+    "百年谎言",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "moctezuma_quetzalcoatl_post_co_c272_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/a8b66c675cff06a75925c982857ef9bd243c6df04d08a69789ce112ccb334276.webp",
+  "qa_board_path": "qa/boards/moctezuma_quetzalcoatl_post_co_c272_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

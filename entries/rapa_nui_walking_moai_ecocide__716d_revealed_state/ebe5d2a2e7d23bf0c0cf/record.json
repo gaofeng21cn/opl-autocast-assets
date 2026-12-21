@@ -1,0 +1,59 @@
+{
+  "asset_id": "rapa_nui_walking_moai_ecocide__716d_revealed_state",
+  "revision": "ebe5d2a2e7d23bf0c0cf",
+  "sha256": "ebe5d2a2e7d23bf0c0cf6e4af8f329d70c46cc9cc147055cced4c227174f124d",
+  "size_bytes": 205558,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "石像自己走路的实验考古翻案（物证揭示态）",
+    "en-US": "Rapa Nui Walking Moai Ecocide Myth (Revealed Evidence State)"
+  },
+  "visual_meaning": "石像自己走路的实验考古翻案（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "rapa",
+    "nui",
+    "walking",
+    "moai",
+    "ecocide",
+    "myth",
+    "debunked",
+    "复活节岛石像真是",
+    "砍光森林滚木运走",
+    "的吗",
+    "石像自己走路的实",
+    "验考古翻案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "rapa_nui_walking_moai_ecocide__716d_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ebe5d2a2e7d23bf0c0cf6e4af8f329d70c46cc9cc147055cced4c227174f124d.webp",
+  "qa_board_path": "qa/boards/rapa_nui_walking_moai_ecocide__716d_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

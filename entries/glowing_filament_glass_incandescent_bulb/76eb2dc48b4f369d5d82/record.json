@@ -1,0 +1,58 @@
+{
+  "asset_id": "glowing_filament_glass_incandescent_bulb",
+  "revision": "76eb2dc48b4f369d5d82",
+  "sha256": "76eb2dc48b4f369d5d82609d52ef9863006adea5f5708fc8dfbedfb538702004",
+  "size_bytes": 181044,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "爱迪生钨丝玻璃白炽灯泡与人造白昼",
+    "en-US": "Glowing Incandescent Lightbulb"
+  },
+  "visual_meaning": "爱迪生钨丝玻璃白炽灯泡与人造白昼（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "biphasic_sleep",
+    "edison",
+    "night",
+    "ice_trade",
+    "air_conditioning",
+    "cinema",
+    "分段睡眠",
+    "白炽灯",
+    "冰块贸易",
+    "冷气",
+    "电影院",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "whale_oil_lamp_to_tungsten_bulb_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/76eb2dc48b4f369d5d82609d52ef9863006adea5f5708fc8dfbedfb538702004.webp",
+  "qa_board_path": "qa/boards/glowing_filament_glass_incandescent_bulb_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

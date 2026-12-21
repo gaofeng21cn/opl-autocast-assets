@@ -1,0 +1,58 @@
+{
+  "asset_id": "jacquard_punched_card_loom_bin_6aed_initial_state",
+  "revision": "8e6b5f44afd07c9f9a92",
+  "sha256": "8e6b5f44afd07c9f9a928cb8b02d7c29f6764975dc90511ed92c4ec02a42d25d",
+  "size_bytes": 176438,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "穿孔纸卡织出的计算机革命（表象前态）",
+    "en-US": "Jacquard Punched Card Loom Binary Computing (Surface State)"
+  },
+  "visual_meaning": "穿孔纸卡织出的计算机革命（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "jacquard",
+    "punched",
+    "card",
+    "loom",
+    "binary",
+    "computing",
+    "穿孔纸卡织出的计",
+    "算机革命",
+    "雅卡尔提花机如何",
+    "写下现代编程的第",
+    "一行二进制",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "jacquard_punched_card_loom_bin_6aed_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/8e6b5f44afd07c9f9a928cb8b02d7c29f6764975dc90511ed92c4ec02a42d25d.webp",
+  "qa_board_path": "qa/boards/jacquard_punched_card_loom_bin_6aed_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

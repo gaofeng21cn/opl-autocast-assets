@@ -1,0 +1,64 @@
+{
+  "asset_id": "mandate_of_heaven_zhou_revolut_4c71_cutout_01",
+  "revision": "d619765a863a80cf3b8c",
+  "sha256": "d619765a863a80cf3b8c0698ea6046f07265b807733bc7e4ce09584420d1be22",
+  "size_bytes": 200550,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    113,
+    26,
+    681,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "从天命靡常到圣油涂膏关键物证（单主体立体剪纸）",
+    "en-US": "Mandate Of Heaven Zhou Revolution Vs Evidence Cutout #1"
+  },
+  "visual_meaning": "从天命靡常到圣油涂膏关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "mandate",
+    "heaven",
+    "zhou",
+    "revolution",
+    "holy",
+    "ampulla",
+    "从天命靡常到圣油",
+    "涂膏",
+    "东西方王朝如何给",
+    "推翻旧主写下神话",
+    "补丁",
+    "从天命靡常到",
+    "圣油涂膏关键",
+    "物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/d619765a863a80cf3b8c0698ea6046f07265b807733bc7e4ce09584420d1be22.webp",
+  "qa_board_path": "qa/boards/mandate_of_heaven_zhou_revolut_4c71_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

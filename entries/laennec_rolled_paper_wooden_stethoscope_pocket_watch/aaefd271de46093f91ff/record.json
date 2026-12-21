@@ -44,5 +44,8 @@
   "payload_path": "payloads/aaefd271de46093f91ff92bd936d5510f0a377f9c1230641ff5a245a1c66d71f.webp",
   "qa_board_path": "qa/boards/laennec_rolled_paper_wooden_stethoscope_pocket_watch_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/laennec_rolled_paper_wooden_stethoscope_pocket_watch/aaefd271de46093f91ff/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

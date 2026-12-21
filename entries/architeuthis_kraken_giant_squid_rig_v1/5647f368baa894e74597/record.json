@@ -1,0 +1,57 @@
+{
+  "asset_id": "architeuthis_kraken_giant_squid_rig_v1",
+  "revision": "5647f368baa894e74597",
+  "sha256": "5647f368baa894e7459739981312d0136dd15153513b62b12acab6f9eb748e14",
+  "size_bytes": 173756,
+  "width": 661,
+  "height": 382,
+  "alpha_bounds": [
+    16,
+    16,
+    645,
+    366
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "北欧海怪克拉肯与深海大王乌贼可动触腕骨架组件",
+    "en-US": "Articulated Kraken & Deep-Sea Architeuthis Giant Squid Rig"
+  },
+  "visual_meaning": "由分层赭红卡纸外套膜巨眼主体与四条带吸盘独立铰接触腕组成的可动海洋生物/神话海怪剪纸骨架组件，支持异相波浪摆动与深海浮沉演示。",
+  "must_not_imply": "海洋生物学大王乌贼与航海神话克拉肯对照纸偶示意。",
+  "tags": [
+    "克拉肯",
+    "挪威海怪",
+    "大王乌贼",
+    "深海巨兽",
+    "海洋神话",
+    "可动骨架",
+    "kraken",
+    "architeuthis",
+    "giant_squid",
+    "sea_monster",
+    "articulated_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/architeuthis_kraken_giant_squid_rig_v1/5647f368baa894e74597/rig.json",
+    "pose_board_path": "qa/rigs/architeuthis_kraken_giant_squid_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/5647f368baa894e7459739981312d0136dd15153513b62b12acab6f9eb748e14.webp",
+  "qa_board_path": "qa/boards/architeuthis_kraken_giant_squid_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

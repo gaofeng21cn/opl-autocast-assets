@@ -1,19 +1,34 @@
-# 素材覆盖与分类清单
+# 素材覆盖与十二学科分类清单
 
-`opl-autocast-assets` 围绕跨学科科普与人文历史 **2.5D 立体剪纸剧场 (`papercut_theatre`)** 组织公开可复用素材，按 `collections/taxonomy.json` 划分为五大标准类别：
+`opl-autocast-assets` 围绕跨学科科普与人文历史 **2.5D 立体剪纸剧场 (`papercut_theatre`)** 组织公开可复用素材。自 `v0.19.0`（`taxonomy.v2`）起，库内目录扩展为 **12 大跨学科标准分类**（完整兼容早期 5 大分类 ID），并显式区分可直接跨集复用的原子纸件/可动骨架（`--reuse-safe`）与仅限原集高匹配场景使用的早期复合贴片（`composite_platter`）。
 
-| 分类 ID | 名称 | 代表原件与典型场景 |
+## 十二大分类与代表资产
+
+| 分类 ID | 名称 | 代表原件、叠化对与可动骨架组件 |
 | --- | --- | --- |
-| `mythology_antiquity` | 神话传说与古典器物 | 普罗米修斯圣火炬、潘多拉封口/微光陶瓮（`0.9973 IoU` 锁轮廓 1:1 叠化对）、雅典娜猫头鹰卷轴、阿波罗金里拉琴、美杜莎镜盾、特洛伊木马、北欧世界树、玛阿特羽毛天平 |
-| `civilization_architecture` | 古典建筑与文献地标 | 克诺索斯双刃斧公牛壁画、线形文字 B 泥板封印、乌鲁克伊什塔尔城门与雪松碑、两河流域塔庙与大洪水泥板、埃及尼罗河塔门、腓尼基雪松船与纸草卷、茶马古道紧压茶马帮、新石器滤陶奶酪轮、靛蓝发酵缸与蓝印花布竹架、威尼斯割绒丝绒与梭芯蕾丝禁奢卷轴、维多利亚翡翠绿晚礼服与鲸须束胸衣、苏美尔空心记账泥球与吕底亚狮币符木、威尼斯复式账本与远洋股权郁金香、北宋交子雕版与银元宝戥子秤、诺曼贝叶骑士绣卷与双语盛宴台、玛雅《德累斯顿抄本》与嵌玉阶梯石碑、印加彩色结绳 Khipu 与印度河独角兽印章、二十进制算筹与身体计数卷轴、口腔发音器官解剖图与木刻雕版、科斯岛橄榄树与单蛇医杖病历卷、维萨里《人体构造》木刻解剖大开本 |
-| `cosmos_nature` | 自然地理与天体演化 | 混沌到秩序星旋、圣托里尼破火山口与海啸、安第斯马铃薯与番薯竹篮、梯田辣椒与青花碗、番茄藤与锡盘红酱、地中海骨螺与推罗紫长袍、刺梨仙人掌胭脂虫与猩红军礼服、柳木绷框北美河狸毛皮与高顶毡帽、极地海冰浮木导航图与雨林植物标本册 |
-| `mechanisms_artifacts` | 工程机械与交通器物 | 印度洋季风三角帆船与罗盘、马尼拉大帆船与波托西银币、广州飞剪船与茶箱、大西洋咸鳕鱼桶与纵帆船、阿佩尔密封玻璃罐与柑橘酸菜、摩卡烘焙咖啡壶、桑蚕木织机与竹手杖、珍妮纺纱机与印度印花棉布、亚麻羊毛纺锤与尼龙降落伞、卡其华达呢战壕风衣与迷彩钢盔、雅卡尔穿孔纸卡提花织机、铸铁脚踏缝纫机与跨洋集装箱、巴比伦六十进制石日晷与十进制台钟、中世纪修道院冠轮擒纵塔钟与怀表、哈里森航海经度钟与蒸汽火车时区月台钟、欧亚草原辐条双轮战车与印欧语系分支树、西非双面沙漏说话鼓与音叉声波弧、欧洲理发外科三色灯柱与放血碗、北宋天圣注水封蜡针灸铜人、雷奈克卷纸与木质单耳听诊器、1846双口乙醚玻璃球吸入器与手术灯 |
-| `stage_props_audio` | 剧场舞台道具与无词配乐 | `classical_myth_papercut_v1.wav`（48 kHz 立体声可无缝循环的古典竖琴与里拉琴纸剧场无词背景音乐，支持任意长片 `-stream_loop -1` 侧链闪避混音） |
+| `mythology_antiquity` | 神话传说与古典器物 | **可动骨架** `architeuthis_kraken_giant_squid_rig_v1`（北欧海怪克拉肯与深海大王乌贼五部件独立触腕骨架）；**1:1 叠化对** `pandora_pithos_closed` / `pandora_pithos_hope`（`0.9973 IoU`）；普罗米修斯圣火炬、雅典娜猫头鹰卷轴、阿波罗金里拉琴、美杜莎镜盾、特洛伊木马 |
+| `archaeology_material_evidence` | 考古现场与物证微痕 | **1:1 叠化对** `lycurgus_dichroic_cup_emerald_front` / `lycurgus_dichroic_cup_ruby_backlit`（古罗马莱库格斯双色玻璃笼杯，`1.0000 IoU`）；**单主体原子纸件** `goujian_bimetallic_diamond_bronze_sword`（越王勾践双金属菱形暗格青铜剑）、`rapa_nui_walking_moai_monolith`（复活节岛红石冠摩艾巨石像）、`mycenaean_linear_b_clay_tablet_atomic`（迈锡尼线形文字 B 泥板） |
+| `mechanisms_artifacts` | 工程机械与精密仪器 | **可动骨架** `antikythera_bronze_gear_computer_rig_v1`（安提基特拉三齿轮啮合与日食指针计算机骨架）、`zhang_heng_seismoscope_pendulum_rig_v1`（东汉张衡候风地动仪都柱惯性摆与龙口吐丸七节点可动机关）、`european_barber_surgeon_striped_pole_atomic`（单主体三色旋转灯柱），以及航海经度钟、雅卡尔提花机等科技史纸件 |
+| `civilization_architecture` | 古典建筑与城市地标 | 克诺索斯王宫壁画、乌鲁克伊什塔尔城门、两河塔庙、埃及尼罗河塔门、防震木笼建筑与历史城市基础设施纸件 |
+| `linguistics_epigraphy` | 语言文字与碑铭文献 | 贝希斯敦铭文、赫梯楔形泥板、训民正音发音器官木刻、帕尼尼梵语语音网格、印加结绳与碑刻文献纸件 |
+| `maritime_oceanography` | 航海舟船与深海洋流 | 南岛语族舷外浮木独木舟与星盘、阿拉伯三角帆船、飞剪船与跨洋航线舟船组件 |
+| `astronomy_calendars` | 天文历法与星穹演化 | 岁差星盘、六十进制日晷、沙罗周期刻度盘与超新星观测天象纸件 |
+| `cosmos_nature` | 自然地理与地质生态 | 混沌到秩序星旋、圣托里尼破火山口与海啸、`north_american_willow_hoop_beaver_pelt_atomic`（柳木圆框北美河狸毛皮单主体纸件）、极地海冰植物标本 |
+| `botany_agronomy_foodways` | 植物驯化与饮食香料 | 作物驯化标本、香料贸易果实、发酵陶器的单主体原子纸件扩展槽位 |
+| `historical_characters_creatures` | 历史群像与神兽骨架 | 通用工匠/水手/书吏群像与神话瑞兽、古生物多关节可动骨架扩展分类 |
+| `modular_rig_components` | 通用可拼接底座与机关零件 | 标准展台底座、可替换船帆/指针/秤盘与铰接折页模块化零件 |
+| `stage_props_audio` | 剧场舞台道具与无词声音 | `classical_myth_papercut_v1.wav`（48 kHz 立体声可无缝循环的古典竖琴与里拉琴纸剧场无词配乐） |
 
-实时精确清单可通过以下命令检索：
+## 常用检索命令
 
 ```bash
-python3 tools/query_assets.py --json
-python3 tools/query_assets.py --category mythology_antiquity
-python3 tools/query_assets.py --query 陶瓮
+# 查看全库统计与资产类型分布
+python3 tools/query_assets.py --verify
+
+# 检索通用安全可复用资产（排除复合拼盘）
+python3 tools/query_assets.py --reuse-safe --category archaeology_material_evidence
+
+# 检索可动骨架组件或 1:1 锁轮廓叠化对
+python3 tools/query_assets.py --rigs
+python3 tools/query_assets.py --morph-pairs
 ```

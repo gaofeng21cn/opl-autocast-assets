@@ -1,0 +1,58 @@
+{
+  "asset_id": "lydian_electrum_roaring_lion_stater",
+  "revision": "c3d8c96439e647d3c935",
+  "sha256": "c3d8c96439e647d3c935e11f0d65cde26acef6ac99dd09fb9620899d9bc2dea6",
+  "size_bytes": 338830,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "吕底亚琥珀金狮牛对峙古硬币与木符木",
+    "en-US": "Lydian Electrum Roaring-Lion Stater Coin"
+  },
+  "visual_meaning": "吕底亚琥珀金狮牛对峙古硬币与木符木（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "lydian_coin",
+    "electrum",
+    "tally_sticks",
+    "roman_coins",
+    "okinawa",
+    "吕底亚狮币",
+    "木符木",
+    "古罗马铜币",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/c3d8c96439e647d3c935e11f0d65cde26acef6ac99dd09fb9620899d9bc2dea6.webp",
+  "qa_board_path": "qa/boards/lydian_electrum_roaring_lion_stater_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

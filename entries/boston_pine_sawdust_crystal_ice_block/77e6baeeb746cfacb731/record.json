@@ -1,0 +1,57 @@
+{
+  "asset_id": "boston_pine_sawdust_crystal_ice_block",
+  "revision": "77e6baeeb746cfacb731",
+  "sha256": "77e6baeeb746cfacb7314819162d18e3b7e71e2de3c505c714364980b0e2581a",
+  "size_bytes": 299310,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "波士顿松木屑保温天然晶冰块与锻铁冰钳",
+    "en-US": "Boston Sawdust-Insulated Crystal Ice Block & Tongs"
+  },
+  "visual_meaning": "波士顿松木屑保温天然晶冰块与锻铁冰钳（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "ice_king",
+    "carrier_ac",
+    "movie_palace",
+    "murano_mirror",
+    "天然冰块贸易",
+    "开利空调",
+    "冷气电影院",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/77e6baeeb746cfacb7314819162d18e3b7e71e2de3c505c714364980b0e2581a.webp",
+  "qa_board_path": "qa/boards/boston_pine_sawdust_crystal_ice_block_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

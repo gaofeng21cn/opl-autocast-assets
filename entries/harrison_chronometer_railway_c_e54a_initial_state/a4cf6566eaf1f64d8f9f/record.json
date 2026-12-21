@@ -1,0 +1,59 @@
+{
+  "asset_id": "harrison_chronometer_railway_c_e54a_initial_state",
+  "revision": "a4cf6566eaf1f64d8f9f",
+  "sha256": "a4cf6566eaf1f64d8f9f99cbbe2d2e77020842200ee6dec118dc7a666e04aef1",
+  "size_bytes": 184466,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "航海经度钟与火车撞出来的全球24时区（表象前态）",
+    "en-US": "Harrison Chronometer Railway Collision Global Timezones (Surface State)"
+  },
+  "visual_meaning": "航海经度钟与火车撞出来的全球24时区（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "harrison",
+    "chronometer",
+    "railway",
+    "collision",
+    "global",
+    "timezones",
+    "航海经度钟与火车",
+    "撞出来的全球",
+    "时区",
+    "从格林尼治月台钟",
+    "到卫星原子钟的现",
+    "代世界网",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "harrison_chronometer_railway_c_e54a_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/a4cf6566eaf1f64d8f9f99cbbe2d2e77020842200ee6dec118dc7a666e04aef1.webp",
+  "qa_board_path": "qa/boards/harrison_chronometer_railway_c_e54a_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "soy_sauce_koji_mold_east_asian_c729_initial_state",
+  "revision": "e98607a7e3f1937c87a7",
+  "sha256": "e98607a7e3f1937c87a7b778042ca9c4c9740b29af1e5e8e6d3da7ccc9426a57",
+  "size_bytes": 168748,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "东方米曲霉的魔法（表象前态）",
+    "en-US": "Soy Sauce Koji Mold East Asian (Surface State)"
+  },
+  "visual_meaning": "东方米曲霉的魔法（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "soy",
+    "sauce",
+    "koji",
+    "mold",
+    "east",
+    "asian",
+    "umami",
+    "东方米曲霉的魔法",
+    "从周礼肉酱醢到大",
+    "豆酱油的鲜味革命",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "soy_sauce_koji_mold_east_asian_c729_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/e98607a7e3f1937c87a7b778042ca9c4c9740b29af1e5e8e6d3da7ccc9426a57.webp",
+  "qa_board_path": "qa/boards/soy_sauce_koji_mold_east_asian_c729_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

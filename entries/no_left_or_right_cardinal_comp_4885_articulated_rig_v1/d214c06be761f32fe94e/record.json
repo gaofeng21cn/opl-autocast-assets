@@ -1,0 +1,57 @@
+{
+  "asset_id": "no_left_or_right_cardinal_comp_4885_articulated_rig_v1",
+  "revision": "d214c06be761f32fe94e",
+  "sha256": "d214c06be761f32fe94e153f1b9e24218274d966456e2af903921ac9c927e891",
+  "size_bytes": 176190,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "没有左右的语言可动纸艺机关骨架",
+    "en-US": "No Left Or Right Cardinal Compass Articulated Mechanism Rig"
+  },
+  "visual_meaning": "没有左右的语言（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "left",
+    "right",
+    "cardinal",
+    "compass",
+    "没有左右的语言",
+    "绝对地理方位如何",
+    "把大脑练成活体指",
+    "南针",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/no_left_or_right_cardinal_comp_4885_articulated_rig_v1/d214c06be761f32fe94e/rig.json",
+    "pose_board_path": "qa/rigs/no_left_or_right_cardinal_comp_4885_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d214c06be761f32fe94e153f1b9e24218274d966456e2af903921ac9c927e891.webp",
+  "qa_board_path": "qa/boards/no_left_or_right_cardinal_comp_4885_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

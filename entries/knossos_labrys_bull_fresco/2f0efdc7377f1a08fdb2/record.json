@@ -46,5 +46,7 @@
   "payload_path": "payloads/2f0efdc7377f1a08fdb2d9641a772401792a386430aa84338d04e8270376e27e.webp",
   "qa_board_path": "qa/boards/knossos_labrys_bull_fresco_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

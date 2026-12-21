@@ -1,0 +1,58 @@
+{
+  "asset_id": "delphi_oracle_pythia_kerna_fau_4f4b_revealed_state",
+  "revision": "b10793506fb759ef49a0",
+  "sha256": "b10793506fb759ef49a0f0f2eb8fb47134514c9b0c2d5e92844952c02ab89b5a",
+  "size_bytes": 237100,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "阿波罗神庙正下方的十字活动断层（物证揭示态）",
+    "en-US": "Delphi Oracle Pythia Kerna Fault Hydrocarbon (Revealed Evidence State)"
+  },
+  "visual_meaning": "阿波罗神庙正下方的十字活动断层（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "delphi",
+    "oracle",
+    "pythia",
+    "kerna",
+    "fault",
+    "hydrocarbon",
+    "springs",
+    "德尔斐女先知为何",
+    "闻到甜香才吐神谕",
+    "阿波罗神庙正下方",
+    "的十字活动断层",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "delphi_oracle_pythia_kerna_fau_4f4b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/b10793506fb759ef49a0f0f2eb8fb47134514c9b0c2d5e92844952c02ab89b5a.webp",
+  "qa_board_path": "qa/boards/delphi_oracle_pythia_kerna_fau_4f4b_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

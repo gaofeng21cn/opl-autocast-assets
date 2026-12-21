@@ -1,0 +1,56 @@
+{
+  "asset_id": "silk_cocoon_monopoly_byzantine_d30a_initial_state",
+  "revision": "b7d28a5f861753fd4fb4",
+  "sha256": "b7d28a5f861753fd4fb4ff4f1b0a8593a764776af1d0193c77f41e70528b4049",
+  "size_bytes": 177006,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "蚕茧里的国家机密（表象前态）",
+    "en-US": "Silk Cocoon Monopoly Byzantine Staff (Surface State)"
+  },
+  "visual_meaning": "蚕茧里的国家机密（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "silk",
+    "cocoon",
+    "monopoly",
+    "byzantine",
+    "staff",
+    "蚕茧里的国家机密",
+    "从丝绸之路硬通货",
+    "到拜占庭空心手杖",
+    "窃蚕案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "silk_cocoon_monopoly_byzantine_d30a_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/b7d28a5f861753fd4fb4ff4f1b0a8593a764776af1d0193c77f41e70528b4049.webp",
+  "qa_board_path": "qa/boards/silk_cocoon_monopoly_byzantine_d30a_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

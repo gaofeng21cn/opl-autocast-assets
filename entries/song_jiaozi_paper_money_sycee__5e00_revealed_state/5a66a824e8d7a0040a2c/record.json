@@ -1,0 +1,57 @@
+{
+  "asset_id": "song_jiaozi_paper_money_sycee__5e00_revealed_state",
+  "revision": "5a66a824e8d7a0040a2c",
+  "sha256": "5a66a824e8d7a0040a2ccae7bdb356dfe053f051c43e75a762d5c45c0a8a3c6a",
+  "size_bytes": 183324,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "北宋交子与碎银剪刀（物证揭示态）",
+    "en-US": "Song Jiaozi Paper Money Sycee Silver (Revealed Evidence State)"
+  },
+  "visual_meaning": "北宋交子与碎银剪刀（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "song",
+    "jiaozi",
+    "paper",
+    "money",
+    "sycee",
+    "silver",
+    "dengzi",
+    "scale",
+    "铁钱之重",
+    "北宋交子与碎银剪",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "song_jiaozi_paper_money_sycee__5e00_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/5a66a824e8d7a0040a2ccae7bdb356dfe053f051c43e75a762d5c45c0a8a3c6a.webp",
+  "qa_board_path": "qa/boards/song_jiaozi_paper_money_sycee__5e00_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

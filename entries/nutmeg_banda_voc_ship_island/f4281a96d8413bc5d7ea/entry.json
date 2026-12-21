@@ -44,5 +44,7 @@
   "payload_path": "payloads/f4281a96d8413bc5d7ea174f4a908a801653861cd00cb2865219325a4f641fdc.webp",
   "qa_board_path": "qa/boards/nutmeg_banda_voc_ship_island_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

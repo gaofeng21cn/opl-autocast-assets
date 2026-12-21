@@ -1,0 +1,58 @@
+{
+  "asset_id": "river_styx_mavroneri_calcite_t_f347_revealed_state",
+  "revision": "df6fd437f4911a0fda0a",
+  "sha256": "df6fd437f4911a0fda0a3440f259ed8e951a83690bbd575798c27aff2c275764",
+  "size_bytes": 218428,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "伯罗奔尼撒黑水悬瀑与矿泉毒理破案（物证揭示态）",
+    "en-US": "River Styx Mavroneri Calcite Toxic Water (Revealed Evidence State)"
+  },
+  "visual_meaning": "伯罗奔尼撒黑水悬瀑与矿泉毒理破案（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "river",
+    "styx",
+    "mavroneri",
+    "calcite",
+    "toxic",
+    "water",
+    "alexander",
+    "众神起誓的冥河斯",
+    "提克斯真在地图上",
+    "伯罗奔尼撒黑水悬",
+    "瀑与矿泉毒理破案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "river_styx_mavroneri_calcite_t_f347_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/df6fd437f4911a0fda0a3440f259ed8e951a83690bbd575798c27aff2c275764.webp",
+  "qa_board_path": "qa/boards/river_styx_mavroneri_calcite_t_f347_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

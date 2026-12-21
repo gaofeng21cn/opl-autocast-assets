@@ -1,0 +1,54 @@
+{
+  "asset_id": "trojan_war_odyssey_homecoming_initial_state",
+  "revision": "67bc76e482e2e10c5b3d",
+  "sha256": "67bc76e482e2e10c5b3df6d65e066376dd0da5b43e3a4ee4405a71387d3b353f",
+  "size_bytes": 168240,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "金苹果（表象前态）",
+    "en-US": "Trojan War Odyssey Homecoming (Surface State)"
+  },
+  "visual_meaning": "金苹果（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "trojan",
+    "war",
+    "odyssey",
+    "homecoming",
+    "金苹果",
+    "木马与奥德修斯的",
+    "十年归途",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "trojan_war_odyssey_homecoming_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/67bc76e482e2e10c5b3df6d65e066376dd0da5b43e3a4ee4405a71387d3b353f.webp",
+  "qa_board_path": "qa/boards/trojan_war_odyssey_homecoming_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

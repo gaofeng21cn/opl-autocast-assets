@@ -1,0 +1,50 @@
+{
+  "asset_id": "andean_potato_sweet_potato_basket",
+  "revision": "cfa19630ca47c4423206",
+  "sha256": "cfa19630ca47c4423206ddc47bd8e033a6f62fcffe10c131e0d7ab4ad61dced8",
+  "size_bytes": 594010,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    28,
+    768,
+    765
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "安第斯高山石砌梯田与马铃薯番薯丰收竹篓",
+    "en-US": "Andean Stepped Stone Terraces & Bamboo Harvest Basket of Potatoes and Sweet Potatoes"
+  },
+  "visual_meaning": "美洲高产块茎全球扩散：表现安第斯梯田驯化的马铃薯与番薯如何支撑欧亚山地垦殖与人口倍增",
+  "must_not_imply": "农业史与历史人口学剪纸意象，不代表特定现代农艺规程",
+  "tags": [
+    "potato",
+    "sweet_potato",
+    "andean_terraces",
+    "columbian_exchange",
+    "population_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/cfa19630ca47c4423206ddc47bd8e033a6f62fcffe10c131e0d7ab4ad61dced8.webp",
+  "qa_board_path": "qa/boards/andean_potato_sweet_potato_basket_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "sealed_sumerian_clay_bulla_envelope",
+  "revision": "c0f22674caa93450c972",
+  "sha256": "c0f22674caa93450c972e35acbfeeda81b67f2ae6b8fb11abb68ae1c20729a1c",
+  "size_bytes": 323034,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "封泥完好苏美尔空心记账泥球",
+    "en-US": "Sealed Uruk Hollow Clay Bulla"
+  },
+  "visual_meaning": "封泥完好苏美尔空心记账泥球（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "clay_bulla",
+    "sumerian",
+    "uruk",
+    "accounting",
+    "ea_nasir",
+    "copper",
+    "coin",
+    "空心泥球",
+    "苏美尔",
+    "欠条",
+    "乌尔铜商",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "sumerian_bulla_xray_tokens_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/c0f22674caa93450c972e35acbfeeda81b67f2ae6b8fb11abb68ae1c20729a1c.webp",
+  "qa_board_path": "qa/boards/sealed_sumerian_clay_bulla_envelope_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

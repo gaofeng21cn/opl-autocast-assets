@@ -1,0 +1,58 @@
+{
+  "asset_id": "delphi_oracle_pythia_kerna_fau_4f4b_initial_state",
+  "revision": "9f0b05a49ee170ef3eb8",
+  "sha256": "9f0b05a49ee170ef3eb840bc5f6c7fe087af20074835ba1a46bd79549ef2a44f",
+  "size_bytes": 230298,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "德尔斐女先知为何闻到甜香才吐神谕（表象前态）",
+    "en-US": "Delphi Oracle Pythia Kerna Fault Hydrocarbon (Surface State)"
+  },
+  "visual_meaning": "德尔斐女先知为何闻到甜香才吐神谕（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "delphi",
+    "oracle",
+    "pythia",
+    "kerna",
+    "fault",
+    "hydrocarbon",
+    "springs",
+    "德尔斐女先知为何",
+    "闻到甜香才吐神谕",
+    "阿波罗神庙正下方",
+    "的十字活动断层",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "delphi_oracle_pythia_kerna_fau_4f4b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/9f0b05a49ee170ef3eb840bc5f6c7fe087af20074835ba1a46bd79549ef2a44f.webp",
+  "qa_board_path": "qa/boards/delphi_oracle_pythia_kerna_fau_4f4b_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

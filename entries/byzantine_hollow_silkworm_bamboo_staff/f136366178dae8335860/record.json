@@ -1,0 +1,60 @@
+{
+  "asset_id": "byzantine_hollow_silkworm_bamboo_staff",
+  "revision": "f136366178dae8335860",
+  "sha256": "f136366178dae833586084d57976332789fdae9bd2b43efb8c4d9c2c763248ec",
+  "size_bytes": 52568,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    280,
+    26,
+    514,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "拜占庭藏蚕卵空心竹手杖与金蚕茧",
+    "en-US": "Byzantine Hollow Bamboo Staff Concealing Silkworm Eggs"
+  },
+  "visual_meaning": "拜占庭藏蚕卵空心竹手杖与金蚕茧（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "silk",
+    "silkworm",
+    "cocoon",
+    "byzantine",
+    "cancong",
+    "mawangdui",
+    "蚕茧",
+    "丝绸",
+    "拜占庭手杖",
+    "蚕丛",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/f136366178dae833586084d57976332789fdae9bd2b43efb8c4d9c2c763248ec.webp",
+  "qa_board_path": "qa/boards/byzantine_hollow_silkworm_bamboo_staff_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

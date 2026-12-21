@@ -1,0 +1,56 @@
+{
+  "asset_id": "huangdi_chiyou_zhongtiao_coppe_aaf0_initial_state",
+  "revision": "083fe47ecdda07809abd",
+  "sha256": "083fe47ecdda07809abd892da49afa92d8332b5e154b21e8083827e079d82b73",
+  "size_bytes": 203892,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "黄帝战蚩尤的金属底牌（表象前态）",
+    "en-US": "Huangdi Chiyou Zhongtiao Copper Salt (Surface State)"
+  },
+  "visual_meaning": "黄帝战蚩尤的金属底牌（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "huangdi",
+    "chiyou",
+    "zhongtiao",
+    "copper",
+    "salt",
+    "黄帝战蚩尤的金属",
+    "底牌",
+    "铜头铁额神话与晋",
+    "南盐铜争夺战",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "huangdi_chiyou_zhongtiao_coppe_aaf0_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/083fe47ecdda07809abd892da49afa92d8332b5e154b21e8083827e079d82b73.webp",
+  "qa_board_path": "qa/boards/huangdi_chiyou_zhongtiao_coppe_aaf0_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

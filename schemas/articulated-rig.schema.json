@@ -1,0 +1,106 @@
+{
+  "schema_id": "opl.autocast_assets.articulated_rig.v1",
+  "title": "OPL AutoCast Articulated Skeletal & Kinetic Mechanism Rig v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "rig_id",
+    "rig_family",
+    "atlas_asset_id",
+    "logical_width",
+    "logical_height",
+    "origin",
+    "parts",
+    "nodes"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "opl.autocast_assets.articulated_rig.v1"
+    },
+    "rig_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "rig_family": {
+      "type": "string",
+      "enum": [
+        "mechanism_rig",
+        "creature_rig",
+        "vehicle_rig",
+        "character_rig",
+        "diorama_strata_rig"
+      ]
+    },
+    "atlas_asset_id": { "type": "string" },
+    "logical_width": { "type": "number", "minimum": 32 },
+    "logical_height": { "type": "number", "minimum": 32 },
+    "origin": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "parts": {
+      "type": "object",
+      "minProperties": 2,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["x", "y", "w", "h", "pivotX", "pivotY"],
+        "properties": {
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "w": { "type": "number" },
+          "h": { "type": "number" },
+          "pivotX": { "type": "number" },
+          "pivotY": { "type": "number" },
+          "baseRot": { "type": "number" }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "part", "x", "y", "zIndex"],
+        "properties": {
+          "id": { "type": "string" },
+          "part": { "type": "string" },
+          "parentId": { "type": ["string", "null"] },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "scale": { "type": "number" },
+          "restRot": { "type": "number" },
+          "zIndex": { "type": "integer" },
+          "motion": {
+            "type": "object",
+            "required": ["kind"],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "static",
+                  "rotate_continuous",
+                  "oscillate",
+                  "pendulum_damped",
+                  "hinge_open",
+                  "wave_tentacle",
+                  "flap_wing",
+                  "slide"
+                ]
+              },
+              "speed": { "type": "number" },
+              "amplitude": { "type": "number" },
+              "phase": { "type": "number" },
+              "startAt": { "type": "number" },
+              "duration": { "type": "number" },
+              "dx": { "type": "number" },
+              "dy": { "type": "number" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

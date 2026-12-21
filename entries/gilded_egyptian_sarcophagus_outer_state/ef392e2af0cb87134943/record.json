@@ -1,0 +1,58 @@
+{
+  "asset_id": "gilded_egyptian_sarcophagus_outer_state",
+  "revision": "ef392e2af0cb87134943",
+  "sha256": "ef392e2af0cb871349435cf929d1a544a77edabff54ebff5271b3e59d14e3bf6",
+  "size_bytes": 173004,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "古埃及彩绘贴金人形棺",
+    "en-US": "Gilded Egyptian Anthropoid Coffin"
+  },
+  "visual_meaning": "古埃及彩绘贴金人形棺（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "mummy",
+    "ushabti",
+    "egypt",
+    "osiris",
+    "jade_suit",
+    "mawangdui",
+    "afterlife",
+    "木乃伊",
+    "沙伯提",
+    "金缕玉衣",
+    "马王堆",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "mummy_sarcophagus_ct_amulets_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ef392e2af0cb871349435cf929d1a544a77edabff54ebff5271b3e59d14e3bf6.webp",
+  "qa_board_path": "qa/boards/gilded_egyptian_sarcophagus_outer_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

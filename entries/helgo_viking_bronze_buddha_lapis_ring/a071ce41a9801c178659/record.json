@@ -1,0 +1,60 @@
+{
+  "asset_id": "helgo_viking_bronze_buddha_lapis_ring",
+  "revision": "a071ce41a9801c178659",
+  "sha256": "a071ce41a9801c1786597867f42d823365904d32888ade16c20e1bfb9d03a383",
+  "size_bytes": 207036,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "瑞典维京海尔哥遗址北印度铜佛与青金石戒",
+    "en-US": "Viking Helgö Indian Bronze Buddha & Afghan Lapis Ring"
+  },
+  "visual_meaning": "瑞典维京海尔哥遗址北印度铜佛与青金石戒（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "helgo_buddha",
+    "nanyue_silver_box",
+    "kilwa_celadon",
+    "lapis_lazuli",
+    "lanse_aux_meadows",
+    "维京铜佛",
+    "南越王银盒",
+    "基尔瓦青瓷",
+    "青金石",
+    "北美维京遗址",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/a071ce41a9801c1786597867f42d823365904d32888ade16c20e1bfb9d03a383.webp",
+  "qa_board_path": "qa/boards/helgo_viking_bronze_buddha_lapis_ring_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

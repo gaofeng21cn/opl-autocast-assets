@@ -1,0 +1,55 @@
+{
+  "asset_id": "gilgamesh_cedar_expedition_mor_48af_initial_state",
+  "revision": "16b157097591dfc4f8ff",
+  "sha256": "16b157097591dfc4f8ffd5b6b4bd404162ed97f4710a99809651f7aba511d516",
+  "size_bytes": 246976,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "吉尔伽美什为何求不到永生（表象前态）",
+    "en-US": "Gilgamesh Cedar Expedition Mortality Uruk (Surface State)"
+  },
+  "visual_meaning": "吉尔伽美什为何求不到永生（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "gilgamesh",
+    "cedar",
+    "expedition",
+    "mortality",
+    "uruk",
+    "吉尔伽美什为何求",
+    "不到永生",
+    "雪松远征",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "gilgamesh_cedar_expedition_mor_48af_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/16b157097591dfc4f8ffd5b6b4bd404162ed97f4710a99809651f7aba511d516.webp",
+  "qa_board_path": "qa/boards/gilgamesh_cedar_expedition_mor_48af_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

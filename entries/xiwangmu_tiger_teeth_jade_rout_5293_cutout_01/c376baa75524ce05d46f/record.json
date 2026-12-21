@@ -1,0 +1,63 @@
+{
+  "asset_id": "xiwangmu_tiger_teeth_jade_rout_5293_cutout_01",
+  "revision": "c376baa75524ce05d46f",
+  "sha256": "c376baa75524ce05d46ff2a4dc4a1ce1cf1beab6e4b54078cb14244f849ee87a",
+  "size_bytes": 328404,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "西王母从豹尾虎齿到瑶池仙后关键物证（单主体立体剪纸）",
+    "en-US": "Xiwangmu Tiger Teeth Jade Route Matriarch Evidence Cutout #1"
+  },
+  "visual_meaning": "西王母从豹尾虎齿到瑶池仙后关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "xiwangmu",
+    "tiger",
+    "teeth",
+    "jade",
+    "route",
+    "matriarch",
+    "西王母从豹尾虎齿",
+    "到瑶池仙后",
+    "河西昆仑玉石之路",
+    "上的母系邦君",
+    "西王母从豹尾",
+    "虎齿到瑶池仙",
+    "后关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/c376baa75524ce05d46ff2a4dc4a1ce1cf1beab6e4b54078cb14244f849ee87a.webp",
+  "qa_board_path": "qa/boards/xiwangmu_tiger_teeth_jade_rout_5293_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

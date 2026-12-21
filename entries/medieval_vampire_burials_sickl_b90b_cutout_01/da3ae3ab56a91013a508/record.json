@@ -1,0 +1,65 @@
+{
+  "asset_id": "medieval_vampire_burials_sickl_b90b_cutout_01",
+  "revision": "da3ae3ab56a91013a508",
+  "sha256": "da3ae3ab56a91013a50875b884738a48f0908ae40d1b08eb43797bd6ec86e1b3",
+  "size_bytes": 279528,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "咽喉横架铁镰刀脚趾挂铁锁关键物证（单主体立体剪纸）",
+    "en-US": "Medieval Vampire Burials Sickles And Stones Evidence Cutout #1"
+  },
+  "visual_meaning": "咽喉横架铁镰刀脚趾挂铁锁关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "medieval",
+    "vampire",
+    "burials",
+    "sickles",
+    "and",
+    "stones",
+    "咽喉横架铁镰刀脚",
+    "趾挂铁锁",
+    "东欧防吸血鬼古墓",
+    "与前现代村落面对",
+    "瘟疫时的仪式心理",
+    "防线",
+    "咽喉横架铁镰",
+    "刀脚趾挂铁锁",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.113
+      }
+    }
+  },
+  "payload_path": "payloads/da3ae3ab56a91013a50875b884738a48f0908ae40d1b08eb43797bd6ec86e1b3.webp",
+  "qa_board_path": "qa/boards/medieval_vampire_burials_sickl_b90b_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,50 @@
+{
+  "asset_id": "tomato_vine_pewter_pasta_plate",
+  "revision": "fdcb7dffaaa78def5ace",
+  "sha256": "fdcb7dffaaa78def5acebf2700fc52a9bcc58bde19ff32df2199406d9e653a4f",
+  "size_bytes": 693738,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    35,
+    768,
+    758
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "红黄传家宝番茄藤、古典锡铅合金盘与那不勒斯红酱意面",
+    "en-US": "Heirloom Tomato Vine, Antique Grey Pewter Plate & Neapolitan Tomato Basil Spaghetti Plate"
+  },
+  "visual_meaning": "美洲番茄入欧百年沉冤与菜系重塑：对比贵族高铅锡盘溶铅中毒冤案与那不勒斯平民陶盘番茄红酱意面诞生",
+  "must_not_imply": "饮食史与器物化学史示意，不代表现代食品安全检测规程",
+  "tags": [
+    "tomato",
+    "pewter_lead",
+    "neapolitan_pasta",
+    "columbian_exchange",
+    "food_history",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/fdcb7dffaaa78def5acebf2700fc52a9bcc58bde19ff32df2199406d9e653a4f.webp",
+  "qa_board_path": "qa/boards/tomato_vine_pewter_pasta_plate_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

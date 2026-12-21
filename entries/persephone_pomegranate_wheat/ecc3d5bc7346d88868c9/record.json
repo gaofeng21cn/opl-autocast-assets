@@ -45,5 +45,7 @@
   "payload_path": "payloads/ecc3d5bc7346d88868c9288aa2eb6e3c964f7ff76228492940dcc6cf1d5c459a.webp",
   "qa_board_path": "qa/boards/persephone_pomegranate_wheat_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

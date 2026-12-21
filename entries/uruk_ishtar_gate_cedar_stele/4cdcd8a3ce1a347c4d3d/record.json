@@ -1,0 +1,51 @@
+{
+  "asset_id": "uruk_ishtar_gate_cedar_stele",
+  "revision": "4cdcd8a3ce1a347c4d3d",
+  "sha256": "4cdcd8a3ce1a347c4d3d175501a0a2fcec940223133fbc32c119241064b8aab0",
+  "size_bytes": 475078,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    149,
+    774,
+    562
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "乌鲁克—巴比伦蓝釉雄狮城门、黎巴嫩巨型雪松与青铜伐木斧",
+    "en-US": "Glazed Blue Brick Mesopotamian Lion Gate, Lebanon Cedar Tree & Bronze Felling Axe"
+  },
+  "visual_meaning": "表现《吉尔伽美什史诗》远征雪松林背后的资源地缘政治与乌鲁克夯土釉砖城墙留名的现实主义生死观",
+  "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "mesopotamia",
+    "uruk",
+    "gilgamesh",
+    "cedar_forest",
+    "ishtar_gate",
+    "anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/4cdcd8a3ce1a347c4d3d175501a0a2fcec940223133fbc32c119241064b8aab0.webp",
+  "qa_board_path": "qa/boards/uruk_ishtar_gate_cedar_stele_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

@@ -45,5 +45,7 @@
   "payload_path": "payloads/d60230c40289e65ace8a161e2f61458aa6dcbbbe663b876a21cf27945b7a602d.webp",
   "qa_board_path": "qa/boards/medusa_mirror_labyrinth_shield_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

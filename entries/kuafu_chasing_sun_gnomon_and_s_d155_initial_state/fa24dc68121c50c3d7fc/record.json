@@ -1,0 +1,57 @@
+{
+  "asset_id": "kuafu_chasing_sun_gnomon_and_s_d155_initial_state",
+  "revision": "fa24dc68121c50c3d7fc",
+  "sha256": "fa24dc68121c50c3d7fc91527424240eeadde2ea73182631f6b69870ad244b14",
+  "size_bytes": 202594,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "夸父逐日渴死大泽（表象前态）",
+    "en-US": "Kuafu Chasing Sun Gnomon And Salt (Surface State)"
+  },
+  "visual_meaning": "夸父逐日渴死大泽（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "kuafu",
+    "chasing",
+    "sun",
+    "gnomon",
+    "and",
+    "salt",
+    "drought",
+    "夸父逐日渴死大泽",
+    "上古立表测影巫祝",
+    "与河东大旱迁徙悲",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "kuafu_chasing_sun_gnomon_and_s_d155_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/fa24dc68121c50c3d7fc91527424240eeadde2ea73182631f6b69870ad244b14.webp",
+  "qa_board_path": "qa/boards/kuafu_chasing_sun_gnomon_and_s_d155_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

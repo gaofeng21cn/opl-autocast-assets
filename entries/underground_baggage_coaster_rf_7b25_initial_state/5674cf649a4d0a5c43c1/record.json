@@ -1,0 +1,58 @@
+{
+  "asset_id": "underground_baggage_coaster_rf_7b25_initial_state",
+  "revision": "5674cf649a4d0a5c43c1",
+  "sha256": "5674cf649a4d0a5c43c11a0cc112e5385cf4842b06ac757d7e22c092609ef5f3",
+  "size_bytes": 340734,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "你的行李箱被吞进传送带后经历了什么（表象前态）",
+    "en-US": "Underground Baggage Coaster RFID Mishandled Luggage (Surface State)"
+  },
+  "visual_meaning": "你的行李箱被吞进传送带后经历了什么（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "underground",
+    "baggage",
+    "coaster",
+    "rfid",
+    "mishandled",
+    "luggage",
+    "你的行李箱被吞进",
+    "传送带后经历了什",
+    "航站楼地下三十公",
+    "里过山车与射频芯",
+    "片容错网",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "underground_baggage_coaster_rf_7b25_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/5674cf649a4d0a5c43c11a0cc112e5385cf4842b06ac757d7e22c092609ef5f3.webp",
+  "qa_board_path": "qa/boards/underground_baggage_coaster_rf_7b25_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

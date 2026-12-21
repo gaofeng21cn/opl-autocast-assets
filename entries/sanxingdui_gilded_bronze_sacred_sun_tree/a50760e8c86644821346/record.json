@@ -1,0 +1,62 @@
+{
+  "asset_id": "sanxingdui_gilded_bronze_sacred_sun_tree",
+  "revision": "a50760e8c86644821346",
+  "sha256": "a50760e8c86644821346447b72761cad62cefaae1bf60bdea1e3d01444d1a25f",
+  "size_bytes": 202140,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "三星堆青铜扶桑神树与纵目金面具",
+    "en-US": "Sanxingdui Bronze Sacred Sun-Bird Tree & Protruding-Eye Mask"
+  },
+  "visual_meaning": "三星堆青铜扶桑神树与纵目金面具（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "sanxingdui",
+    "houyi",
+    "cancong",
+    "lajia",
+    "nine_tripods",
+    "huangdi",
+    "gonggong",
+    "三星堆神树",
+    "后羿射日",
+    "蚕丛纵目",
+    "大禹九鼎",
+    "黄帝蚩尤",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/a50760e8c86644821346447b72761cad62cefaae1bf60bdea1e3d01444d1a25f.webp",
+  "qa_board_path": "qa/boards/sanxingdui_gilded_bronze_sacred_sun_tree_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

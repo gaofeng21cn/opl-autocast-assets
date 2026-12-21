@@ -1,0 +1,60 @@
+{
+  "asset_id": "strait_of_messina_dugong_seagrass_bioluminescence",
+  "revision": "eb9a44252306d177f6a9",
+  "sha256": "eb9a44252306d177f6a976cc76653ba3e07af6ce1f36545f7685855e770a728c",
+  "size_bytes": 326542,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "印度洋发光牛奶海夜光藻星旋与海草儒艮徽章",
+    "en-US": "Bioluminescent Milky-Sea Whorl & Seagrass Dugong Crest"
+  },
+  "visual_meaning": "印度洋发光牛奶海夜光藻星旋与海草儒艮徽章（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "milky_sea",
+    "bioluminescence",
+    "dugong",
+    "mermaid",
+    "peng_whale",
+    "messina_vortex",
+    "发光牛奶海",
+    "美人鱼儒艮",
+    "鲲鹏巨鲸",
+    "墨西拿漩涡",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/eb9a44252306d177f6a976cc76653ba3e07af6ce1f36545f7685855e770a728c.webp",
+  "qa_board_path": "qa/boards/strait_of_messina_dugong_seagrass_bioluminescence_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

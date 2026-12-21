@@ -44,5 +44,8 @@
   "payload_path": "payloads/9c437642e0fac47328086e51e6e9a326dd101a0e0faa44c882c138e63e7dc4fa.webp",
   "qa_board_path": "qa/boards/hunminjeongeum_vocal_anatomy_woodblock_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/hunminjeongeum_vocal_anatomy_woodblock/9c437642e0fac4732808/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

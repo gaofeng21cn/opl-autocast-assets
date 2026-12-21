@@ -1,0 +1,60 @@
+{
+  "asset_id": "king_arthur_post_roman_britain_244c_articulated_rig_v1",
+  "revision": "8819cebd1808a378e0aa",
+  "sha256": "8819cebd1808a378e0aa82ddcd3a770fc0698bb79719416e549d45f2828844eb",
+  "size_bytes": 71370,
+  "width": 1009,
+  "height": 227,
+  "alpha_bounds": [
+    20,
+    20,
+    989,
+    207
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "亚瑟王与罗马撤军后的黑暗世纪可动纸艺机关骨架",
+    "en-US": "King Arthur Post Roman Britain Norman Articulated Mechanism Rig"
+  },
+  "visual_meaning": "亚瑟王与罗马撤军后的黑暗世纪（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "king",
+    "arthur",
+    "post",
+    "roman",
+    "britain",
+    "norman",
+    "legitimacy",
+    "亚瑟王与罗马撤军",
+    "后的黑暗世纪",
+    "一场失败抵抗如何",
+    "变成帝国骑士神话",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/king_arthur_post_roman_britain_244c_articulated_rig_v1/8819cebd1808a378e0aa/rig.json",
+    "pose_board_path": "qa/rigs/king_arthur_post_roman_britain_244c_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/8819cebd1808a378e0aa82ddcd3a770fc0698bb79719416e549d45f2828844eb.webp",
+  "qa_board_path": "qa/boards/king_arthur_post_roman_britain_244c_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

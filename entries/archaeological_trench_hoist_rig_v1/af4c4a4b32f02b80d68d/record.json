@@ -1,0 +1,63 @@
+{
+  "asset_id": "archaeological_trench_hoist_rig_v1",
+  "revision": "af4c4a4b32f02b80d68d",
+  "sha256": "af4c4a4b32f02b80d68d6d3fbf45ac125b85f0da6639cf0853dc97c993443e54",
+  "size_bytes": 60960,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "四层考古探方地层剖面与滑轮起吊出土物证可动骨架",
+    "en-US": "Archaeological Stratigraphy Trench & Artifact Hoist Rig"
+  },
+  "visual_meaning": "四层考古探方地层剖面与滑轮起吊出土物证可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "stratigraphy",
+    "excavation",
+    "terracotta",
+    "pompeii",
+    "otzi",
+    "tollund",
+    "mawangdui",
+    "jade_suit",
+    "ushabti",
+    "考古地层",
+    "探方",
+    "兵马俑",
+    "马王堆",
+    "冰人奥茨",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/archaeological_trench_hoist_rig_v1/af4c4a4b32f02b80d68d/rig.json",
+    "pose_board_path": "qa/rigs/archaeological_trench_hoist_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/af4c4a4b32f02b80d68d6d3fbf45ac125b85f0da6639cf0853dc97c993443e54.webp",
+  "qa_board_path": "qa/boards/archaeological_trench_hoist_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

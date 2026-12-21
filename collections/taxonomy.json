@@ -1,31 +1,71 @@
 {
-  "schema": "opl.autocast_assets.taxonomy.v1",
+  "schema": "opl.autocast_assets.taxonomy.v2",
   "style_default": "papercut_theatre",
+  "design_principles": {
+    "atomic_first": "单件剪纸素材默认仅表达单一清晰主体（atomic_cutout），严禁把跨时代或不相干多物件硬拼在同一底纸上。",
+    "composable_and_riggable": "多部件器物、船舰、机械机关、古生物与角色拆分为带锚点/关节的可拼接组件（articulated_rig / composable_assembly），原生支持骨骼与物理机关动画。",
+    "reuse_when_fit_create_when_not": "语义与时代高度契合时优先复用或槽位拼接；无合适素材时将专属新素材制作作为单集动画标准生产环节，上不封顶，绝不为凑复用率而降级。"
+  },
   "categories": [
     {
       "id": "mythology_antiquity",
       "title": { "zh-CN": "神话传说与古典器物", "en-US": "Mythology & Classical Antiquity" },
-      "description": "古希腊与世界神话神祇符号、祭坛、陶瓮（Pithos）、火炬与宇宙创世立体剪纸原件"
+      "description": "世界神话神祇图腾、祭坛、圣火、礼器与创世宇宙立体剪纸原件及状态叠化对"
     },
     {
       "id": "civilization_architecture",
-      "title": { "zh-CN": "古典建筑与文献地标", "en-US": "Civilization Architecture & Manuscripts" },
-      "description": "神庙、石砌火塘、羊皮卷轴、印章与城市人文立体剪纸原件"
+      "title": { "zh-CN": "古典建筑与城市地标", "en-US": "Civilization Architecture & Urban Landmarks" },
+      "description": "神庙、城门、塔庙、抗震木构、桥梁、水利工程与历史聚落立体剪纸原件"
     },
     {
-      "id": "cosmos_nature",
-      "title": { "zh-CN": "自然地理与天体演化", "en-US": "Cosmos, Geography & Natural Science" },
-      "description": "天体星轨、山海地形、生态与自然现象多层卡纸原件"
+      "id": "archaeology_material_evidence",
+      "title": { "zh-CN": "考古现场与物证微痕", "en-US": "Archaeology, Stratigraphy & Material Forensics" },
+      "description": "探方地层、简牍泥板、陶俑微痕、青铜礼器、墓葬明器、同位素与电镜物证纸件"
+    },
+    {
+      "id": "linguistics_epigraphy",
+      "title": { "zh-CN": "语言文字与碑铭文献", "en-US": "Linguistics, Epigraphy & Scripts" },
+      "description": "碑刻、泥板、贝叶经、结绳、活字雕版、口腔发音剖面与声调语法演化纸件"
     },
     {
       "id": "mechanisms_artifacts",
-      "title": { "zh-CN": "工程机械与交通器物", "en-US": "Engineering Mechanisms & Mobility" },
-      "description": "航空器、航海星盘、机械齿轮与技术原理示意纸件"
+      "title": { "zh-CN": "工程机械与精密仪器", "en-US": "Engineering Mechanisms & Scientific Instruments" },
+      "description": "可动齿轮计算机、候风地动仪、擒纵钟表、纺织提花机、光学玻璃与冶金坩埚组件"
+    },
+    {
+      "id": "maritime_oceanography",
+      "title": { "zh-CN": "航海舟船与深海洋流", "en-US": "Maritime Vessels, Navigation & Oceanography" },
+      "description": "可拆帆船体、双体独木舟、沉船水密隔舱、星盘海图、海槛内波与深海巨兽骨架组件"
+    },
+    {
+      "id": "astronomy_calendars",
+      "title": { "zh-CN": "天文历法与星穹演化", "en-US": "Archaeoastronomy, Precession & Calendars" },
+      "description": "超新星客星、岁差天球仪、圭表日晷、观象台夯土柱与日食沙罗周期纸件"
+    },
+    {
+      "id": "cosmos_nature",
+      "title": { "zh-CN": "自然地理与地质生态", "en-US": "Earth Science, Geomythology & Ecosystems" },
+      "description": "破火山口、断层气池、喀斯特溶洞、陨石坑、极地海冰与古生物化石立体纸件"
+    },
+    {
+      "id": "botany_agronomy_foodways",
+      "title": { "zh-CN": "植物驯化与饮食香料", "en-US": "Ethnobotany, Agronomy & Global Foodways" },
+      "description": "作物标本、香料树皮、发酵陶瓮、茶树灵芝与跨大陆物种交换单主体原子纸件"
+    },
+    {
+      "id": "historical_characters_creatures",
+      "title": { "zh-CN": "历史群像与神兽骨架", "en-US": "Historical Archetypes & Articulated Creatures" },
+      "description": "工匠、水手、书吏等通用历史群像纸偶及大王乌贼、鲲鹏、瑞兽等多关节可动骨架"
+    },
+    {
+      "id": "modular_rig_components",
+      "title": { "zh-CN": "通用可拼接底座与机关零件", "en-US": "Modular Plinths, Sockets & Rig Parts" },
+      "description": "展台底座、可替换船帆/旗帜/指针/秤盘、放大镜框与铰接折页零件"
     },
     {
       "id": "stage_props_audio",
-      "title": { "zh-CN": "剧场舞台道具与无词配乐", "en-US": "Stage Props & Lyric-Free Theatre Audio" },
-      "description": "纸剧场通用画架、章节牌、翻页拟音与无词古典竖琴/木吉他循环背景配乐"
+      "title": { "zh-CN": "剧场舞台道具与无词声音", "en-US": "Stage Props, Lyric-Free BGM & Paper Foley" },
+      "description": "纸剧场通用画架、火漆印、燕尾夹、翻页机械拟音与 48kHz 无词循环剧场配乐"
     }
   ]
 }

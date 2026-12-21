@@ -1,0 +1,57 @@
+{
+  "asset_id": "semmelweis_chlorinated_lime_ha_f588_initial_state",
+  "revision": "ce4d2e293aa6aa3ece12",
+  "sha256": "ce4d2e293aa6aa3ece12ea327d21b338aeb48e931c65ec6448d23adc400f5d44",
+  "size_bytes": 167836,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "让医生洗个手为何难到被逼疯（表象前态）",
+    "en-US": "Semmelweis Chlorinated Lime Handwashing Tragedy (Surface State)"
+  },
+  "visual_meaning": "让医生洗个手为何难到被逼疯（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "semmelweis",
+    "chlorinated",
+    "lime",
+    "handwashing",
+    "tragedy",
+    "让医生洗个手为何",
+    "难到被逼疯",
+    "塞梅尔维斯把产妇",
+    "死亡率砍掉九成却",
+    "惨死疯人院",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "semmelweis_chlorinated_lime_ha_f588_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ce4d2e293aa6aa3ece12ea327d21b338aeb48e931c65ec6448d23adc400f5d44.webp",
+  "qa_board_path": "qa/boards/semmelweis_chlorinated_lime_ha_f588_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

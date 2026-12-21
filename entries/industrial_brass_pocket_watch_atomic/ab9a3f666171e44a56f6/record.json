@@ -1,0 +1,58 @@
+{
+  "asset_id": "industrial_brass_pocket_watch_atomic",
+  "revision": "ab9a3f666171e44a56f6",
+  "sha256": "ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d",
+  "size_bytes": 225530,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    83,
+    28,
+    712,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "工业时代黄铜机械怀表（单主体）",
+    "en-US": "Industrial Brass Mechanical Pocket Watch (Atomic Cutout)"
+  },
+  "visual_meaning": "工业时代黄铜机械怀表（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "clock",
+    "pocket_watch",
+    "time_discipline",
+    "factory",
+    "timezone",
+    "机械钟",
+    "怀表",
+    "时间",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d.webp",
+  "qa_board_path": "qa/boards/industrial_brass_pocket_watch_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

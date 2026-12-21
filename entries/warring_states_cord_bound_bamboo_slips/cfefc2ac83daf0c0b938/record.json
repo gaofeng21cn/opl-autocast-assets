@@ -1,0 +1,60 @@
+{
+  "asset_id": "warring_states_cord_bound_bamboo_slips",
+  "revision": "cfefc2ac83daf0c0b938",
+  "sha256": "cfefc2ac83daf0c0b93881c5700e83eb2901eca7e43f23bf45a9d17c0fc5192a",
+  "size_bytes": 280464,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "先秦韦编简牍与桦树皮书卷",
+    "en-US": "Cord-Bound Bamboo Slips & Birchbark"
+  },
+  "visual_meaning": "先秦韦编简牍与桦树皮书卷（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "bamboo_slips",
+    "birchbark",
+    "onfim",
+    "dunhuang",
+    "vindolanda",
+    "xuanquanzhi",
+    "pinakes",
+    "mundaneum",
+    "竹简",
+    "桦树皮",
+    "敦煌",
+    "悬泉置",
+    "图书馆",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "bamboo_slips_to_paper_codex_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      }
+    }
+  },
+  "payload_path": "payloads/cfefc2ac83daf0c0b93881c5700e83eb2901eca7e43f23bf45a9d17c0fc5192a.webp",
+  "qa_board_path": "qa/boards/warring_states_cord_bound_bamboo_slips_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

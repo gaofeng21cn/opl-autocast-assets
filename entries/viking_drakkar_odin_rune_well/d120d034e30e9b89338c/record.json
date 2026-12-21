@@ -1,0 +1,52 @@
+{
+  "asset_id": "viking_drakkar_odin_rune_well",
+  "revision": "d120d034e30e9b89338c",
+  "sha256": "d120d034e30e9b89338c6656a258f1a398b2d4208247585f4d0bdd6f07c9bf95",
+  "size_bytes": 434772,
+  "width": 860,
+  "height": 860,
+  "alpha_bounds": [
+    43,
+    83,
+    774,
+    693
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "维京橡木龙头长船、圆盾帆索、双渡鸦与密米尔智慧古井",
+    "en-US": "Oak Viking Dragon-Prow Drakkar Longship, Round Shields, Twin Ravens & Well of Mimir"
+  },
+  "visual_meaning": "表现高纬峡湾与北大西洋远洋探险社会中的等价献祭与誓约伦理：奥丁质眼饮密米尔泉求智与维京航海共同体信用",
+  "must_not_imply": "跨文明比较神话人类学与考古科普立体剪纸示意道具",
+  "tags": [
+    "norse_mythology",
+    "viking",
+    "odin",
+    "mimir",
+    "longship",
+    "ravens",
+    "anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d120d034e30e9b89338c6656a258f1a398b2d4208247585f4d0bdd6f07c9bf95.webp",
+  "qa_board_path": "qa/boards/viking_drakkar_odin_rune_well_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

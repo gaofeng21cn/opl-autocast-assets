@@ -44,5 +44,8 @@
   "payload_path": "payloads/3bc85b0b6742b5edbdf5c225dcef45237961e35dd96086875f1d8e35a4022ef0.webp",
   "qa_board_path": "qa/boards/vigesimal_tally_body_counting_scroll_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/vigesimal_tally_body_counting_scroll/3bc85b0b6742b5edbdf5/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

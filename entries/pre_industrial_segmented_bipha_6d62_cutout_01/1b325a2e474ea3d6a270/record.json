@@ -1,0 +1,63 @@
+{
+  "asset_id": "pre_industrial_segmented_bipha_6d62_cutout_01",
+  "revision": "1b325a2e474ea3d6a270",
+  "sha256": "1b325a2e474ea3d6a2700627551348510ffe87088d9cd39e0543a99e064a5f76",
+  "size_bytes": 301914,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "半夜三点醒来不代表你失眠关键物证（单主体立体剪纸）",
+    "en-US": "Pre Industrial Segmented Biphasic Sleep Edison Evidence Cutout #1"
+  },
+  "visual_meaning": "半夜三点醒来不代表你失眠关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "pre",
+    "industrial",
+    "segmented",
+    "biphasic",
+    "sleep",
+    "edison",
+    "night",
+    "半夜三点醒来不代",
+    "表你失眠",
+    "可能是祖先基因醒",
+    "半夜三点醒来",
+    "不代表你失眠",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/1b325a2e474ea3d6a2700627551348510ffe87088d9cd39e0543a99e064a5f76.webp",
+  "qa_board_path": "qa/boards/pre_industrial_segmented_bipha_6d62_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

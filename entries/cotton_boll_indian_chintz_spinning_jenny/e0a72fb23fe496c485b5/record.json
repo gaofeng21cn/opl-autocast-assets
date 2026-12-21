@@ -44,5 +44,7 @@
   "payload_path": "payloads/e0a72fb23fe496c485b51e35854b610fb50a9bee68ccfed872928b2647deaab3.webp",
   "qa_board_path": "qa/boards/cotton_boll_indian_chintz_spinning_jenny_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

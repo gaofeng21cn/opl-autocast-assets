@@ -1,0 +1,58 @@
+{
+  "asset_id": "nutmeg_banda_islands_manhattan_5fbe_articulated_rig_v1",
+  "revision": "a2272c283a48c1c5f59d",
+  "sha256": "a2272c283a48c1c5f59d8a38fe7c44b138cd2d07e542a7e8e133d715cde72613",
+  "size_bytes": 91492,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "肉豆蔻换走曼哈顿可动纸艺机关骨架",
+    "en-US": "Nutmeg Banda Islands Manhattan Swap Articulated Mechanism Rig"
+  },
+  "visual_meaning": "肉豆蔻换走曼哈顿（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "nutmeg",
+    "banda",
+    "islands",
+    "manhattan",
+    "swap",
+    "肉豆蔻换走曼哈顿",
+    "班达群岛垄断战与",
+    "史上最戏剧化的领",
+    "土交易",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/nutmeg_banda_islands_manhattan_5fbe_articulated_rig_v1/a2272c283a48c1c5f59d/rig.json",
+    "pose_board_path": "qa/rigs/nutmeg_banda_islands_manhattan_5fbe_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/a2272c283a48c1c5f59d8a38fe7c44b138cd2d07e542a7e8e133d715cde72613.webp",
+  "qa_board_path": "qa/boards/nutmeg_banda_islands_manhattan_5fbe_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

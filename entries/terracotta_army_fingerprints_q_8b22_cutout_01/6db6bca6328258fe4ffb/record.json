@@ -1,0 +1,63 @@
+{
+  "asset_id": "terracotta_army_fingerprints_q_8b22_cutout_01",
+  "revision": "6db6bca6328258fe4ffb",
+  "sha256": "6db6bca6328258fe4ffb2f1f0783afee6d2b5e1f1024ac3e3feef76676b46db7",
+  "size_bytes": 54606,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    280,
+    26,
+    514,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "兵马俑肚皮内侧的少年学徒指纹关键物证（单主体立体剪纸）",
+    "en-US": "Terracotta Army Fingerprints Quality Stamps Evidence Cutout #1"
+  },
+  "visual_meaning": "兵马俑肚皮内侧的少年学徒指纹关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "terracotta",
+    "army",
+    "fingerprints",
+    "quality",
+    "stamps",
+    "兵马俑肚皮内侧的",
+    "少年学徒指纹",
+    "物勒工名四级追责",
+    "铁律下的秦帝国底",
+    "层车间",
+    "兵马俑肚皮内",
+    "侧的少年学徒",
+    "指纹关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6db6bca6328258fe4ffb2f1f0783afee6d2b5e1f1024ac3e3feef76676b46db7.webp",
+  "qa_board_path": "qa/boards/terracotta_army_fingerprints_q_8b22_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

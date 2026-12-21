@@ -1,0 +1,60 @@
+{
+  "asset_id": "loki_snorri_edda_christian_his_2585_articulated_rig_v1",
+  "revision": "3915a07380144ea6da57",
+  "sha256": "3915a07380144ea6da57219500e0fc4593e7b47bf939e01b2df2764dd0bb5755",
+  "size_bytes": 91986,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "洛基真是北欧版撒旦吗可动纸艺机关骨架",
+    "en-US": "Loki Snorri Edda Christian Historiography Reshape Articulated Mechanism Rig"
+  },
+  "visual_meaning": "洛基真是北欧版撒旦吗（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "loki",
+    "snorri",
+    "edda",
+    "christian",
+    "historiography",
+    "reshape",
+    "洛基真是北欧版撒",
+    "旦吗",
+    "十三世纪冰岛学者",
+    "斯诺里笔下的捣蛋",
+    "神黑化史",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/loki_snorri_edda_christian_his_2585_articulated_rig_v1/3915a07380144ea6da57/rig.json",
+    "pose_board_path": "qa/rigs/loki_snorri_edda_christian_his_2585_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/3915a07380144ea6da57219500e0fc4593e7b47bf939e01b2df2764dd0bb5755.webp",
+  "qa_board_path": "qa/boards/loki_snorri_edda_christian_his_2585_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

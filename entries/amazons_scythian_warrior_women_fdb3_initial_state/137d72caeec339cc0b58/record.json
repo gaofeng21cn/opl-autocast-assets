@@ -1,0 +1,58 @@
+{
+  "asset_id": "amazons_scythian_warrior_women_fdb3_initial_state",
+  "revision": "137d72caeec339cc0b58",
+  "sha256": "137d72caeec339cc0b58c4b66f334f09882e1d07ee612978e341864c5d5ca5c6",
+  "size_bytes": 184822,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "亚马逊女战士不是父权幻想（表象前态）",
+    "en-US": "Amazons Scythian Warrior Women Kurgan DNA (Surface State)"
+  },
+  "visual_meaning": "亚马逊女战士不是父权幻想（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "amazons",
+    "scythian",
+    "warrior",
+    "women",
+    "kurgan",
+    "dna",
+    "亚马逊女战士不是",
+    "父权幻想",
+    "黑海草原三百座女",
+    "武士古墓的古",
+    "铁证",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "amazons_scythian_warrior_women_fdb3_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/137d72caeec339cc0b58c4b66f334f09882e1d07ee612978e341864c5d5ca5c6.webp",
+  "qa_board_path": "qa/boards/amazons_scythian_warrior_women_fdb3_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

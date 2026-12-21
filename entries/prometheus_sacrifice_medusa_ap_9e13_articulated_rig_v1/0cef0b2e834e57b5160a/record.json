@@ -1,0 +1,57 @@
+{
+  "asset_id": "prometheus_sacrifice_medusa_ap_9e13_articulated_rig_v1",
+  "revision": "0cef0b2e834e57b5160a",
+  "sha256": "0cef0b2e834e57b5160ab4daac1787c999a16df96ac1d82b11fdbcf58b3cbef6",
+  "size_bytes": 60762,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "祭祀分肉狡计与美杜莎面具可动纸艺机关骨架",
+    "en-US": "Prometheus Sacrifice Medusa Apotropaic Articulated Mechanism Rig"
+  },
+  "visual_meaning": "祭祀分肉狡计与美杜莎面具（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "prometheus",
+    "sacrifice",
+    "medusa",
+    "apotropaic",
+    "祭祀分肉狡计与美",
+    "杜莎面具",
+    "神话如何为城邦社",
+    "会立规矩",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/prometheus_sacrifice_medusa_ap_9e13_articulated_rig_v1/0cef0b2e834e57b5160a/rig.json",
+    "pose_board_path": "qa/rigs/prometheus_sacrifice_medusa_ap_9e13_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/0cef0b2e834e57b5160ab4daac1787c999a16df96ac1d82b11fdbcf58b3cbef6.webp",
+  "qa_board_path": "qa/boards/prometheus_sacrifice_medusa_ap_9e13_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

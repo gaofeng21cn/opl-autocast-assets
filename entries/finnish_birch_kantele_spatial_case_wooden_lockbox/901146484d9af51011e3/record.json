@@ -44,5 +44,8 @@
   "payload_path": "payloads/901146484d9af51011e308f34545301f9eb9f2cd2eee6a0b8d88270fe05f5851.webp",
   "qa_board_path": "qa/boards/finnish_birch_kantele_spatial_case_wooden_lockbox_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/finnish_birch_kantele_spatial_case_wooden_lockbox/901146484d9af51011e3/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

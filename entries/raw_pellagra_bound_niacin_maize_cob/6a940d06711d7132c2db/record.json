@@ -1,0 +1,60 @@
+{
+  "asset_id": "raw_pellagra_bound_niacin_maize_cob",
+  "revision": "6a940d06711d7132c2db",
+  "sha256": "6a940d06711d7132c2db42f50fd5d3632439a834f9ce05ffe387883f395ac039",
+  "size_bytes": 178532,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    52,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "结合态烟酸原粒硬壳玉米",
+    "en-US": "Raw Bound-Niacin Maize Cob"
+  },
+  "visual_meaning": "结合态烟酸原粒硬壳玉米（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "maize",
+    "nixtamalization",
+    "pellagra",
+    "potato",
+    "chili",
+    "tomato",
+    "wheat",
+    "玉米",
+    "碱化",
+    "糙皮病",
+    "土豆",
+    "辣椒",
+    "番茄",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "raw_maize_to_nixtamal_masa_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/6a940d06711d7132c2db42f50fd5d3632439a834f9ce05ffe387883f395ac039.webp",
+  "qa_board_path": "qa/boards/raw_pellagra_bound_niacin_maize_cob_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

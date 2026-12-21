@@ -1,0 +1,58 @@
+{
+  "asset_id": "gonggong_buzhou_mountain_terra_7160_articulated_rig_v1",
+  "revision": "c178ab5e358ad47d0323",
+  "sha256": "c178ab5e358ad47d03231010aa898489c39b2d7b9f24b7726e251d80a3d91bf2",
+  "size_bytes": 180322,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "共工怒触不周山可动纸艺机关骨架",
+    "en-US": "Gonggong Buzhou Mountain Terrain Precession Articulated Mechanism Rig"
+  },
+  "visual_meaning": "共工怒触不周山（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "gonggong",
+    "buzhou",
+    "mountain",
+    "terrain",
+    "precession",
+    "共工怒触不周山",
+    "古人如何用一场神",
+    "战解释中国地貌与",
+    "星辰倾角",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/gonggong_buzhou_mountain_terra_7160_articulated_rig_v1/c178ab5e358ad47d0323/rig.json",
+    "pose_board_path": "qa/rigs/gonggong_buzhou_mountain_terra_7160_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/c178ab5e358ad47d03231010aa898489c39b2d7b9f24b7726e251d80a3d91bf2.webp",
+  "qa_board_path": "qa/boards/gonggong_buzhou_mountain_terra_7160_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

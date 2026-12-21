@@ -1,0 +1,64 @@
+{
+  "asset_id": "swill_milk_crisis_pasteurizati_b7ef_cutout_01",
+  "revision": "5b071b0ae392683cba3b",
+  "sha256": "5b071b0ae392683cba3b2e5607fb2c14e8fbd298c19535ee02686eec2467f916",
+  "size_bytes": 219528,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "十九世纪城市酒糟毒牛奶与纯白瓷砖革命关键物证（单主体立体剪纸）",
+    "en-US": "Swill Milk Crisis Pasteurization White Kitchen Evidence Cutout #1"
+  },
+  "visual_meaning": "十九世纪城市酒糟毒牛奶与纯白瓷砖革命关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "swill",
+    "milk",
+    "crisis",
+    "pasteurization",
+    "white",
+    "kitchen",
+    "十九世纪城市酒糟",
+    "毒牛奶与纯白瓷砖",
+    "革命",
+    "巴氏杀菌如何救活",
+    "数百万婴儿",
+    "十九世纪城市",
+    "酒糟毒牛奶与",
+    "纯白瓷砖革命",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/5b071b0ae392683cba3b2e5607fb2c14e8fbd298c19535ee02686eec2467f916.webp",
+  "qa_board_path": "qa/boards/swill_milk_crisis_pasteurizati_b7ef_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

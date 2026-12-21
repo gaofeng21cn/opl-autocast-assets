@@ -1,0 +1,57 @@
+{
+  "asset_id": "potosi_silver_manila_galleon_m_04e1_revealed_state",
+  "revision": "e78dfc6ef0d5b17b13af",
+  "sha256": "e78dfc6ef0d5b17b13afb5fca15da6be58d8a557bf4eb401a8c6f2afd39bbab5",
+  "size_bytes": 206658,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "太平洋西风带如何串起明朝税制（物证揭示态）",
+    "en-US": "Potosi Silver Manila Galleon Ming Tax (Revealed Evidence State)"
+  },
+  "visual_meaning": "太平洋西风带如何串起明朝税制（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "potosi",
+    "silver",
+    "manila",
+    "galleon",
+    "ming",
+    "tax",
+    "波托西白银与马尼",
+    "拉大帆船",
+    "太平洋西风带如何",
+    "串起明朝税制",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "potosi_silver_manila_galleon_m_04e1_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/e78dfc6ef0d5b17b13afb5fca15da6be58d8a557bf4eb401a8c6f2afd39bbab5.webp",
+  "qa_board_path": "qa/boards/potosi_silver_manila_galleon_m_04e1_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

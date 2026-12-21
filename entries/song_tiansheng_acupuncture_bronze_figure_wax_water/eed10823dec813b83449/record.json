@@ -44,5 +44,8 @@
   "payload_path": "payloads/eed10823dec813b834490a6702e63ac0caec21e7dc16026e468eed1f54aea455.webp",
   "qa_board_path": "qa/boards/song_tiansheng_acupuncture_bronze_figure_wax_water_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/song_tiansheng_acupuncture_bronze_figure_wax_water/eed10823dec813b83449/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

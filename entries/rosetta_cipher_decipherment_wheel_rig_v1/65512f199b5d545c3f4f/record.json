@@ -1,0 +1,63 @@
+{
+  "asset_id": "rosetta_cipher_decipherment_wheel_rig_v1",
+  "revision": "65512f199b5d545c3f4f",
+  "sha256": "65512f199b5d545c3f4fbca1ca74e6b4acb30659ac47f53a438f72932db84307",
+  "size_bytes": 175452,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "罗塞塔王名圈与多语古文字同心破译转盘骨架",
+    "en-US": "Rosetta Cartouche & Multilingual Script Decipherment Wheel Rig"
+  },
+  "visual_meaning": "罗塞塔王名圈与多语古文字同心破译转盘骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "rosetta",
+    "cartouche",
+    "cuneiform",
+    "behistun",
+    "linear_b",
+    "maya_codex",
+    "brahmi",
+    "sinai",
+    "hittite",
+    "罗塞塔",
+    "楔形文字",
+    "玛雅文字",
+    "婆罗米文",
+    "破译",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/rosetta_cipher_decipherment_wheel_rig_v1/65512f199b5d545c3f4f/rig.json",
+    "pose_board_path": "qa/rigs/rosetta_cipher_decipherment_wheel_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/65512f199b5d545c3f4fbca1ca74e6b4acb30659ac47f53a438f72932db84307.webp",
+  "qa_board_path": "qa/boards/rosetta_cipher_decipherment_wheel_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

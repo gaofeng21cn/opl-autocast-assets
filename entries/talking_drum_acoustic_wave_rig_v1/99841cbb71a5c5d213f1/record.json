@@ -1,0 +1,61 @@
+{
+  "asset_id": "talking_drum_acoustic_wave_rig_v1",
+  "revision": "99841cbb71a5c5d213f1",
+  "sha256": "99841cbb71a5c5d213f1e6fc414ed6a53097e5500076da7d62887ed780041b50",
+  "size_bytes": 46858,
+  "width": 1053,
+  "height": 459,
+  "alpha_bounds": [
+    20,
+    20,
+    1033,
+    439
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "西非沙漏话鼓击槌与声学波纹扩散可动骨架",
+    "en-US": "West African Hourglass Talking Drum & Acoustic Wave Rig"
+  },
+  "visual_meaning": "西非沙漏话鼓击槌与声学波纹扩散可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "talking_drum",
+    "whistled_speech",
+    "phonograph",
+    "headphones",
+    "stethoscope",
+    "acoustics",
+    "yoruba",
+    "话鼓",
+    "口哨语",
+    "听诊器",
+    "留声机",
+    "声学",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/talking_drum_acoustic_wave_rig_v1/99841cbb71a5c5d213f1/rig.json",
+    "pose_board_path": "qa/rigs/talking_drum_acoustic_wave_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/99841cbb71a5c5d213f1e6fc414ed6a53097e5500076da7d62887ed780041b50.webp",
+  "qa_board_path": "qa/boards/talking_drum_acoustic_wave_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

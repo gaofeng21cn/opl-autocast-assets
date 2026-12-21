@@ -1,0 +1,57 @@
+{
+  "asset_id": "lemon_scurvy_trial_canning_gra_56e6_revealed_state",
+  "revision": "85c07573e583ba6f2a6a",
+  "sha256": "85c07573e583ba6f2a6a7e110f9f600dbc336d3470d4e23d4e873e12b9ffc268",
+  "size_bytes": 188150,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "第一次临床对照试验与两季全球餐桌总谱（物证揭示态）",
+    "en-US": "Lemon Scurvy Trial Canning Grand Finale (Revealed Evidence State)"
+  },
+  "visual_meaning": "第一次临床对照试验与两季全球餐桌总谱（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "lemon",
+    "scurvy",
+    "trial",
+    "canning",
+    "grand",
+    "finale",
+    "酸菜与玻璃罐头",
+    "第一次临床对照试",
+    "验与两季全球餐桌",
+    "总谱",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "lemon_scurvy_trial_canning_gra_56e6_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/85c07573e583ba6f2a6a7e110f9f600dbc336d3470d4e23d4e873e12b9ffc268.webp",
+  "qa_board_path": "qa/boards/lemon_scurvy_trial_canning_gra_56e6_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

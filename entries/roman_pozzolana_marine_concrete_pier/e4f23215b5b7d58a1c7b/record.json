@@ -1,0 +1,57 @@
+{
+  "asset_id": "roman_pozzolana_marine_concrete_pier",
+  "revision": "e4f23215b5b7d58a1c7b",
+  "sha256": "e4f23215b5b7d58a1c7bd02575e776b9fd5e1ae0d6892f9fa53c65c9dbca6b75",
+  "size_bytes": 245104,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "古罗马火山灰海水自愈混凝土防波堤拱块",
+    "en-US": "Roman Pozzolana Self-Healing Marine Concrete Pier"
+  },
+  "visual_meaning": "古罗马火山灰海水自愈混凝土防波堤拱块（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "roman_concrete",
+    "pozzolana",
+    "baghdad_jar",
+    "aqueduct",
+    "古罗马水泥",
+    "防波堤",
+    "巴格达电池",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e4f23215b5b7d58a1c7bd02575e776b9fd5e1ae0d6892f9fa53c65c9dbca6b75.webp",
+  "qa_board_path": "qa/boards/roman_pozzolana_marine_concrete_pier_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

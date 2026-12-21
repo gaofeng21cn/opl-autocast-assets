@@ -1,0 +1,60 @@
+{
+  "asset_id": "pan_horns_hooves_arcadian_shep_d25d_initial_state",
+  "revision": "41c52dcfd7e7116c2f85",
+  "sha256": "41c52dcfd7e7116c2f85567971219dbfe66d2fca7e0a2b78014b986c252fc129",
+  "size_bytes": 183486,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    45,
+    768,
+    749
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "西方魔鬼为何长着山羊角与羊蹄（表象前态）",
+    "en-US": "Pan Horns Hooves Arcadian Shepherd God (Surface State)"
+  },
+  "visual_meaning": "西方魔鬼为何长着山羊角与羊蹄（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "pan",
+    "horns",
+    "hooves",
+    "arcadian",
+    "shepherd",
+    "god",
+    "devil",
+    "image",
+    "西方魔鬼为何长着",
+    "山羊角与羊蹄",
+    "圣经",
+    "从未写过的牧神潘",
+    "视觉夺舍案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "pan_horns_hooves_arcadian_shep_d25d_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.943
+      }
+    }
+  },
+  "payload_path": "payloads/41c52dcfd7e7116c2f85567971219dbfe66d2fca7e0a2b78014b986c252fc129.webp",
+  "qa_board_path": "qa/boards/pan_horns_hooves_arcadian_shep_d25d_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

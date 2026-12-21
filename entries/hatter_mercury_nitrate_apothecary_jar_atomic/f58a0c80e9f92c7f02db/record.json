@@ -1,0 +1,58 @@
+{
+  "asset_id": "hatter_mercury_nitrate_apothecary_jar_atomic",
+  "revision": "f58a0c80e9f92c7f02db",
+  "sha256": "f58a0c80e9f92c7f02db062a2423a666a811d3a7711c529d41e0e7633c1732df",
+  "size_bytes": 241618,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    137,
+    768,
+    657
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "制帽匠硝酸汞琥珀玻璃药罐（单主体）",
+    "en-US": "Amber Mercury-Nitrate Hatter Apothecary Jar (Atomic Cutout)"
+  },
+  "visual_meaning": "制帽匠硝酸汞琥珀玻璃药罐（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "mercury",
+    "mad_hatter",
+    "apothecary",
+    "poison",
+    "chemical",
+    "水银",
+    "疯帽匠",
+    "药罐",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.827
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.173
+      }
+    }
+  },
+  "payload_path": "payloads/f58a0c80e9f92c7f02db062a2423a666a811d3a7711c529d41e0e7633c1732df.webp",
+  "qa_board_path": "qa/boards/hatter_mercury_nitrate_apothecary_jar_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

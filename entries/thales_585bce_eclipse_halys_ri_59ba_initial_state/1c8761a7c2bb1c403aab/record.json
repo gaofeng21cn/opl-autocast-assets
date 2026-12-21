@@ -1,0 +1,58 @@
+{
+  "asset_id": "thales_585bce_eclipse_halys_ri_59ba_initial_state",
+  "revision": "1c8761a7c2bb1c403aab",
+  "sha256": "1c8761a7c2bb1c403aab1aea3efe9180361ed55ebda646bc222ac33f22478f69",
+  "size_bytes": 341138,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "让两军当场放下长矛的日全食（表象前态）",
+    "en-US": "Thales 585bce Eclipse Halys River Truce (Surface State)"
+  },
+  "visual_meaning": "让两军当场放下长矛的日全食（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "thales",
+    "585bce",
+    "eclipse",
+    "halys",
+    "river",
+    "truce",
+    "让两军当场放下长",
+    "矛的日全食",
+    "公元前",
+    "年停战神谕与巴比",
+    "伦沙罗周期",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "thales_585bce_eclipse_halys_ri_59ba_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/1c8761a7c2bb1c403aab1aea3efe9180361ed55ebda646bc222ac33f22478f69.webp",
+  "qa_board_path": "qa/boards/thales_585bce_eclipse_halys_ri_59ba_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

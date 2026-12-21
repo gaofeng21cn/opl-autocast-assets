@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/versailles_perfume_pomander_bazalgette_brick_sewer_strap_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/versailles_perfume_pomander_bazalgette_brick_sewer_strap/1d791510c3ed0cf4bb01/record.json"
+  "entry_path": "entries/versailles_perfume_pomander_bazalgette_brick_sewer_strap/1d791510c3ed0cf4bb01/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

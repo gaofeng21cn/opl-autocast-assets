@@ -1,0 +1,59 @@
+{
+  "asset_id": "greenwich_meridian_brass_globe_atomic",
+  "revision": "dc0ba7207d3fa9b4283e",
+  "sha256": "dc0ba7207d3fa9b4283e97638cb9d9cecfc3f8450a72b1dc7c05f960eb8838c4",
+  "size_bytes": 305370,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    60,
+    26,
+    733,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "格林尼治二十四时区经线黄铜地球仪（单主体）",
+    "en-US": "Greenwich 24-Timezone Brass Meridian Globe (Atomic Cutout)"
+  },
+  "visual_meaning": "格林尼治二十四时区经线黄铜地球仪（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "meridian",
+    "timezone",
+    "longitude",
+    "chronometer",
+    "globe",
+    "cartography",
+    "时区",
+    "经度",
+    "地球仪",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/dc0ba7207d3fa9b4283e97638cb9d9cecfc3f8450a72b1dc7c05f960eb8838c4.webp",
+  "qa_board_path": "qa/boards/greenwich_meridian_brass_globe_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

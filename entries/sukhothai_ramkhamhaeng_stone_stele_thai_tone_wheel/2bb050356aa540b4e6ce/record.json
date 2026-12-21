@@ -44,5 +44,8 @@
   "payload_path": "payloads/2bb050356aa540b4e6ce9acb8dab8bc912cb6ace8bf0c4abccfe8a809a5ae29d.webp",
   "qa_board_path": "qa/boards/sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sukhothai_ramkhamhaeng_stone_stele_thai_tone_wheel/2bb050356aa540b4e6ce/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

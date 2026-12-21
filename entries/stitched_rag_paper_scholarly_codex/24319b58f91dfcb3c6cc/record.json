@@ -1,0 +1,60 @@
+{
+  "asset_id": "stitched_rag_paper_scholarly_codex",
+  "revision": "24319b58f91dfcb3c6cc",
+  "sha256": "24319b58f91dfcb3c6cce5091b2c7e02700e7f662326193de95482b517dafdf5",
+  "size_bytes": 299298,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "麻纸线装册页与现代知识索引卡",
+    "en-US": "Stitched Paper Codex & Index Cards"
+  },
+  "visual_meaning": "麻纸线装册页与现代知识索引卡（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "bamboo_slips",
+    "birchbark",
+    "onfim",
+    "dunhuang",
+    "vindolanda",
+    "xuanquanzhi",
+    "pinakes",
+    "mundaneum",
+    "竹简",
+    "桦树皮",
+    "敦煌",
+    "悬泉置",
+    "图书馆",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "bamboo_slips_to_paper_codex_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      }
+    }
+  },
+  "payload_path": "payloads/24319b58f91dfcb3c6cce5091b2c7e02700e7f662326193de95482b517dafdf5.webp",
+  "qa_board_path": "qa/boards/stitched_rag_paper_scholarly_codex_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

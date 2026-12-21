@@ -1,0 +1,54 @@
+{
+  "asset_id": "lycurgus_dichroic_cup_ruby_backlit",
+  "revision": "4a44a4486f97f12b97c3",
+  "sha256": "4a44a4486f97f12b97c36251c8854b4839149efcf91577b94c0a479a578f308d",
+  "size_bytes": 671528,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    84,
+    26,
+    709,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "古罗马莱库格斯双色笼杯（背光宝石红态）",
+    "en-US": "Roman Lycurgus Dichroic Cage Cup (Backlit Ruby Crimson)"
+  },
+  "visual_meaning": "背光透射下金银纳米胶体吸收短波并透射红光、原位化为通透红宝石光泽的古罗马莱库格斯玻璃笼杯（1:1 锁轮廓后态）。",
+  "must_not_imply": "古代经验性金银掺杂玻璃工艺光学示意，非现代激光纳米制造。",
+  "tags": [
+    "莱库格斯杯",
+    "双色玻璃",
+    "纳米金银",
+    "古罗马工艺",
+    "光学变色",
+    "lycurgus_cup",
+    "dichroic_glass",
+    "plasmon_resonance",
+    "roman_glass"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "lycurgus_dichroic_cup_emerald_to_ruby",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/4a44a4486f97f12b97c36251c8854b4839149efcf91577b94c0a479a578f308d.webp",
+  "qa_board_path": "qa/boards/lycurgus_dichroic_cup_ruby_backlit_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

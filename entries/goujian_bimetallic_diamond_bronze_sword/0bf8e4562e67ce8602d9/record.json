@@ -1,0 +1,59 @@
+{
+  "asset_id": "goujian_bimetallic_diamond_bronze_sword",
+  "revision": "0bf8e4562e67ce8602d9",
+  "sha256": "0bf8e4562e67ce8602d9b4f83102053e1e92491cb410fb84f0c68fc2457070f7",
+  "size_bytes": 83220,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    341,
+    26,
+    453,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "越王勾践双金属菱形暗格青铜剑",
+    "en-US": "Bimetallic Diamond-Etched Bronze Sword of Goujian"
+  },
+  "visual_meaning": "高锡脆硬锋刃与高铜韧性剑脊复合铸造、剑身饰黑色菱形暗格纹与绿松石圆首的春秋越王勾践青铜剑单主体原子剪纸。",
+  "must_not_imply": "科普材质与复合冶金工艺纸艺示意，不等同馆藏文物三维测绘原件。",
+  "tags": [
+    "越王勾践剑",
+    "青铜剑",
+    "复合金属",
+    "菱形暗格",
+    "绿松石",
+    "春秋考古",
+    "goujian",
+    "bronze_sword",
+    "bimetallic",
+    "metallurgy",
+    "archaeology"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/0bf8e4562e67ce8602d9b4f83102053e1e92491cb410fb84f0c68fc2457070f7.webp",
+  "qa_board_path": "qa/boards/goujian_bimetallic_diamond_bronze_sword_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

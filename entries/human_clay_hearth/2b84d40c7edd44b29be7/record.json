@@ -45,5 +45,7 @@
   "payload_path": "payloads/2b84d40c7edd44b29be7f4f7bef0d06432d109b016597b36c7b73b301c48481d.webp",
   "qa_board_path": "qa/boards/human_clay_hearth_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/murano_mercury_mirror_reading_spectacles_ice_block_tongs_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/murano_mercury_mirror_reading_spectacles_ice_block_tongs/5b3df3cc49c9078a8f89/record.json"
+  "entry_path": "entries/murano_mercury_mirror_reading_spectacles_ice_block_tongs/5b3df3cc49c9078a8f89/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

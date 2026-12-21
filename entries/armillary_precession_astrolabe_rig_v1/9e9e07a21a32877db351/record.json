@@ -1,0 +1,64 @@
+{
+  "asset_id": "armillary_precession_astrolabe_rig_v1",
+  "revision": "9e9e07a21a32877db351",
+  "sha256": "9e9e07a21a32877db35110294b37995208a40123fa303b99d033b082751c54b5",
+  "size_bytes": 181012,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "浑天黄道岁差星盘与日食窥管旋转骨架",
+    "en-US": "Armillary Precession Astrolabe & Eclipse Sighting Rig"
+  },
+  "visual_meaning": "浑天黄道岁差星盘与日食窥管旋转骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "astrolabe",
+    "precession",
+    "eclipse",
+    "supernova",
+    "sirius",
+    "antares",
+    "venus",
+    "sundial",
+    "calendar",
+    "星盘",
+    "岁差",
+    "日全食",
+    "客星",
+    "天狼星",
+    "历法",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/armillary_precession_astrolabe_rig_v1/9e9e07a21a32877db351/rig.json",
+    "pose_board_path": "qa/rigs/armillary_precession_astrolabe_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/9e9e07a21a32877db35110294b37995208a40123fa303b99d033b082751c54b5.webp",
+  "qa_board_path": "qa/boards/armillary_precession_astrolabe_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

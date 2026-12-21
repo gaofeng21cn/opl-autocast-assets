@@ -1,0 +1,63 @@
+{
+  "asset_id": "brass_optical_microscope_loupe_rig_v1",
+  "revision": "c836835aa533996e2575",
+  "sha256": "c836835aa533996e25759a5c7056aa556e88906527b55d8da89e4368557b89d5",
+  "size_bytes": 176060,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "古典黄铜调焦显微镜与微痕刑侦放大镜可动骨架",
+    "en-US": "Antique Brass Rack-Focusing Microscope & Forensic Optical Rig"
+  },
+  "visual_meaning": "古典黄铜调焦显微镜与微痕刑侦放大镜可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "microscope",
+    "spectacles",
+    "murano_mirror",
+    "crystal_skull",
+    "piltdown",
+    "isotope",
+    "parasite",
+    "cholera",
+    "显微镜",
+    "老花镜",
+    "水银镜",
+    "微痕",
+    "水晶头骨",
+    "同位素",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/brass_optical_microscope_loupe_rig_v1/c836835aa533996e2575/rig.json",
+    "pose_board_path": "qa/rigs/brass_optical_microscope_loupe_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/c836835aa533996e25759a5c7056aa556e88906527b55d8da89e4368557b89d5.webp",
+  "qa_board_path": "qa/boards/brass_optical_microscope_loupe_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

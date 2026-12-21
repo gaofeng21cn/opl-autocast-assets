@@ -1,0 +1,58 @@
+{
+  "asset_id": "hong_kong_bronze_typhoon_signal_no8_cone",
+  "revision": "38024caf8bac22d8d0f1",
+  "sha256": "38024caf8bac22d8d0f15dbd794bd7c70e1fcb1281a4c0d993e1977cc5d110ad",
+  "size_bytes": 244380,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "粤港澳八号风球信号塔双锥风球与气象圆厅",
+    "en-US": "Hong Kong No. 8 Typhoon Signal Mast & Weather Cone"
+  },
+  "visual_meaning": "粤港澳八号风球信号塔双锥风球与气象圆厅（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "typhoon_signal",
+    "zikawei",
+    "hurricane_hunters",
+    "richardson_weather",
+    "八号风球",
+    "徐家汇观象台",
+    "猎风飞机",
+    "手算天气预报",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/38024caf8bac22d8d0f15dbd794bd7c70e1fcb1281a4c0d993e1977cc5d110ad.webp",
+  "qa_board_path": "qa/boards/hong_kong_bronze_typhoon_signal_no8_cone_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

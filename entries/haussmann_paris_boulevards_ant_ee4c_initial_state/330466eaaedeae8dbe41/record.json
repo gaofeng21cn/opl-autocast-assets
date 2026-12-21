@@ -1,0 +1,58 @@
+{
+  "asset_id": "haussmann_paris_boulevards_ant_ee4c_initial_state",
+  "revision": "330466eaaedeae8dbe41",
+  "sha256": "330466eaaedeae8dbe41f2ee6cb0c24a97ded946876a4bfe8952d57577d265eb",
+  "size_bytes": 168194,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "把中世纪巴黎切开重缝的十七年大手术（表象前态）",
+    "en-US": "Haussmann Paris Boulevards Anti Barricade Sewers (Surface State)"
+  },
+  "visual_meaning": "把中世纪巴黎切开重缝的十七年大手术（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "haussmann",
+    "paris",
+    "boulevards",
+    "anti",
+    "barricade",
+    "sewers",
+    "把中世纪巴黎切开",
+    "重缝的十七年大手",
+    "奥斯曼林荫大道为",
+    "何既防起义街垒又",
+    "通下水道",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "haussmann_paris_boulevards_ant_ee4c_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/330466eaaedeae8dbe41f2ee6cb0c24a97ded946876a4bfe8952d57577d265eb.webp",
+  "qa_board_path": "qa/boards/haussmann_paris_boulevards_ant_ee4c_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

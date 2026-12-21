@@ -1,0 +1,129 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "antikythera_bronze_gear_computer_rig_v1",
+  "rig_family": "mechanism_rig",
+  "atlas_asset_id": "antikythera_bronze_gear_computer_rig_v1",
+  "logical_width": 560,
+  "logical_height": 560,
+  "origin": [
+    280,
+    280
+  ],
+  "parts": {
+    "casing_frame": {
+      "x": 16,
+      "y": 16,
+      "w": 473,
+      "h": 493,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "solar_main_wheel": {
+      "x": 505,
+      "y": 16,
+      "w": 312,
+      "h": 312,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "metonic_verdigris_gear": {
+      "x": 833,
+      "y": 16,
+      "w": 200,
+      "h": 200,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "saros_copper_gear": {
+      "x": 1049,
+      "y": 16,
+      "w": 176,
+      "h": 176,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "eclipse_alidade_hand": {
+      "x": 16,
+      "y": 525,
+      "w": 255,
+      "h": 53,
+      "pivotX": 0.253,
+      "pivotY": 0.5
+    }
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "part": "casing_frame",
+      "parentId": null,
+      "x": 280,
+      "y": 280,
+      "scale": 1.0,
+      "restRot": 0.0,
+      "zIndex": 0,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "wheel_main",
+      "part": "solar_main_wheel",
+      "parentId": "frame",
+      "x": 258,
+      "y": 266,
+      "scale": 0.92,
+      "restRot": 0.0,
+      "zIndex": 1,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": 0.65,
+        "phase": 0.0
+      }
+    },
+    {
+      "id": "gear_meton",
+      "part": "metonic_verdigris_gear",
+      "parentId": "frame",
+      "x": 366,
+      "y": 182,
+      "scale": 0.88,
+      "restRot": 0.22,
+      "zIndex": 2,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": -1.04,
+        "phase": 0.2
+      }
+    },
+    {
+      "id": "gear_saros",
+      "part": "saros_copper_gear",
+      "parentId": "frame",
+      "x": 356,
+      "y": 354,
+      "scale": 0.88,
+      "restRot": 0.14,
+      "zIndex": 3,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": -1.16,
+        "phase": 0.5
+      }
+    },
+    {
+      "id": "pointer_hand",
+      "part": "eclipse_alidade_hand",
+      "parentId": "frame",
+      "x": 258,
+      "y": 266,
+      "scale": 0.95,
+      "restRot": -0.35,
+      "zIndex": 4,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": 0.65,
+        "phase": -0.35
+      }
+    }
+  ]
+}

@@ -44,5 +44,7 @@
   "payload_path": "payloads/0fd26e57bb49390eef71fbc94feec994a4177e0b683b6669885b47876b55c180.webp",
   "qa_board_path": "qa/boards/indian_ocean_dhow_pepper_compass_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

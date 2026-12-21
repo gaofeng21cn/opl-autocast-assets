@@ -1,0 +1,57 @@
+{
+  "asset_id": "knossos_labyrinth_minotaur_arc_081f_articulated_rig_v1",
+  "revision": "aa8b81c1f8fe297f851c",
+  "sha256": "aa8b81c1f8fe297f851c297d16870ddc3aafae63cb059123265bf8f1a84c8b83",
+  "size_bytes": 60880,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "牛头怪迷宫的考古底牌可动纸艺机关骨架",
+    "en-US": "Knossos Labyrinth Minotaur Archaeology Articulated Mechanism Rig"
+  },
+  "visual_meaning": "牛头怪迷宫的考古底牌（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "knossos",
+    "labyrinth",
+    "minotaur",
+    "archaeology",
+    "牛头怪迷宫的考古",
+    "底牌",
+    "克诺索斯王宫与跳",
+    "牛祭祀",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/knossos_labyrinth_minotaur_arc_081f_articulated_rig_v1/aa8b81c1f8fe297f851c/rig.json",
+    "pose_board_path": "qa/rigs/knossos_labyrinth_minotaur_arc_081f_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/aa8b81c1f8fe297f851c297d16870ddc3aafae63cb059123265bf8f1a84c8b83.webp",
+  "qa_board_path": "qa/boards/knossos_labyrinth_minotaur_arc_081f_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

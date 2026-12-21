@@ -1,0 +1,58 @@
+{
+  "asset_id": "cochineal_scarlet_gold_braid_redcoat",
+  "revision": "37d329755e499ca0f51a",
+  "sha256": "37d329755e499ca0f51a68bfbfdf37a5362e64200d70710ccbbfb904f1ff6fff",
+  "size_bytes": 177640,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "胭脂虫猩红金穗军礼服",
+    "en-US": "Cochineal Scarlet Military Redcoat"
+  },
+  "visual_meaning": "胭脂虫猩红金穗军礼服（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "redcoat",
+    "khaki",
+    "trench_coat",
+    "camouflage",
+    "sumptuary",
+    "fast_fashion",
+    "红衫军",
+    "卡其色",
+    "战壕风衣",
+    "迷彩",
+    "禁奢法",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "scarlet_redcoat_to_khaki_camo_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/37d329755e499ca0f51a68bfbfdf37a5362e64200d70710ccbbfb904f1ff6fff.webp",
+  "qa_board_path": "qa/boards/cochineal_scarlet_gold_braid_redcoat_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

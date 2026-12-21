@@ -44,5 +44,7 @@
   "payload_path": "payloads/13082119ae5292b46cd4fb7c47ae0231971d4da213eed001d0f22075eeee2673.webp",
   "qa_board_path": "qa/boards/mocha_coffee_pot_roaster_cup_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

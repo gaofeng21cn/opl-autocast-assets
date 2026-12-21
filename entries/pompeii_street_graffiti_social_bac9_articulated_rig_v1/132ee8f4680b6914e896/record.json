@@ -1,0 +1,59 @@
+{
+  "asset_id": "pompeii_street_graffiti_social_bac9_articulated_rig_v1",
+  "revision": "132ee8f4680b6914e896",
+  "sha256": "132ee8f4680b6914e89600bc482c27862ee1b34eddcfb4a9cf80f57ff2eb7f72",
+  "size_bytes": 48568,
+  "width": 1053,
+  "height": 459,
+  "alpha_bounds": [
+    20,
+    20,
+    1033,
+    439
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "庞贝街头墙上的万条千年弹幕可动纸艺机关骨架",
+    "en-US": "Pompeii Street Graffiti Social Wall Articulated Mechanism Rig"
+  },
+  "visual_meaning": "庞贝街头墙上的万条千年弹幕（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "pompeii",
+    "street",
+    "graffiti",
+    "social",
+    "wall",
+    "庞贝街头墙上的万",
+    "条千年弹幕",
+    "从酒馆差评选举反",
+    "串黑到失恋诅咒的",
+    "罗马市民朋友圈",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/pompeii_street_graffiti_social_bac9_articulated_rig_v1/132ee8f4680b6914e896/rig.json",
+    "pose_board_path": "qa/rigs/pompeii_street_graffiti_social_bac9_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/132ee8f4680b6914e89600bc482c27862ee1b34eddcfb4a9cf80f57ff2eb7f72.webp",
+  "qa_board_path": "qa/boards/pompeii_street_graffiti_social_bac9_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "thunderbolts_meteoritic_iron_t_03fa_revealed_state",
+  "revision": "80037a99b3b0e20b43a6",
+  "sha256": "80037a99b3b0e20b43a649fc633f6065d2b4c1dcf415cf395745add95b76e3be",
+  "size_bytes": 226384,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "图坦卡蒙陨铁匕首与铁器时代前夜的天铁（物证揭示态）",
+    "en-US": "Thunderbolts Meteoritic Iron Tutankhamun Dagger (Revealed Evidence State)"
+  },
+  "visual_meaning": "图坦卡蒙陨铁匕首与铁器时代前夜的天铁（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "thunderbolts",
+    "meteoritic",
+    "iron",
+    "tutankhamun",
+    "dagger",
+    "诸神的雷霆神兵来",
+    "自天外",
+    "图坦卡蒙陨铁匕首",
+    "与铁器时代前夜的",
+    "天铁",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "thunderbolts_meteoritic_iron_t_03fa_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/80037a99b3b0e20b43a649fc633f6065d2b4c1dcf415cf395745add95b76e3be.webp",
+  "qa_board_path": "qa/boards/thunderbolts_meteoritic_iron_t_03fa_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

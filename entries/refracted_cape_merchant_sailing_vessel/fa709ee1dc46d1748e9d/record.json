@@ -1,0 +1,57 @@
+{
+  "asset_id": "refracted_cape_merchant_sailing_vessel",
+  "revision": "fa709ee1dc46d1748e9d",
+  "sha256": "fa709ee1dc46d1748e9d936a383a040dbfcbcf0ff0059daa7992280ea273067a",
+  "size_bytes": 198042,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "大气折光远洋真实商船",
+    "en-US": "Refracted Cape Merchant Ship"
+  },
+  "visual_meaning": "大气折光远洋真实商船（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "flying_dutchman",
+    "fata_morgana",
+    "scylla",
+    "dugong",
+    "milky_sea",
+    "ocean_monster",
+    "飞翔的荷兰人",
+    "海市蜃楼",
+    "海怪",
+    "牛奶海",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "fata_morgana_mirage_ship_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/fa709ee1dc46d1748e9d936a383a040dbfcbcf0ff0059daa7992280ea273067a.webp",
+  "qa_board_path": "qa/boards/refracted_cape_merchant_sailing_vessel_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

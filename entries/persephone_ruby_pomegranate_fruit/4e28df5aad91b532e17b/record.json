@@ -1,0 +1,58 @@
+{
+  "asset_id": "persephone_ruby_pomegranate_fruit",
+  "revision": "4e28df5aad91b532e17b",
+  "sha256": "4e28df5aad91b532e17b203e3b1d41227d2633459dd577ec459ce0920ee976b6",
+  "size_bytes": 183492,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    52,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "冥界契约裂口红宝石石榴果",
+    "en-US": "Split Ruby Pomegranate of Persephone"
+  },
+  "visual_meaning": "冥界契约裂口红宝石石榴果（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "persephone",
+    "hades",
+    "orpheus",
+    "underworld",
+    "pomegranate",
+    "冥界",
+    "石榴籽",
+    "俄耳甫斯",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/4e28df5aad91b532e17b203e3b1d41227d2633459dd577ec459ce0920ee976b6.webp",
+  "qa_board_path": "qa/boards/persephone_ruby_pomegranate_fruit_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

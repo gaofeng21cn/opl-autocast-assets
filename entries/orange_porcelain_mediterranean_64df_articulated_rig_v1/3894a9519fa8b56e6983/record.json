@@ -1,0 +1,57 @@
+{
+  "asset_id": "orange_porcelain_mediterranean_64df_articulated_rig_v1",
+  "revision": "3894a9519fa8b56e6983",
+  "sha256": "3894a9519fa8b56e6983cb7918f152d058587d7a448710e960aa3522d9a4c42a",
+  "size_bytes": 92300,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "苦橙与海螺的奇幻漂流可动纸艺机关骨架",
+    "en-US": "Orange Porcelain Mediterranean Loanwords Articulated Mechanism Rig"
+  },
+  "visual_meaning": "苦橙与海螺的奇幻漂流（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "orange",
+    "porcelain",
+    "mediterranean",
+    "loanwords",
+    "苦橙与海螺的奇幻",
+    "漂流",
+    "地中海商船如何改",
+    "写颜色与瓷器之名",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/orange_porcelain_mediterranean_64df_articulated_rig_v1/3894a9519fa8b56e6983/rig.json",
+    "pose_board_path": "qa/rigs/orange_porcelain_mediterranean_64df_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/3894a9519fa8b56e6983cb7918f152d058587d7a448710e960aa3522d9a4c42a.webp",
+  "qa_board_path": "qa/boards/orange_porcelain_mediterranean_64df_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "green_sahara_tassili_swimmer_rock_slab",
+  "revision": "49251a78f0b4eabb4b38",
+  "sha256": "49251a78f0b4eabb4b385a764d95fb5deed7e1278505a74c014f9ed231ffae3d",
+  "size_bytes": 233650,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "撒哈拉绿洲塔西利“游泳者洞穴”岩画石板",
+    "en-US": "Green Sahara Cave of Swimmers Rock-Art Slab"
+  },
+  "visual_meaning": "撒哈拉绿洲塔西利“游泳者洞穴”岩画石板（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "green_sahara",
+    "pleiades",
+    "seven_sisters",
+    "thunderbird",
+    "orphan_tsunami",
+    "绿色撒哈拉",
+    "昴宿星团",
+    "卡斯卡迪亚海啸",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/49251a78f0b4eabb4b385a764d95fb5deed7e1278505a74c014f9ed231ffae3d.webp",
+  "qa_board_path": "qa/boards/green_sahara_tassili_swimmer_rock_slab_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

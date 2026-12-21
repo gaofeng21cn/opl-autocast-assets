@@ -44,5 +44,8 @@
   "payload_path": "payloads/0b2a140ec9763f7797e315856bfdde7914a3b67ac3136eacda27f3c841445a1d.webp",
   "qa_board_path": "qa/boards/arctic_sea_ice_ethnobotany_herbarium_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/arctic_sea_ice_ethnobotany_herbarium/0b2a140ec9763f7797e3/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -1,0 +1,57 @@
+{
+  "asset_id": "proto_sinaitic_horned_ox_alep_glyph",
+  "revision": "a3b334f30eccbb9322bb",
+  "sha256": "a3b334f30eccbb9322bb541f4cc8825e2676af4d1658c5a2abe3afce86670476",
+  "size_bytes": 232022,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "西奈绿松石矿牛头象形刻符 ʾālep",
+    "en-US": "Proto-Sinaitic Horned Ox Pictograph"
+  },
+  "visual_meaning": "西奈绿松石矿牛头象形刻符 ʾālep（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "sinai",
+    "alphabet",
+    "ox_head",
+    "phoenician",
+    "greek_vowel",
+    "hebrew",
+    "西奈字母",
+    "牛头",
+    "字母起源",
+    "元音",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "sinai_ox_to_letter_a_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/a3b334f30eccbb9322bb541f4cc8825e2676af4d1658c5a2abe3afce86670476.webp",
+  "qa_board_path": "qa/boards/proto_sinaitic_horned_ox_alep_glyph_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

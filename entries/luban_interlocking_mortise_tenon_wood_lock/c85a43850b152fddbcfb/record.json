@@ -1,0 +1,58 @@
+{
+  "asset_id": "luban_interlocking_mortise_tenon_wood_lock",
+  "revision": "c85a43850b152fddbcfb",
+  "sha256": "c85a43850b152fddbcfb4106d7de0ecbeccc57bf0ceb373acd52efb1a4619a8e",
+  "size_bytes": 299914,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "《鲁班书》六根榫卯鲁班锁与干将复合剑范",
+    "en-US": "Interlocking Wooden Mortise-and-Tenon Luban Lock"
+  },
+  "visual_meaning": "《鲁班书》六根榫卯鲁班锁与干将复合剑范（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "luban",
+    "mortise_tenon",
+    "ganjiang_moye",
+    "murano_glass",
+    "鲁班书",
+    "榫卯",
+    "干将莫邪",
+    "穆拉诺玻璃岛",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/c85a43850b152fddbcfb4106d7de0ecbeccc57bf0ceb373acd52efb1a4619a8e.webp",
+  "qa_board_path": "qa/boards/luban_interlocking_mortise_tenon_wood_lock_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

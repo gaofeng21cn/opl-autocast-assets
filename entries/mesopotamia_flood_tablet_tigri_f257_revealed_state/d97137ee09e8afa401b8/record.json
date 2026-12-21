@@ -1,0 +1,56 @@
+{
+  "asset_id": "mesopotamia_flood_tablet_tigri_f257_revealed_state",
+  "revision": "d97137ee09e8afa401b8",
+  "sha256": "d97137ee09e8afa401b844a26fb9cb75e88ed1ea807ff8a7aa4557a80f5211fb",
+  "size_bytes": 230432,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "底格里斯暴涨与乌鲁克淤泥层（物证揭示态）",
+    "en-US": "Mesopotamia Flood Tablet Tigris Silt (Revealed Evidence State)"
+  },
+  "visual_meaning": "底格里斯暴涨与乌鲁克淤泥层（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "mesopotamia",
+    "flood",
+    "tablet",
+    "tigris",
+    "silt",
+    "大洪水神话的泥板",
+    "底本",
+    "底格里斯暴涨与乌",
+    "鲁克淤泥层",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "mesopotamia_flood_tablet_tigri_f257_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/d97137ee09e8afa401b844a26fb9cb75e88ed1ea807ff8a7aa4557a80f5211fb.webp",
+  "qa_board_path": "qa/boards/mesopotamia_flood_tablet_tigri_f257_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

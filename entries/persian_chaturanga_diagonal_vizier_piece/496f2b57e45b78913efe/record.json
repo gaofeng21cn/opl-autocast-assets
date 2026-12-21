@@ -1,0 +1,61 @@
+{
+  "asset_id": "persian_chaturanga_diagonal_vizier_piece",
+  "revision": "496f2b57e45b78913efe",
+  "sha256": "496f2b57e45b78913efe10250e4636ada0b5165d261fa0b20e53a83055034b4e",
+  "size_bytes": 198564,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "波斯恰图兰卡斜走一步老宰相棋子",
+    "en-US": "Persian Chaturanga Vizier Piece"
+  },
+  "visual_meaning": "波斯恰图兰卡斜走一步老宰相棋子（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "chess",
+    "chaturanga",
+    "queen",
+    "astragali",
+    "dice",
+    "playing_cards",
+    "monopoly",
+    "weiqi",
+    "国际象棋",
+    "王后",
+    "骰子",
+    "扑克牌",
+    "大富翁",
+    "围棋",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "chaturanga_vizier_to_chess_queen_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/496f2b57e45b78913efe10250e4636ada0b5165d261fa0b20e53a83055034b4e.webp",
+  "qa_board_path": "qa/boards/persian_chaturanga_diagonal_vizier_piece_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

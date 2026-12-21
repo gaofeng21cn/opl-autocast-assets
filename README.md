@@ -10,9 +10,9 @@
 
 <h1 align="center">OPL AutoCast Assets</h1>
 
-<p align="center"><strong>为通识科普、神话文明与工程博物动画准备立体剪纸器物、地标与剧场声音。</strong></p>
+<p align="center"><strong>面向通识科普、考古物证、神话文明与工程博物动画的四层可拼接与可动骨架立体剪纸资产库。</strong></p>
 
-OPL AutoCast Assets 是面向跨学科通识创作者、教育工作者与人文叙事作者的公开 **2.5D 立体剪纸剧场 (`papercut_theatre`)** 素材库，也是 [OPL AutoCast](https://github.com/gaofeng21cn/opl-autocast) 的官方配套资源包。库内收录经多底色零溢色质检的无损 RGBA 透明卡纸原件、锁轮廓 1:1 状态叠化对以及无缝循环无词剧场配乐，帮助你从现成的高精度纸件起步，把精力放在考据与叙事上。
+OPL AutoCast Assets（`v1.0.0`）是 [OPL AutoCast](https://github.com/gaofeng21cn/opl-autocast) 的官方配套公开 **2.5D 立体剪纸剧场 (`papercut_theatre`)** 资源库（共收录 **530 件**无损 32-bit RGBA 立体剪纸原件与无词剧场配乐，其中 **441 件**为零跨集污染的可拼接/骨骼/原子纸件：**114 套**可动骨架与机械机关组件、**105 组** `1:1` 锁轮廓双态叠化对共 **210 件**、**117 件**单主体原子纸件，覆盖全部 **12 大跨学科门类**）。仓库采用**四层可拼接与可动骨架资产体系**：以**单主体原子纸件 (`atomic_cutout`)**、**1:1 锁轮廓状态叠化对 (`morph_pair`)**、**多部件可动骨架/机械机关组件 (`articulated_rig`)** 与**槽位动态拼装组合 (`composable_assembly`)** 为核心，严格贯彻**“契合才复用、设计即可拼接与做骨骼动画、绝不为凑复用而勉强使用不合适素材”**的制作准则。
 
 <p align="center">
   <picture>
@@ -22,64 +22,59 @@ OPL AutoCast Assets 是面向跨学科通识创作者、教育工作者与人文
   </picture>
 </p>
 
-| 1:1 锁轮廓状态叠化（潘多拉大陶瓮） | 古典文明与考古器物（克诺索斯壁画） | 远洋航线与物种交换（马尼拉大帆船） |
+| 多部件可动机械骨架（张衡候风地动仪） | 多关节生物骨架（北欧海怪与大王乌贼） | 1:1 锁轮廓光学叠化（莱库格斯双色笼杯） |
 | :---: | :---: | :---: |
-| ![潘多拉封口陶瓮三底色质检板](assets/showcase/pandora_pithos_closed_qa.webp) | ![克诺索斯双刃斧与跳牛壁画质检板](assets/showcase/knossos_labrys_bull_fresco_qa.webp) | ![马尼拉大帆船与波托西银币质检板](assets/showcase/manila_galleon_potosi_silver_pesos_qa.webp) |
-| `0.9973 IoU` 外轮廓锁定原位叠化 | 内闭合孔洞消溢色无损透明 WebP | 三底色（象牙白 / 深青 / 暗木）零彩边验证 |
+| ![张衡候风地动仪四姿态质检板](assets/showcase/zhang_heng_seismoscope_pendulum_rig_v1_poses.webp) | ![北欧海怪大王乌贼四姿态质检板](assets/showcase/architeuthis_kraken_giant_squid_rig_v1_poses.webp) | ![莱库格斯双色笼杯宝石红态三底色质检板](assets/showcase/lycurgus_dichroic_cup_ruby_backlit_qa.webp) |
+| 都柱惯性摆 + 机发龙首 + 落丸入蟾蜍四姿态 | 独立四触腕相位波浪摆动零裂隙 | 正光翡翠绿 → 背光宝石红 `1.0000 IoU` 锁轮廓 |
 
-[素材覆盖与分类清单](docs/asset-coverage.md) · [内容寻址存储与导入](docs/media-storage.md) · [治理与审看边界](docs/governance-and-review.md)
+[四层可拼接与骨架体系](docs/composable-rigs-and-assemblies.md) · [十二学科分类清单](docs/asset-coverage.md) · [内容寻址存储与导入](docs/media-storage.md) · [治理与质检边界](docs/governance-and-review.md)
 
-## 这里有什么
+## 四层资产架构与目录构成
 
-公开库按 `collections/taxonomy.json` 组织可检索条目，每件原件均以 `payloads/<sha256>.webp` 内容寻址存储，精确版本与实时数量以 `python3 tools/query_assets.py` 为准。
+公开库通过 `collections/` 结构化索引组织全部资产，每件无损 32-bit RGBA WebP 原件均以 `payloads/<sha256>.webp` 内容寻址存储：
 
-| 分类 | 代表原件与叙事用途 |
-| --- | --- |
-| **神话传说与古典器物** (`mythology_antiquity`) | 普罗米修斯圣火炬、潘多拉封口/微光陶瓮（`1:1` 叠化对）、雅典娜猫头鹰卷轴、阿波罗金里拉琴、美杜莎镜盾、特洛伊木马、北欧世界树、玛阿特羽毛天平 |
-| **古典建筑与文献地标** (`civilization_architecture`) | 克诺索斯王宫壁画、线形文字 B 泥板封印、乌鲁克伊什塔尔城门、两河塔庙与大洪水泥板、埃及尼罗河塔门、腓尼基雪松船、茶马古道马帮、新石器滤陶奶酪、靛蓝染缸与蓝印花布晾架、威尼斯丝绒与梭芯蕾丝禁奢令、维多利亚翡翠绿舞裙与鲸须胸衣、苏美尔空心泥球与吕底亚狮币符木、威尼斯复式账本与郁金香股权契约、北宋交子雕版与银元宝戥子秤 |
-| **自然地理与天体演化** (`cosmos_nature`) | 混沌星旋、圣托里尼破火山口与海啸、安第斯块茎竹篮、梯田辣椒与青花碗、番茄藤与锡盘红酱、推罗骨螺与帝王紫长袍、仙人掌胭脂虫与猩红礼服、北美河狸毛皮与毡帽 |
-| **工程机械与交通器物** (`mechanisms_artifacts`) | 印度洋季风三角帆船与罗盘、马尼拉大帆船、广州飞剪船与茶箱、大西洋咸鳕鱼纵帆船、阿佩尔密封罐与柑橘酸菜、摩卡烘焙咖啡壶、桑蚕木织机与空心竹杖、珍妮纺纱机与印花棉布、亚麻羊毛纺锤与尼龙降落伞、卡其战壕风衣与立体迷彩盔、雅卡尔穿孔纸卡提花机、脚踏缝纫机与跨洋成衣集装箱、巴比伦六十进制日晷与十进制台钟、中世纪冠轮擒纵钟塔与怀表、哈里森航海经度钟与蒸汽火车时区钟 |
-| **剧场舞台道具与无词配乐** (`stage_props_audio`) | `classical_myth_papercut_v1.wav`（48 kHz 立体声无缝循环古典竖琴与里拉琴无词配乐，适配任意时长侧链闪避混音） |
+| 资产层级 | 索引与契约文件 | 设计定位与动画用途 |
+| --- | --- | --- |
+| **多部件可动骨架组件** (`articulated_rig`) | `collections/rigs.json` · `schemas/articulated-rig.schema.json` | 含分层零件图集与 `rig.json` 枢轴骨骼树（如安提基特拉三齿轮计算机、张衡候风地动仪、克拉肯大王乌贼），在舞台上直接执行连续啮合旋转、阻尼摆动、铰接开合与触腕波动。 |
+| **1:1 锁轮廓状态叠化对** (`morph_pair_member`) | `collections/morph-pairs.json` | 共享联合画幅并实测外轮廓 `IoU >= 0.99`（如潘多拉封口/微光陶瓮、莱库格斯双色玻璃笼杯），支撑高潮镜头丝滑原位蜕变。 |
+| **单主体原子纸件与模块零件** (`atomic_cutout` / `modular_part`) | `collections/curation.json` · `collections/assemblies.json` | 单图仅表达单一纯粹器物（如越王勾践剑、复活节岛摩艾巨石像、迈锡尼线形文字 B 泥板），带标准锚点，可跨集无污染自由拼装。 |
+| **历史复合贴片隔离层** (`composite_platter`) | `collections/curation.json` (`exact_source_episode_only`) | 早期多物件合图贴片被显式冻结为仅限原集高重合场景使用，`--reuse-safe` 与 `audit_episode_fitness.py` 默认拦截跨题材误用。 |
 
-## 开始使用
-
-### 随 OPL AutoCast 使用
-
-在 OPL 软件中心安装 **OPL AutoCast** 时会自动关联本素材包：
-
-```bash
-opl pack install opl-autocast --json
-```
-
-### 独立检索、校验与导入单集工程
+## 快速检索、契合度审计与打包入库
 
 需要 Python 3.10 或更新版本：
 
 ```bash
-# 按关键词或分类检索
-python3 tools/query_assets.py --query 陶瓮
-python3 tools/query_assets.py --category civilization_architecture --limit 5
+# 1. 检索零污染安全可复用资产、可动骨架与 1:1 叠化对
+python3 tools/query_assets.py --reuse-safe --query 青铜
+python3 tools/query_assets.py --rigs
+python3 tools/query_assets.py --morph-pairs
+python3 tools/query_assets.py --assemblies
 
-# 全量校验 SHA-256 无损原件与目录完整性
-python3 tools/query_assets.py --verify
+# 2. 单集分镜/口播稿契合度审计（杜绝凑数复用，自动生成本集专属新素材制作清单）
+python3 tools/audit_episode_fitness.py --narration /path/to/preproduction/narration.json
+
+# 3. 打包新制作的单主体纸件、叠化对或可动骨架组件并全量校验
+python3 tools/pack_papercut_asset.py --spec /path/to/pack_spec.json
 python3 tools/verify_catalog.py
 
-# 一键将选中剪纸原件与质检回执导入单集动画工程
+# 4. 一键导入单集工程（自动携带无损 WebP、rig.json 与质检回执）
 python3 tools/query_assets.py \
   --stage-to-project /path/to/episode_project \
-  --asset-id pandora_pithos_closed \
-  --asset-id pandora_pithos_hope
+  --asset-id antikythera_bronze_gear_computer_rig_v1 \
+  --asset-id goujian_bimetallic_diamond_bronze_sword
 ```
 
 ## 进一步了解
 
 - [文档索引](docs/README.md)：完整文档导航与日常维护验证入口。
-- [素材覆盖与分类清单](docs/asset-coverage.md)：五大分类、代表纸件与检索示例。
-- [内容寻址存储与项目导入](docs/media-storage.md)：SHA-256 内容寻址布局与本地私有角色叠加层（`OPL_AUTOCAST_PERSONA_ASSETS_DIR`）。
-- [治理、三底色质检与许可边界](docs/governance-and-review.md)：零溢色质检标准与公共/私有资产边界。
+- [四层可拼接与可动骨架剪纸资产体系](docs/composable-rigs-and-assemblies.md)：可拼接组件设计规范与工具链用法。
+- [素材覆盖与十二学科分类清单](docs/asset-coverage.md)：十二大跨学科分类与代表资产。
+- [内容寻址存储与项目导入](docs/media-storage.md)：SHA-256 内容寻址布局、`rig.json` 暂存与本地私有角色叠加层（`OPL_AUTOCAST_PERSONA_ASSETS_DIR`）。
+- [治理、三底色/四姿态质检与许可边界](docs/governance-and-review.md)：零溢色与多姿态关节质检标准及公共/私有资产边界。
 
 ## 许可与来源
 
-原创检索校验代码、契约与文档采用 [Apache-2.0](LICENSE)。媒体原件按各自记录的版本与复用范围使用，详见 [NOTICE](NOTICE)。
+原创检索、打包、审计与校验代码、JSON Schema 及文档采用 [Apache-2.0](LICENSE)。媒体原件按各自记录的版本与复用范围使用，详见 [NOTICE](NOTICE)。
 
 公开库仅提供通用跨学科素材；创作者专属主讲人纸偶、授权声线与私人品牌包由各自的私有作者档案独立保管。

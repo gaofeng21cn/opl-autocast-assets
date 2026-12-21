@@ -1,0 +1,63 @@
+{
+  "asset_id": "semmelweis_chlorinated_lime_ha_f588_cutout_01",
+  "revision": "215e47e6453357a1b2b5",
+  "sha256": "215e47e6453357a1b2b559188b5d51bd87603322518af3c973cf16753d2d7954",
+  "size_bytes": 302368,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "让医生洗个手为何难到被逼疯关键物证（单主体立体剪纸）",
+    "en-US": "Semmelweis Chlorinated Lime Handwashing Tragedy Evidence Cutout #1"
+  },
+  "visual_meaning": "让医生洗个手为何难到被逼疯关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "semmelweis",
+    "chlorinated",
+    "lime",
+    "handwashing",
+    "tragedy",
+    "让医生洗个手为何",
+    "难到被逼疯",
+    "塞梅尔维斯把产妇",
+    "死亡率砍掉九成却",
+    "惨死疯人院",
+    "让医生洗个手",
+    "为何难到被逼",
+    "疯关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/215e47e6453357a1b2b559188b5d51bd87603322518af3c973cf16753d2d7954.webp",
+  "qa_board_path": "qa/boards/semmelweis_chlorinated_lime_ha_f588_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,49 @@
+{
+  "asset_id": "chili_pepper_terraces_porcelain_bowl",
+  "revision": "1a1583854ecd9df170e5",
+  "sha256": "1a1583854ecd9df170e5e4d6fab59fc6a69e616fb868b17b07b624f34a9f8905",
+  "size_bytes": 551858,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    34,
+    768,
+    760
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "明代青花盆栽朝天番椒、山地石阶与红油粗陶碗",
+    "en-US": "Ming Blue-and-White Potted Chili Pepper Plant, Mountain Terraces & Red Chili Oil Bowl"
+  },
+  "visual_meaning": "美洲辣椒入华演化：从明代江南文人观赏盆栽“番椒”向西南山地缺盐代咸红油饮食的味觉逆袭",
+  "must_not_imply": "饮食人类学物种传播示意，不构成膳食营养或医疗建议",
+  "tags": [
+    "chili_pepper",
+    "columbian_exchange",
+    "blue_and_white_porcelain",
+    "food_anthropology",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1a1583854ecd9df170e5e4d6fab59fc6a69e616fb868b17b07b624f34a9f8905.webp",
+  "qa_board_path": "qa/boards/chili_pepper_terraces_porcelain_bowl_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

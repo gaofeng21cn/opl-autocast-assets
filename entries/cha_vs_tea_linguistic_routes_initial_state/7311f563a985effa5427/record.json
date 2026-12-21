@@ -1,0 +1,55 @@
+{
+  "asset_id": "cha_vs_tea_linguistic_routes_initial_state",
+  "revision": "7311f563a985effa5427",
+  "sha256": "7311f563a985effa54271717280b66028e707da1a570c90126aded4799aaaf3f",
+  "size_bytes": 184562,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "陆路读Cha海路读Tea（表象前态）",
+    "en-US": "Cha Vs Tea Linguistic Routes (Surface State)"
+  },
+  "visual_meaning": "陆路读Cha海路读Tea（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "cha",
+    "tea",
+    "linguistic",
+    "routes",
+    "陆路读",
+    "海路读",
+    "两种中国方言如何",
+    "瓜分全球七千种语",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "cha_vs_tea_linguistic_routes_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/7311f563a985effa54271717280b66028e707da1a570c90126aded4799aaaf3f.webp",
+  "qa_board_path": "qa/boards/cha_vs_tea_linguistic_routes_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

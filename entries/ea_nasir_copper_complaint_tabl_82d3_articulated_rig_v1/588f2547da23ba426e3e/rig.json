@@ -1,0 +1,97 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "ea_nasir_copper_complaint_tabl_82d3_articulated_rig_v1",
+  "rig_family": "mechanism_rig",
+  "atlas_asset_id": "ea_nasir_copper_complaint_tabl_82d3_articulated_rig_v1",
+  "logical_width": 640,
+  "logical_height": 640,
+  "origin": [
+    320,
+    320
+  ],
+  "parts": {
+    "frame": {
+      "x": 16,
+      "y": 16,
+      "w": 469,
+      "h": 471,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "primary_wheel": {
+      "x": 501,
+      "y": 16,
+      "w": 259,
+      "h": 260,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "secondary_wheel": {
+      "x": 776,
+      "y": 16,
+      "w": 181,
+      "h": 183,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "alidade_pointer": {
+      "x": 973,
+      "y": 16,
+      "w": 303,
+      "h": 48,
+      "pivotX": 0.32,
+      "pivotY": 0.5
+    }
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "part": "frame",
+      "parentId": null,
+      "x": 320,
+      "y": 320,
+      "zIndex": 0,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "primary_wheel",
+      "part": "primary_wheel",
+      "parentId": "frame",
+      "x": 284,
+      "y": 324,
+      "zIndex": 1,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": 0.95
+      }
+    },
+    {
+      "id": "secondary_wheel",
+      "part": "secondary_wheel",
+      "parentId": "frame",
+      "x": 408,
+      "y": 248,
+      "zIndex": 2,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": -1.42,
+        "phase": 0.35
+      }
+    },
+    {
+      "id": "alidade_pointer",
+      "part": "alidade_pointer",
+      "parentId": "frame",
+      "x": 320,
+      "y": 320,
+      "zIndex": 3,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.36,
+        "amplitude": 0.42
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "asset_id": "seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1",
+  "revision": "bf114c704638e94f1e1b",
+  "sha256": "bf114c704638e94f1e1ba552083f4704f85e0f853ab110bead4f070a3f4eb8e8",
+  "size_bytes": 180596,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "七姊妹星团为何全球都说少了一颗可动纸艺机关骨架",
+    "en-US": "Seven Sisters Pleiades 100k Year Proper Articulated Mechanism Rig"
+  },
+  "visual_meaning": "七姊妹星团为何全球都说少了一颗（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "seven",
+    "sisters",
+    "pleiades",
+    "100k",
+    "year",
+    "proper",
+    "motion",
+    "七姊妹星团为何全",
+    "球都说少了一颗",
+    "跨越十万年的星空",
+    "神话溯源实验",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1/bf114c704638e94f1e1b/rig.json",
+    "pose_board_path": "qa/rigs/seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/bf114c704638e94f1e1ba552083f4704f85e0f853ab110bead4f070a3f4eb8e8.webp",
+  "qa_board_path": "qa/boards/seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

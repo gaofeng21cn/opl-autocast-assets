@@ -1,0 +1,60 @@
+{
+  "asset_id": "phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1",
+  "revision": "d8bd11d9836b849bdd09",
+  "sha256": "d8bd11d9836b849bdd097c7f22e8984567147b8749aea7b37968d81d535b1e2c",
+  "size_bytes": 49136,
+  "width": 1053,
+  "height": 459,
+  "alpha_bounds": [
+    20,
+    20,
+    1033,
+    439
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "不死巨鸟用肉桂在绝壁筑巢阿拉伯香料商骗过古希腊三百年的产地烟幕弹可动纸艺机关骨架",
+    "en-US": "Phoenix Cinnamon Nest Arabian Spice Middleman Articulated Mechanism Rig"
+  },
+  "visual_meaning": "不死巨鸟用肉桂在绝壁筑巢阿拉伯香料商骗过古希腊三百年的产地烟幕弹（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "phoenix",
+    "cinnamon",
+    "nest",
+    "arabian",
+    "spice",
+    "middleman",
+    "hoax",
+    "不死巨鸟用肉桂在",
+    "绝壁筑巢阿拉伯香",
+    "料商骗过古希腊三",
+    "百年的产地烟幕弹",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1/d8bd11d9836b849bdd09/rig.json",
+    "pose_board_path": "qa/rigs/phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/d8bd11d9836b849bdd097c7f22e8984567147b8749aea7b37968d81d535b1e2c.webp",
+  "qa_board_path": "qa/boards/phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

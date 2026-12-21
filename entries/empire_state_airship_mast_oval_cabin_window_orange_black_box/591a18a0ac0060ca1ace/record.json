@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/empire_state_airship_mast_oval_cabin_window_orange_black_box_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/empire_state_airship_mast_oval_cabin_window_orange_black_box/591a18a0ac0060ca1ace/record.json"
+  "entry_path": "entries/empire_state_airship_mast_oval_cabin_window_orange_black_box/591a18a0ac0060ca1ace/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

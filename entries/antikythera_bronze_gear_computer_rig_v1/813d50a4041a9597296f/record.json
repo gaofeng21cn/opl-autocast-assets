@@ -1,0 +1,53 @@
+{
+  "asset_id": "antikythera_bronze_gear_computer_rig_v1",
+  "revision": "813d50a4041a9597296f",
+  "sha256": "813d50a4041a9597296f47149851ed010931a243255af7b0378ab297f94dd7f5",
+  "size_bytes": 190924,
+  "width": 1241,
+  "height": 594,
+  "alpha_bounds": [
+    20,
+    20,
+    1221,
+    574
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "安提基特拉青铜差速齿轮天文计算机（五部件啮合可动机关）",
+    "en-US": "Antikythera Bronze Differential Gear Computer (5-Part Articulated Rig)"
+  },
+  "visual_meaning": "古希腊沉船出水的安提基特拉青铜机械计算机：主太阳轮、19年默冬章绿锈铜轮、223朔望月沙罗周期差速轮与日月食黄铜指针分层啮合旋转",
+  "must_not_imply": "科普分层纸艺齿轮传动示意，齿数做移动端清晰度简化，不替代微焦点CT三维断层原件",
+  "tags": [
+    "antikythera",
+    "bronze_gears",
+    "ancient_computer",
+    "astronomy",
+    "eclipse",
+    "articulated_rig",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/antikythera_bronze_gear_computer_rig_v1/813d50a4041a9597296f/rig.json",
+    "pose_board_path": "qa/rigs/antikythera_bronze_gear_computer_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/813d50a4041a9597296f47149851ed010931a243255af7b0378ab297f94dd7f5.webp",
+  "qa_board_path": "qa/boards/antikythera_bronze_gear_computer_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

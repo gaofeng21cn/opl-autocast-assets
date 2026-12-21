@@ -1,0 +1,58 @@
+{
+  "asset_id": "synthetic_nylon_canopy_parachute_atomic",
+  "revision": "176155be5ce70b645b70",
+  "sha256": "176155be5ce70b645b70123c16da3c8187654771661df07fa5ed701de8f3c036",
+  "size_bytes": 210062,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    127,
+    26,
+    667,
+    767
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "合成高分子尼龙伞衣降落伞（单主体）",
+    "en-US": "Synthetic Polymer Nylon Canopy Parachute (Atomic Cutout)"
+  },
+  "visual_meaning": "合成高分子尼龙伞衣降落伞（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "nylon",
+    "polymer",
+    "parachute",
+    "synthetic_fiber",
+    "textile",
+    "尼龙",
+    "降落伞",
+    "合成纤维",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.966
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/176155be5ce70b645b70123c16da3c8187654771661df07fa5ed701de8f3c036.webp",
+  "qa_board_path": "qa/boards/synthetic_nylon_canopy_parachute_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,56 @@
+{
+  "asset_id": "pronouns_of_power_tv_distincti_151c_initial_state",
+  "revision": "83485c3710429260d8b8",
+  "sha256": "83485c3710429260d8b8348d7f04342bd7cd8bae0ba6359bbf4056816ed18fa9",
+  "size_bytes": 230208,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "一句你还是您背后的权力棋局（表象前态）",
+    "en-US": "Pronouns Of Power Tv Distinction Thou (Surface State)"
+  },
+  "visual_meaning": "一句你还是您背后的权力棋局（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "pronouns",
+    "power",
+    "distinction",
+    "thou",
+    "一句你还是您背后",
+    "的权力棋局",
+    "欧洲",
+    "敬语演化与消失的",
+    "英语",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "pronouns_of_power_tv_distincti_151c_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/83485c3710429260d8b8348d7f04342bd7cd8bae0ba6359bbf4056816ed18fa9.webp",
+  "qa_board_path": "qa/boards/pronouns_of_power_tv_distincti_151c_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

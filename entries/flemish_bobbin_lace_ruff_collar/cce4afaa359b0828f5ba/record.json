@@ -1,0 +1,59 @@
+{
+  "asset_id": "flemish_bobbin_lace_ruff_collar",
+  "revision": "cce4afaa359b0828f5ba",
+  "sha256": "cce4afaa359b0828f5ba925b20827c7e615ca0ceb4c424317c46415fa8826c5d",
+  "size_bytes": 328646,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "文艺复兴佛兰德斯梭芯蕾丝拉夫领",
+    "en-US": "Renaissance Flemish Bobbin-Lace Ruff Collar"
+  },
+  "visual_meaning": "文艺复兴佛兰德斯梭芯蕾丝拉夫领（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "bobbin_lace",
+    "velvet",
+    "sumptuary_law",
+    "corset",
+    "arsenic_gown",
+    "蕾丝",
+    "丝绒",
+    "禁奢法典",
+    "束胸衣",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/cce4afaa359b0828f5ba925b20827c7e615ca0ceb4c424317c46415fa8826c5d.webp",
+  "qa_board_path": "qa/boards/flemish_bobbin_lace_ruff_collar_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

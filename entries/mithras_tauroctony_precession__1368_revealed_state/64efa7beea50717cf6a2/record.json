@@ -1,0 +1,57 @@
+{
+  "asset_id": "mithras_tauroctony_precession__1368_revealed_state",
+  "revision": "64efa7beea50717cf6a2",
+  "sha256": "64efa7beea50717cf6a2e37a5c60a22f69fa86eda916f2223a52f03e7a1d26ea",
+  "size_bytes": 212278,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "罗马地下神庙浮雕里的两万六千年岁差密码（物证揭示态）",
+    "en-US": "Mithras Tauroctony Precession Equinox Shift (Revealed Evidence State)"
+  },
+  "visual_meaning": "罗马地下神庙浮雕里的两万六千年岁差密码（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "mithras",
+    "tauroctony",
+    "precession",
+    "equinox",
+    "shift",
+    "密特拉为何非要刺",
+    "死公牛",
+    "罗马地下神庙浮雕",
+    "里的两万六千年岁",
+    "差密码",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "mithras_tauroctony_precession__1368_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/64efa7beea50717cf6a2e37a5c60a22f69fa86eda916f2223a52f03e7a1d26ea.webp",
+  "qa_board_path": "qa/boards/mithras_tauroctony_precession__1368_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

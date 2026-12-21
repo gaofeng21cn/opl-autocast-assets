@@ -1,0 +1,61 @@
+{
+  "asset_id": "goujian_sword_bimetallic_casti_ed69_articulated_rig_v1",
+  "revision": "ed1290ed89a9eb3f2d1e",
+  "sha256": "ed1290ed89a9eb3f2d1ecee6b04eb4872fb6ae9533ce7123e3d78d64a7bddab1",
+  "size_bytes": 62024,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "越王勾践剑深埋两千四百年依然寒光割纸可动纸艺机关骨架",
+    "en-US": "Goujian Sword Bimetallic Casting Chromium Myth Articulated Mechanism Rig"
+  },
+  "visual_meaning": "越王勾践剑深埋两千四百年依然寒光割纸（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "goujian",
+    "sword",
+    "bimetallic",
+    "casting",
+    "chromium",
+    "myth",
+    "越王勾践剑深埋两",
+    "千四百年依然寒光",
+    "割纸",
+    "双金属复合铸剑神",
+    "技与铬盐防锈神话",
+    "真相",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/goujian_sword_bimetallic_casti_ed69_articulated_rig_v1/ed1290ed89a9eb3f2d1e/rig.json",
+    "pose_board_path": "qa/rigs/goujian_sword_bimetallic_casti_ed69_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ed1290ed89a9eb3f2d1ecee6b04eb4872fb6ae9533ce7123e3d78d64a7bddab1.webp",
+  "qa_board_path": "qa/boards/goujian_sword_bimetallic_casti_ed69_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

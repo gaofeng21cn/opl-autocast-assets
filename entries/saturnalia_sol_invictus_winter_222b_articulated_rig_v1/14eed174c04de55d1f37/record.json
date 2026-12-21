@@ -1,0 +1,61 @@
+{
+  "asset_id": "saturnalia_sol_invictus_winter_222b_articulated_rig_v1",
+  "revision": "14eed174c04de55d1f37",
+  "sha256": "14eed174c04de55d1f37063e08df02f7238b5614e725d05f9037cba30abc06c0",
+  "size_bytes": 181046,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "打不赢旧神就接管祂的生日可动纸艺机关骨架",
+    "en-US": "Saturnalia Sol Invictus Winter Solstice Festival Articulated Mechanism Rig"
+  },
+  "visual_meaning": "打不赢旧神就接管祂的生日（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "saturnalia",
+    "sol",
+    "invictus",
+    "winter",
+    "solstice",
+    "festival",
+    "absorption",
+    "打不赢旧神就接管",
+    "祂的生日",
+    "古罗马农神节与冬",
+    "至无敌太阳神的日",
+    "历收编术",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/saturnalia_sol_invictus_winter_222b_articulated_rig_v1/14eed174c04de55d1f37/rig.json",
+    "pose_board_path": "qa/rigs/saturnalia_sol_invictus_winter_222b_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/14eed174c04de55d1f37063e08df02f7238b5614e725d05f9037cba30abc06c0.webp",
+  "qa_board_path": "qa/boards/saturnalia_sol_invictus_winter_222b_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

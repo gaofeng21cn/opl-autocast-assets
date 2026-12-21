@@ -1,0 +1,59 @@
+{
+  "asset_id": "tutankhamun_meteoritic_iron_gold_dagger",
+  "revision": "6153167d565e8a422373",
+  "sha256": "6153167d565e8a422373afd751de0bc1b8f1269f63977aef5a11b1aa0e8b3cb8",
+  "size_bytes": 54794,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    280,
+    26,
+    514,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "图坦卡蒙天铁陨石刃黄金鞘短剑",
+    "en-US": "Tutankhamun Meteoritic-Iron Blade & Gold Sheath Dagger"
+  },
+  "visual_meaning": "图坦卡蒙天铁陨石刃黄金鞘短剑（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "meteoritic_iron",
+    "tutankhamun",
+    "golden_fleece",
+    "arsenical_bronze",
+    "kaali_crater",
+    "陨铁短剑",
+    "图坦卡蒙",
+    "金羊毛",
+    "砷青铜",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6153167d565e8a422373afd751de0bc1b8f1269f63977aef5a11b1aa0e8b3cb8.webp",
+  "qa_board_path": "qa/boards/tutankhamun_meteoritic_iron_gold_dagger_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "inverted_roman_capital_letter_a_tablet",
+  "revision": "0b7b53670e01e0e11556",
+  "sha256": "0b7b53670e01e0e11556f36e1d3166ddbd0472ddbad28830e4954313feaee7a5",
+  "size_bytes": 244282,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "180度倒转现代拉丁字母 A",
+    "en-US": "Inverted Roman Capital Letter A"
+  },
+  "visual_meaning": "180度倒转现代拉丁字母 A（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "sinai",
+    "alphabet",
+    "ox_head",
+    "phoenician",
+    "greek_vowel",
+    "hebrew",
+    "西奈字母",
+    "牛头",
+    "字母起源",
+    "元音",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "sinai_ox_to_letter_a_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/0b7b53670e01e0e11556f36e1d3166ddbd0472ddbad28830e4954313feaee7a5.webp",
+  "qa_board_path": "qa/boards/inverted_roman_capital_letter_a_tablet_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

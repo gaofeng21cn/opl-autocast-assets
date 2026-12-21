@@ -1,0 +1,59 @@
+{
+  "asset_id": "goujian_sword_bimetallic_casti_ed69_initial_state",
+  "revision": "e7ea5fff334cbf25f639",
+  "sha256": "e7ea5fff334cbf25f639396c981dc790a239f55977d5db68338d5fc3fb3fbe48",
+  "size_bytes": 219222,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "越王勾践剑深埋两千四百年依然寒光割纸（表象前态）",
+    "en-US": "Goujian Sword Bimetallic Casting Chromium Myth (Surface State)"
+  },
+  "visual_meaning": "越王勾践剑深埋两千四百年依然寒光割纸（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "goujian",
+    "sword",
+    "bimetallic",
+    "casting",
+    "chromium",
+    "myth",
+    "越王勾践剑深埋两",
+    "千四百年依然寒光",
+    "割纸",
+    "双金属复合铸剑神",
+    "技与铬盐防锈神话",
+    "真相",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "goujian_sword_bimetallic_casti_ed69_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/e7ea5fff334cbf25f639396c981dc790a239f55977d5db68338d5fc3fb3fbe48.webp",
+  "qa_board_path": "qa/boards/goujian_sword_bimetallic_casti_ed69_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

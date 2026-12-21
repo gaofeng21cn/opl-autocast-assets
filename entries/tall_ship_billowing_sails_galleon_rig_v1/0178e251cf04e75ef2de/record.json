@@ -1,0 +1,64 @@
+{
+  "asset_id": "tall_ship_billowing_sails_galleon_rig_v1",
+  "revision": "0178e251cf04e75ef2de",
+  "sha256": "0178e251cf04e75ef2de7a9e5aeaa78030d5b0067316b1d76bd366013fbbb9d0",
+  "size_bytes": 92390,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "远洋季风帆船与鼓风双帆划桨可动船体组件",
+    "en-US": "Oceanic Galleon & Monsoon Dhow Articulated Sail-and-Oar Rig"
+  },
+  "visual_meaning": "远洋季风帆船与鼓风双帆划桨可动船体组件（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "ship",
+    "galleon",
+    "dhow",
+    "clipper",
+    "shipwreck",
+    "uluburun",
+    "nanhai",
+    "maritime",
+    "monsoon",
+    "voc",
+    "帆船",
+    "大帆船",
+    "季风",
+    "沉船",
+    "航海",
+    "papercut_theatre",
+    "articulated_rig",
+    "vehicle_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/tall_ship_billowing_sails_galleon_rig_v1/0178e251cf04e75ef2de/rig.json",
+    "pose_board_path": "qa/rigs/tall_ship_billowing_sails_galleon_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/0178e251cf04e75ef2de7a9e5aeaa78030d5b0067316b1d76bd366013fbbb9d0.webp",
+  "qa_board_path": "qa/boards/tall_ship_billowing_sails_galleon_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

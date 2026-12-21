@@ -1,0 +1,58 @@
+{
+  "asset_id": "jacquard_punched_card_loom_bin_6aed_revealed_state",
+  "revision": "7efa122e6e318959d8bc",
+  "sha256": "7efa122e6e318959d8bcb8955584ef7b35b3db4b183bf607e308f41befa14da0",
+  "size_bytes": 184020,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "雅卡尔提花机如何写下现代编程的第一行二进制（物证揭示态）",
+    "en-US": "Jacquard Punched Card Loom Binary Computing (Revealed Evidence State)"
+  },
+  "visual_meaning": "雅卡尔提花机如何写下现代编程的第一行二进制（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "jacquard",
+    "punched",
+    "card",
+    "loom",
+    "binary",
+    "computing",
+    "穿孔纸卡织出的计",
+    "算机革命",
+    "雅卡尔提花机如何",
+    "写下现代编程的第",
+    "一行二进制",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "jacquard_punched_card_loom_bin_6aed_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/7efa122e6e318959d8bcb8955584ef7b35b3db4b183bf607e308f41befa14da0.webp",
+  "qa_board_path": "qa/boards/jacquard_punched_card_loom_bin_6aed_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

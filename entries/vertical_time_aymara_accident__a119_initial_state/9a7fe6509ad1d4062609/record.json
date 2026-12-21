@@ -1,0 +1,57 @@
+{
+  "asset_id": "vertical_time_aymara_accident__a119_initial_state",
+  "revision": "9a7fe6509ad1d4062609",
+  "sha256": "9a7fe6509ad1d40626097e4c91e6562e145f5616a8fc1032499c225db869d43f",
+  "size_bytes": 230304,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "汉语为何说下周而安第斯人把过去放眼前（表象前态）",
+    "en-US": "Vertical Time Aymara Accident Agency (Surface State)"
+  },
+  "visual_meaning": "汉语为何说下周而安第斯人把过去放眼前（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "vertical",
+    "time",
+    "aymara",
+    "accident",
+    "agency",
+    "汉语为何说下周而",
+    "安第斯人把过去放",
+    "眼前",
+    "语言里的三维时间",
+    "与记忆",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "vertical_time_aymara_accident__a119_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/9a7fe6509ad1d40626097e4c91e6562e145f5616a8fc1032499c225db869d43f.webp",
+  "qa_board_path": "qa/boards/vertical_time_aymara_accident__a119_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

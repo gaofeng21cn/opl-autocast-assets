@@ -1,0 +1,59 @@
+{
+  "asset_id": "venetian_miasma_herb_beak_mask_state",
+  "revision": "39a330e306b122b65b45",
+  "sha256": "39a330e306b122b65b4533f5a81ebddb7f527e4c9093d81007d92dab3c9a061d",
+  "size_bytes": 196358,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    113,
+    26,
+    681,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "威尼斯瘴气香料鸟嘴防护面具",
+    "en-US": "Venetian Miasma Plague Beak Mask"
+  },
+  "visual_meaning": "威尼斯瘴气香料鸟嘴防护面具（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "quarantine",
+    "venice",
+    "black_death",
+    "john_snow",
+    "typhoid_mary",
+    "smallpox",
+    "semmelweis",
+    "隔离",
+    "黑死病",
+    "霍乱地图",
+    "天花",
+    "洗手",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "plague_beak_to_cholera_map_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/39a330e306b122b65b4533f5a81ebddb7f527e4c9093d81007d92dab3c9a061d.webp",
+  "qa_board_path": "qa/boards/venetian_miasma_herb_beak_mask_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

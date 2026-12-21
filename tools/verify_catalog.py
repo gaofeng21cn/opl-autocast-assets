@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Full catalog, SHA-256 payload, QA-board, link, and privacy audit for opl-autocast-assets."""
+"""Full catalog, v2 schema, SHA-256 payload, articulated rig, QA-board, link, and privacy audit for opl-autocast-assets."""
 from __future__ import annotations
 
 import hashlib
@@ -20,6 +20,21 @@ FORBIDDEN_PUBLIC_PATTERNS = [
     re.compile(r"Dr\.咩"),
 ]
 
+VALID_ASSET_KINDS = {
+    "atomic_cutout",
+    "articulated_rig",
+    "morph_pair_member",
+    "modular_part",
+    "composite_platter",
+}
+VALID_REUSE_POLICIES = {
+    "universal_atomic",
+    "composable_rig",
+    "paired_morph",
+    "modular_kit_part",
+    "exact_source_episode_only",
+}
+
 
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
@@ -34,19 +49,32 @@ def verify_all() -> dict:
     assert pkg["schema_version"] == "opl.package.v2"
     assert pkg["identity"]["id"] == "opl-autocast-assets"
 
+    for s_name in ("asset-record.schema.json", "articulated-rig.schema.json", "assembly.schema.json"):
+        assert (ROOT / "schemas" / s_name).is_file(), f"Missing schema file schemas/{s_name}"
+
     taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
     valid_cats = {c["id"] for c in taxonomy["categories"]}
+    assert len(valid_cats) >= 12, f"Expected >= 12 fine-grained categories, got {len(valid_cats)}"
 
     catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
     assets = catalog.get("assets") or []
-    assert len(assets) >= 46, f"Expected >= 46 public cutouts, got {len(assets)}"
+    assert len(assets) >= 102, f"Expected >= 102 public cutouts/rigs, got {len(assets)}"
 
     seen_ids: set[str] = set()
+    by_kind: dict[str, int] = {}
+    verified_rigs = 0
+
     for item in assets:
         aid = item["asset_id"]
         assert aid not in seen_ids, f"Duplicate asset_id: {aid}"
         seen_ids.add(aid)
         assert item["category"] in valid_cats, f"Unknown category {item['category']} for {aid}"
+        ak = item.get("asset_kind")
+        rp = item.get("reuse_policy")
+        assert ak in VALID_ASSET_KINDS, f"Invalid asset_kind {ak!r} on {aid}"
+        assert rp in VALID_REUSE_POLICIES, f"Invalid reuse_policy {rp!r} on {aid}"
+        by_kind[ak] = by_kind.get(ak, 0) + 1
+
         payload = ROOT / item["payload_path"]
         assert payload.is_file(), f"Missing payload for {aid}: {payload}"
         assert sha256_file(payload) == item["sha256"], f"SHA-256 mismatch for {aid}"
@@ -55,7 +83,40 @@ def verify_all() -> dict:
         if item.get("qa_board_path"):
             assert (ROOT / item["qa_board_path"]).is_file(), f"Missing QA board for {aid}"
         entry_dir = ROOT / "entries" / aid / item["revision"]
-        assert (entry_dir / "record.json").is_file() or (entry_dir / "entry.json").is_file(), f"Missing entry record for {aid}"
+        assert (entry_dir / "record.json").is_file(), f"Missing canonical record.json for {aid}"
+
+        if ak == "articulated_rig":
+            reg = item.get("registration") or {}
+            rig_rel = reg.get("rig_path")
+            assert rig_rel and (ROOT / rig_rel).is_file(), f"Missing rig.json for articulated_rig {aid}"
+            rig_doc = json.loads((ROOT / rig_rel).read_text(encoding="utf-8"))
+            assert rig_doc.get("schema") == "opl.autocast_assets.articulated_rig.v1"
+            parts = rig_doc.get("parts") or {}
+            nodes = rig_doc.get("nodes") or []
+            assert len(parts) >= 2 and len(nodes) >= 2, f"Articulated rig {aid} requires >= 2 parts & nodes"
+            node_ids = {n["id"] for n in nodes}
+            for n in nodes:
+                assert n["part"] in parts, f"Rig {aid} node {n['id']} references unknown part {n['part']}"
+                if n.get("parentId"):
+                    assert n["parentId"] in node_ids, f"Rig {aid} node {n['id']} references unknown parent {n['parentId']}"
+            pose_rel = reg.get("pose_board_path")
+            if pose_rel:
+                assert (ROOT / pose_rel).is_file(), f"Missing pose QA sheet for {aid}: {pose_rel}"
+            verified_rigs += 1
+
+    # Verify collections registries
+    for col_name in ("curation.json", "rigs.json", "assemblies.json", "morph-pairs.json", "audio.json"):
+        assert (ROOT / "collections" / col_name).is_file(), f"Missing collections/{col_name}"
+
+    mp_doc = json.loads((ROOT / "collections/morph-pairs.json").read_text(encoding="utf-8"))
+    for pair in mp_doc.get("pairs") or []:
+        assert pair["from_asset_id"] in seen_ids, f"Morph pair missing from_asset_id {pair['from_asset_id']}"
+        assert pair["to_asset_id"] in seen_ids, f"Morph pair missing to_asset_id {pair['to_asset_id']}"
+
+    asm_doc = json.loads((ROOT / "collections/assemblies.json").read_text(encoding="utf-8"))
+    for asm in asm_doc.get("assemblies") or []:
+        for slot_aid in (asm.get("default_bindings") or {}).values():
+            assert slot_aid in seen_ids, f"Assembly {asm['assembly_id']} references unknown asset {slot_aid}"
 
     audios = catalog.get("audio") or []
     assert len(audios) >= 1, "Expected >= 1 stage BGM loop"
@@ -91,8 +152,12 @@ def verify_all() -> dict:
         "ok": True,
         "version": pkg["identity"]["version"],
         "verified_assets": len(assets),
+        "verified_rigs": verified_rigs,
+        "verified_morph_pairs": len(mp_doc.get("pairs") or []),
+        "verified_assemblies": len(asm_doc.get("assemblies") or []),
         "verified_audio": len(audios),
-        "categories": sorted(valid_cats),
+        "by_asset_kind": by_kind,
+        "categories_count": len(valid_cats),
     }
 
 

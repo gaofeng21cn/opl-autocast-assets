@@ -44,5 +44,7 @@
   "payload_path": "payloads/5e8f1ef9354e99b87436da6c15278359f11d9edb1030f0be2ed152eefc564d4c.webp",
   "qa_board_path": "qa/boards/tyrian_murex_shells_purple_toga_flask_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

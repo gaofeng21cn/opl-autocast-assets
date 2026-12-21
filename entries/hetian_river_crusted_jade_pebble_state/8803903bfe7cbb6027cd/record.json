@@ -1,0 +1,58 @@
+{
+  "asset_id": "hetian_river_crusted_jade_pebble_state",
+  "revision": "8803903bfe7cbb6027cd",
+  "sha256": "8803903bfe7cbb6027cdbb7f73555e87255fe1488152dee1053e07727ac2c5e8",
+  "size_bytes": 321818,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "昆仑河床带皮和田籽料原石",
+    "en-US": "Raw Crusted Kunlun Nephrite Boulder"
+  },
+  "visual_meaning": "昆仑河床带皮和田籽料原石（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "jade",
+    "xiwangmu",
+    "kunlun",
+    "sanxingdui",
+    "shimao",
+    "zhongtiao",
+    "玉璧",
+    "西王母",
+    "昆仑玉路",
+    "三星堆",
+    "石峁",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "kunlun_raw_jade_to_carved_bi_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/8803903bfe7cbb6027cdbb7f73555e87255fe1488152dee1053e07727ac2c5e8.webp",
+  "qa_board_path": "qa/boards/hetian_river_crusted_jade_pebble_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

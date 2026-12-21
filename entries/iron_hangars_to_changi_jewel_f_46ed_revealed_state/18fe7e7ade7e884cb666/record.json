@@ -1,0 +1,57 @@
+{
+  "asset_id": "iron_hangars_to_changi_jewel_f_46ed_revealed_state",
+  "revision": "18fe7e7ade7e884cb666",
+  "sha256": "18fe7e7ade7e884cb666c75d61fc16b42093dcf5e00d7522ccaaaacb429d8496",
+  "size_bytes": 248382,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "喷气指廊到樟宜室内雨林瀑布（物证揭示态）",
+    "en-US": "Iron Hangars To Changi Jewel Fifth (Revealed Evidence State)"
+  },
+  "visual_meaning": "喷气指廊到樟宜室内雨林瀑布（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "iron",
+    "hangars",
+    "changi",
+    "jewel",
+    "fifth",
+    "generation",
+    "aerotropolis",
+    "从泥地铁皮棚",
+    "喷气指廊到樟宜室",
+    "内雨林瀑布",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "iron_hangars_to_changi_jewel_f_46ed_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/18fe7e7ade7e884cb666c75d61fc16b42093dcf5e00d7522ccaaaacb429d8496.webp",
+  "qa_board_path": "qa/boards/iron_hangars_to_changi_jewel_f_46ed_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,60 @@
+{
+  "asset_id": "angkor_wat_hydraulic_baray_lotus_tower",
+  "revision": "e9aa3833ab38b95a0c67",
+  "sha256": "e9aa3833ab38b95a0c67b66c9b340aaea5d1303c0c364fce897f4a3230e03c7c",
+  "size_bytes": 245072,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "吴哥窟须弥山莲花塔与巨型蓄水池水利碑",
+    "en-US": "Angkor Wat Lotus Sanctuary Tower & Hydraulic Baray Stele"
+  },
+  "visual_meaning": "吴哥窟须弥山莲花塔与巨型蓄水池水利碑（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "angkor",
+    "churning_milk_ocean",
+    "guanyu",
+    "mazu",
+    "canonization",
+    "world_tree",
+    "吴哥窟",
+    "搅拌乳海",
+    "妈祖",
+    "世界之树",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e9aa3833ab38b95a0c67b66c9b340aaea5d1303c0c364fce897f4a3230e03c7c.webp",
+  "qa_board_path": "qa/boards/angkor_wat_hydraulic_baray_lotus_tower_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

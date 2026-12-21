@@ -1,0 +1,63 @@
+{
+  "asset_id": "winged_griffin_fossil_skeleton_rig_v1",
+  "revision": "ad519580ced280e6ff7e",
+  "sha256": "ad519580ced280e6ff7e3be809584a6057c0d7a91812b89a0c70f55faa29e7bf",
+  "size_bytes": 70436,
+  "width": 1009,
+  "height": 227,
+  "alpha_bounds": [
+    20,
+    20,
+    989,
+    207
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "阿尔泰黄金狮鹫与原角龙化石双翼骨骼可动套件",
+    "en-US": "Altai Gold Griffin & Protoceratops Fossil Articulated Wing Rig"
+  },
+  "visual_meaning": "阿尔泰黄金狮鹫与原角龙化石双翼骨骼可动套件（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "griffin",
+    "protoceratops",
+    "dragon_bone",
+    "cyclops",
+    "fossil",
+    "thunderbird",
+    "phoenix",
+    "barnacle_goose",
+    "狮鹫",
+    "原角龙",
+    "龙骨",
+    "化石",
+    "雷鸟",
+    "凤凰",
+    "papercut_theatre",
+    "articulated_rig",
+    "creature_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/winged_griffin_fossil_skeleton_rig_v1/ad519580ced280e6ff7e/rig.json",
+    "pose_board_path": "qa/rigs/winged_griffin_fossil_skeleton_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ad519580ced280e6ff7e3be809584a6057c0d7a91812b89a0c70f55faa29e7bf.webp",
+  "qa_board_path": "qa/boards/winged_griffin_fossil_skeleton_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,56 @@
+{
+  "asset_id": "shang_inscribed_oracle_scapula_state",
+  "revision": "6fc42e3fea95f0acf97e",
+  "sha256": "6fc42e3fea95f0acf97e50a6d0a96ed0b4b52442e3f30a24bd2f94612cc43c00",
+  "size_bytes": 238054,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "殷墟涂朱刻辞占卜甲骨",
+    "en-US": "Cinnabar-Inscribed Shang Oracle Bone"
+  },
+  "visual_meaning": "殷墟涂朱刻辞占卜甲骨（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "oracle_bone",
+    "dragon_bones",
+    "fossil",
+    "shang",
+    "divination",
+    "甲骨文",
+    "龙骨",
+    "巨兽化石",
+    "占卜",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "dragon_fossil_to_oracle_bone_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/6fc42e3fea95f0acf97e50a6d0a96ed0b4b52442e3f30a24bd2f94612cc43c00.webp",
+  "qa_board_path": "qa/boards/shang_inscribed_oracle_scapula_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

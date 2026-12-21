@@ -1,0 +1,64 @@
+{
+  "asset_id": "angkor_churning_milk_ocean_lid_b7ed_cutout_01",
+  "revision": "057500b2ebffe994afaf",
+  "sha256": "057500b2ebffe994afafdb89fb07c141d3ad6dc855bcea74cd0143cab0fe281c",
+  "size_bytes": 332964,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "搅拌乳海与吴哥巨型蓄水池关键物证（单主体立体剪纸）",
+    "en-US": "Angkor Churning Milk Ocean Lidar Hydraulic Evidence Cutout #1"
+  },
+  "visual_meaning": "搅拌乳海与吴哥巨型蓄水池关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "angkor",
+    "churning",
+    "milk",
+    "ocean",
+    "lidar",
+    "hydraulic",
+    "kingship",
+    "搅拌乳海与吴哥巨",
+    "型蓄水池",
+    "激光雷达揭开的高",
+    "棉地上神山水利霸",
+    "搅拌乳海与吴",
+    "哥巨型蓄水池",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/057500b2ebffe994afafdb89fb07c141d3ad6dc855bcea74cd0143cab0fe281c.webp",
+  "qa_board_path": "qa/boards/angkor_churning_milk_ocean_lid_b7ed_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

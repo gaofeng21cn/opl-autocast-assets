@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/venice_quarantine_plague_mask_broad_street_pump_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/venice_quarantine_plague_mask_broad_street_pump/5916c305db0eed79c778/record.json"
+  "entry_path": "entries/venice_quarantine_plague_mask_broad_street_pump/5916c305db0eed79c778/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

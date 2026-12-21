@@ -1,0 +1,59 @@
+{
+  "asset_id": "japan_tenson_korin_izumo_bronz_11fe_revealed_state",
+  "revision": "1efc8c6cd804889168b9",
+  "sha256": "1efc8c6cd804889168b9de797a46e6216a52e2e50d2faf04564ba4bb91e2e8d1",
+  "size_bytes": 200082,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "日本海358把青铜剑窖藏揭开的政权兼并案（物证揭示态）",
+    "en-US": "Japan Tenson Korin Izumo Bronze Swords (Revealed Evidence State)"
+  },
+  "visual_meaning": "日本海358把青铜剑窖藏揭开的政权兼并案（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "japan",
+    "tenson",
+    "korin",
+    "izumo",
+    "bronze",
+    "swords",
+    "compromise",
+    "天孙降临与大国主",
+    "出云让国",
+    "日本海",
+    "把青铜剑窖藏揭开",
+    "的政权兼并案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "japan_tenson_korin_izumo_bronz_11fe_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/1efc8c6cd804889168b9de797a46e6216a52e2e50d2faf04564ba4bb91e2e8d1.webp",
+  "qa_board_path": "qa/boards/japan_tenson_korin_izumo_bronz_11fe_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

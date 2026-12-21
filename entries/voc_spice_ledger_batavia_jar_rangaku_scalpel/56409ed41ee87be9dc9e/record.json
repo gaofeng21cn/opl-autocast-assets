@@ -44,5 +44,8 @@
   "payload_path": "payloads/56409ed41ee87be9dc9e915bad924f31df3056203336c99f384cede412c42cd6.webp",
   "qa_board_path": "qa/boards/voc_spice_ledger_batavia_jar_rangaku_scalpel_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/voc_spice_ledger_batavia_jar_rangaku_scalpel/56409ed41ee87be9dc9e/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -1,0 +1,53 @@
+{
+  "asset_id": "north_american_willow_hoop_beaver_pelt_atomic",
+  "revision": "bed926f500d854dce0f6",
+  "sha256": "bed926f500d854dce0f64c03b6b479d15525e886e6c080199137cab9674b68a1",
+  "size_bytes": 319890,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    144,
+    26,
+    650,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "柳木圆框绷展北美河狸毛皮贸易标本（单主体）",
+    "en-US": "Willow-Hoop Stretched North American Beaver Pelt (Atomic Cutout)"
+  },
+  "visual_meaning": "从复合拼盘无损拆出的北美毛皮贸易柳木绷框河狸皮独立纸件，不含礼帽与药瓶干扰",
+  "must_not_imply": "近代跨洋毛皮贸易史单主体剪纸道具",
+  "tags": [
+    "beaver_pelt",
+    "fur_trade",
+    "north_america",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/bed926f500d854dce0f64c03b6b479d15525e886e6c080199137cab9674b68a1.webp",
+  "qa_board_path": "qa/boards/north_american_willow_hoop_beaver_pelt_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

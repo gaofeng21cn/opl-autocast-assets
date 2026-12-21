@@ -1,0 +1,60 @@
+{
+  "asset_id": "behistun_trilingual_wax_seal_prism",
+  "revision": "ed67979af21f4d9b344e",
+  "sha256": "ed67979af21f4d9b344ed4730e02ee20b789aa0abda856812751ab8b8a7e7ead",
+  "size_bytes": 230820,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "贝希斯敦三语楔形八棱泥柱与火漆信封",
+    "en-US": "Behistun Octagonal Cuneiform Prism & Sealed Envelope"
+  },
+  "visual_meaning": "贝希斯敦三语楔形八棱泥柱与火漆信封（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "behistun",
+    "cuneiform",
+    "evidentiality",
+    "turkish_agglutination",
+    "dyirbal",
+    "vietnamese_quoc_ngu",
+    "贝希斯敦",
+    "楔形文字",
+    "言据性",
+    "黏着语",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/ed67979af21f4d9b344ed4730e02ee20b789aa0abda856812751ab8b8a7e7ead.webp",
+  "qa_board_path": "qa/boards/behistun_trilingual_wax_seal_prism_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

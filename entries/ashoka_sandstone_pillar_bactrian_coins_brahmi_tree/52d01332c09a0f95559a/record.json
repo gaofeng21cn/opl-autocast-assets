@@ -44,5 +44,8 @@
   "payload_path": "payloads/52d01332c09a0f95559a9d8df719e09ea4002b3a4e89f2f8e72ddba2f0e81627.webp",
   "qa_board_path": "qa/boards/ashoka_sandstone_pillar_bactrian_coins_brahmi_tree_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/ashoka_sandstone_pillar_bactrian_coins_brahmi_tree/52d01332c09a0f95559a/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

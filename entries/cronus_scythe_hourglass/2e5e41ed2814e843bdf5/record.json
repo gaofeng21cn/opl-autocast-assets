@@ -44,5 +44,7 @@
   "payload_path": "payloads/2e5e41ed2814e843bdf59ecac30131bf2d6d5c411b1dade43737781b423cb0d4.webp",
   "qa_board_path": "qa/boards/cronus_scythe_hourglass_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

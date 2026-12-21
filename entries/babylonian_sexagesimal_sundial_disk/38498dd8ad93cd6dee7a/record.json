@@ -1,0 +1,58 @@
+{
+  "asset_id": "babylonian_sexagesimal_sundial_disk",
+  "revision": "38498dd8ad93cd6dee7a",
+  "sha256": "38498dd8ad93cd6dee7ac2675367ccfa87c4d0a09f2951aa763ec94b9c38706f",
+  "size_bytes": 323172,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "巴比伦六十进制石刻日晷盘",
+    "en-US": "Babylonian Sexagesimal Carved Stone Sundial"
+  },
+  "visual_meaning": "巴比伦六十进制石刻日晷盘（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "sexagesimal",
+    "babylonian",
+    "sundial",
+    "seven_day_week",
+    "decimal_clock",
+    "六十进制",
+    "日晷",
+    "星期制",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/38498dd8ad93cd6dee7ac2675367ccfa87c4d0a09f2951aa763ec94b9c38706f.webp",
+  "qa_board_path": "qa/boards/babylonian_sexagesimal_sundial_disk_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

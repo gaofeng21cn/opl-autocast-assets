@@ -1,0 +1,55 @@
+{
+  "asset_id": "no_left_or_right_cardinal_comp_4885_revealed_state",
+  "revision": "b376eefb75e3452548d0",
+  "sha256": "b376eefb75e3452548d0a37cecc5c4faf5fd2ce57185aa5a35d1613791ca7d6e",
+  "size_bytes": 238866,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "绝对地理方位如何把大脑练成活体指南针（物证揭示态）",
+    "en-US": "No Left Or Right Cardinal Compass (Revealed Evidence State)"
+  },
+  "visual_meaning": "绝对地理方位如何把大脑练成活体指南针（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "left",
+    "right",
+    "cardinal",
+    "compass",
+    "没有左右的语言",
+    "绝对地理方位如何",
+    "把大脑练成活体指",
+    "南针",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "no_left_or_right_cardinal_comp_4885_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/b376eefb75e3452548d0a37cecc5c4faf5fd2ce57185aa5a35d1613791ca7d6e.webp",
+  "qa_board_path": "qa/boards/no_left_or_right_cardinal_comp_4885_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

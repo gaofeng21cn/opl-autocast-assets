@@ -1,0 +1,59 @@
+{
+  "asset_id": "clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1",
+  "revision": "9576c33b4fe3fa556622",
+  "sha256": "9576c33b4fe3fa5566221f684f1583b4415f3578a655b773978bb1b58a3150fa",
+  "size_bytes": 60868,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "先有欠条还是先有硬币可动纸艺机关骨架",
+    "en-US": "Clay Bullae Lydian Electrum Coin Tally Articulated Mechanism Rig"
+  },
+  "visual_meaning": "先有欠条还是先有硬币（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "clay",
+    "bullae",
+    "lydian",
+    "electrum",
+    "coin",
+    "tally",
+    "sticks",
+    "先有欠条还是先有",
+    "硬币",
+    "苏美尔空心泥球",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1/9576c33b4fe3fa556622/rig.json",
+    "pose_board_path": "qa/rigs/clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/9576c33b4fe3fa5566221f684f1583b4415f3578a655b773978bb1b58a3150fa.webp",
+  "qa_board_path": "qa/boards/clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

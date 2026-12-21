@@ -1,0 +1,57 @@
+{
+  "asset_id": "sexagesimal_babylonian_sundial_8b3d_initial_state",
+  "revision": "f0fd80f0005687b4b460",
+  "sha256": "f0fd80f0005687b4b460db4d9c4adc15b3df8b93b964524265721b7504a16881",
+  "size_bytes": 230484,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "六十进制泥板与十小时钟惨败（表象前态）",
+    "en-US": "Sexagesimal Babylonian Sundial Seven Day Week (Surface State)"
+  },
+  "visual_meaning": "六十进制泥板与十小时钟惨败（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "sexagesimal",
+    "babylonian",
+    "sundial",
+    "seven",
+    "day",
+    "week",
+    "六十进制泥板与十",
+    "小时钟惨败",
+    "为什么一小时偏偏",
+    "分钟",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "sexagesimal_babylonian_sundial_8b3d_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/f0fd80f0005687b4b460db4d9c4adc15b3df8b93b964524265721b7504a16881.webp",
+  "qa_board_path": "qa/boards/sexagesimal_babylonian_sundial_8b3d_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

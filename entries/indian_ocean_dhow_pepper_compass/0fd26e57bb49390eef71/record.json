@@ -1,0 +1,50 @@
+{
+  "asset_id": "indian_ocean_dhow_pepper_compass",
+  "revision": "0fd26e57bb49390eef71",
+  "sha256": "0fd26e57bb49390eef71fbc94feec994a4177e0b683b6669885b47876b55c180",
+  "size_bytes": 565784,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    29,
+    768,
+    765
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "title": {
+    "zh-CN": "印度洋阿拉伯三角帆船、黑红胡椒藤与航海星盘罗盘",
+    "en-US": "Arabian Monsoon Lateen Dhow, Peppercorn Vine & Brass Maritime Compass"
+  },
+  "visual_meaning": "印度洋季风航线与香料贸易：表现阿拉伯三角帆顺季风航行、马拉巴尔胡椒藤与航海罗盘定位",
+  "must_not_imply": "历史航海与香料贸易剪纸示意，不代表现代精密测绘海图",
+  "tags": [
+    "monsoon",
+    "dhow",
+    "black_pepper",
+    "compass",
+    "maritime_route",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/0fd26e57bb49390eef71fbc94feec994a4177e0b683b6669885b47876b55c180.webp",
+  "qa_board_path": "qa/boards/indian_ocean_dhow_pepper_compass_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

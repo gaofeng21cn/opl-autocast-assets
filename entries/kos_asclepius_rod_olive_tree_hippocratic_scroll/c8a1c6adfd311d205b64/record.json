@@ -44,5 +44,8 @@
   "payload_path": "payloads/c8a1c6adfd311d205b646909c2ad59f5dcb5ddca9530db572134e88eb40bb0a8.webp",
   "qa_board_path": "qa/boards/kos_asclepius_rod_olive_tree_hippocratic_scroll_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/kos_asclepius_rod_olive_tree_hippocratic_scroll/c8a1c6adfd311d205b64/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

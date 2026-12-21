@@ -1,0 +1,55 @@
+{
+  "asset_id": "knossos_labyrinth_minotaur_arc_081f_initial_state",
+  "revision": "3f8af09257a71aef25e3",
+  "sha256": "3f8af09257a71aef25e3f88dda6b1aa4503a966f15cd838586d89dd485b94b74",
+  "size_bytes": 246590,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "牛头怪迷宫的考古底牌（表象前态）",
+    "en-US": "Knossos Labyrinth Minotaur Archaeology (Surface State)"
+  },
+  "visual_meaning": "牛头怪迷宫的考古底牌（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "knossos",
+    "labyrinth",
+    "minotaur",
+    "archaeology",
+    "牛头怪迷宫的考古",
+    "底牌",
+    "克诺索斯王宫与跳",
+    "牛祭祀",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "knossos_labyrinth_minotaur_arc_081f_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/3f8af09257a71aef25e3f88dda6b1aa4503a966f15cd838586d89dd485b94b74.webp",
+  "qa_board_path": "qa/boards/knossos_labyrinth_minotaur_arc_081f_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

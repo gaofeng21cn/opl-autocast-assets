@@ -1,0 +1,58 @@
+{
+  "asset_id": "nezha_nalakuvara_silk_road_bud_9048_revealed_state",
+  "revision": "6e4a5d434a05dc52f4e8",
+  "sha256": "6e4a5d434a05dc52f4e8347ed2afd0c086e8f7ff50fe9bc481136b0f1235b69e",
+  "size_bytes": 186040,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "印度丝路护法夜叉如何在中国完成千年本土逆袭（物证揭示态）",
+    "en-US": "Nezha Nalakuvara Silk Road Buddhist Guardian (Revealed Evidence State)"
+  },
+  "visual_meaning": "印度丝路护法夜叉如何在中国完成千年本土逆袭（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "nezha",
+    "nalakuvara",
+    "silk",
+    "road",
+    "buddhist",
+    "guardian",
+    "localization",
+    "哪吒为何剔骨还父",
+    "印度丝路护法夜叉",
+    "如何在中国完成千",
+    "年本土逆袭",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "nezha_nalakuvara_silk_road_bud_9048_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/6e4a5d434a05dc52f4e8347ed2afd0c086e8f7ff50fe9bc481136b0f1235b69e.webp",
+  "qa_board_path": "qa/boards/nezha_nalakuvara_silk_road_bud_9048_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

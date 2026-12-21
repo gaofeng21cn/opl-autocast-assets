@@ -1,0 +1,59 @@
+{
+  "asset_id": "cummings_s_trap_water_seal_flu_82f9_initial_state",
+  "revision": "c60a225762a812e788d0",
+  "sha256": "c60a225762a812e788d00482d68655970b02831c185bb1b3d3b2d13e9bbd677e",
+  "size_bytes": 184676,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "马桶底下那道不起眼的S型弯管（表象前态）",
+    "en-US": "Cummings Trap Water Seal Flush Toilet (Surface State)"
+  },
+  "visual_meaning": "马桶底下那道不起眼的S型弯管（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "cummings",
+    "trap",
+    "water",
+    "seal",
+    "flush",
+    "toilet",
+    "马桶底下那道不起",
+    "眼的",
+    "型弯管",
+    "一汪十厘米清水如",
+    "何挡住整座城市的",
+    "致命沼气",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "cummings_s_trap_water_seal_flu_82f9_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/c60a225762a812e788d00482d68655970b02831c185bb1b3d3b2d13e9bbd677e.webp",
+  "qa_board_path": "qa/boards/cummings_s_trap_water_seal_flu_82f9_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -44,5 +44,8 @@
   "payload_path": "payloads/86451787ccdc0a39a9d94e2b40abdfbbbae11d22259229e7d465deff115c3403.webp",
   "qa_board_path": "qa/boards/medieval_barber_surgeon_pole_bloodletting_bowl_lancet_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/medieval_barber_surgeon_pole_bloodletting_bowl_lancet/86451787ccdc0a39a9d9/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

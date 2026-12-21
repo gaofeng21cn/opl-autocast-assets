@@ -1,0 +1,22 @@
+{
+  "schema": "opl.autocast_assets.audio_index.v1",
+  "items": [
+    {
+      "audio_id": "classical_myth_papercut_v1",
+      "category": "stage_props_audio",
+      "kind": "bgm_loop",
+      "title": {
+        "zh-CN": "古典竖琴与里拉琴纸剧场无词配乐",
+        "en-US": "Classical Lyre & Harp Paper-Theatre Loop"
+      },
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_seconds": 48.0,
+      "lyric_free": true,
+      "loopable": true,
+      "payload_path": "assets/audio/bgm/classical_myth_papercut_v1.wav",
+      "sha256": "6e8f17b94ae5192910b3444ee79307c7aca08cb3354f5de423f20c26a35003d4",
+      "size_bytes": 9216044
+    }
+  ]
+}

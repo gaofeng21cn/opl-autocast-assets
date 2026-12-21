@@ -10,9 +10,9 @@
 
 <h1 align="center">OPL AutoCast Assets</h1>
 
-<p align="center"><strong>Reusable 2.5D papercut-theatre props, landmarks, and lyric-free stage audio for general-science and humanities films.</strong></p>
+<p align="center"><strong>Composable 2.5D papercut-theatre atomic props, 1:1 morph pairs, articulated skeletal rigs, and lyric-free stage audio for general-science and humanities films.</strong></p>
 
-OPL AutoCast Assets is the public **2.5D Layered Cardstock Papercut Theatre (`papercut_theatre`)** companion library for [OPL AutoCast](https://github.com/gaofeng21cn/opl-autocast). Every cutout is stored as a content-addressed lossless RGBA WebP (`payloads/<sha256>.webp`), audited against tri-background QA boards for zero magenta fringe and clean internal aperture knockouts, and paired with a seamless 48 kHz acoustic lyre stage loop for unconstrained-length narrative episodes.
+OPL AutoCast Assets (`v1.0.0`) is the public **2.5D Layered Cardstock Papercut Theatre (`papercut_theatre`)** companion library for [OPL AutoCast](https://github.com/gaofeng21cn/opl-autocast), shipping **530** lossless RGBA WebP cutouts (**441** reuse-safe modular/skeletal/atomic assets: **114** multi-part articulated rigs, **105** `1:1` silhouette-locked morph pairs = **210** state cutouts, and **117** single-subject atomic props across **12** scholarly categories) plus lyric-free stage audio. Built around a **4-tier composable & skeletal asset architecture** (`atomic_cutout`, `morph_pair_member`, `articulated_rig`, and frozen `composite_platter`), it enforces a **Zero-Forced-Reuse** philosophy: reuse existing atomic parts and articulated rigs when genuinely aligned, never shoehorn multi-object platters across eras, and treat bespoke per-episode asset production as a first-class workflow step.
 
 <p align="center">
   <picture>
@@ -22,64 +22,51 @@ OPL AutoCast Assets is the public **2.5D Layered Cardstock Papercut Theatre (`pa
   </picture>
 </p>
 
-| 1:1 Silhouette-Locked Reveal Pair | Classical & Archaeological Props | Maritime Trade & Botanical Exchange |
+| Articulated Mechanism Rig (Zhang Heng Seismoscope) | Articulated Creature Rig (Kraken / Architeuthis) | 1:1 Silhouette-Locked Morph (Lycurgus Dichroic Cup) |
 | :---: | :---: | :---: |
-| ![Pandora pithos closed QA board](assets/showcase/pandora_pithos_closed_qa.webp) | ![Knossos labrys & bull fresco QA board](assets/showcase/knossos_labrys_bull_fresco_qa.webp) | ![Manila galleon & Potosi silver QA board](assets/showcase/manila_galleon_potosi_silver_pesos_qa.webp) |
-| `0.9973 IoU` locked cross-dissolve silhouette | Lossless RGBA WebP with clean inner apertures | Tri-background (ivory / deep teal / walnut) verified |
+| ![Zhang Heng seismoscope 4-pose QA board](assets/showcase/zhang_heng_seismoscope_pendulum_rig_v1_poses.webp) | ![Architeuthis Kraken 4-pose QA board](assets/showcase/architeuthis_kraken_giant_squid_rig_v1_poses.webp) | ![Lycurgus ruby backlit QA board](assets/showcase/lycurgus_dichroic_cup_ruby_backlit_qa.webp) |
+| Damped inertia pendulum + hinged dragon jaw + falling ball | 4 independent phase-staggered articulated tentacles | Emerald front-lit → Ruby backlit `1.0000 IoU` silhouette lock |
 
-[Asset Coverage](docs/asset-coverage.md) · [Content-Addressed Storage](docs/media-storage.md) · [Governance & Review](docs/governance-and-review.md)
+[Composable Rigs & Architecture](docs/composable-rigs-and-assemblies.md) · [12-Category Coverage](docs/asset-coverage.md) · [Content-Addressed Storage](docs/media-storage.md) · [Governance & QA](docs/governance-and-review.md)
 
-## What's Inside
+## Four-Tier Asset Architecture
 
-Organized under `collections/taxonomy.json` across five cross-disciplinary categories, indexed by exact SHA-256 revision in `catalog.json`:
+Every payload is stored as a bit-verified lossless RGBA WebP (`payloads/<sha256>.webp`) and indexed across `collections/` and `schemas/`:
 
-| Category | Representative Cutouts & Stage Role |
-| --- | --- |
-| **Mythology & Classical Antiquity** (`mythology_antiquity`) | Prometheus torch, Pandora closed/hope pithos (`1:1` reveal pair), Athena owl & scroll, Apollo golden lyre, Medusa mirror shield, Trojan horse, Yggdrasil, Ma'at feather scale |
-| **Civilization Architecture & Manuscripts** (`civilization_architecture`) | Knossos fresco, Linear B clay tablet, Uruk Ishtar Gate, Mesopotamian ziggurat & flood tablet, Egyptian Nile pylon, Phoenician cedar ship, Tea-Horse Road caravan, Neolithic cheese strainer, indigo fermentation vat & blue calico rack, Venetian velvet & bobbin-lace sumptuary scroll, Victorian arsenic-emerald gown & whalebone corset, Uruk hollow clay bulla & Lydian lion coin with tally sticks, Venetian double-entry ledger & share scroll with striped tulip, Song Jiaozi woodblock note & silver sycee with dengzi scale |
-| **Cosmos, Geography & Natural Science** (`cosmos_nature`) | Chaos-to-cosmos vortex, Thera caldera & tsunami, Andean tubers basket, terraced chili peppers, tomato vine & pewter pasta plate, Tyrian murex & imperial toga, prickly-pear cochineal & scarlet coat, beaver pelt & felt top hat |
-| **Engineering Mechanisms & Mobility** (`mechanisms_artifacts`) | Indian Ocean monsoon dhow & compass, Manila galleon, Canton tea clipper, Atlantic salt-cod schooner, Appert canning jar & citrus, Mocha coffee roaster, silkworm wooden loom & bamboo staff, Spinning Jenny & chintz roll, flax-wool spindle & nylon parachute, khaki trench coat & cubist camouflage helmet, Jacquard punched-card loom, treadle sewing machine & ocean shipping container, Babylonian sexagesimal sundial & decimal brass clock, medieval verge-escapement bell tower & pocket watch, gimbaled marine chronometer & steam railway timezone clock |
-| **Stage Props & Lyric-Free Theatre Audio** (`stage_props_audio`) | `classical_myth_papercut_v1.wav` — 48 kHz stereo seamless classical lyre & harp loop engineered for `-stream_loop -1` sidechain-ducked longform narration |
+| Asset Tier | Collection & Schema | Stage Capability |
+| --- | --- | --- |
+| **Articulated Skeletal & Mechanism Rigs** (`articulated_rig`) | `collections/rigs.json` · `schemas/articulated-rig.schema.json` | Packed multi-part sprite atlas + `entries/<id>/<rev>/rig.json` joint hierarchy + 4-pose seam QA sheet (`qa/rigs/`), animated in real time via `drawArticulatedRig` (counter-rotating Antikythera gears, Zhang Heng seismoscope pendulum & ball drop, waving Kraken tentacles). |
+| **1:1 Silhouette-Locked Morph Pairs** (`morph_pair_member`) | `collections/morph-pairs.json` | Joint-cropped state pairs with measured Alpha `IoU >= 0.99` (Pandora closed/hope pithos, Roman Lycurgus dichroic cup emerald/ruby) for zero-jitter in-place reveals. |
+| **Single-Subject Atomic Cutouts & Modular Parts** (`atomic_cutout` / `modular_part`) | `collections/curation.json` · `collections/assemblies.json` | Clean single-artifact cutouts (Sword of Goujian, Rapa Nui Moai, Mycenaean Linear B tablet) with standardized anchor pivots for dynamic `drawComposableAssembly` slot composition. |
+| **Legacy Composite Platters (Source-Locked)** (`composite_platter`) | `collections/curation.json` (`exact_source_episode_only`) | Early multi-object platters quarantined from cross-topic filler reuse by `--reuse-safe` and `audit_episode_fitness.py`. |
 
-## Getting Started
-
-### With OPL AutoCast
-
-Installing **OPL AutoCast** through OPL Software Center automatically pulls this companion asset extension:
-
-```bash
-opl pack install opl-autocast --json
-```
-
-### Standalone Search, Verification & Project Staging
+## Search, Fitness Audit, Packing & Staging
 
 Requires Python 3.10 or newer:
 
 ```bash
-# Search by keyword or category
-python3 tools/query_assets.py --query pithos
-python3 tools/query_assets.py --category civilization_architecture --limit 5
+# Query safe reusable atomic cutouts, articulated rigs, morph pairs, and assemblies
+python3 tools/query_assets.py --reuse-safe --query bronze
+python3 tools/query_assets.py --rigs
+python3 tools/query_assets.py --morph-pairs
+python3 tools/query_assets.py --assemblies
 
-# Verify every SHA-256 lossless WebP payload, QA board, and audio stem
-python3 tools/query_assets.py --verify
+# Audit episode semantic fitness & generate a bespoke asset production plan (zero forced reuse)
+python3 tools/audit_episode_fitness.py --narration /path/to/preproduction/narration.json
+
+# Pack new atomic cutouts, 1:1 morph pairs, or multi-part articulated rigs & verify integrity
+python3 tools/pack_papercut_asset.py --spec /path/to/pack_spec.json
 python3 tools/verify_catalog.py
 
-# Stage verified cutouts directly into an episode project
+# Stage verified cutouts and rig.json specs directly into an episode project
 python3 tools/query_assets.py \
   --stage-to-project /path/to/episode_project \
-  --asset-id pandora_pithos_closed \
-  --asset-id pandora_pithos_hope
+  --asset-id antikythera_bronze_gear_computer_rig_v1 \
+  --asset-id goujian_bimetallic_diamond_bronze_sword
 ```
-
-## Learn More
-
-- [Documentation Index](docs/README.md)
-- [Asset Coverage & Taxonomy](docs/asset-coverage.md)
-- [Content-Addressed Storage & Private Persona Overlay](docs/media-storage.md)
-- [Governance, Tri-Background QA & Licensing](docs/governance-and-review.md)
 
 ## License & Provenance
 
 Original tooling code, schemas, and documentation are licensed under [Apache-2.0](LICENSE). Individual media payloads carry recorded SHA-256 provenance and reuse scope; see [NOTICE](NOTICE).
 
-This public library ships universal props and shared stage music only. Author-specific character rigs, cloned voice references, and private brand badges stay strictly inside private studio author vaults.
+This public library ships universal props, composable rigs, and shared stage music only. Author-specific character rigs, cloned voice references, and private brand badges remain strictly inside private studio author vaults.

@@ -1,0 +1,56 @@
+{
+  "asset_id": "green_sahara_swimmers_eden_ari_9b13_revealed_state",
+  "revision": "5d3b3e1bc726ad4f7859",
+  "sha256": "5d3b3e1bc726ad4f785905f760766faae10433f0ea398000196dd367d93f71bf",
+  "size_bytes": 203696,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    45,
+    768,
+    749
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "五千年前绿洲荒漠化与失乐园记忆（物证揭示态）",
+    "en-US": "Green Sahara Swimmers Eden Aridification (Revealed Evidence State)"
+  },
+  "visual_meaning": "五千年前绿洲荒漠化与失乐园记忆（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "green",
+    "sahara",
+    "swimmers",
+    "eden",
+    "aridification",
+    "撒哈拉沙漠中央为",
+    "何画着游泳的人",
+    "五千年前绿洲荒漠",
+    "化与失乐园记忆",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "green_sahara_swimmers_eden_ari_9b13_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.943
+      }
+    }
+  },
+  "payload_path": "payloads/5d3b3e1bc726ad4f785905f760766faae10433f0ea398000196dd367d93f71bf.webp",
+  "qa_board_path": "qa/boards/green_sahara_swimmers_eden_ari_9b13_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

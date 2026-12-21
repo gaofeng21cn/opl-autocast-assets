@@ -1,0 +1,59 @@
+{
+  "asset_id": "collapsed_sapphire_caldera_crater_lake_state",
+  "revision": "5fd1d10500ccc58da6fb",
+  "sha256": "5fd1d10500ccc58da6fb7f5ebe9e13b08a808d983c674de98ecb6e64f17c3bb7",
+  "size_bytes": 205660,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    45,
+    768,
+    749
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "坍塌湛蓝破火山口巫师湖与古海岸",
+    "en-US": "Collapsed Sapphire Caldera Crater Lake"
+  },
+  "visual_meaning": "坍塌湛蓝破火山口巫师湖与古海岸（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "crater_lake",
+    "thera",
+    "tambora",
+    "fimbulwinter",
+    "nyos",
+    "kaali",
+    "cascadia",
+    "geomythology",
+    "火山口湖",
+    "坦博拉",
+    "无夏之年",
+    "地质神话",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "volcano_peak_to_caldera_lake_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.943
+      }
+    }
+  },
+  "payload_path": "payloads/5fd1d10500ccc58da6fb7f5ebe9e13b08a808d983c674de98ecb6e64f17c3bb7.webp",
+  "qa_board_path": "qa/boards/collapsed_sapphire_caldera_crater_lake_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

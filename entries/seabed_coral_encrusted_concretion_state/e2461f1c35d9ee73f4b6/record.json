@@ -1,0 +1,57 @@
+{
+  "asset_id": "seabed_coral_encrusted_concretion_state",
+  "revision": "e2461f1c35d9ee73f4b6",
+  "sha256": "e2461f1c35d9ee73f4b6fc09f1f85fd95464cd85edc3d7b639d226c90bb46799",
+  "size_bytes": 297256,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "海底珊瑚钙化沉船结壳",
+    "en-US": "Coral-Encrusted Seabed Concretion"
+  },
+  "visual_meaning": "海底珊瑚钙化沉船结壳（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "uluburun",
+    "nanhai",
+    "shipwreck",
+    "oxhide_ingot",
+    "bronze_age",
+    "lapis_lazuli",
+    "沉船",
+    "乌鲁布伦",
+    "南海一号",
+    "牛皮铜锭",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "uluburun_concretion_to_oxhide_ingot_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/e2461f1c35d9ee73f4b6fc09f1f85fd95464cd85edc3d7b639d226c90bb46799.webp",
+  "qa_board_path": "qa/boards/seabed_coral_encrusted_concretion_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "zhang_heng_seismoscope_pendulum_rig_v1",
+  "revision": "6e09046f491bc6845ca0",
+  "sha256": "6e09046f491bc6845ca02549976da39b3a496227100e92aee752b5af98830c66",
+  "size_bytes": 251032,
+  "width": 1126,
+  "height": 402,
+  "alpha_bounds": [
+    16,
+    16,
+    1108,
+    386
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "东汉张衡候风地动仪都柱惯性摆与龙口吐丸可动机关组件",
+    "en-US": "Articulated Zhang Heng Seismoscope Inertia Pendulum & Dragon-Toad Trigger Rig"
+  },
+  "visual_meaning": "含汉代山云纹青铜酒尊主体、中央倒立惯性都柱铜摆、左右双侧机发龙首、下坠铜丸与仰口莲座铜蟾蜍的可动机械剖视骨架组件。",
+  "must_not_imply": "依据《后汉书·张衡传》与现代复原力学绘制的科普机构原理示意，非东汉原器实物。",
+  "tags": [
+    "候风地动仪",
+    "张衡",
+    "都柱",
+    "惯性摆",
+    "龙口吐丸",
+    "东汉科技",
+    "地震测向",
+    "seismoscope",
+    "zhang_heng",
+    "pendulum",
+    "han_dynasty",
+    "articulated_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/zhang_heng_seismoscope_pendulum_rig_v1/6e09046f491bc6845ca0/rig.json",
+    "pose_board_path": "qa/rigs/zhang_heng_seismoscope_pendulum_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/6e09046f491bc6845ca02549976da39b3a496227100e92aee752b5af98830c66.webp",
+  "qa_board_path": "qa/boards/zhang_heng_seismoscope_pendulum_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

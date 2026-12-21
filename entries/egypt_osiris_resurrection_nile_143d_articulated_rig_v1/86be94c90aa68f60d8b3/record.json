@@ -1,0 +1,58 @@
+{
+  "asset_id": "egypt_osiris_resurrection_nile_143d_articulated_rig_v1",
+  "revision": "86be94c90aa68f60d8b3",
+  "sha256": "86be94c90aa68f60d8b31af4aa99105859936868e12c7ea59cfa3d9595986b2a",
+  "size_bytes": 92770,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "奥西里斯为何死而复生可动纸艺机关骨架",
+    "en-US": "Egypt Osiris Resurrection Nile Kingship Articulated Mechanism Rig"
+  },
+  "visual_meaning": "奥西里斯为何死而复生（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "egypt",
+    "osiris",
+    "resurrection",
+    "nile",
+    "kingship",
+    "奥西里斯为何死而",
+    "复生",
+    "尼罗河涨落节律与",
+    "法老王权接力",
+    "papercut_theatre",
+    "articulated_rig",
+    "vehicle_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/egypt_osiris_resurrection_nile_143d_articulated_rig_v1/86be94c90aa68f60d8b3/rig.json",
+    "pose_board_path": "qa/rigs/egypt_osiris_resurrection_nile_143d_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/86be94c90aa68f60d8b31af4aa99105859936868e12c7ea59cfa3d9595986b2a.webp",
+  "qa_board_path": "qa/boards/egypt_osiris_resurrection_nile_143d_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

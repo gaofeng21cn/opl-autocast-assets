@@ -1,0 +1,58 @@
+{
+  "asset_id": "1666_great_fire_of_london_reje_7a0e_initial_state",
+  "revision": "b101b86279290875faa5",
+  "sha256": "b101b86279290875faa504c005af1021324411e73bd82f49a2c8e173fde06df8",
+  "size_bytes": 246858,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "1666伦敦大火烧掉八成城区（表象前态）",
+    "en-US": "1666 Great Fire Of London Rejected (Surface State)"
+  },
+  "visual_meaning": "1666伦敦大火烧掉八成城区（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "1666",
+    "great",
+    "fire",
+    "london",
+    "rejected",
+    "grid",
+    "insurance",
+    "伦敦大火烧掉八成",
+    "城区",
+    "为何雷恩的完美几",
+    "何图纸被否决",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "1666_great_fire_of_london_reje_7a0e_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/b101b86279290875faa504c005af1021324411e73bd82f49a2c8e173fde06df8.webp",
+  "qa_board_path": "qa/boards/1666_great_fire_of_london_reje_7a0e_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

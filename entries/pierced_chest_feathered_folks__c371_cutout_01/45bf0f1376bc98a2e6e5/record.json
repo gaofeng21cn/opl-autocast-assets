@@ -1,0 +1,63 @@
+{
+  "asset_id": "pierced_chest_feathered_folks__c371_cutout_01",
+  "revision": "45bf0f1376bc98a2e6e5",
+  "sha256": "45bf0f1376bc98a2e6e5a92f46a22469a5976431efd6ed00fd38c4ea5ea23659",
+  "size_bytes": 331832,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "贯胸国与羽民国的航海误读关键物证（单主体立体剪纸）",
+    "en-US": "Pierced Chest Feathered Folks Maritime Ethnography Evidence Cutout #1"
+  },
+  "visual_meaning": "贯胸国与羽民国的航海误读关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "pierced",
+    "chest",
+    "feathered",
+    "folks",
+    "maritime",
+    "ethnography",
+    "贯胸国与羽民国的",
+    "航海误读",
+    "先秦水手眼里的百",
+    "越吊床与羽冠",
+    "贯胸国与羽民",
+    "国的航海误读",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/45bf0f1376bc98a2e6e5a92f46a22469a5976431efd6ed00fd38c4ea5ea23659.webp",
+  "qa_board_path": "qa/boards/pierced_chest_feathered_folks__c371_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

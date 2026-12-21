@@ -1,0 +1,57 @@
+{
+  "asset_id": "olympian_laurel_charter_stele",
+  "revision": "d830552bab752126b058",
+  "sha256": "d830552bab752126b0580dbe6237c078ad6935c23ee0671e2ebb8fe018977b79",
+  "size_bytes": 238046,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "奥林匹斯十二主神盟约大理石碑",
+    "en-US": "Olympian Twelve-Deity Charter Marble Stele"
+  },
+  "visual_meaning": "奥林匹斯十二主神盟约大理石碑（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "olympians",
+    "zeus",
+    "pantheon",
+    "hesiod",
+    "十二主神",
+    "奥林匹斯",
+    "神谱",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/d830552bab752126b0580dbe6237c078ad6935c23ee0671e2ebb8fe018977b79.webp",
+  "qa_board_path": "qa/boards/olympian_laurel_charter_stele_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

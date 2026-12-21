@@ -1,0 +1,56 @@
+{
+  "asset_id": "gonggong_buzhou_mountain_terra_7160_revealed_state",
+  "revision": "f20d67c159eec6604c03",
+  "sha256": "f20d67c159eec6604c0370ee104b5e0fe3a5eac84d33b3eb641fddd5f8260700",
+  "size_bytes": 327254,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "古人如何用一场神战解释中国地貌与星辰倾角（物证揭示态）",
+    "en-US": "Gonggong Buzhou Mountain Terrain Precession (Revealed Evidence State)"
+  },
+  "visual_meaning": "古人如何用一场神战解释中国地貌与星辰倾角（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "gonggong",
+    "buzhou",
+    "mountain",
+    "terrain",
+    "precession",
+    "共工怒触不周山",
+    "古人如何用一场神",
+    "战解释中国地貌与",
+    "星辰倾角",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "gonggong_buzhou_mountain_terra_7160_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/f20d67c159eec6604c0370ee104b5e0fe3a5eac84d33b3eb641fddd5f8260700.webp",
+  "qa_board_path": "qa/boards/gonggong_buzhou_mountain_terra_7160_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "song_jiaozi_paper_money_sycee__5e00_initial_state",
+  "revision": "be09ff609e81a969fd5f",
+  "sha256": "be09ff609e81a969fd5f0e0e3c71afe8a73bcedf6179a8a095b4793735cb11a9",
+  "size_bytes": 167370,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "铁钱之重（表象前态）",
+    "en-US": "Song Jiaozi Paper Money Sycee Silver (Surface State)"
+  },
+  "visual_meaning": "铁钱之重（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "song",
+    "jiaozi",
+    "paper",
+    "money",
+    "sycee",
+    "silver",
+    "dengzi",
+    "scale",
+    "铁钱之重",
+    "北宋交子与碎银剪",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "song_jiaozi_paper_money_sycee__5e00_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/be09ff609e81a969fd5f0e0e3c71afe8a73bcedf6179a8a095b4793735cb11a9.webp",
+  "qa_board_path": "qa/boards/song_jiaozi_paper_money_sycee__5e00_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

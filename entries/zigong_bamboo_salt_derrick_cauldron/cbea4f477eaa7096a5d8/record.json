@@ -44,5 +44,7 @@
   "payload_path": "payloads/cbea4f477eaa7096a5d84b562f8aa5ec9d3a0c0d4b1cdec7bf3f5efedb87e756.webp",
   "qa_board_path": "qa/boards/zigong_bamboo_salt_derrick_cauldron_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

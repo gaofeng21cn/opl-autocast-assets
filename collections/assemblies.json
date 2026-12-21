@@ -1,0 +1,77 @@
+{
+  "schema": "opl.autocast_assets.assemblies.v1",
+  "assemblies": [
+    {
+      "assembly_id": "aegean_palace_archive_workbench",
+      "title": {
+        "zh-CN": "迈锡尼宫廷线形文字泥板与安提基特拉齿轮计算台组合",
+        "en-US": "Mycenaean Linear B Tablet & Antikythera Computer Workbench Assembly"
+      },
+      "category": "archaeology_material_evidence",
+      "logical_width": 840,
+      "logical_height": 420,
+      "slots": [
+        {
+          "slot_id": "left_evidence",
+          "asset_id": "mycenaean_linear_b_clay_tablet_atomic",
+          "x": 270,
+          "y": 230,
+          "scale": 0.44,
+          "rot": -0.04,
+          "zIndex": 10
+        },
+        {
+          "slot_id": "right_computer",
+          "asset_id": "antikythera_bronze_gear_computer_rig_v1",
+          "x": 575,
+          "y": 225,
+          "scale": 0.48,
+          "rot": 0.0,
+          "zIndex": 20
+        }
+      ],
+      "tags": [
+        "linear_b",
+        "antikythera",
+        "aegean",
+        "composable_assembly"
+      ]
+    },
+    {
+      "assembly_id": "classical_metallurgy_and_optics_compare",
+      "title": {
+        "zh-CN": "东西方古代高阶材料工艺双联对照组合（越王勾践剑 × 莱库格斯杯）",
+        "en-US": "Ancient Material Science Dual Assembly (Sword of Goujian × Lycurgus Cup)"
+      },
+      "category": "archaeology_material_evidence",
+      "logical_width": 860,
+      "logical_height": 440,
+      "slots": [
+        {
+          "slot_id": "east_metallurgy",
+          "asset_id": "goujian_bimetallic_diamond_bronze_sword",
+          "x": 280,
+          "y": 220,
+          "scale": 0.48,
+          "rot": 0.0,
+          "zIndex": 15
+        },
+        {
+          "slot_id": "west_nanoglass",
+          "asset_id": "lycurgus_dichroic_cup_ruby_backlit",
+          "x": 585,
+          "y": 230,
+          "scale": 0.45,
+          "rot": 0.0,
+          "zIndex": 15
+        }
+      ],
+      "tags": [
+        "goujian",
+        "lycurgus_cup",
+        "materials_science",
+        "composable_assembly"
+      ]
+    }
+  ]
+}

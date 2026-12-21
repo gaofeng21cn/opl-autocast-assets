@@ -46,5 +46,7 @@
   "payload_path": "payloads/8289a26c42b2708b6edac4cd2f6f18ebb963ca10a1e1e299fb87452c8ba379fc.webp",
   "qa_board_path": "qa/boards/thera_volcano_caldera_tsunami_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/haussmann_boulevard_facade_venice_alder_piles_steel_elevator_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/haussmann_boulevard_facade_venice_alder_piles_steel_elevator/8ec9b2ce184294853795/record.json"
+  "entry_path": "entries/haussmann_boulevard_facade_venice_alder_piles_steel_elevator/8ec9b2ce184294853795/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -1,0 +1,58 @@
+{
+  "asset_id": "aztec_frothy_chili_cacao_terracotta_jar",
+  "revision": "bf4ee3fe52d1147d2462",
+  "sha256": "bf4ee3fe52d1147d2462a9a31637518dd75a87d2d34855793288928040c1cd36",
+  "size_bytes": 215478,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    79,
+    26,
+    716,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "阿兹特克辣椒苦水泡沫可可陶罐",
+    "en-US": "Aztec Spiced Frothy Cacao Jar"
+  },
+  "visual_meaning": "阿兹特克辣椒苦水泡沫可可陶罐（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "cacao",
+    "chocolate",
+    "aztec",
+    "coffee",
+    "tea",
+    "sugar",
+    "可可",
+    "巧克力",
+    "阿兹特克",
+    "咖啡",
+    "茶叶",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "aztec_chili_cacao_to_chocolate_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/bf4ee3fe52d1147d2462a9a31637518dd75a87d2d34855793288928040c1cd36.webp",
+  "qa_board_path": "qa/boards/aztec_frothy_chili_cacao_terracotta_jar_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,56 @@
+{
+  "asset_id": "terracotta_warrior_grey_clay_state",
+  "revision": "1e0bf544d91cdc95a9ff",
+  "sha256": "1e0bf544d91cdc95a9ff79230c535220016ca3bb26610731b327f11b0b4ff76e",
+  "size_bytes": 190154,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    113,
+    26,
+    681,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "秦兵马俑出土素胎灰陶态",
+    "en-US": "Excavated Grey Clay Terracotta Warrior"
+  },
+  "visual_meaning": "秦兵马俑出土素胎灰陶态（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "terracotta_army",
+    "qin",
+    "lacquer",
+    "fingerprint",
+    "artisan",
+    "兵马俑",
+    "秦俑",
+    "彩绘",
+    "工匠指纹",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "terracotta_grey_to_polychrome_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/1e0bf544d91cdc95a9ff79230c535220016ca3bb26610731b327f11b0b4ff76e.webp",
+  "qa_board_path": "qa/boards/terracotta_warrior_grey_clay_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

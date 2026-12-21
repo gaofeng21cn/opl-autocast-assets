@@ -1,0 +1,58 @@
+{
+  "asset_id": "seven_sisters_pleiades_100k_ye_a14b_initial_state",
+  "revision": "07088d23b9219b9f9ca0",
+  "sha256": "07088d23b9219b9f9ca07a6f7988c145d231e3a8dd7ade07b6edff56c2fb8556",
+  "size_bytes": 341760,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "七姊妹星团为何全球都说少了一颗（表象前态）",
+    "en-US": "Seven Sisters Pleiades 100k Year Proper (Surface State)"
+  },
+  "visual_meaning": "七姊妹星团为何全球都说少了一颗（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "seven",
+    "sisters",
+    "pleiades",
+    "100k",
+    "year",
+    "proper",
+    "motion",
+    "七姊妹星团为何全",
+    "球都说少了一颗",
+    "跨越十万年的星空",
+    "神话溯源实验",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "seven_sisters_pleiades_100k_ye_a14b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/07088d23b9219b9f9ca07a6f7988c145d231e3a8dd7ade07b6edff56c2fb8556.webp",
+  "qa_board_path": "qa/boards/seven_sisters_pleiades_100k_ye_a14b_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

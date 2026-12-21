@@ -1,0 +1,58 @@
+{
+  "asset_id": "chaos_prometheus_pandora_cutout_01",
+  "revision": "09c6e55d20cdc350bea1",
+  "sha256": "09c6e55d20cdc350bea1c6d4716326d609bcbd4e101c2f6f037f7d94fc55dbcd",
+  "size_bytes": 301786,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "从混沌到盗火与潘多拉之瓮关键物证（单主体立体剪纸）",
+    "en-US": "Chaos Prometheus Pandora Evidence Cutout #1"
+  },
+  "visual_meaning": "从混沌到盗火与潘多拉之瓮关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "chaos",
+    "prometheus",
+    "pandora",
+    "从混沌到盗火与潘",
+    "多拉之瓮",
+    "从混沌到盗火",
+    "与潘多拉之瓮",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/09c6e55d20cdc350bea1c6d4716326d609bcbd4e101c2f6f037f7d94fc55dbcd.webp",
+  "qa_board_path": "qa/boards/chaos_prometheus_pandora_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

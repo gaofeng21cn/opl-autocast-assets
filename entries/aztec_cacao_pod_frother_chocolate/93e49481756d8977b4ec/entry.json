@@ -44,5 +44,7 @@
   "payload_path": "payloads/93e49481756d8977b4ec2c8ca5ef10083bd28ff5358c883b30991f59b86383fc.webp",
   "qa_board_path": "qa/boards/aztec_cacao_pod_frother_chocolate_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

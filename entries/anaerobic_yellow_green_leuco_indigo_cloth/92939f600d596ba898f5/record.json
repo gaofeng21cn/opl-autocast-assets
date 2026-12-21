@@ -1,0 +1,58 @@
+{
+  "asset_id": "anaerobic_yellow_green_leuco_indigo_cloth",
+  "revision": "92939f600d596ba898f5",
+  "sha256": "92939f600d596ba898f5f970ff3339adf32aba6b425e36634bd3aab7d16f5d65",
+  "size_bytes": 177464,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "厌氧发酵水溶黄绿靛白染布",
+    "en-US": "Yellow-Green Leuco-Indigo Vat Cloth"
+  },
+  "visual_meaning": "厌氧发酵水溶黄绿靛白染布（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "indigo",
+    "denim",
+    "fermentation",
+    "tyrian_purple",
+    "cochineal",
+    "arsenic_green",
+    "靛蓝",
+    "牛仔裤",
+    "骨螺紫",
+    "胭脂虫红",
+    "翡翠绿",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "indigo_leuco_green_to_blue_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/92939f600d596ba898f5f970ff3339adf32aba6b425e36634bd3aab7d16f5d65.webp",
+  "qa_board_path": "qa/boards/anaerobic_yellow_green_leuco_indigo_cloth_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

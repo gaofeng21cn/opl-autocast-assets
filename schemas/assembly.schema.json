@@ -1,0 +1,55 @@
+{
+  "schema_id": "opl.autocast_assets.assembly.v1",
+  "title": "OPL AutoCast Composable Modular Papercut Assembly v1",
+  "type": "object",
+  "required": [
+    "assembly_id",
+    "title",
+    "category",
+    "slots",
+    "default_bindings"
+  ],
+  "properties": {
+    "assembly_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "title": {
+      "type": "object",
+      "required": ["zh-CN", "en-US"],
+      "properties": {
+        "zh-CN": { "type": "string" },
+        "en-US": { "type": "string" }
+      }
+    },
+    "category": { "type": "string" },
+    "description": { "type": "string" },
+    "slots": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["slot_id", "role", "anchor", "zIndex"],
+        "properties": {
+          "slot_id": { "type": "string" },
+          "role": { "type": "string" },
+          "parent_slot": { "type": ["string", "null"] },
+          "anchor": {
+            "type": "object",
+            "required": ["x", "y"],
+            "properties": {
+              "x": { "type": "number" },
+              "y": { "type": "number" }
+            }
+          },
+          "scale": { "type": "number" },
+          "zIndex": { "type": "integer" }
+        }
+      }
+    },
+    "default_bindings": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

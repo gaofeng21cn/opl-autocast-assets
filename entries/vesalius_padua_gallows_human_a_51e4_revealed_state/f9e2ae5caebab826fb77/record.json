@@ -1,0 +1,58 @@
+{
+  "asset_id": "vesalius_padua_gallows_human_a_51e4_revealed_state",
+  "revision": "f9e2ae5caebab826fb77",
+  "sha256": "f9e2ae5caebab826fb77e7cbc0a6b3ba3e4979568497d00fd4d46c5fa64ae6d1",
+  "size_bytes": 187888,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "维萨里《人体构造》与近代解剖剧场诞生（物证揭示态）",
+    "en-US": "Vesalius Padua Gallows Human Anatomy Atlas (Revealed Evidence State)"
+  },
+  "visual_meaning": "维萨里《人体构造》与近代解剖剧场诞生（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "vesalius",
+    "padua",
+    "gallows",
+    "human",
+    "anatomy",
+    "atlas",
+    "夜盗绞刑架推翻千",
+    "年动物解剖教条",
+    "维萨里",
+    "人体构造",
+    "与近代解剖剧场诞",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "vesalius_padua_gallows_human_a_51e4_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/f9e2ae5caebab826fb77e7cbc0a6b3ba3e4979568497d00fd4d46c5fa64ae6d1.webp",
+  "qa_board_path": "qa/boards/vesalius_padua_gallows_human_a_51e4_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

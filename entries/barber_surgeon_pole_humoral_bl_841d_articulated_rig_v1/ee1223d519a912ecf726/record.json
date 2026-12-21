@@ -1,0 +1,58 @@
+{
+  "asset_id": "barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1",
+  "revision": "ee1223d519a912ecf726",
+  "sha256": "ee1223d519a912ecf726278e4d6ccbee1d7626c63978f73e69d6814c3f370756",
+  "size_bytes": 176498,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "理发店红蓝白旋转柱的血色身世可动纸艺机关骨架",
+    "en-US": "Barber Surgeon Pole Humoral Bloodletting Articulated Mechanism Rig"
+  },
+  "visual_meaning": "理发店红蓝白旋转柱的血色身世（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "barber",
+    "surgeon",
+    "pole",
+    "humoral",
+    "bloodletting",
+    "理发店红蓝白旋转",
+    "柱的血色身世",
+    "统治西方两千年的",
+    "四体液说与放血刀",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1/ee1223d519a912ecf726/rig.json",
+    "pose_board_path": "qa/rigs/barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ee1223d519a912ecf726278e4d6ccbee1d7626c63978f73e69d6814c3f370756.webp",
+  "qa_board_path": "qa/boards/barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

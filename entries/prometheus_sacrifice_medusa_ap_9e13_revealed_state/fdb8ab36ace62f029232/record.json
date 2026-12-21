@@ -1,0 +1,55 @@
+{
+  "asset_id": "prometheus_sacrifice_medusa_ap_9e13_revealed_state",
+  "revision": "fdb8ab36ace62f029232",
+  "sha256": "fdb8ab36ace62f0292328478a11b904ae35d58e7290cdfc30ffd2155c36e8f0d",
+  "size_bytes": 256084,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    67,
+    26,
+    728,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "神话如何为城邦社会立规矩（物证揭示态）",
+    "en-US": "Prometheus Sacrifice Medusa Apotropaic (Revealed Evidence State)"
+  },
+  "visual_meaning": "神话如何为城邦社会立规矩（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "prometheus",
+    "sacrifice",
+    "medusa",
+    "apotropaic",
+    "祭祀分肉狡计与美",
+    "杜莎面具",
+    "神话如何为城邦社",
+    "会立规矩",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "prometheus_sacrifice_medusa_ap_9e13_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/fdb8ab36ace62f0292328478a11b904ae35d58e7290cdfc30ffd2155c36e8f0d.webp",
+  "qa_board_path": "qa/boards/prometheus_sacrifice_medusa_ap_9e13_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

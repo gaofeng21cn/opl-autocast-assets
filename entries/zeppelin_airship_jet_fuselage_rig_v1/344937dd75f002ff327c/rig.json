@@ -1,0 +1,98 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "zeppelin_airship_jet_fuselage_rig_v1",
+  "rig_family": "vehicle_rig",
+  "atlas_asset_id": "zeppelin_airship_jet_fuselage_rig_v1",
+  "logical_width": 640,
+  "logical_height": 640,
+  "origin": [
+    320,
+    320
+  ],
+  "parts": {
+    "chassis": {
+      "x": 16,
+      "y": 16,
+      "w": 389,
+      "h": 189,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "wheel_left": {
+      "x": 421,
+      "y": 16,
+      "w": 185,
+      "h": 186,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "wheel_right": {
+      "x": 622,
+      "y": 16,
+      "w": 185,
+      "h": 186,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "drive_rod": {
+      "x": 823,
+      "y": 16,
+      "w": 242,
+      "h": 38,
+      "pivotX": 0.15,
+      "pivotY": 0.5
+    }
+  },
+  "nodes": [
+    {
+      "id": "chassis",
+      "part": "chassis",
+      "parentId": null,
+      "x": 320,
+      "y": 318,
+      "zIndex": 1,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.9,
+        "amplitude": 0.018
+      }
+    },
+    {
+      "id": "wheel_left",
+      "part": "wheel_left",
+      "parentId": "chassis",
+      "x": 204,
+      "y": 438,
+      "zIndex": 2,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": 1.85
+      }
+    },
+    {
+      "id": "wheel_right",
+      "part": "wheel_right",
+      "parentId": "chassis",
+      "x": 436,
+      "y": 438,
+      "zIndex": 2,
+      "motion": {
+        "kind": "rotate_continuous",
+        "speed": 1.85
+      }
+    },
+    {
+      "id": "drive_rod",
+      "part": "drive_rod",
+      "parentId": "chassis",
+      "x": 212,
+      "y": 438,
+      "zIndex": 3,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.92,
+        "amplitude": 0.14
+      }
+    }
+  ]
+}

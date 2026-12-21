@@ -1,0 +1,50 @@
+{
+  "asset_id": "nutmeg_banda_voc_ship_island",
+  "revision": "f4281a96d8413bc5d7ea",
+  "sha256": "f4281a96d8413bc5d7ea174f4a908a801653861cd00cb2865219325a4f641fdc",
+  "size_bytes": 522836,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    31,
+    26,
+    763,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "title": {
+    "zh-CN": "裂开红豆蔻衣的肉豆蔻果、班达火山群岛与荷兰商船",
+    "en-US": "Split Nutmeg Fruit with Crimson Mace, Banda Volcanic Spice Island & Dutch Merchant Ship"
+  },
+  "visual_meaning": "香料群岛地缘争夺：表现全球唯一肉豆蔻与红豆蔻衣产地班达火山岛，以及1667年《布雷达条约》英荷以岚岛换曼哈顿的香料贸易豪赌",
+  "must_not_imply": "香料贸易史与历史地理剪纸意象，不构成药用防病建议",
+  "tags": [
+    "nutmeg",
+    "mace",
+    "banda_islands",
+    "manhattan_trade",
+    "voc_ship",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/f4281a96d8413bc5d7ea174f4a908a801653861cd00cb2865219325a4f641fdc.webp",
+  "qa_board_path": "qa/boards/nutmeg_banda_voc_ship_island_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

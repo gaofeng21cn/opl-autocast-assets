@@ -1,0 +1,60 @@
+{
+  "asset_id": "tea_sugar_clippers_global_tabl_8a3a_cutout_01",
+  "revision": "4bee3ba17a33a2601d25",
+  "sha256": "4bee3ba17a33a2601d25c7d8d014cfa74c472d404d0070d70789586d6bb11dbe",
+  "size_bytes": 332766,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "蔗糖与飞剪船关键物证（单主体立体剪纸）",
+    "en-US": "Tea Sugar Clippers Global Table Finale Evidence Cutout #1"
+  },
+  "visual_meaning": "蔗糖与飞剪船关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "tea",
+    "sugar",
+    "clippers",
+    "global",
+    "table",
+    "finale",
+    "蔗糖与飞剪船",
+    "工业革命热量包与",
+    "一日三餐全球史",
+    "关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/4bee3ba17a33a2601d25c7d8d014cfa74c472d404d0070d70789586d6bb11dbe.webp",
+  "qa_board_path": "qa/boards/tea_sugar_clippers_global_tabl_8a3a_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "barber_surgeon_brass_bloodletting_basin_atomic",
+  "revision": "6d4259368d70b699a7a8",
+  "sha256": "6d4259368d70b699a7a8d3b8acac0d846914d4df9ca2bf4c02a54d1ea5e6de4b",
+  "size_bytes": 406622,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    96,
+    26,
+    697,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "欧洲理发外科黄铜缺口放血碗与柳叶刀（单主体）",
+    "en-US": "Barber-Surgeon Notched Brass Bloodletting Basin (Atomic Cutout)"
+  },
+  "visual_meaning": "欧洲理发外科黄铜缺口放血碗与柳叶刀（单主体）",
+  "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+  "tags": [
+    "bloodletting",
+    "humoral",
+    "barber_surgeon",
+    "lancet",
+    "medical_history",
+    "放血",
+    "四体液",
+    "外科",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6d4259368d70b699a7a8d3b8acac0d846914d4df9ca2bf4c02a54d1ea5e6de4b.webp",
+  "qa_board_path": "qa/boards/barber_surgeon_brass_bloodletting_basin_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,59 @@
+{
+  "asset_id": "sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1",
+  "revision": "3e6145205e04285230a3",
+  "sha256": "3e6145205e04285230a3104bbf9b7d9a4226eef05754dbdedd5ad75522b87fe2",
+  "size_bytes": 175868,
+  "width": 1292,
+  "height": 503,
+  "alpha_bounds": [
+    20,
+    20,
+    1272,
+    483
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "六十进制泥板与十小时钟惨败可动纸艺机关骨架",
+    "en-US": "Sexagesimal Babylonian Sundial Seven Day Week Articulated Mechanism Rig"
+  },
+  "visual_meaning": "六十进制泥板与十小时钟惨败（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "sexagesimal",
+    "babylonian",
+    "sundial",
+    "seven",
+    "day",
+    "week",
+    "六十进制泥板与十",
+    "小时钟惨败",
+    "为什么一小时偏偏",
+    "分钟",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1/3e6145205e04285230a3/rig.json",
+    "pose_board_path": "qa/rigs/sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/3e6145205e04285230a3104bbf9b7d9a4226eef05754dbdedd5ad75522b87fe2.webp",
+  "qa_board_path": "qa/boards/sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

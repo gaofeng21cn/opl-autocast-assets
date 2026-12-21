@@ -1,0 +1,59 @@
+{
+  "asset_id": "imperial_gold_crown_mandate_seal_state",
+  "revision": "a9e0b65c4b7d557d009c",
+  "sha256": "a9e0b65c4b7d557d009c45fd8684d363531ecc9c00d369cfdf8f92f1b5c3f511",
+  "size_bytes": 218964,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "帝国王权金冠与受命玉玺",
+    "en-US": "Imperial Crown & Mandate Seal"
+  },
+  "visual_meaning": "帝国王权金冠与受命玉玺（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "sargon",
+    "romulus",
+    "houji",
+    "substitute_king",
+    "aeneas",
+    "mandate_of_heaven",
+    "kingship",
+    "芦苇筐",
+    "萨尔贡",
+    "王权",
+    "天命",
+    "封神",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "reed_basket_to_imperial_crown_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/a9e0b65c4b7d557d009c45fd8684d363531ecc9c00d369cfdf8f92f1b5c3f511.webp",
+  "qa_board_path": "qa/boards/imperial_gold_crown_mandate_seal_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

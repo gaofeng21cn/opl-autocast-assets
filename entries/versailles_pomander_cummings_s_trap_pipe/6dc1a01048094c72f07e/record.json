@@ -1,0 +1,60 @@
+{
+  "asset_id": "versailles_pomander_cummings_s_trap_pipe",
+  "revision": "6dc1a01048094c72f07e",
+  "sha256": "6dc1a01048094c72f07e35cfd3a804e5cb47fd7c8bf9488c09de06a47e4d687b",
+  "size_bytes": 163530,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    150,
+    26,
+    644,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "凡尔赛镂空香球与现代抽水马桶 S 型水封弯管",
+    "en-US": "Versailles Silver Pomander & S-Trap Water-Seal Siphon"
+  },
+  "visual_meaning": "凡尔赛镂空香球与现代抽水马桶 S 型水封弯管（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "versailles_perfume",
+    "roman_latrine",
+    "bazalgette_sewer",
+    "s_trap_toilet",
+    "toothbrush",
+    "soap",
+    "凡尔赛香水",
+    "罗马公厕",
+    "伦敦下水道",
+    "抽水马桶水封",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6dc1a01048094c72f07e35cfd3a804e5cb47fd7c8bf9488c09de06a47e4d687b.webp",
+  "qa_board_path": "qa/boards/versailles_pomander_cummings_s_trap_pipe_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

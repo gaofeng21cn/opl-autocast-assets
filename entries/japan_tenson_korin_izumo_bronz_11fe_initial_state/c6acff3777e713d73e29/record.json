@@ -1,0 +1,59 @@
+{
+  "asset_id": "japan_tenson_korin_izumo_bronz_11fe_initial_state",
+  "revision": "c6acff3777e713d73e29",
+  "sha256": "c6acff3777e713d73e29dcbc8612e9f075fbfed545e9a434b4966a76be551da4",
+  "size_bytes": 185400,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "天孙降临与大国主出云让国（表象前态）",
+    "en-US": "Japan Tenson Korin Izumo Bronze Swords (Surface State)"
+  },
+  "visual_meaning": "天孙降临与大国主出云让国（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "japan",
+    "tenson",
+    "korin",
+    "izumo",
+    "bronze",
+    "swords",
+    "compromise",
+    "天孙降临与大国主",
+    "出云让国",
+    "日本海",
+    "把青铜剑窖藏揭开",
+    "的政权兼并案",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "japan_tenson_korin_izumo_bronz_11fe_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/c6acff3777e713d73e29dcbc8612e9f075fbfed545e9a434b4966a76be551da4.webp",
+  "qa_board_path": "qa/boards/japan_tenson_korin_izumo_bronz_11fe_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

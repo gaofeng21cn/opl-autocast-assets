@@ -1,0 +1,103 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "arsenic_emerald_gown_whalebone_7232_articulated_rig_v1",
+  "rig_family": "creature_rig",
+  "atlas_asset_id": "arsenic_emerald_gown_whalebone_7232_articulated_rig_v1",
+  "logical_width": 640,
+  "logical_height": 640,
+  "origin": [
+    320,
+    320
+  ],
+  "parts": {
+    "main_sail": {
+      "x": 16,
+      "y": 16,
+      "w": 214,
+      "h": 261,
+      "pivotX": 0.14,
+      "pivotY": 0.5
+    },
+    "fore_sail": {
+      "x": 246,
+      "y": 16,
+      "w": 142,
+      "h": 200,
+      "pivotX": 0.84,
+      "pivotY": 0.5
+    },
+    "hull": {
+      "x": 404,
+      "y": 16,
+      "w": 471,
+      "h": 197,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    },
+    "oar_bank": {
+      "x": 891,
+      "y": 16,
+      "w": 245,
+      "h": 120,
+      "pivotX": 0.5,
+      "pivotY": 0.14
+    }
+  },
+  "nodes": [
+    {
+      "id": "hull",
+      "part": "hull",
+      "parentId": null,
+      "x": 320,
+      "y": 442,
+      "zIndex": 2,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.42,
+        "amplitude": 0.055
+      }
+    },
+    {
+      "id": "main_sail",
+      "part": "main_sail",
+      "parentId": "hull",
+      "x": 318,
+      "y": 274,
+      "zIndex": 1,
+      "motion": {
+        "kind": "flap_wing",
+        "speed": 0.55,
+        "amplitude": 0.075,
+        "phase": 0.4
+      }
+    },
+    {
+      "id": "fore_sail",
+      "part": "fore_sail",
+      "parentId": "hull",
+      "x": 286,
+      "y": 298,
+      "zIndex": 1,
+      "motion": {
+        "kind": "flap_wing",
+        "speed": 0.55,
+        "amplitude": 0.085,
+        "phase": 1.1
+      }
+    },
+    {
+      "id": "oar_bank",
+      "part": "oar_bank",
+      "parentId": "hull",
+      "x": 322,
+      "y": 486,
+      "zIndex": 3,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.88,
+        "amplitude": 0.24,
+        "phase": 0.2
+      }
+    }
+  ]
+}

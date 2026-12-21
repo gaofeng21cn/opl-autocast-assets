@@ -1,0 +1,63 @@
+{
+  "asset_id": "nine_tailed_mythic_totem_rig_v1",
+  "revision": "1319f4aeaf3a4057cd24",
+  "sha256": "1319f4aeaf3a4057cd24db65bcd0c07dc998229e0ff5ca685ff48525112bd6f8",
+  "size_bytes": 65020,
+  "width": 1009,
+  "height": 227,
+  "alpha_bounds": [
+    20,
+    20,
+    989,
+    207
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "山海经九尾瑞兽与萨满羽衣天鹅图腾多尾可动骨架",
+    "en-US": "Nine-Tailed Auspicious Fox & Feathered Totem Articulated Rig"
+  },
+  "visual_meaning": "山海经九尾瑞兽与萨满羽衣天鹅图腾多尾可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "nine_tailed_fox",
+    "shanhaijing",
+    "swan_maiden",
+    "cosmic_hunt",
+    "bear_taboo",
+    "pan",
+    "loki",
+    "nezha",
+    "九尾狐",
+    "山海经",
+    "天鹅处女",
+    "萨满",
+    "图腾",
+    "哪吒",
+    "papercut_theatre",
+    "articulated_rig",
+    "creature_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/nine_tailed_mythic_totem_rig_v1/1319f4aeaf3a4057cd24/rig.json",
+    "pose_board_path": "qa/rigs/nine_tailed_mythic_totem_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/1319f4aeaf3a4057cd24db65bcd0c07dc998229e0ff5ca685ff48525112bd6f8.webp",
+  "qa_board_path": "qa/boards/nine_tailed_mythic_totem_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

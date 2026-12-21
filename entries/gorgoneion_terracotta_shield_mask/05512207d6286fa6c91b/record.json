@@ -45,5 +45,7 @@
   "payload_path": "payloads/05512207d6286fa6c91b43fb93149fad4bc97b4dce07c2eeef0ef0a363c02f02.webp",
   "qa_board_path": "qa/boards/gorgoneion_terracotta_shield_mask_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

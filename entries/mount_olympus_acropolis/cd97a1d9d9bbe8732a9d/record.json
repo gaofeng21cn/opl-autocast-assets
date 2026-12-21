@@ -44,5 +44,7 @@
   "payload_path": "payloads/cd97a1d9d9bbe8732a9d0f0335e73065b4a21165b29ab873480921eb8f3c2ce7.webp",
   "qa_board_path": "qa/boards/mount_olympus_acropolis_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic"
 }

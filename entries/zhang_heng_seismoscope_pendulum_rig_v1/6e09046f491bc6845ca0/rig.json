@@ -1,0 +1,162 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "zhang_heng_seismoscope_pendulum_rig_v1",
+  "rig_family": "mechanism_rig",
+  "atlas_asset_id": "zhang_heng_seismoscope_pendulum_rig_v1",
+  "logical_width": 680,
+  "logical_height": 640,
+  "origin": [
+    340,
+    325
+  ],
+  "parts": {
+    "vessel_body": {
+      "x": 16,
+      "y": 16,
+      "w": 306,
+      "h": 370,
+      "pivotX": 0.5,
+      "pivotY": 0.54
+    },
+    "central_pendulum": {
+      "x": 338,
+      "y": 16,
+      "w": 63,
+      "h": 245,
+      "pivotX": 0.5,
+      "pivotY": 0.93
+    },
+    "toad_left": {
+      "x": 417,
+      "y": 16,
+      "w": 152,
+      "h": 140,
+      "pivotX": 0.5,
+      "pivotY": 0.55
+    },
+    "toad_right": {
+      "x": 585,
+      "y": 16,
+      "w": 152,
+      "h": 140,
+      "pivotX": 0.5,
+      "pivotY": 0.55
+    },
+    "dragon_left": {
+      "x": 753,
+      "y": 16,
+      "w": 146,
+      "h": 110,
+      "pivotX": 0.88,
+      "pivotY": 0.56
+    },
+    "dragon_right": {
+      "x": 915,
+      "y": 16,
+      "w": 146,
+      "h": 110,
+      "pivotX": 0.12,
+      "pivotY": 0.56
+    },
+    "bronze_ball": {
+      "x": 1077,
+      "y": 16,
+      "w": 33,
+      "h": 34,
+      "pivotX": 0.5,
+      "pivotY": 0.5
+    }
+  },
+  "nodes": [
+    {
+      "id": "vessel_core",
+      "part": "vessel_body",
+      "x": 340,
+      "y": 300,
+      "zIndex": 10,
+      "scale": 1.0,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "duzhu_pendulum",
+      "part": "central_pendulum",
+      "parentId": "vessel_core",
+      "x": 340,
+      "y": 402,
+      "zIndex": 25,
+      "scale": 0.94,
+      "motion": {
+        "kind": "pendulum_damped",
+        "speed": 0.85,
+        "amplitude": 0.21,
+        "phase": 0.0
+      }
+    },
+    {
+      "id": "dragon_head_west",
+      "part": "dragon_left",
+      "parentId": "vessel_core",
+      "x": 208,
+      "y": 274,
+      "zIndex": 20,
+      "scale": 0.82,
+      "motion": {
+        "kind": "hinge_open",
+        "startAt": 0.35,
+        "duration": 0.75,
+        "amplitude": 0.22
+      }
+    },
+    {
+      "id": "dragon_head_east",
+      "part": "dragon_right",
+      "parentId": "vessel_core",
+      "x": 472,
+      "y": 274,
+      "zIndex": 20,
+      "scale": 0.82,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "falling_bronze_ball",
+      "part": "bronze_ball",
+      "parentId": "vessel_core",
+      "x": 144,
+      "y": 304,
+      "zIndex": 18,
+      "scale": 0.9,
+      "motion": {
+        "kind": "slide",
+        "speed": 0.65,
+        "dx": 0.0,
+        "dy": 148.0
+      }
+    },
+    {
+      "id": "toad_receiver_west",
+      "part": "toad_left",
+      "x": 150,
+      "y": 488,
+      "zIndex": 22,
+      "scale": 0.88,
+      "motion": {
+        "kind": "static"
+      }
+    },
+    {
+      "id": "toad_receiver_east",
+      "part": "toad_right",
+      "x": 530,
+      "y": 488,
+      "zIndex": 22,
+      "scale": 0.88,
+      "motion": {
+        "kind": "static"
+      }
+    }
+  ]
+}

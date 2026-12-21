@@ -1,0 +1,62 @@
+{
+  "asset_id": "gutenberg_movable_type_press_rig_v1",
+  "revision": "ec6b09fa2accbe2db6ea",
+  "sha256": "ec6b09fa2accbe2db6eafb4e7b364aa566a6c8df2742dc6e77a35fc80082d124",
+  "size_bytes": 48472,
+  "width": 1053,
+  "height": 459,
+  "alpha_bounds": [
+    20,
+    20,
+    1033,
+    439
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "古腾堡螺旋木制活字印刷机压板可动骨架",
+    "en-US": "Gutenberg Screw Printing Press & Movable-Type Bed Rig"
+  },
+  "visual_meaning": "古腾堡螺旋木制活字印刷机压板可动骨架（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "printing_press",
+    "gutenberg",
+    "movable_type",
+    "caxton",
+    "university",
+    "codex",
+    "encyclopedia",
+    "ringisho",
+    "活字印刷",
+    "古腾堡",
+    "大学",
+    "羊皮书",
+    "词典",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/gutenberg_movable_type_press_rig_v1/ec6b09fa2accbe2db6ea/rig.json",
+    "pose_board_path": "qa/rigs/gutenberg_movable_type_press_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/ec6b09fa2accbe2db6eafb4e7b364aa566a6c8df2742dc6e77a35fc80082d124.webp",
+  "qa_board_path": "qa/boards/gutenberg_movable_type_press_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

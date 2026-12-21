@@ -1,0 +1,56 @@
+{
+  "asset_id": "whistled_speech_talking_drums__00ee_revealed_state",
+  "revision": "ee1530164704a3ce5f02",
+  "sha256": "ee1530164704a3ce5f028304b9187ccca2380f82d77235fc03556227dda2f2f9",
+  "size_bytes": 237356,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "加那利口哨语（物证揭示态）",
+    "en-US": "Whistled Speech Talking Drums Acoustic Physics (Revealed Evidence State)"
+  },
+  "visual_meaning": "加那利口哨语（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "whistled",
+    "speech",
+    "talking",
+    "drums",
+    "acoustic",
+    "physics",
+    "当语言不用嗓子也",
+    "能说话",
+    "加那利口哨语",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "whistled_speech_talking_drums__00ee_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ee1530164704a3ce5f028304b9187ccca2380f82d77235fc03556227dda2f2f9.webp",
+  "qa_board_path": "qa/boards/whistled_speech_talking_drums__00ee_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

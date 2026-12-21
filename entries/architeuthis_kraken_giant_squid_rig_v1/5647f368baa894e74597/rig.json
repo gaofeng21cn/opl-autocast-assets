@@ -1,0 +1,134 @@
+{
+  "schema": "opl.autocast_assets.articulated_rig.v1",
+  "rig_id": "architeuthis_kraken_giant_squid_rig_v1",
+  "rig_family": "creature_rig",
+  "atlas_asset_id": "architeuthis_kraken_giant_squid_rig_v1",
+  "logical_width": 640,
+  "logical_height": 680,
+  "origin": [
+    320,
+    340
+  ],
+  "parts": {
+    "mantle_head": {
+      "x": 16,
+      "y": 16,
+      "w": 246,
+      "h": 350,
+      "pivotX": 0.5,
+      "pivotY": 0.78
+    },
+    "arm_inner_left": {
+      "x": 278,
+      "y": 16,
+      "w": 74,
+      "h": 310,
+      "pivotX": 0.46,
+      "pivotY": 0.06
+    },
+    "arm_inner_right": {
+      "x": 368,
+      "y": 16,
+      "w": 83,
+      "h": 310,
+      "pivotX": 0.56,
+      "pivotY": 0.06
+    },
+    "arm_outer_left": {
+      "x": 467,
+      "y": 16,
+      "w": 79,
+      "h": 300,
+      "pivotX": 0.56,
+      "pivotY": 0.06
+    },
+    "arm_outer_right": {
+      "x": 562,
+      "y": 16,
+      "w": 83,
+      "h": 300,
+      "pivotX": 0.46,
+      "pivotY": 0.06
+    }
+  },
+  "nodes": [
+    {
+      "id": "mantle_root",
+      "part": "mantle_head",
+      "x": 320,
+      "y": 286,
+      "zIndex": 20,
+      "scale": 1.0,
+      "motion": {
+        "kind": "oscillate",
+        "speed": 0.42,
+        "amplitude": 0.055,
+        "phase": 0.0
+      }
+    },
+    {
+      "id": "tentacle_ol",
+      "part": "arm_outer_left",
+      "parentId": "mantle_root",
+      "x": 266,
+      "y": 304,
+      "restRot": 0.24,
+      "zIndex": 10,
+      "scale": 0.96,
+      "motion": {
+        "kind": "wave_tentacle",
+        "speed": 0.72,
+        "amplitude": 0.24,
+        "phase": 0.0
+      }
+    },
+    {
+      "id": "tentacle_il",
+      "part": "arm_inner_left",
+      "parentId": "mantle_root",
+      "x": 298,
+      "y": 314,
+      "restRot": 0.08,
+      "zIndex": 14,
+      "scale": 1.0,
+      "motion": {
+        "kind": "wave_tentacle",
+        "speed": 0.68,
+        "amplitude": 0.2,
+        "phase": 1.35
+      }
+    },
+    {
+      "id": "tentacle_ir",
+      "part": "arm_inner_right",
+      "parentId": "mantle_root",
+      "x": 342,
+      "y": 314,
+      "restRot": -0.08,
+      "zIndex": 15,
+      "scale": 1.0,
+      "motion": {
+        "kind": "wave_tentacle",
+        "speed": 0.68,
+        "amplitude": 0.2,
+        "phase": 2.75
+      }
+    },
+    {
+      "id": "tentacle_or",
+      "part": "arm_outer_right",
+      "parentId": "mantle_root",
+      "x": 374,
+      "y": 304,
+      "restRot": -0.24,
+      "zIndex": 11,
+      "scale": 0.96,
+      "motion": {
+        "kind": "wave_tentacle",
+        "speed": 0.72,
+        "amplitude": 0.24,
+        "phase": 4.1
+      }
+    }
+  ]
+}

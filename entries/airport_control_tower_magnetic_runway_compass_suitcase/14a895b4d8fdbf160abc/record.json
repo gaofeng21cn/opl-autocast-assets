@@ -45,5 +45,7 @@
   "qa_board_path": "qa/boards/airport_control_tower_magnetic_runway_compass_suitcase_qa.jpg",
   "status": "approved_direct_use",
   "license": "Apache-2.0",
-  "entry_path": "entries/airport_control_tower_magnetic_runway_compass_suitcase/14a895b4d8fdbf160abc/record.json"
+  "entry_path": "entries/airport_control_tower_magnetic_runway_compass_suitcase/14a895b4d8fdbf160abc/record.json",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

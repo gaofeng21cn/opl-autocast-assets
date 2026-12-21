@@ -39,10 +39,13 @@
         "x": 0.5,
         "y": 0.94
       }
-    }
+    },
+    "pair_id": "pandora_pithos_closed_to_hope"
   },
   "payload_path": "payloads/6e8724ed02f60a777714b84263de70bd95655856c7ee25ee926513afd317b0f5.webp",
   "qa_board_path": "qa/boards/pandora_pithos_closed_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph"
 }

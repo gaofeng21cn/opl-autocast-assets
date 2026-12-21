@@ -1,0 +1,56 @@
+{
+  "asset_id": "griffin_altai_gold_protocerato_7f61_initial_state",
+  "revision": "f32e08d285cc5eb3a0ac",
+  "sha256": "f32e08d285cc5eb3a0acab6d83100a3ac6685da5aad47f0426c4a7cff8d3941b",
+  "size_bytes": 183474,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    45,
+    768,
+    749
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "守护金矿的狮鹫与戈壁恐龙（表象前态）",
+    "en-US": "Griffin Altai Gold Protoceratops Fossils (Surface State)"
+  },
+  "visual_meaning": "守护金矿的狮鹫与戈壁恐龙（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "griffin",
+    "altai",
+    "gold",
+    "protoceratops",
+    "fossils",
+    "守护金矿的狮鹫与",
+    "戈壁恐龙",
+    "斯基泰淘金者挖出",
+    "的原角龙骨架",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "griffin_altai_gold_protocerato_7f61_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.943
+      }
+    }
+  },
+  "payload_path": "payloads/f32e08d285cc5eb3a0acab6d83100a3ac6685da5aad47f0426c4a7cff8d3941b.webp",
+  "qa_board_path": "qa/boards/griffin_altai_gold_protocerato_7f61_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,59 @@
+{
+  "asset_id": "medieval_vampire_burials_sickl_b90b_revealed_state",
+  "revision": "4300e69ff4396fa59917",
+  "sha256": "4300e69ff4396fa59917fec6fbf5c43e61c8cc06eb0c0ba09858fe57098c0fe8",
+  "size_bytes": 236260,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    136,
+    26,
+    658,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "东欧防吸血鬼古墓与前现代村落面对瘟疫时的仪式心理防线（物证揭示态）",
+    "en-US": "Medieval Vampire Burials Sickles And Stones (Revealed Evidence State)"
+  },
+  "visual_meaning": "东欧防吸血鬼古墓与前现代村落面对瘟疫时的仪式心理防线（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "medieval",
+    "vampire",
+    "burials",
+    "sickles",
+    "and",
+    "stones",
+    "咽喉横架铁镰刀脚",
+    "趾挂铁锁",
+    "东欧防吸血鬼古墓",
+    "与前现代村落面对",
+    "瘟疫时的仪式心理",
+    "防线",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "medieval_vampire_burials_sickl_b90b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/4300e69ff4396fa59917fec6fbf5c43e61c8cc06eb0c0ba09858fe57098c0fe8.webp",
+  "qa_board_path": "qa/boards/medieval_vampire_burials_sickl_b90b_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

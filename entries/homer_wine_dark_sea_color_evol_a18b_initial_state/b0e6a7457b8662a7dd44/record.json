@@ -1,0 +1,57 @@
+{
+  "asset_id": "homer_wine_dark_sea_color_evol_a18b_initial_state",
+  "revision": "b0e6a7457b8662a7dd44",
+  "sha256": "b0e6a7457b8662a7dd44f699dbc587656904f67389596443578b38508d4be1e8",
+  "size_bytes": 184482,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "荷马为何看见酒暗色大海（表象前态）",
+    "en-US": "Homer Wine Dark Sea Color Evolution (Surface State)"
+  },
+  "visual_meaning": "荷马为何看见酒暗色大海（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "homer",
+    "wine",
+    "dark",
+    "sea",
+    "color",
+    "evolution",
+    "荷马为何看见酒暗",
+    "色大海",
+    "人类语言发明颜色",
+    "词的隐秘阶梯",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "homer_wine_dark_sea_color_evol_a18b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/b0e6a7457b8662a7dd44f699dbc587656904f67389596443578b38508d4be1e8.webp",
+  "qa_board_path": "qa/boards/homer_wine_dark_sea_color_evol_a18b_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,58 @@
+{
+  "asset_id": "smokeless_powder_khaki_cubist_trench_coat",
+  "revision": "48635fab661e3680c33a",
+  "sha256": "48635fab661e3680c33ad1b1480c1c1058fa46135415777c6077ebc209da9bd5",
+  "size_bytes": 184396,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    104,
+    26,
+    690,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "无烟火药时代卡其立体派迷彩战壕风衣",
+    "en-US": "Khaki & Cubist Camouflage Trench Coat"
+  },
+  "visual_meaning": "无烟火药时代卡其立体派迷彩战壕风衣（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "redcoat",
+    "khaki",
+    "trench_coat",
+    "camouflage",
+    "sumptuary",
+    "fast_fashion",
+    "红衫军",
+    "卡其色",
+    "战壕风衣",
+    "迷彩",
+    "禁奢法",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "scarlet_redcoat_to_khaki_camo_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/48635fab661e3680c33ad1b1480c1c1058fa46135415777c6077ebc209da9bd5.webp",
+  "qa_board_path": "qa/boards/smokeless_powder_khaki_cubist_trench_coat_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

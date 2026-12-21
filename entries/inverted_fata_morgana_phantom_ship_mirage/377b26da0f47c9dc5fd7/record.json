@@ -1,0 +1,57 @@
+{
+  "asset_id": "inverted_fata_morgana_phantom_ship_mirage",
+  "revision": "377b26da0f47c9dc5fd7",
+  "sha256": "377b26da0f47c9dc5fd7123266e0ce06e513abc15c169c3ba960ab7bad4b7dbe",
+  "size_bytes": 185176,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "好望角逆温层倒悬飞翔荷兰人幻象",
+    "en-US": "Inverted Fata Morgana Phantom Ship Mirage"
+  },
+  "visual_meaning": "好望角逆温层倒悬飞翔荷兰人幻象（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "flying_dutchman",
+    "fata_morgana",
+    "scylla",
+    "dugong",
+    "milky_sea",
+    "ocean_monster",
+    "飞翔的荷兰人",
+    "海市蜃楼",
+    "海怪",
+    "牛奶海",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "fata_morgana_mirage_ship_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/377b26da0f47c9dc5fd7123266e0ce06e513abc15c169c3ba960ab7bad4b7dbe.webp",
+  "qa_board_path": "qa/boards/inverted_fata_morgana_phantom_ship_mirage_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

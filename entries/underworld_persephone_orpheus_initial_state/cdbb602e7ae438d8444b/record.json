@@ -1,0 +1,53 @@
+{
+  "asset_id": "underworld_persephone_orpheus_initial_state",
+  "revision": "cdbb602e7ae438d8444b",
+  "sha256": "cdbb602e7ae438d8444b85726d386d9cfc95041236c18f2369d06f8235740611",
+  "size_bytes": 203438,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "冥界秩序（表象前态）",
+    "en-US": "Underworld Persephone Orpheus (Surface State)"
+  },
+  "visual_meaning": "冥界秩序（表象前态）（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "underworld",
+    "persephone",
+    "orpheus",
+    "冥界秩序",
+    "石榴籽与俄耳甫斯",
+    "的回眸",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "underworld_persephone_orpheus_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/cdbb602e7ae438d8444b85726d386d9cfc95041236c18f2369d06f8235740611.webp",
+  "qa_board_path": "qa/boards/underworld_persephone_orpheus_initial_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

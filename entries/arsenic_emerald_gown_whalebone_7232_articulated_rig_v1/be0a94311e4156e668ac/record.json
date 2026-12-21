@@ -1,0 +1,59 @@
+{
+  "asset_id": "arsenic_emerald_gown_whalebone_7232_articulated_rig_v1",
+  "revision": "be0a94311e4156e668ac",
+  "sha256": "be0a94311e4156e668aca26b52a0d6f2736fe6df56b0170ef3454f44fdda0dc7",
+  "size_bytes": 92040,
+  "width": 1152,
+  "height": 293,
+  "alpha_bounds": [
+    20,
+    20,
+    1132,
+    273
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "翡翠绿裙摆与鲸须束胸衣可动纸艺机关骨架",
+    "en-US": "Arsenic Emerald Gown Whalebone Corset Victorian Articulated Mechanism Rig"
+  },
+  "visual_meaning": "翡翠绿裙摆与鲸须束胸衣（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "arsenic",
+    "emerald",
+    "gown",
+    "whalebone",
+    "corset",
+    "victorian",
+    "翡翠绿裙摆与鲸须",
+    "束胸衣",
+    "维多利亚时代为何",
+    "甘愿把砒霜穿在身",
+    "papercut_theatre",
+    "articulated_rig",
+    "creature_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/arsenic_emerald_gown_whalebone_7232_articulated_rig_v1/be0a94311e4156e668ac/rig.json",
+    "pose_board_path": "qa/rigs/arsenic_emerald_gown_whalebone_7232_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/be0a94311e4156e668aca26b52a0d6f2736fe6df56b0170ef3454f44fdda0dc7.webp",
+  "qa_board_path": "qa/boards/arsenic_emerald_gown_whalebone_7232_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

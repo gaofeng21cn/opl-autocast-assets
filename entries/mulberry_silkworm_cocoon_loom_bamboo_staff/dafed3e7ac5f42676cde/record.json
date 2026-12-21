@@ -44,5 +44,7 @@
   "payload_path": "payloads/dafed3e7ac5f42676cdeef34172fbb860de3a1a032dabe3f3506165beb2b1d0c.webp",
   "qa_board_path": "qa/boards/mulberry_silkworm_cocoon_loom_bamboo_staff_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

@@ -46,5 +46,7 @@
   "payload_path": "payloads/d120d034e30e9b89338c6656a258f1a398b2d4208247585f4d0bdd6f07c9bf95.webp",
   "qa_board_path": "qa/boards/viking_drakkar_odin_rune_well_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

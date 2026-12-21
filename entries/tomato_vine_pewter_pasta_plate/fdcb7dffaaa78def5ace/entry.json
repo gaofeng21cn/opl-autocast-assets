@@ -44,5 +44,7 @@
   "payload_path": "payloads/fdcb7dffaaa78def5acebf2700fc52a9bcc58bde19ff32df2199406d9e653a4f.webp",
   "qa_board_path": "qa/boards/tomato_vine_pewter_pasta_plate_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
 }

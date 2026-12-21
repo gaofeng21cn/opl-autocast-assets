@@ -1,0 +1,57 @@
+{
+  "asset_id": "homer_wine_dark_sea_color_evol_a18b_revealed_state",
+  "revision": "340ed6eb805c445b136f",
+  "sha256": "340ed6eb805c445b136fbfe04223c7b5c199f6f123179dab7210d5f7a4d94910",
+  "size_bytes": 200886,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "人类语言发明颜色词的隐秘阶梯（物证揭示态）",
+    "en-US": "Homer Wine Dark Sea Color Evolution (Revealed Evidence State)"
+  },
+  "visual_meaning": "人类语言发明颜色词的隐秘阶梯（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "homer",
+    "wine",
+    "dark",
+    "sea",
+    "color",
+    "evolution",
+    "荷马为何看见酒暗",
+    "色大海",
+    "人类语言发明颜色",
+    "词的隐秘阶梯",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "homer_wine_dark_sea_color_evol_a18b_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/340ed6eb805c445b136fbfe04223c7b5c199f6f123179dab7210d5f7a4d94910.webp",
+  "qa_board_path": "qa/boards/homer_wine_dark_sea_color_evol_a18b_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

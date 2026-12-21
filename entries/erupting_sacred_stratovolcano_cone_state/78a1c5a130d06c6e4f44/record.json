@@ -1,0 +1,59 @@
+{
+  "asset_id": "erupting_sacred_stratovolcano_cone_state",
+  "revision": "78a1c5a130d06c6e4f44",
+  "sha256": "78a1c5a130d06c6e4f446c6d336e82f10f6b19227d0b97fdda566d2974cb93ac",
+  "size_bytes": 183408,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    45,
+    768,
+    749
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "cosmos_nature",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "喷发烈焰锥形火山神山",
+    "en-US": "Erupting Sacred Volcano Peak"
+  },
+  "visual_meaning": "喷发烈焰锥形火山神山（1:1 锁轮廓叠化前态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "crater_lake",
+    "thera",
+    "tambora",
+    "fimbulwinter",
+    "nyos",
+    "kaali",
+    "cascadia",
+    "geomythology",
+    "火山口湖",
+    "坦博拉",
+    "无夏之年",
+    "地质神话",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "volcano_peak_to_caldera_lake_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.943
+      }
+    }
+  },
+  "payload_path": "payloads/78a1c5a130d06c6e4f446c6d336e82f10f6b19227d0b97fdda566d2974cb93ac.webp",
+  "qa_board_path": "qa/boards/erupting_sacred_stratovolcano_cone_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

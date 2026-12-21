@@ -1,0 +1,53 @@
+{
+  "asset_id": "underworld_persephone_orpheus_revealed_state",
+  "revision": "ab4840f2516e8d20adf6",
+  "sha256": "ab4840f2516e8d20adf6a5e7b3ec7d78db83e91083e011cc6108a6892012c6d4",
+  "size_bytes": 212472,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    65,
+    26,
+    729,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "石榴籽与俄耳甫斯的回眸（物证揭示态）",
+    "en-US": "Underworld Persephone Orpheus (Revealed Evidence State)"
+  },
+  "visual_meaning": "石榴籽与俄耳甫斯的回眸（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "underworld",
+    "persephone",
+    "orpheus",
+    "冥界秩序",
+    "石榴籽与俄耳甫斯",
+    "的回眸",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "underworld_persephone_orpheus_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/ab4840f2516e8d20adf6a5e7b3ec7d78db83e91083e011cc6108a6892012c6d4.webp",
+  "qa_board_path": "qa/boards/underworld_persephone_orpheus_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,64 @@
+{
+  "asset_id": "laennec_rolled_paper_stethosco_d34f_cutout_01",
+  "revision": "cfefc2ac83daf0c0b938",
+  "sha256": "cfefc2ac83daf0c0b93881c5700e83eb2901eca7e43f23bf45a9d17c0fc5192a",
+  "size_bytes": 280464,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    90,
+    768,
+    704
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "因为害羞卷起一沓白纸关键物证（单主体立体剪纸）",
+    "en-US": "Laennec Rolled Paper Stethoscope Body Acoustics Evidence Cutout #1"
+  },
+  "visual_meaning": "因为害羞卷起一沓白纸关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "laennec",
+    "rolled",
+    "paper",
+    "stethoscope",
+    "body",
+    "acoustics",
+    "因为害羞卷起一沓",
+    "白纸",
+    "年巴黎街头一根空",
+    "心木筒如何画出身",
+    "体内部声音地图",
+    "因为害羞卷起",
+    "一沓白纸关键",
+    "物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.887
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.113
+      }
+    }
+  },
+  "payload_path": "payloads/cfefc2ac83daf0c0b93881c5700e83eb2901eca7e43f23bf45a9d17c0fc5192a.webp",
+  "qa_board_path": "qa/boards/laennec_rolled_paper_stethosco_d34f_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

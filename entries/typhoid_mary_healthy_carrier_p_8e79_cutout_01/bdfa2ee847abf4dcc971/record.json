@@ -1,0 +1,64 @@
+{
+  "asset_id": "typhoid_mary_healthy_carrier_p_8e79_cutout_01",
+  "revision": "bdfa2ee847abf4dcc971",
+  "sha256": "bdfa2ee847abf4dcc97150627b359399e29cd9149fcfcdae5c17976a4d70fb9f",
+  "size_bytes": 332826,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "自身毫无症状却连累五十人染病关键物证（单主体立体剪纸）",
+    "en-US": "Typhoid Mary Healthy Carrier Public Ethics Evidence Cutout #1"
+  },
+  "visual_meaning": "自身毫无症状却连累五十人染病关键物证（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "typhoid",
+    "mary",
+    "healthy",
+    "carrier",
+    "public",
+    "ethics",
+    "自身毫无症状却连",
+    "累五十人染病",
+    "伤寒玛丽孤岛余生",
+    "与健康带菌者的伦",
+    "理困局",
+    "自身毫无症状",
+    "却连累五十人",
+    "染病关键物证",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/bdfa2ee847abf4dcc97150627b359399e29cd9149fcfcdae5c17976a4d70fb9f.webp",
+  "qa_board_path": "qa/boards/typhoid_mary_healthy_carrier_p_8e79_cutout_01_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

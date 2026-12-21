@@ -1,0 +1,50 @@
+{
+  "asset_id": "mocha_coffee_pot_roaster_cup",
+  "revision": "13082119ae5292b46cd4",
+  "sha256": "13082119ae5292b46cd4fb7c47ae0231971d4da213eed001d0f22075eeee2673",
+  "size_bytes": 532556,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    39,
+    768,
+    755
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "title": {
+    "zh-CN": "红海摩卡雕花长嘴铜咖啡壶、红果铁焙盘与青花咖啡杯",
+    "en-US": "Ornate Brass Mocha Coffee Pot, Coffee Cherry Branch, Iron Bean Roaster & Porcelain Cup"
+  },
+  "visual_meaning": "咖啡跨海传播与现代公共时间：表现从红海摩卡港烘焙咖啡豆到欧陆“便士大学”咖啡馆唤醒现代理性作息",
+  "must_not_imply": "饮品文化与社会史剪纸示意，不构成咖啡因摄入医学建议",
+  "tags": [
+    "coffee",
+    "mocha_pot",
+    "penny_university",
+    "public_sphere",
+    "modern_time",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/13082119ae5292b46cd4fb7c47ae0231971d4da213eed001d0f22075eeee2673.webp",
+  "qa_board_path": "qa/boards/mocha_coffee_pot_roaster_cup_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "asset_kind": "composite_platter",
+  "reuse_policy": "exact_source_episode_only"
+}

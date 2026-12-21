@@ -1,0 +1,58 @@
+{
+  "asset_id": "loki_snorri_edda_christian_his_2585_revealed_state",
+  "revision": "f07e0fe56270bb7d73f6",
+  "sha256": "f07e0fe56270bb7d73f650f76e2f99291516eb44641eedf4f784e48a0c2d094a",
+  "size_bytes": 205264,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    758,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "morph_pair_member",
+  "reuse_policy": "paired_morph",
+  "title": {
+    "zh-CN": "十三世纪冰岛学者斯诺里笔下的捣蛋神黑化史（物证揭示态）",
+    "en-US": "Loki Snorri Edda Christian Historiography Reshape (Revealed Evidence State)"
+  },
+  "visual_meaning": "十三世纪冰岛学者斯诺里笔下的捣蛋神黑化史（物证揭示态）（1:1 锁轮廓叠化揭示态剪纸）",
+  "must_not_imply": "科普戏剧化双态叠化剪纸示意",
+  "tags": [
+    "loki",
+    "snorri",
+    "edda",
+    "christian",
+    "historiography",
+    "reshape",
+    "洛基真是北欧版撒",
+    "旦吗",
+    "十三世纪冰岛学者",
+    "斯诺里笔下的捣蛋",
+    "神黑化史",
+    "papercut_theatre",
+    "morph_pair"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "pair_id": "loki_snorri_edda_christian_his_2585_reveal_morph",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      }
+    }
+  },
+  "payload_path": "payloads/f07e0fe56270bb7d73f650f76e2f99291516eb44641eedf4f784e48a0c2d094a.webp",
+  "qa_board_path": "qa/boards/loki_snorri_edda_christian_his_2585_revealed_state_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

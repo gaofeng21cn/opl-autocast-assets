@@ -1,0 +1,60 @@
+{
+  "asset_id": "black_death_labor_scarcity_feu_41e6_articulated_rig_v1",
+  "revision": "af4c4a4b32f02b80d68d",
+  "sha256": "af4c4a4b32f02b80d68d6d3fbf45ac125b85f0da6639cf0853dc97c993443e54",
+  "size_bytes": 60960,
+  "width": 686,
+  "height": 441,
+  "alpha_bounds": [
+    20,
+    20,
+    666,
+    421
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "articulated_rig",
+  "reuse_policy": "composable_rig",
+  "title": {
+    "zh-CN": "黑死病带走三分之一人口之后可动纸艺机关骨架",
+    "en-US": "Black Death Labor Scarcity Feudalism Collapse Articulated Mechanism Rig"
+  },
+  "visual_meaning": "黑死病带走三分之一人口之后（多部件分层卡纸骨骼可动组件）",
+  "must_not_imply": "科普戏剧化纸艺可动机关示意，非工程施工图纸",
+  "tags": [
+    "black",
+    "death",
+    "labor",
+    "scarcity",
+    "feudalism",
+    "collapse",
+    "黑死病带走三分之",
+    "一人口之后",
+    "劳动力稀缺如何意",
+    "外瓦解欧洲千年农",
+    "奴制",
+    "papercut_theatre",
+    "articulated_rig",
+    "mechanism_rig"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "rig_path": "entries/black_death_labor_scarcity_feu_41e6_articulated_rig_v1/af4c4a4b32f02b80d68d/rig.json",
+    "pose_board_path": "qa/rigs/black_death_labor_scarcity_feu_41e6_articulated_rig_v1_poses.jpg",
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.94
+      }
+    }
+  },
+  "payload_path": "payloads/af4c4a4b32f02b80d68d6d3fbf45ac125b85f0da6639cf0853dc97c993443e54.webp",
+  "qa_board_path": "qa/boards/black_death_labor_scarcity_feu_41e6_articulated_rig_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
