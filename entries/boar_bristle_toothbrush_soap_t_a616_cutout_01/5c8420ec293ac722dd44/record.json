@@ -58,5 +58,6 @@
   "payload_path": "payloads/5c8420ec293ac722dd4413577e93a36576ecc94563f1a053dca34c951b9c1c46.webp",
   "qa_board_path": "qa/boards/boar_bristle_toothbrush_soap_t_a616_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/boar_bristle_toothbrush_soap_t_a616_cutout_01/5c8420ec293ac722dd44/record.json"
 }

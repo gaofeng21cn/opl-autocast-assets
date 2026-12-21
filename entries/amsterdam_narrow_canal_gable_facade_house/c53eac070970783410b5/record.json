@@ -57,5 +57,6 @@
   "payload_path": "payloads/c53eac070970783410b5738224d7820d7ef380d5bfb3bccdcd7ca9e1f38c1be1.webp",
   "qa_board_path": "qa/boards/amsterdam_narrow_canal_gable_facade_house_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/amsterdam_narrow_canal_gable_facade_house/c53eac070970783410b5/record.json"
 }

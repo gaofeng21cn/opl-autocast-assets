@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/khaki_trench_coat_camouflage_helmet_binoculars/7f5c7292890125b7eb20/record.json"
 }

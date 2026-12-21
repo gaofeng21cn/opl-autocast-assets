@@ -47,5 +47,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "atomic_cutout",
-  "reuse_policy": "universal_atomic"
+  "reuse_policy": "universal_atomic",
+  "entry_path": "entries/apollo_golden_lyre_sun/b819cf3e5a9037bc2c72/record.json"
 }

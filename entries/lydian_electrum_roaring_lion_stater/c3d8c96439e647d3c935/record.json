@@ -54,5 +54,6 @@
   "payload_path": "payloads/c3d8c96439e647d3c935e11f0d65cde26acef6ac99dd09fb9620899d9bc2dea6.webp",
   "qa_board_path": "qa/boards/lydian_electrum_roaring_lion_stater_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/lydian_electrum_roaring_lion_stater/c3d8c96439e647d3c935/record.json"
 }

@@ -53,5 +53,6 @@
   "payload_path": "payloads/340ed6eb805c445b136fbfe04223c7b5c199f6f123179dab7210d5f7a4d94910.webp",
   "qa_board_path": "qa/boards/homer_wine_dark_sea_color_evol_a18b_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/homer_wine_dark_sea_color_evol_a18b_revealed_state/340ed6eb805c445b136f/record.json"
 }

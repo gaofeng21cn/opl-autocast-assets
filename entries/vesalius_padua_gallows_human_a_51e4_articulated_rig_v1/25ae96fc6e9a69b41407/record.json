@@ -56,5 +56,6 @@
   "payload_path": "payloads/25ae96fc6e9a69b4140720a42cfb5661b515deacbb81f62b21b3251b2ee941c5.webp",
   "qa_board_path": "qa/boards/vesalius_padua_gallows_human_a_51e4_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/vesalius_padua_gallows_human_a_51e4_articulated_rig_v1/25ae96fc6e9a69b41407/record.json"
 }

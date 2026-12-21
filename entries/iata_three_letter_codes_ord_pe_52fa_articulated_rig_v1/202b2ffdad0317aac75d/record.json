@@ -55,5 +55,6 @@
   "payload_path": "payloads/202b2ffdad0317aac75df5b6bf637b01af7e20380fedbad68cb05ecf3bf75676.webp",
   "qa_board_path": "qa/boards/iata_three_letter_codes_ord_pe_52fa_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/iata_three_letter_codes_ord_pe_52fa_articulated_rig_v1/202b2ffdad0317aac75d/record.json"
 }

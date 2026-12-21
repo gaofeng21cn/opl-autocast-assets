@@ -56,5 +56,6 @@
   "payload_path": "payloads/0a35f277accf992701197468b982562670ff36d61b93845ca5d3e9d42c5398f4.webp",
   "qa_board_path": "qa/boards/malabar_black_peppercorn_vine_cluster_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/malabar_black_peppercorn_vine_cluster/0a35f277accf99270119/record.json"
 }

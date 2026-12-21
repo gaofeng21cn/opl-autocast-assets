@@ -55,5 +55,6 @@
   "payload_path": "payloads/67108eb0d7c29907132bd0d8e389ef605651d8955b0937a8ca1ede068aefc3b4.webp",
   "qa_board_path": "qa/boards/arctic_sea_ice_inuktitut_snow_knife_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/arctic_sea_ice_inuktitut_snow_knife/67108eb0d7c29907132b/record.json"
 }

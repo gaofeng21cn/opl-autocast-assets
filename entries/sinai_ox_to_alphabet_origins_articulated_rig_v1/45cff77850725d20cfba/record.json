@@ -52,5 +52,6 @@
   "payload_path": "payloads/45cff77850725d20cfbaaec1ee69528c6e49c5eb6de5cee9c030dc44210a743f.webp",
   "qa_board_path": "qa/boards/sinai_ox_to_alphabet_origins_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sinai_ox_to_alphabet_origins_articulated_rig_v1/45cff77850725d20cfba/record.json"
 }

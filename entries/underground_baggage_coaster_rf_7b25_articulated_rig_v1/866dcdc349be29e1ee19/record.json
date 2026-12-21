@@ -56,5 +56,6 @@
   "payload_path": "payloads/866dcdc349be29e1ee193d06ff14bea29d3cef0909e65dc4752fd8e5ceb78978.webp",
   "qa_board_path": "qa/boards/underground_baggage_coaster_rf_7b25_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/underground_baggage_coaster_rf_7b25_articulated_rig_v1/866dcdc349be29e1ee19/record.json"
 }

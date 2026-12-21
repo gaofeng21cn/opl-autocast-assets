@@ -61,5 +61,6 @@
   "payload_path": "payloads/016724543072791846b2d1498c75d4c88bc555a36b15944db2d87b5d0c98b035.webp",
   "qa_board_path": "qa/boards/cesar_ritz_ensuite_bathroom_gr_2c96_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cesar_ritz_ensuite_bathroom_gr_2c96_cutout_01/016724543072791846b2/record.json"
 }

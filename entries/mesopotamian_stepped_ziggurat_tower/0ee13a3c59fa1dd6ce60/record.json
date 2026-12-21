@@ -56,5 +56,6 @@
   "payload_path": "payloads/0ee13a3c59fa1dd6ce60f5872d699b71d609b901d605ccca9104dc89e909f0d7.webp",
   "qa_board_path": "qa/boards/mesopotamian_stepped_ziggurat_tower_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mesopotamian_stepped_ziggurat_tower/0ee13a3c59fa1dd6ce60/record.json"
 }

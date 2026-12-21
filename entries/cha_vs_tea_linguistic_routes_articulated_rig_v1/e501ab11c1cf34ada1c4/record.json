@@ -53,5 +53,6 @@
   "payload_path": "payloads/e501ab11c1cf34ada1c4c4f86c69a77853f5fbc2e9f5268d9e58da0350d7f74e.webp",
   "qa_board_path": "qa/boards/cha_vs_tea_linguistic_routes_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cha_vs_tea_linguistic_routes_articulated_rig_v1/e501ab11c1cf34ada1c4/record.json"
 }

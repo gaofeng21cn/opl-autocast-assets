@@ -60,5 +60,6 @@
   "payload_path": "payloads/62a18aaa5681a9e0f973e73f04e8aaf14129cd67ffb721487e3be9da8821ab5e.webp",
   "qa_board_path": "qa/boards/jacquard_drawloom_shuttle_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/jacquard_drawloom_shuttle_rig_v1/62a18aaa5681a9e0f973/record.json"
 }

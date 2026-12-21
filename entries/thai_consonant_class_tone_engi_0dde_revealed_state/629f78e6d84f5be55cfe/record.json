@@ -56,5 +56,6 @@
   "payload_path": "payloads/629f78e6d84f5be55cfea31ca6bed183073f34a8bf869ab55cdb1c770a9a3c3b.webp",
   "qa_board_path": "qa/boards/thai_consonant_class_tone_engi_0dde_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/thai_consonant_class_tone_engi_0dde_revealed_state/629f78e6d84f5be55cfe/record.json"
 }

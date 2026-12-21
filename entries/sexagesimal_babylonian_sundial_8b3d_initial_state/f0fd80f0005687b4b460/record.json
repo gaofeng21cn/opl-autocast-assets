@@ -53,5 +53,6 @@
   "payload_path": "payloads/f0fd80f0005687b4b460db4d9c4adc15b3df8b93b964524265721b7504a16881.webp",
   "qa_board_path": "qa/boards/sexagesimal_babylonian_sundial_8b3d_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sexagesimal_babylonian_sundial_8b3d_initial_state/f0fd80f0005687b4b460/record.json"
 }

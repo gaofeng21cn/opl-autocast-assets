@@ -53,5 +53,6 @@
   "payload_path": "payloads/9ff2e6876f0659a3c46968b545b77007df460f01c8f582e1ad2f767053b867c6.webp",
   "qa_board_path": "qa/boards/otzi_alpine_copper_axe_peat_bog_cap_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/otzi_alpine_copper_axe_peat_bog_cap/9ff2e6876f0659a3c469/record.json"
 }

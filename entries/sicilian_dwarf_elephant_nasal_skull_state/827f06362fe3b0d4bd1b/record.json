@@ -52,5 +52,6 @@
   "payload_path": "payloads/827f06362fe3b0d4bd1b0d63ee97a36ff821e475f3cc9f51c8493c662a5598a5.webp",
   "qa_board_path": "qa/boards/sicilian_dwarf_elephant_nasal_skull_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sicilian_dwarf_elephant_nasal_skull_state/827f06362fe3b0d4bd1b/record.json"
 }

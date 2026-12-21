@@ -51,5 +51,6 @@
   "payload_path": "payloads/fdb8ab36ace62f0292328478a11b904ae35d58e7290cdfc30ffd2155c36e8f0d.webp",
   "qa_board_path": "qa/boards/prometheus_sacrifice_medusa_ap_9e13_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/prometheus_sacrifice_medusa_ap_9e13_revealed_state/fdb8ab36ace62f029232/record.json"
 }

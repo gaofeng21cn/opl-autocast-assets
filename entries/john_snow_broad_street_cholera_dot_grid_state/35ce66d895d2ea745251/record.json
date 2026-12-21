@@ -55,5 +55,6 @@
   "payload_path": "payloads/35ce66d895d2ea7452512785c1421aa04a3dcb66848f8f99a540ca357d8affe3.webp",
   "qa_board_path": "qa/boards/john_snow_broad_street_cholera_dot_grid_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/john_snow_broad_street_cholera_dot_grid_state/35ce66d895d2ea745251/record.json"
 }

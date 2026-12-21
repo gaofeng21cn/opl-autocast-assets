@@ -1,0 +1,60 @@
+{
+  "asset_id": "manila_acapulco_galleon_polyglot_port_compass_ledger",
+  "revision": "b96324acf600dbc0fd4d",
+  "sha256": "b96324acf600dbc0fd4d3ad896e85f1ee4ca715480af9e197d887a6cc3d31bef",
+  "size_bytes": 469762,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    68,
+    28,
+    725,
+    766
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "马尼拉大帆船、风玫瑰航海罗盘与多语港口火漆通关货单",
+    "en-US": "Manila-Acapulco Galleon, Wind-Rose Mariner Compass & Polyglot Port Wax-Sealed Cargo Ledger"
+  },
+  "visual_meaning": "大航海跨三大洋港口语言接触网络：表现卡拉维尔与马尼拉大帆船串联伊比利亚、阿拉伯、南亚与南岛航海贸易借词链",
+  "must_not_imply": "跨洋航海贸易词源接触立体剪纸示意，羊皮账页线条与火漆章为装饰性符号而非特定历史契约原件",
+  "tags": [
+    "manila_galleon",
+    "maritime_loanwords",
+    "wind_rose_compass",
+    "port_contact_lexicon",
+    "transoceanic_trade",
+    "马尼拉大帆船",
+    "航海罗盘账册",
+    "跨洋海词",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/b96324acf600dbc0fd4d3ad896e85f1ee4ca715480af9e197d887a6cc3d31bef.webp",
+  "qa_board_path": "qa/boards/manila_acapulco_galleon_polyglot_port_compass_ledger_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/manila_acapulco_galleon_polyglot_port_compass_ledger/b96324acf600dbc0fd4d/record.json"
+}

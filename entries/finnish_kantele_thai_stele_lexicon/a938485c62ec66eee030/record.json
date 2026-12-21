@@ -55,5 +55,6 @@
   "payload_path": "payloads/a938485c62ec66eee03049875ae6d9b94110e772dd08d5ececda1553144c5144.webp",
   "qa_board_path": "qa/boards/finnish_kantele_thai_stele_lexicon_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/finnish_kantele_thai_stele_lexicon/a938485c62ec66eee030/record.json"
 }

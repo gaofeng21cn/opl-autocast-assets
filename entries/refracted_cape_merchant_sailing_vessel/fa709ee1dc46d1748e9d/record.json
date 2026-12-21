@@ -53,5 +53,6 @@
   "payload_path": "payloads/fa709ee1dc46d1748e9d936a383a040dbfcbcf0ff0059daa7992280ea273067a.webp",
   "qa_board_path": "qa/boards/refracted_cape_merchant_sailing_vessel_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/refracted_cape_merchant_sailing_vessel/fa709ee1dc46d1748e9d/record.json"
 }

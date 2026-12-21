@@ -52,5 +52,6 @@
   "payload_path": "payloads/18cedad532a6da01e8a5dc1778267f23adffed819fb43c2f654d3926c27b13b3.webp",
   "qa_board_path": "qa/boards/tea_horse_road_brick_tea_carav_b68f_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/tea_horse_road_brick_tea_carav_b68f_revealed_state/18cedad532a6da01e8a5/record.json"
 }

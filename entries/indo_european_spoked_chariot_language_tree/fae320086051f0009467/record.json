@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/indo_european_spoked_chariot_language_tree/fae320086051f0009467/record.json"
 }

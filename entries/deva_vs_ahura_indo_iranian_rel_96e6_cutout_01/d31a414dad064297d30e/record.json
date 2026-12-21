@@ -59,5 +59,6 @@
   "payload_path": "payloads/d31a414dad064297d30e1c1b8b607dc839f1127f7f0f279125af6f9083fdf054.webp",
   "qa_board_path": "qa/boards/deva_vs_ahura_indo_iranian_rel_96e6_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/deva_vs_ahura_indo_iranian_rel_96e6_cutout_01/d31a414dad064297d30e/record.json"
 }

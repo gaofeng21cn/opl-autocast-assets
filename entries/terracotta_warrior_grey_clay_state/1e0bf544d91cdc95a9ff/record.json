@@ -52,5 +52,6 @@
   "payload_path": "payloads/1e0bf544d91cdc95a9ff79230c535220016ca3bb26610731b327f11b0b4ff76e.webp",
   "qa_board_path": "qa/boards/terracotta_warrior_grey_clay_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/terracotta_warrior_grey_clay_state/1e0bf544d91cdc95a9ff/record.json"
 }

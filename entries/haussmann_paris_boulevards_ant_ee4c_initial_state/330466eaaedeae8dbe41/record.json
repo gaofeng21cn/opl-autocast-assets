@@ -54,5 +54,6 @@
   "payload_path": "payloads/330466eaaedeae8dbe41f2ee6cb0c24a97ded946876a4bfe8952d57577d265eb.webp",
   "qa_board_path": "qa/boards/haussmann_paris_boulevards_ant_ee4c_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/haussmann_paris_boulevards_ant_ee4c_initial_state/330466eaaedeae8dbe41/record.json"
 }

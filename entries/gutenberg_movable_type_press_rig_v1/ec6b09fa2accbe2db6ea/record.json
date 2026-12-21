@@ -58,5 +58,6 @@
   "payload_path": "payloads/ec6b09fa2accbe2db6eafb4e7b364aa566a6c8df2742dc6e77a35fc80082d124.webp",
   "qa_board_path": "qa/boards/gutenberg_movable_type_press_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/gutenberg_movable_type_press_rig_v1/ec6b09fa2accbe2db6ea/record.json"
 }

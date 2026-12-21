@@ -53,5 +53,6 @@
   "payload_path": "payloads/80037a99b3b0e20b43a649fc633f6065d2b4c1dcf415cf395745add95b76e3be.webp",
   "qa_board_path": "qa/boards/thunderbolts_meteoritic_iron_t_03fa_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/thunderbolts_meteoritic_iron_t_03fa_revealed_state/80037a99b3b0e20b43a6/record.json"
 }

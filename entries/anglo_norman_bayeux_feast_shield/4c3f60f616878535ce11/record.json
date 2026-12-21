@@ -54,5 +54,6 @@
   "payload_path": "payloads/4c3f60f616878535ce11db9d2b2d7ec09b9f3f13c7e672baa732ee841a56cdd9.webp",
   "qa_board_path": "qa/boards/anglo_norman_bayeux_feast_shield_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/anglo_norman_bayeux_feast_shield/4c3f60f616878535ce11/record.json"
 }

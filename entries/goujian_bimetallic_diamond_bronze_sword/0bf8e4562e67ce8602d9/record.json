@@ -55,5 +55,6 @@
   "payload_path": "payloads/0bf8e4562e67ce8602d9b4f83102053e1e92491cb410fb84f0c68fc2457070f7.webp",
   "qa_board_path": "qa/boards/goujian_bimetallic_diamond_bronze_sword_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/goujian_bimetallic_diamond_bronze_sword/0bf8e4562e67ce8602d9/record.json"
 }

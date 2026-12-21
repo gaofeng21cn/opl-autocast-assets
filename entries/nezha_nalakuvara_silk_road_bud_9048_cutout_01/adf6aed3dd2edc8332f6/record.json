@@ -59,5 +59,6 @@
   "payload_path": "payloads/adf6aed3dd2edc8332f68a8a9e53bd6c43f4925761a7cbeef4fe1756f2d649fb.webp",
   "qa_board_path": "qa/boards/nezha_nalakuvara_silk_road_bud_9048_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/nezha_nalakuvara_silk_road_bud_9048_cutout_01/adf6aed3dd2edc8332f6/record.json"
 }

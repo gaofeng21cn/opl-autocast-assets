@@ -60,5 +60,6 @@
   "payload_path": "payloads/0a543fc442d2d78c516f4b5eb2a793dc9e4cc852ab93046dd6e68e62f2af3eec.webp",
   "qa_board_path": "qa/boards/vienna_convention_diplomatic_p_a07d_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/vienna_convention_diplomatic_p_a07d_cutout_01/0a543fc442d2d78c516f/record.json"
 }

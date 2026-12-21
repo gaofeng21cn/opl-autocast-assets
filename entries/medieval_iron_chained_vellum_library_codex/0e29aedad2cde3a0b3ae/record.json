@@ -55,5 +55,6 @@
   "payload_path": "payloads/0e29aedad2cde3a0b3aeddff796e2fd367d23fda7f45811b67e8e555cb4090be.webp",
   "qa_board_path": "qa/boards/medieval_iron_chained_vellum_library_codex_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/medieval_iron_chained_vellum_library_codex/0e29aedad2cde3a0b3ae/record.json"
 }

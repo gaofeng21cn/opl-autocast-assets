@@ -53,5 +53,6 @@
   "payload_path": "payloads/377b26da0f47c9dc5fd7123266e0ce06e513abc15c169c3ba960ab7bad4b7dbe.webp",
   "qa_board_path": "qa/boards/inverted_fata_morgana_phantom_ship_mirage_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/inverted_fata_morgana_phantom_ship_mirage/377b26da0f47c9dc5fd7/record.json"
 }

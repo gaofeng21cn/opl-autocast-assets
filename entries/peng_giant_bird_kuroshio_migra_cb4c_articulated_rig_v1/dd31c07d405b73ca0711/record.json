@@ -57,5 +57,6 @@
   "payload_path": "payloads/dd31c07d405b73ca0711a95890d75b219d731965ce582f0ac4cda307ad6e84f9.webp",
   "qa_board_path": "qa/boards/peng_giant_bird_kuroshio_migra_cb4c_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/peng_giant_bird_kuroshio_migra_cb4c_articulated_rig_v1/dd31c07d405b73ca0711/record.json"
 }

@@ -58,5 +58,6 @@
   "payload_path": "payloads/cfd59945085d6e0aca094e0ec3292bea887a478a6e18d60dadfd52c9781c0609.webp",
   "qa_board_path": "qa/boards/marie_tharp_ocean_floor_rift_m_969f_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/marie_tharp_ocean_floor_rift_m_969f_articulated_rig_v1/cfd59945085d6e0aca09/record.json"
 }

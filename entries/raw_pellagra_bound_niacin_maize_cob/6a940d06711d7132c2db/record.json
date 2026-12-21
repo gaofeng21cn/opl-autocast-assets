@@ -56,5 +56,6 @@
   "payload_path": "payloads/6a940d06711d7132c2db42f50fd5d3632439a834f9ce05ffe387883f395ac039.webp",
   "qa_board_path": "qa/boards/raw_pellagra_bound_niacin_maize_cob_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/raw_pellagra_bound_niacin_maize_cob/6a940d06711d7132c2db/record.json"
 }

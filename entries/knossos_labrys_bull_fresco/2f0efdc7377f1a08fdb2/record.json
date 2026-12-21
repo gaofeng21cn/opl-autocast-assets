@@ -48,5 +48,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/knossos_labrys_bull_fresco/2f0efdc7377f1a08fdb2/record.json"
 }

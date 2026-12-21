@@ -54,5 +54,6 @@
   "payload_path": "payloads/2c70b47944c1d660d07f4a7958070fce677d19fe4d962f23c468a4c9fae04266.webp",
   "qa_board_path": "qa/boards/baal_zebul_to_beelzebub_ugarit_3acc_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/baal_zebul_to_beelzebub_ugarit_3acc_initial_state/2c70b47944c1d660d07f/record.json"
 }

@@ -55,5 +55,6 @@
   "payload_path": "payloads/3e6145205e04285230a3104bbf9b7d9a4226eef05754dbdedd5ad75522b87fe2.webp",
   "qa_board_path": "qa/boards/sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sexagesimal_babylonian_sundial_8b3d_articulated_rig_v1/3e6145205e04285230a3/record.json"
 }

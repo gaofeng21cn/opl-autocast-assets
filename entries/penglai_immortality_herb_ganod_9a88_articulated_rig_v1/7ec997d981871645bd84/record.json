@@ -55,5 +55,6 @@
   "payload_path": "payloads/7ec997d981871645bd845b3d9b6ffe3fade822415a835d112fd47c1c86c0dcf2.webp",
   "qa_board_path": "qa/boards/penglai_immortality_herb_ganod_9a88_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/penglai_immortality_herb_ganod_9a88_articulated_rig_v1/7ec997d981871645bd84/record.json"
 }

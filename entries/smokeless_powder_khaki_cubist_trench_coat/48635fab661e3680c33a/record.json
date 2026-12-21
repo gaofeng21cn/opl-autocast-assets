@@ -54,5 +54,6 @@
   "payload_path": "payloads/48635fab661e3680c33ad1b1480c1c1058fa46135415777c6077ebc209da9bd5.webp",
   "qa_board_path": "qa/boards/smokeless_powder_khaki_cubist_trench_coat_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/smokeless_powder_khaki_cubist_trench_coat/48635fab661e3680c33a/record.json"
 }

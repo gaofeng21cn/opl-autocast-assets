@@ -56,5 +56,6 @@
   "payload_path": "payloads/d8bd11d9836b849bdd097c7f22e8984567147b8749aea7b37968d81d535b1e2c.webp",
   "qa_board_path": "qa/boards/phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/phoenix_cinnamon_nest_arabian__cd29_articulated_rig_v1/d8bd11d9836b849bdd09/record.json"
 }

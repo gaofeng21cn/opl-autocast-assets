@@ -57,5 +57,6 @@
   "payload_path": "payloads/0147cc8637eb8680e3119e4407e39e400c57e92517d5f4e966a50053cb2b1d8a.webp",
   "qa_board_path": "qa/boards/mount_tai_fengdu_ghost_city_bu_f6d1_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mount_tai_fengdu_ghost_city_bu_f6d1_articulated_rig_v1/0147cc8637eb8680e311/record.json"
 }

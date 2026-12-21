@@ -54,5 +54,6 @@
   "payload_path": "payloads/07088d23b9219b9f9ca07a6f7988c145d231e3a8dd7ade07b6edff56c2fb8556.webp",
   "qa_board_path": "qa/boards/seven_sisters_pleiades_100k_ye_a14b_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/seven_sisters_pleiades_100k_ye_a14b_initial_state/07088d23b9219b9f9ca0/record.json"
 }

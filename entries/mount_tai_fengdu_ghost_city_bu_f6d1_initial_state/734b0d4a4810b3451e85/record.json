@@ -55,5 +55,6 @@
   "payload_path": "payloads/734b0d4a4810b3451e8519e5123f3b6402956aa5b23797e4f0f9ff987231d40d.webp",
   "qa_board_path": "qa/boards/mount_tai_fengdu_ghost_city_bu_f6d1_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mount_tai_fengdu_ghost_city_bu_f6d1_initial_state/734b0d4a4810b3451e85/record.json"
 }

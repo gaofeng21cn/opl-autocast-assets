@@ -55,5 +55,6 @@
   "payload_path": "payloads/0cd09ae9087202b0b4cdfc8baf73698ca8ef5f7f01b0b9e95cb1f8c58fc692e9.webp",
   "qa_board_path": "qa/boards/xiwangmu_tiger_teeth_jade_rout_5293_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/xiwangmu_tiger_teeth_jade_rout_5293_articulated_rig_v1/0cd09ae9087202b0b4cd/record.json"
 }

@@ -54,5 +54,6 @@
   "payload_path": "payloads/fa24dc68121c50c3d7fc91527424240eeadde2ea73182631f6b69870ad244b14.webp",
   "qa_board_path": "qa/boards/hierapolis_plutonium_hades_gat_2cfe_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/hierapolis_plutonium_hades_gat_2cfe_initial_state/fa24dc68121c50c3d7fc/record.json"
 }

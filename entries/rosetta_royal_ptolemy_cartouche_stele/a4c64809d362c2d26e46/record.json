@@ -53,5 +53,6 @@
   "payload_path": "payloads/a4c64809d362c2d26e46eaf697b4e43f3704ef628cfa06a751adfd1dbb992ef7.webp",
   "qa_board_path": "qa/boards/rosetta_royal_ptolemy_cartouche_stele_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/rosetta_royal_ptolemy_cartouche_stele/a4c64809d362c2d26e46/record.json"
 }

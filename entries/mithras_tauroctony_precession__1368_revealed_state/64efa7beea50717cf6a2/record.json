@@ -53,5 +53,6 @@
   "payload_path": "payloads/64efa7beea50717cf6a2e37a5c60a22f69fa86eda916f2223a52f03e7a1d26ea.webp",
   "qa_board_path": "qa/boards/mithras_tauroctony_precession__1368_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mithras_tauroctony_precession__1368_revealed_state/64efa7beea50717cf6a2/record.json"
 }

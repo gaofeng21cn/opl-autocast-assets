@@ -54,5 +54,6 @@
   "payload_path": "payloads/bf4ee3fe52d1147d2462a9a31637518dd75a87d2d34855793288928040c1cd36.webp",
   "qa_board_path": "qa/boards/aztec_frothy_chili_cacao_terracotta_jar_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/aztec_frothy_chili_cacao_terracotta_jar/bf4ee3fe52d1147d2462/record.json"
 }

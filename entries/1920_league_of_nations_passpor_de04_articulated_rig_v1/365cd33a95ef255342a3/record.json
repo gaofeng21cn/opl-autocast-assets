@@ -57,5 +57,6 @@
   "payload_path": "payloads/365cd33a95ef255342a3e53ee90fed3f3852b4bca47585d5620d4ecdbaa7ab94.webp",
   "qa_board_path": "qa/boards/1920_league_of_nations_passpor_de04_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/1920_league_of_nations_passpor_de04_articulated_rig_v1/365cd33a95ef255342a3/record.json"
 }

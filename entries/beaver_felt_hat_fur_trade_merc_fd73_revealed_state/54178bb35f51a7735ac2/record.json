@@ -54,5 +54,6 @@
   "payload_path": "payloads/54178bb35f51a7735ac22507adbeaa474e01f81f0e1cd69df5b522efa0ae4355.webp",
   "qa_board_path": "qa/boards/beaver_felt_hat_fur_trade_merc_fd73_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/beaver_felt_hat_fur_trade_merc_fd73_revealed_state/54178bb35f51a7735ac2/record.json"
 }

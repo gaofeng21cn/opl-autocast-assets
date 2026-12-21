@@ -52,5 +52,6 @@
   "payload_path": "payloads/c3854b72c014594245ad7b700393b6577d0045b999aeccaff0ac08af07b3e19c.webp",
   "qa_board_path": "qa/boards/gonggong_buzhou_mountain_terra_7160_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/gonggong_buzhou_mountain_terra_7160_initial_state/c3854b72c014594245ad/record.json"
 }

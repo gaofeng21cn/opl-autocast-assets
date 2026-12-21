@@ -52,5 +52,6 @@
   "payload_path": "payloads/ac575db5d055b92d04a0e49edfa7d0bde3f06271799cbe007a0025b57a6b2e68.webp",
   "qa_board_path": "qa/boards/pleistocene_dragon_bone_fossil_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pleistocene_dragon_bone_fossil_state/ac575db5d055b92d04a0/record.json"
 }

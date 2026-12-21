@@ -53,5 +53,6 @@
   "payload_path": "payloads/4ea9d0f42ac7eaad8fbc4dccb3b8660bb905ae5acfb5e16cc297a8ec326b71b4.webp",
   "qa_board_path": "qa/boards/soy_sauce_koji_mold_east_asian_c729_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/soy_sauce_koji_mold_east_asian_c729_revealed_state/4ea9d0f42ac7eaad8fbc/record.json"
 }

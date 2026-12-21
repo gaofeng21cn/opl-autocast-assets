@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/prickly_pear_cochineal_crimson_coat_mortar/1ab6b56cb2389affb355/record.json"
 }

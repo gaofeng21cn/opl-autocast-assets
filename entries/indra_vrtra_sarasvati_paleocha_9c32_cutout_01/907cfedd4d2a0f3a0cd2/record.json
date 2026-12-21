@@ -59,5 +59,6 @@
   "payload_path": "payloads/907cfedd4d2a0f3a0cd24dbc41c9c8b16f3d8851227bcb4ef62bfe3b5d32ac52.webp",
   "qa_board_path": "qa/boards/indra_vrtra_sarasvati_paleocha_9c32_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/indra_vrtra_sarasvati_paleocha_9c32_cutout_01/907cfedd4d2a0f3a0cd2/record.json"
 }

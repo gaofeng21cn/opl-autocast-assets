@@ -55,5 +55,6 @@
   "payload_path": "payloads/2208b5a831432e919f88de9ea41d544db30f3fd910437bedc0517e3a6df8cd3f.webp",
   "qa_board_path": "qa/boards/medieval_vampire_burials_sickl_b90b_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/medieval_vampire_burials_sickl_b90b_initial_state/2208b5a831432e919f88/record.json"
 }

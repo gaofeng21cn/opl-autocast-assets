@@ -50,5 +50,6 @@
   "payload_path": "payloads/4a44a4486f97f12b97c36251c8854b4839149efcf91577b94c0a479a578f308d.webp",
   "qa_board_path": "qa/boards/lycurgus_dichroic_cup_ruby_backlit_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/lycurgus_dichroic_cup_ruby_backlit/4a44a4486f97f12b97c3/record.json"
 }

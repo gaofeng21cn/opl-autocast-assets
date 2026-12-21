@@ -53,5 +53,6 @@
   "payload_path": "payloads/a3b334f30eccbb9322bb541f4cc8825e2676af4d1658c5a2abe3afce86670476.webp",
   "qa_board_path": "qa/boards/proto_sinaitic_horned_ox_alep_glyph_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/proto_sinaitic_horned_ox_alep_glyph/a3b334f30eccbb9322bb/record.json"
 }

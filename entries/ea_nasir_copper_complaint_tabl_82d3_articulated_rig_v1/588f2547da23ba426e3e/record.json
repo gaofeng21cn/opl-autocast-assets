@@ -54,5 +54,6 @@
   "payload_path": "payloads/588f2547da23ba426e3e8a034f6e7e79dd5d367f7fdabc4787dff640f00e1593.webp",
   "qa_board_path": "qa/boards/ea_nasir_copper_complaint_tabl_82d3_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/ea_nasir_copper_complaint_tabl_82d3_articulated_rig_v1/588f2547da23ba426e3e/record.json"
 }

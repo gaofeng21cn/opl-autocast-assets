@@ -56,5 +56,6 @@
   "payload_path": "payloads/eb9a44252306d177f6a976cc76653ba3e07af6ce1f36545f7685855e770a728c.webp",
   "qa_board_path": "qa/boards/strait_of_messina_dugong_seagrass_bioluminescence_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/strait_of_messina_dugong_seagrass_bioluminescence/eb9a44252306d177f6a9/record.json"
 }

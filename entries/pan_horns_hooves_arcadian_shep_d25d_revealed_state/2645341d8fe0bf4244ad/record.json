@@ -56,5 +56,6 @@
   "payload_path": "payloads/2645341d8fe0bf4244adafd8521aa39f55fe8439483ceffa3679794ce53bee33.webp",
   "qa_board_path": "qa/boards/pan_horns_hooves_arcadian_shep_d25d_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pan_horns_hooves_arcadian_shep_d25d_revealed_state/2645341d8fe0bf4244ad/record.json"
 }

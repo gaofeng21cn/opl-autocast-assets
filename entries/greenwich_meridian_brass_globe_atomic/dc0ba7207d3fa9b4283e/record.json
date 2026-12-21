@@ -55,5 +55,6 @@
   "payload_path": "payloads/dc0ba7207d3fa9b4283e97638cb9d9cecfc3f8450a72b1dc7c05f960eb8838c4.webp",
   "qa_board_path": "qa/boards/greenwich_meridian_brass_globe_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/greenwich_meridian_brass_globe_atomic/dc0ba7207d3fa9b4283e/record.json"
 }

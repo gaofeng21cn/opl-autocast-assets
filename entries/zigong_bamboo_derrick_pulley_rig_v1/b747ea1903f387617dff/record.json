@@ -59,5 +59,6 @@
   "payload_path": "payloads/b747ea1903f387617dffd9bafa5906937b9d4fbc30f94170e1c2cda1e01faa5e.webp",
   "qa_board_path": "qa/boards/zigong_bamboo_derrick_pulley_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/zigong_bamboo_derrick_pulley_rig_v1/b747ea1903f387617dff/record.json"
 }

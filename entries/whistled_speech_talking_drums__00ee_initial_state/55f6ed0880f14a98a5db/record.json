@@ -52,5 +52,6 @@
   "payload_path": "payloads/55f6ed0880f14a98a5db216d24b2dd496dadc1426f3457a1bd32a893d2005b38.webp",
   "qa_board_path": "qa/boards/whistled_speech_talking_drums__00ee_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/whistled_speech_talking_drums__00ee_initial_state/55f6ed0880f14a98a5db/record.json"
 }

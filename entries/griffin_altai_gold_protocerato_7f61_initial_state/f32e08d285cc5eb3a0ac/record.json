@@ -52,5 +52,6 @@
   "payload_path": "payloads/f32e08d285cc5eb3a0acab6d83100a3ac6685da5aad47f0426c4a7cff8d3941b.webp",
   "qa_board_path": "qa/boards/griffin_altai_gold_protocerato_7f61_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/griffin_altai_gold_protocerato_7f61_initial_state/f32e08d285cc5eb3a0ac/record.json"
 }

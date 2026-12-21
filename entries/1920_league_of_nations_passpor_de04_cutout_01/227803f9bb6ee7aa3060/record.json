@@ -61,5 +61,6 @@
   "payload_path": "payloads/227803f9bb6ee7aa3060c59c7a3db6aebef853a110896a937334f4bff56b51c3.webp",
   "qa_board_path": "qa/boards/1920_league_of_nations_passpor_de04_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/1920_league_of_nations_passpor_de04_cutout_01/227803f9bb6ee7aa3060/record.json"
 }

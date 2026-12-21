@@ -60,5 +60,6 @@
   "payload_path": "payloads/13dabf1ab6e344cb86fb4fb03507f708ff7d674965b5aa871d60a08cb72a1df1.webp",
   "qa_board_path": "qa/boards/black_death_labor_scarcity_feu_41e6_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/black_death_labor_scarcity_feu_41e6_cutout_01/13dabf1ab6e344cb86fb/record.json"
 }

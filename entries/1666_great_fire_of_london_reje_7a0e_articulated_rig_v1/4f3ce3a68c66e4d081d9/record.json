@@ -56,5 +56,6 @@
   "payload_path": "payloads/4f3ce3a68c66e4d081d943e3685a0cee2a403c9ee5cc70524ed8f43722c6ffc0.webp",
   "qa_board_path": "qa/boards/1666_great_fire_of_london_reje_7a0e_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/1666_great_fire_of_london_reje_7a0e_articulated_rig_v1/4f3ce3a68c66e4d081d9/record.json"
 }

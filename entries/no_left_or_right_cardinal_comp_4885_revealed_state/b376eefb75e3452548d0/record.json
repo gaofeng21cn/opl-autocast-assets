@@ -51,5 +51,6 @@
   "payload_path": "payloads/b376eefb75e3452548d0a37cecc5c4faf5fd2ce57185aa5a35d1613791ca7d6e.webp",
   "qa_board_path": "qa/boards/no_left_or_right_cardinal_comp_4885_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/no_left_or_right_cardinal_comp_4885_revealed_state/b376eefb75e3452548d0/record.json"
 }

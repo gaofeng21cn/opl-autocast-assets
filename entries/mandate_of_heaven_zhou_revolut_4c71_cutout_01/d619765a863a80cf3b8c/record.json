@@ -60,5 +60,6 @@
   "payload_path": "payloads/d619765a863a80cf3b8c0698ea6046f07265b807733bc7e4ce09584420d1be22.webp",
   "qa_board_path": "qa/boards/mandate_of_heaven_zhou_revolut_4c71_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mandate_of_heaven_zhou_revolut_4c71_cutout_01/d619765a863a80cf3b8c/record.json"
 }

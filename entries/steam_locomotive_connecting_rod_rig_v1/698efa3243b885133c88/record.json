@@ -56,5 +56,6 @@
   "payload_path": "payloads/698efa3243b885133c888e49dbe9e960d0f58a2bcc5ac0d53a42abea233b4bc6.webp",
   "qa_board_path": "qa/boards/steam_locomotive_connecting_rod_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/steam_locomotive_connecting_rod_rig_v1/698efa3243b885133c88/record.json"
 }

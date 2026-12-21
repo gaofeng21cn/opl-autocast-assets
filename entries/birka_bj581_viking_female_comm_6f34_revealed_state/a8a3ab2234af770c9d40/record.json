@@ -55,5 +55,6 @@
   "payload_path": "payloads/a8a3ab2234af770c9d4030f75b994c9413c531d137bea735732d57dbce189c67.webp",
   "qa_board_path": "qa/boards/birka_bj581_viking_female_comm_6f34_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/birka_bj581_viking_female_comm_6f34_revealed_state/a8a3ab2234af770c9d40/record.json"
 }

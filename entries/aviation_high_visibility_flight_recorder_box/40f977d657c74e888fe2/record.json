@@ -53,5 +53,6 @@
   "payload_path": "payloads/40f977d657c74e888fe248ac690a1e3d0c48f75d6d885ee6a08324b6743a78ce.webp",
   "qa_board_path": "qa/boards/aviation_high_visibility_flight_recorder_box_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/aviation_high_visibility_flight_recorder_box/40f977d657c74e888fe2/record.json"
 }

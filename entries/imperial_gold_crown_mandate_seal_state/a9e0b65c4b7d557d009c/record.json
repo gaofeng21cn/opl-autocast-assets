@@ -55,5 +55,6 @@
   "payload_path": "payloads/a9e0b65c4b7d557d009c45fd8684d363531ecc9c00d369cfdf8f92f1b5c3f511.webp",
   "qa_board_path": "qa/boards/imperial_gold_crown_mandate_seal_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/imperial_gold_crown_mandate_seal_state/a9e0b65c4b7d557d009c/record.json"
 }

@@ -54,5 +54,6 @@
   "payload_path": "payloads/3510bda0f7e510a5fe51e59d82dd883b33f5c7f32ea2267bd12030b96b4f54c3.webp",
   "qa_board_path": "qa/boards/underground_baggage_coaster_rf_7b25_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/underground_baggage_coaster_rf_7b25_revealed_state/3510bda0f7e510a5fe51/record.json"
 }

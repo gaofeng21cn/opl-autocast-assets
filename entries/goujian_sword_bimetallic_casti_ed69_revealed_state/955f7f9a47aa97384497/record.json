@@ -55,5 +55,6 @@
   "payload_path": "payloads/955f7f9a47aa9738449717e0889cdb28e39d661e4d411ef335402ff9d9baa81d.webp",
   "qa_board_path": "qa/boards/goujian_sword_bimetallic_casti_ed69_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/goujian_sword_bimetallic_casti_ed69_revealed_state/955f7f9a47aa97384497/record.json"
 }

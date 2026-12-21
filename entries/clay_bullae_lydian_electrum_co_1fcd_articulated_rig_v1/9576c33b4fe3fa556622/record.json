@@ -55,5 +55,6 @@
   "payload_path": "payloads/9576c33b4fe3fa5566221f684f1583b4415f3578a655b773978bb1b58a3150fa.webp",
   "qa_board_path": "qa/boards/clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/clay_bullae_lydian_electrum_co_1fcd_articulated_rig_v1/9576c33b4fe3fa556622/record.json"
 }

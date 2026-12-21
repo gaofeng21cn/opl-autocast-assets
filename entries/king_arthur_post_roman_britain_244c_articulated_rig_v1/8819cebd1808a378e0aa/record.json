@@ -56,5 +56,6 @@
   "payload_path": "payloads/8819cebd1808a378e0aa82ddcd3a770fc0698bb79719416e549d45f2828844eb.webp",
   "qa_board_path": "qa/boards/king_arthur_post_roman_britain_244c_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/king_arthur_post_roman_britain_244c_articulated_rig_v1/8819cebd1808a378e0aa/record.json"
 }

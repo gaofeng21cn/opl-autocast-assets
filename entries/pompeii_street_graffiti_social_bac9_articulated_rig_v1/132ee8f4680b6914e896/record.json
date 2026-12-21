@@ -55,5 +55,6 @@
   "payload_path": "payloads/132ee8f4680b6914e89600bc482c27862ee1b34eddcfb4a9cf80f57ff2eb7f72.webp",
   "qa_board_path": "qa/boards/pompeii_street_graffiti_social_bac9_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pompeii_street_graffiti_social_bac9_articulated_rig_v1/132ee8f4680b6914e896/record.json"
 }

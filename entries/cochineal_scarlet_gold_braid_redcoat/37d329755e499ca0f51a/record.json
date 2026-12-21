@@ -54,5 +54,6 @@
   "payload_path": "payloads/37d329755e499ca0f51a68bfbfdf37a5362e64200d70710ccbbfb904f1ff6fff.webp",
   "qa_board_path": "qa/boards/cochineal_scarlet_gold_braid_redcoat_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cochineal_scarlet_gold_braid_redcoat/37d329755e499ca0f51a/record.json"
 }

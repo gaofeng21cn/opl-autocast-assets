@@ -53,5 +53,6 @@
   "payload_path": "payloads/02f0782979ffafdbf53b44668ebee01b429d982ba51068aee7ca2d520e583e2a.webp",
   "qa_board_path": "qa/boards/maize_nixtamalization_pellagra_c7fd_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/maize_nixtamalization_pellagra_c7fd_articulated_rig_v1/02f0782979ffafdbf53b/record.json"
 }

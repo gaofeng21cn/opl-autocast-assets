@@ -51,5 +51,6 @@
   "payload_path": "payloads/dbec1c17b5c3d662c76e7df8287a2536b5674008dc3394045f2902a5ed005941.webp",
   "qa_board_path": "qa/boards/orange_porcelain_mediterranean_64df_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/orange_porcelain_mediterranean_64df_initial_state/dbec1c17b5c3d662c76e/record.json"
 }

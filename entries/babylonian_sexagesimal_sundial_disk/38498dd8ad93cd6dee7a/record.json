@@ -54,5 +54,6 @@
   "payload_path": "payloads/38498dd8ad93cd6dee7ac2675367ccfa87c4d0a09f2951aa763ec94b9c38706f.webp",
   "qa_board_path": "qa/boards/babylonian_sexagesimal_sundial_disk_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/babylonian_sexagesimal_sundial_disk/38498dd8ad93cd6dee7a/record.json"
 }

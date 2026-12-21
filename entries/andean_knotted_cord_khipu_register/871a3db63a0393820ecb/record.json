@@ -57,5 +57,6 @@
   "payload_path": "payloads/871a3db63a0393820ecb01b4166bb39283e061adba0d6ff2fae0ece5255037b8.webp",
   "qa_board_path": "qa/boards/andean_knotted_cord_khipu_register_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/andean_knotted_cord_khipu_register/871a3db63a0393820ecb/record.json"
 }

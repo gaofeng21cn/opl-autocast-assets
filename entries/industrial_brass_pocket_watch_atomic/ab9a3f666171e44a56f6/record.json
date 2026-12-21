@@ -54,5 +54,6 @@
   "payload_path": "payloads/ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d.webp",
   "qa_board_path": "qa/boards/industrial_brass_pocket_watch_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/industrial_brass_pocket_watch_atomic/ab9a3f666171e44a56f6/record.json"
 }

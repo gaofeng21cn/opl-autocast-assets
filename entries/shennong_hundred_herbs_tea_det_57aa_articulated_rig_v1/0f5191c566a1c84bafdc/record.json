@@ -56,5 +56,6 @@
   "payload_path": "payloads/0f5191c566a1c84bafdcfbd82026902a20cc2b85bd828f302a1298f0550f4a3f.webp",
   "qa_board_path": "qa/boards/shennong_hundred_herbs_tea_det_57aa_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/shennong_hundred_herbs_tea_det_57aa_articulated_rig_v1/0f5191c566a1c84bafdc/record.json"
 }

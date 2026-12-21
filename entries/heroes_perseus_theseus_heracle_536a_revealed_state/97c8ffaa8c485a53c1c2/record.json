@@ -49,5 +49,6 @@
   "payload_path": "payloads/97c8ffaa8c485a53c1c26e99257b76eff17e9f470caa7e28ee897d0f1792fb58.webp",
   "qa_board_path": "qa/boards/heroes_perseus_theseus_heracle_536a_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/heroes_perseus_theseus_heracle_536a_revealed_state/97c8ffaa8c485a53c1c2/record.json"
 }

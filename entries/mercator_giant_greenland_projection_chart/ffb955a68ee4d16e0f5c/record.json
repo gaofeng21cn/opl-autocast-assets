@@ -55,5 +55,6 @@
   "payload_path": "payloads/ffb955a68ee4d16e0f5c13e8589e3ae210272ba5889b0805623a096e0e8eee68.webp",
   "qa_board_path": "qa/boards/mercator_giant_greenland_projection_chart_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mercator_giant_greenland_projection_chart/ffb955a68ee4d16e0f5c/record.json"
 }

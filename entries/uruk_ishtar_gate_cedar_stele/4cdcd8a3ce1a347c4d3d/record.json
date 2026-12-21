@@ -47,5 +47,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/uruk_ishtar_gate_cedar_stele/4cdcd8a3ce1a347c4d3d/record.json"
 }

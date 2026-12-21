@@ -54,5 +54,6 @@
   "payload_path": "payloads/b0e6a7457b8662a7dd44f699dbc587656904f67389596443578b38508d4be1e8.webp",
   "qa_board_path": "qa/boards/loki_snorri_edda_christian_his_2585_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/loki_snorri_edda_christian_his_2585_initial_state/b0e6a7457b8662a7dd44/record.json"
 }

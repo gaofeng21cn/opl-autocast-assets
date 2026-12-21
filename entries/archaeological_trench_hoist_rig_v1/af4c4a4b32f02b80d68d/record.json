@@ -59,5 +59,6 @@
   "payload_path": "payloads/af4c4a4b32f02b80d68d6d3fbf45ac125b85f0da6639cf0853dc97c993443e54.webp",
   "qa_board_path": "qa/boards/archaeological_trench_hoist_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/archaeological_trench_hoist_rig_v1/af4c4a4b32f02b80d68d/record.json"
 }

@@ -53,5 +53,6 @@
   "payload_path": "payloads/b6d8e453aad3e20c8de7ba76d93ec56b4ea3ba0767ce48b77cffba9249ce1a81.webp",
   "qa_board_path": "qa/boards/atlantic_salt_cod_rum_maritime_6974_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/atlantic_salt_cod_rum_maritime_6974_revealed_state/b6d8e453aad3e20c8de7/record.json"
 }

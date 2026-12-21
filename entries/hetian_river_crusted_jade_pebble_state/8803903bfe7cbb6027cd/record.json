@@ -54,5 +54,6 @@
   "payload_path": "payloads/8803903bfe7cbb6027cdbb7f73555e87255fe1488152dee1053e07727ac2c5e8.webp",
   "qa_board_path": "qa/boards/hetian_river_crusted_jade_pebble_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/hetian_river_crusted_jade_pebble_state/8803903bfe7cbb6027cd/record.json"
 }

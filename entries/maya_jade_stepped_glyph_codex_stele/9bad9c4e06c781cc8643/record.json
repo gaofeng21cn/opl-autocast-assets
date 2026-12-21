@@ -54,5 +54,6 @@
   "payload_path": "payloads/9bad9c4e06c781cc86438a59d9a03c1df5386909d936d1e8e5c92432e319f44f.webp",
   "qa_board_path": "qa/boards/maya_jade_stepped_glyph_codex_stele_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/maya_jade_stepped_glyph_codex_stele/9bad9c4e06c781cc8643/record.json"
 }

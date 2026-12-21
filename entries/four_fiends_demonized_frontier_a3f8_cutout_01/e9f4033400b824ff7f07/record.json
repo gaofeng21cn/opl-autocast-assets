@@ -56,5 +56,6 @@
   "payload_path": "payloads/e9f4033400b824ff7f07df5627edb66ded4a3e52bd76c71e3791212b30ea6fcb.webp",
   "qa_board_path": "qa/boards/four_fiends_demonized_frontier_a3f8_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/four_fiends_demonized_frontier_a3f8_cutout_01/e9f4033400b824ff7f07/record.json"
 }

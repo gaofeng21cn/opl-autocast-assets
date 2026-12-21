@@ -55,5 +55,6 @@
   "payload_path": "payloads/38d1204f7f8d614bbde209479b22fe555791064ca65d901bf6b44cb243fe5ba5.webp",
   "qa_board_path": "qa/boards/crab_nebula_1054_guest_star_ch_237c_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/crab_nebula_1054_guest_star_ch_237c_revealed_state/38d1204f7f8d614bbde2/record.json"
 }

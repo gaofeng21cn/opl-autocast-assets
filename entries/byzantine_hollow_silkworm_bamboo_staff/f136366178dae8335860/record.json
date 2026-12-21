@@ -56,5 +56,6 @@
   "payload_path": "payloads/f136366178dae833586084d57976332789fdae9bd2b43efb8c4d9c2c763248ec.webp",
   "qa_board_path": "qa/boards/byzantine_hollow_silkworm_bamboo_staff_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/byzantine_hollow_silkworm_bamboo_staff/f136366178dae8335860/record.json"
 }

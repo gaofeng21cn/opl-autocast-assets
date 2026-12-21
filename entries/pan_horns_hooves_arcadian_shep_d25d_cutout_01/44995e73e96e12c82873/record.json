@@ -62,5 +62,6 @@
   "payload_path": "payloads/44995e73e96e12c82873d4e249a72194fd368ff71c63f0cf63a320c6cc2bbb48.webp",
   "qa_board_path": "qa/boards/pan_horns_hooves_arcadian_shep_d25d_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pan_horns_hooves_arcadian_shep_d25d_cutout_01/44995e73e96e12c82873/record.json"
 }

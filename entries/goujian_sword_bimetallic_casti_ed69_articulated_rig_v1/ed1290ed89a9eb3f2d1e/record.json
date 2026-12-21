@@ -57,5 +57,6 @@
   "payload_path": "payloads/ed1290ed89a9eb3f2d1ecee6b04eb4872fb6ae9533ce7123e3d78d64a7bddab1.webp",
   "qa_board_path": "qa/boards/goujian_sword_bimetallic_casti_ed69_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/goujian_sword_bimetallic_casti_ed69_articulated_rig_v1/ed1290ed89a9eb3f2d1e/record.json"
 }

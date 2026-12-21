@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/arsenic_emerald_gown_whalebone_corset_apothecary/043e684beb0b51dcb8d1/record.json"
 }

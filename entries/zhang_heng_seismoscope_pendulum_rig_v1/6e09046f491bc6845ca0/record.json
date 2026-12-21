@@ -54,5 +54,6 @@
   "payload_path": "payloads/6e09046f491bc6845ca02549976da39b3a496227100e92aee752b5af98830c66.webp",
   "qa_board_path": "qa/boards/zhang_heng_seismoscope_pendulum_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/zhang_heng_seismoscope_pendulum_rig_v1/6e09046f491bc6845ca0/record.json"
 }

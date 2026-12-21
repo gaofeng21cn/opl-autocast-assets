@@ -51,5 +51,6 @@
   "payload_path": "payloads/44647b6ba7c62ca6ad51eb0029042aa012dae1b105e1b1a686e4e9a1fd4751be.webp",
   "qa_board_path": "qa/boards/cheese_lactase_neolithic_strai_74db_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cheese_lactase_neolithic_strai_74db_revealed_state/44647b6ba7c62ca6ad51/record.json"
 }

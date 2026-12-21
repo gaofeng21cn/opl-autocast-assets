@@ -56,5 +56,6 @@
   "payload_path": "payloads/3915a07380144ea6da57219500e0fc4593e7b47bf939e01b2df2764dd0bb5755.webp",
   "qa_board_path": "qa/boards/loki_snorri_edda_christian_his_2585_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/loki_snorri_edda_christian_his_2585_articulated_rig_v1/3915a07380144ea6da57/record.json"
 }

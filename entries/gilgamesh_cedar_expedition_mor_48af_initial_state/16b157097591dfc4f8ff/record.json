@@ -51,5 +51,6 @@
   "payload_path": "payloads/16b157097591dfc4f8ffd5b6b4bd404162ed97f4710a99809651f7aba511d516.webp",
   "qa_board_path": "qa/boards/gilgamesh_cedar_expedition_mor_48af_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/gilgamesh_cedar_expedition_mor_48af_initial_state/16b157097591dfc4f8ff/record.json"
 }

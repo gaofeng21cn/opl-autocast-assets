@@ -54,5 +54,6 @@
   "payload_path": "payloads/891955aaf8ee5325885363ba29a3c029770e9a88d8aaca546a21d9be5f072bb3.webp",
   "qa_board_path": "qa/boards/mediterranean_spiny_murex_purple_shell_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mediterranean_spiny_murex_purple_shell/891955aaf8ee53258853/record.json"
 }

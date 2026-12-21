@@ -55,5 +55,6 @@
   "payload_path": "payloads/47b7df0fffe9b8e708b151f7d49f953ebc7b69283670ba9f799483b19f7c2cf1.webp",
   "qa_board_path": "qa/boards/cummings_s_trap_water_seal_flu_82f9_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cummings_s_trap_water_seal_flu_82f9_revealed_state/47b7df0fffe9b8e708b1/record.json"
 }

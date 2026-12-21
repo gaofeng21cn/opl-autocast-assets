@@ -53,5 +53,6 @@
   "payload_path": "payloads/3894a9519fa8b56e6983cb7918f152d058587d7a448710e960aa3522d9a4c42a.webp",
   "qa_board_path": "qa/boards/orange_porcelain_mediterranean_64df_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/orange_porcelain_mediterranean_64df_articulated_rig_v1/3894a9519fa8b56e6983/record.json"
 }

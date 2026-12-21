@@ -54,5 +54,6 @@
   "payload_path": "payloads/74d3120bc66d904b6327a394bda2803bf653320b5eeff614a84bcf0555cafd21.webp",
   "qa_board_path": "qa/boards/royal_wax_sealed_parchment_safe_conduct_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/royal_wax_sealed_parchment_safe_conduct/74d3120bc66d904b6327/record.json"
 }

@@ -49,5 +49,6 @@
   "payload_path": "payloads/53512efea03a66e8ae7420310b8c2dec6edf656d150002f9dd434139249909a1.webp",
   "qa_board_path": "qa/boards/european_barber_surgeon_striped_pole_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/european_barber_surgeon_striped_pole_atomic/53512efea03a66e8ae74/record.json"
 }

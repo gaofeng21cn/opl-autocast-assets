@@ -59,5 +59,6 @@
   "payload_path": "payloads/6db6bca6328258fe4ffb2f1f0783afee6d2b5e1f1024ac3e3feef76676b46db7.webp",
   "qa_board_path": "qa/boards/terracotta_army_fingerprints_q_8b22_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/terracotta_army_fingerprints_q_8b22_cutout_01/6db6bca6328258fe4ffb/record.json"
 }

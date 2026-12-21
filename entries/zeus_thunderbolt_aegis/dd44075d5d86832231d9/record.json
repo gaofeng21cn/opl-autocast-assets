@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "atomic_cutout",
-  "reuse_policy": "universal_atomic"
+  "reuse_policy": "universal_atomic",
+  "entry_path": "entries/zeus_thunderbolt_aegis/dd44075d5d86832231d9/record.json"
 }

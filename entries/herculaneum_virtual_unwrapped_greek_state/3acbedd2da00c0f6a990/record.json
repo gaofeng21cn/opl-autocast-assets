@@ -53,5 +53,6 @@
   "payload_path": "payloads/3acbedd2da00c0f6a9901c179255163ec06535f64e5e4d43aa0531cdb1cfdc75.webp",
   "qa_board_path": "qa/boards/herculaneum_virtual_unwrapped_greek_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/herculaneum_virtual_unwrapped_greek_state/3acbedd2da00c0f6a990/record.json"
 }

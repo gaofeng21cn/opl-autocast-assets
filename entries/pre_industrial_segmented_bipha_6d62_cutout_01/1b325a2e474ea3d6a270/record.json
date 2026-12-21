@@ -59,5 +59,6 @@
   "payload_path": "payloads/1b325a2e474ea3d6a2700627551348510ffe87088d9cd39e0543a99e064a5f76.webp",
   "qa_board_path": "qa/boards/pre_industrial_segmented_bipha_6d62_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pre_industrial_segmented_bipha_6d62_cutout_01/1b325a2e474ea3d6a270/record.json"
 }

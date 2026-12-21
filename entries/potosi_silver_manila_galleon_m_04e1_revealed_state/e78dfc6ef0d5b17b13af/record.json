@@ -53,5 +53,6 @@
   "payload_path": "payloads/e78dfc6ef0d5b17b13afb5fca15da6be58d8a557bf4eb401a8c6f2afd39bbab5.webp",
   "qa_board_path": "qa/boards/potosi_silver_manila_galleon_m_04e1_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/potosi_silver_manila_galleon_m_04e1_revealed_state/e78dfc6ef0d5b17b13af/record.json"
 }

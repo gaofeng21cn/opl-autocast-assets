@@ -54,5 +54,6 @@
   "payload_path": "payloads/b101b86279290875faa504c005af1021324411e73bd82f49a2c8e173fde06df8.webp",
   "qa_board_path": "qa/boards/1666_great_fire_of_london_reje_7a0e_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/1666_great_fire_of_london_reje_7a0e_initial_state/b101b86279290875faa5/record.json"
 }

@@ -56,5 +56,6 @@
   "payload_path": "payloads/4bee3ba17a33a2601d25c7d8d014cfa74c472d404d0070d70789586d6bb11dbe.webp",
   "qa_board_path": "qa/boards/tea_sugar_clippers_global_tabl_8a3a_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/tea_sugar_clippers_global_tabl_8a3a_cutout_01/4bee3ba17a33a2601d25/record.json"
 }

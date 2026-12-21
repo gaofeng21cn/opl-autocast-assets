@@ -54,5 +54,6 @@
   "payload_path": "payloads/012d3eacd73f2896b4133d9d489c46f93b67adddcf29f7ec9feb3d1174bdddec.webp",
   "qa_board_path": "qa/boards/deir_el_medina_limestone_absence_ostracon_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/deir_el_medina_limestone_absence_ostracon/012d3eacd73f2896b413/record.json"
 }

@@ -56,5 +56,6 @@
   "payload_path": "payloads/e6e1829017300699c575c5df4f52cd480caac41eaa469c10a35173dc1e5adfed.webp",
   "qa_board_path": "qa/boards/hittite_kumarbi_cuneiform_stele_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/hittite_kumarbi_cuneiform_stele/e6e1829017300699c575/record.json"
 }

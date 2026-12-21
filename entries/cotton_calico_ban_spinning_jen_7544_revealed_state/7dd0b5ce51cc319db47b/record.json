@@ -54,5 +54,6 @@
   "payload_path": "payloads/7dd0b5ce51cc319db47b49c838a528f137e48f8c7f5d235d63168548e9b893cc.webp",
   "qa_board_path": "qa/boards/cotton_calico_ban_spinning_jen_7544_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cotton_calico_ban_spinning_jen_7544_revealed_state/7dd0b5ce51cc319db47b/record.json"
 }

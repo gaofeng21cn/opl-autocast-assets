@@ -53,5 +53,6 @@
   "payload_path": "payloads/0b7b53670e01e0e11556f36e1d3166ddbd0472ddbad28830e4954313feaee7a5.webp",
   "qa_board_path": "qa/boards/inverted_roman_capital_letter_a_tablet_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/inverted_roman_capital_letter_a_tablet/0b7b53670e01e0e11556/record.json"
 }

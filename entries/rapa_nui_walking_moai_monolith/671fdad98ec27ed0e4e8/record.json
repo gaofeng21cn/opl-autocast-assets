@@ -55,5 +55,6 @@
   "payload_path": "payloads/671fdad98ec27ed0e4e8f20a057b6399dce1b8e5ac67752b1400fb9040c0cc75.webp",
   "qa_board_path": "qa/boards/rapa_nui_walking_moai_monolith_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/rapa_nui_walking_moai_monolith/671fdad98ec27ed0e4e8/record.json"
 }

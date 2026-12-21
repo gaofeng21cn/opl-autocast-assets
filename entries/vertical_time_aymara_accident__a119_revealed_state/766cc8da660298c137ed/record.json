@@ -53,5 +53,6 @@
   "payload_path": "payloads/766cc8da660298c137edcd0d8fc9763f8c0b19a46b363d6c373564546438372c.webp",
   "qa_board_path": "qa/boards/vertical_time_aymara_accident__a119_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/vertical_time_aymara_accident__a119_revealed_state/766cc8da660298c137ed/record.json"
 }

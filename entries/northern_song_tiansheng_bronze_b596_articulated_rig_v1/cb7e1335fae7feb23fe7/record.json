@@ -56,5 +56,6 @@
   "payload_path": "payloads/cb7e1335fae7feb23fe7ae9db2357ad647242d4147827e97313d3a10305cddd3.webp",
   "qa_board_path": "qa/boards/northern_song_tiansheng_bronze_b596_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/northern_song_tiansheng_bronze_b596_articulated_rig_v1/cb7e1335fae7feb23fe7/record.json"
 }

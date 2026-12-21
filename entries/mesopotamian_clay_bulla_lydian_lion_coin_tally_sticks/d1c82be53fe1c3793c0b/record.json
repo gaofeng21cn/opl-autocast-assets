@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "composite_platter",
-  "reuse_policy": "exact_source_episode_only"
+  "reuse_policy": "exact_source_episode_only",
+  "entry_path": "entries/mesopotamian_clay_bulla_lydian_lion_coin_tally_sticks/d1c82be53fe1c3793c0b/record.json"
 }

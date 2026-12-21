@@ -52,5 +52,6 @@
   "payload_path": "payloads/7792f9d176de9523f8efe8fb84e6c8916577fa0c7b17a71a3fbfb99a9b6dd76f.webp",
   "qa_board_path": "qa/boards/thera_eruption_titanomachy_atl_122c_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/thera_eruption_titanomachy_atl_122c_articulated_rig_v1/7792f9d176de9523f8ef/record.json"
 }

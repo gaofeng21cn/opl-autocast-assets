@@ -53,5 +53,6 @@
   "payload_path": "payloads/18fe7e7ade7e884cb666c75d61fc16b42093dcf5e00d7522ccaaaacb429d8496.webp",
   "qa_board_path": "qa/boards/iron_hangars_to_changi_jewel_f_46ed_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/iron_hangars_to_changi_jewel_f_46ed_revealed_state/18fe7e7ade7e884cb666/record.json"
 }

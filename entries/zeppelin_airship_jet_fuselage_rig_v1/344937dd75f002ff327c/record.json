@@ -59,5 +59,6 @@
   "payload_path": "payloads/344937dd75f002ff327c41c3fd22b16bbdee4de62701c8f166465f851f6437fa.webp",
   "qa_board_path": "qa/boards/zeppelin_airship_jet_fuselage_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/zeppelin_airship_jet_fuselage_rig_v1/344937dd75f002ff327c/record.json"
 }

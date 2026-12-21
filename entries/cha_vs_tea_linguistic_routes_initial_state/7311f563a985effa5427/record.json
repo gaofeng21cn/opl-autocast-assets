@@ -51,5 +51,6 @@
   "payload_path": "payloads/7311f563a985effa54271717280b66028e707da1a570c90126aded4799aaaf3f.webp",
   "qa_board_path": "qa/boards/cha_vs_tea_linguistic_routes_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cha_vs_tea_linguistic_routes_initial_state/7311f563a985effa5427/record.json"
 }

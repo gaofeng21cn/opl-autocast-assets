@@ -54,5 +54,6 @@
   "payload_path": "payloads/051a80fa4754960919869173d68ae9d65fe3ae1ffcc1701f6f754fe168f22d84.webp",
   "qa_board_path": "qa/boards/ct_scan_mummy_heart_scarab_amulets_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/ct_scan_mummy_heart_scarab_amulets_state/051a80fa475496091986/record.json"
 }

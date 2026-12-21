@@ -56,5 +56,6 @@
   "payload_path": "payloads/a071ce41a9801c1786597867f42d823365904d32888ade16c20e1bfb9d03a383.webp",
   "qa_board_path": "qa/boards/helgo_viking_bronze_buddha_lapis_ring_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/helgo_viking_bronze_buddha_lapis_ring/a071ce41a9801c178659/record.json"
 }

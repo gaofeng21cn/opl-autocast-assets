@@ -55,5 +55,6 @@
   "payload_path": "payloads/78a1c5a130d06c6e4f446c6d336e82f10f6b19227d0b97fdda566d2974cb93ac.webp",
   "qa_board_path": "qa/boards/erupting_sacred_stratovolcano_cone_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/erupting_sacred_stratovolcano_cone_state/78a1c5a130d06c6e4f44/record.json"
 }

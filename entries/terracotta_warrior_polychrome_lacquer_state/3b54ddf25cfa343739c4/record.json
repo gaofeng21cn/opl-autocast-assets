@@ -52,5 +52,6 @@
   "payload_path": "payloads/3b54ddf25cfa343739c4b75e24ac7417652d0c2cdfe2aeffc4088285cac8cac0.webp",
   "qa_board_path": "qa/boards/terracotta_warrior_polychrome_lacquer_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/terracotta_warrior_polychrome_lacquer_state/3b54ddf25cfa343739c4/record.json"
 }

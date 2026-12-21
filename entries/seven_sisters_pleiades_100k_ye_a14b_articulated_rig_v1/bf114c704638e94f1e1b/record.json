@@ -56,5 +56,6 @@
   "payload_path": "payloads/bf114c704638e94f1e1ba552083f4704f85e0f853ab110bead4f070a3f4eb8e8.webp",
   "qa_board_path": "qa/boards/seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/seven_sisters_pleiades_100k_ye_a14b_articulated_rig_v1/bf114c704638e94f1e1b/record.json"
 }

@@ -50,5 +50,6 @@
   "payload_path": "payloads/6fe840e491ed9075b999fbbd17f9998dd1f2a14ec4cf6090c04155527190cbb2.webp",
   "qa_board_path": "qa/boards/mycenaean_linear_b_clay_tablet_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mycenaean_linear_b_clay_tablet_atomic/6fe840e491ed9075b999/record.json"
 }

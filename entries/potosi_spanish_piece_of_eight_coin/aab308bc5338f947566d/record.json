@@ -54,5 +54,6 @@
   "payload_path": "payloads/aab308bc5338f947566d95cad8c133342352999bee4c83cce8da2d593161d8e3.webp",
   "qa_board_path": "qa/boards/potosi_spanish_piece_of_eight_coin_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/potosi_spanish_piece_of_eight_coin/aab308bc5338f947566d/record.json"
 }

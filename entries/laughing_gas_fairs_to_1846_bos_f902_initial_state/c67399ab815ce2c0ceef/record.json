@@ -55,5 +55,6 @@
   "payload_path": "payloads/c67399ab815ce2c0ceeff6f4f6f128921c3dd92befc5b08dd2ea8d1ae0b047a2.webp",
   "qa_board_path": "qa/boards/laughing_gas_fairs_to_1846_bos_f902_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/laughing_gas_fairs_to_1846_bos_f902_initial_state/c67399ab815ce2c0ceef/record.json"
 }

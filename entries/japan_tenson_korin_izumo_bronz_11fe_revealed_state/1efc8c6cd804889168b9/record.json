@@ -55,5 +55,6 @@
   "payload_path": "payloads/1efc8c6cd804889168b9de797a46e6216a52e2e50d2faf04564ba4bb91e2e8d1.webp",
   "qa_board_path": "qa/boards/japan_tenson_korin_izumo_bronz_11fe_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/japan_tenson_korin_izumo_bronz_11fe_revealed_state/1efc8c6cd804889168b9/record.json"
 }

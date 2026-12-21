@@ -53,5 +53,6 @@
   "payload_path": "payloads/d214c06be761f32fe94e153f1b9e24218274d966456e2af903921ac9c927e891.webp",
   "qa_board_path": "qa/boards/no_left_or_right_cardinal_comp_4885_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/no_left_or_right_cardinal_comp_4885_articulated_rig_v1/d214c06be761f32fe94e/record.json"
 }

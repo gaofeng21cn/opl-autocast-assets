@@ -55,5 +55,6 @@
   "payload_path": "payloads/5fd1d10500ccc58da6fb7f5ebe9e13b08a808d983c674de98ecb6e64f17c3bb7.webp",
   "qa_board_path": "qa/boards/collapsed_sapphire_caldera_crater_lake_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/collapsed_sapphire_caldera_crater_lake_state/5fd1d10500ccc58da6fb/record.json"
 }

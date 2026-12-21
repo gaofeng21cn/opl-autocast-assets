@@ -60,5 +60,6 @@
   "payload_path": "payloads/5b071b0ae392683cba3b2e5607fb2c14e8fbd298c19535ee02686eec2467f916.webp",
   "qa_board_path": "qa/boards/swill_milk_crisis_pasteurizati_b7ef_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/swill_milk_crisis_pasteurizati_b7ef_cutout_01/5b071b0ae392683cba3b/record.json"
 }

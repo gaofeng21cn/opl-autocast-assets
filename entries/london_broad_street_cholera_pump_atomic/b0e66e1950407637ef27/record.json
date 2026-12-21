@@ -55,5 +55,6 @@
   "payload_path": "payloads/b0e66e1950407637ef27d33b5eb04983261d2945d4952d1ccfe5787a9f0e37e8.webp",
   "qa_board_path": "qa/boards/london_broad_street_cholera_pump_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/london_broad_street_cholera_pump_atomic/b0e66e1950407637ef27/record.json"
 }

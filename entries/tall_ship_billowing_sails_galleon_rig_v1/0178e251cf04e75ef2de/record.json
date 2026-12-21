@@ -60,5 +60,6 @@
   "payload_path": "payloads/0178e251cf04e75ef2de7a9e5aeaa78030d5b0067316b1d76bd366013fbbb9d0.webp",
   "qa_board_path": "qa/boards/tall_ship_billowing_sails_galleon_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/tall_ship_billowing_sails_galleon_rig_v1/0178e251cf04e75ef2de/record.json"
 }

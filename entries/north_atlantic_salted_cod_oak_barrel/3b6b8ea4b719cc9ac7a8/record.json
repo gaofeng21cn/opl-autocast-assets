@@ -57,5 +57,6 @@
   "payload_path": "payloads/3b6b8ea4b719cc9ac7a8083b86cdf148cd2eac98a95b4e8ec56c6a0a686821d0.webp",
   "qa_board_path": "qa/boards/north_atlantic_salted_cod_oak_barrel_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/north_atlantic_salted_cod_oak_barrel/3b6b8ea4b719cc9ac7a8/record.json"
 }

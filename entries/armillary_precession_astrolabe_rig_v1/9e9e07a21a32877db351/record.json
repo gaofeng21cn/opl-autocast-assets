@@ -60,5 +60,6 @@
   "payload_path": "payloads/9e9e07a21a32877db35110294b37995208a40123fa303b99d033b082751c54b5.webp",
   "qa_board_path": "qa/boards/armillary_precession_astrolabe_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/armillary_precession_astrolabe_rig_v1/9e9e07a21a32877db351/record.json"
 }

@@ -55,5 +55,6 @@
   "payload_path": "payloads/bd15e3d79c8586a285c6bbd4046023842dd8d4fe0d576233e9efc7201eb9d0aa.webp",
   "qa_board_path": "qa/boards/pre_qin_wuzang_shanjing_mineral_compass_map_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pre_qin_wuzang_shanjing_mineral_compass_map/bd15e3d79c8586a285c6/record.json"
 }

@@ -54,5 +54,6 @@
   "payload_path": "payloads/bfdff78a2768bd133b22f2cd6e2d44ed299d422a2a0764803490d87e416a790a.webp",
   "qa_board_path": "qa/boards/variolation_cowpox_cold_war_sm_0688_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/variolation_cowpox_cold_war_sm_0688_articulated_rig_v1/bfdff78a2768bd133b22/record.json"
 }

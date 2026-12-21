@@ -55,5 +55,6 @@
   "payload_path": "payloads/58e757cccef6c8a6a56de68b4dc2753ab1b09c13a2761ed17dcc75e47aa51fa1.webp",
   "qa_board_path": "qa/boards/pitch_sealed_reed_foundling_basket_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pitch_sealed_reed_foundling_basket_state/58e757cccef6c8a6a56d/record.json"
 }

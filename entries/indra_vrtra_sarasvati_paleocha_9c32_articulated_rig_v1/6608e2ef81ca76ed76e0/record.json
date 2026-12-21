@@ -55,5 +55,6 @@
   "payload_path": "payloads/6608e2ef81ca76ed76e0cd42173ced3abf7011a002bd78b4407950c1d4d05da3.webp",
   "qa_board_path": "qa/boards/indra_vrtra_sarasvati_paleocha_9c32_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/indra_vrtra_sarasvati_paleocha_9c32_articulated_rig_v1/6608e2ef81ca76ed76e0/record.json"
 }

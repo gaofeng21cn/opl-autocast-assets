@@ -54,5 +54,6 @@
   "payload_path": "payloads/e81a83d07ccb38abce859487303fe14e8c9a81e5264091209c50469734866dc2.webp",
   "qa_board_path": "qa/boards/vesalius_padua_gallows_human_a_51e4_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/vesalius_padua_gallows_human_a_51e4_initial_state/e81a83d07ccb38abce85/record.json"
 }

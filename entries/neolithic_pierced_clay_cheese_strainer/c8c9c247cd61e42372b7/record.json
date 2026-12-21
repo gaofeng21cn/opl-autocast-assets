@@ -55,5 +55,6 @@
   "payload_path": "payloads/c8c9c247cd61e42372b7af37ecf9071abf98f215c9f07e9a9a090e59cf42b5fc.webp",
   "qa_board_path": "qa/boards/neolithic_pierced_clay_cheese_strainer_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/neolithic_pierced_clay_cheese_strainer/c8c9c247cd61e42372b7/record.json"
 }

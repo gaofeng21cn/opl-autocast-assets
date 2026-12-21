@@ -55,5 +55,6 @@
   "payload_path": "payloads/bdd8f074b6e4e39fcde0d4bdb05fff4f3bc4269edb1a53c396a7bb408911883a.webp",
   "qa_board_path": "qa/boards/british_bs1363_fused_three_pin_brass_plug_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/british_bs1363_fused_three_pin_brass_plug/bdd8f074b6e4e39fcde0/record.json"
 }

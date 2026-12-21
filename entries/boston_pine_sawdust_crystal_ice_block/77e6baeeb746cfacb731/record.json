@@ -53,5 +53,6 @@
   "payload_path": "payloads/77e6baeeb746cfacb7314819162d18e3b7e71e2de3c505c714364980b0e2581a.webp",
   "qa_board_path": "qa/boards/boston_pine_sawdust_crystal_ice_block_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/boston_pine_sawdust_crystal_ice_block/77e6baeeb746cfacb731/record.json"
 }

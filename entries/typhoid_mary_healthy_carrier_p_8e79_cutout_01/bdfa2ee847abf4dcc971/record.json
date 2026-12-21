@@ -60,5 +60,6 @@
   "payload_path": "payloads/bdfa2ee847abf4dcc97150627b359399e29cd9149fcfcdae5c17976a4d70fb9f.webp",
   "qa_board_path": "qa/boards/typhoid_mary_healthy_carrier_p_8e79_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/typhoid_mary_healthy_carrier_p_8e79_cutout_01/bdfa2ee847abf4dcc971/record.json"
 }

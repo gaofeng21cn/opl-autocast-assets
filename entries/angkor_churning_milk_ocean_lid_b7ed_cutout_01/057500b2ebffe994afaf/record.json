@@ -60,5 +60,6 @@
   "payload_path": "payloads/057500b2ebffe994afafdb89fb07c141d3ad6dc855bcea74cd0143cab0fe281c.webp",
   "qa_board_path": "qa/boards/angkor_churning_milk_ocean_lid_b7ed_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/angkor_churning_milk_ocean_lid_b7ed_cutout_01/057500b2ebffe994afaf/record.json"
 }

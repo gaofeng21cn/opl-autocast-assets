@@ -52,5 +52,6 @@
   "payload_path": "payloads/ce4d2e293aa6aa3ece12ea327d21b338aeb48e931c65ec6448d23adc400f5d44.webp",
   "qa_board_path": "qa/boards/odin_eye_sacrifice_comparative_7439_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/odin_eye_sacrifice_comparative_7439_initial_state/ce4d2e293aa6aa3ece12/record.json"
 }

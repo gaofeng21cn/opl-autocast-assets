@@ -59,5 +59,6 @@
   "payload_path": "payloads/c836835aa533996e25759a5c7056aa556e88906527b55d8da89e4368557b89d5.webp",
   "qa_board_path": "qa/boards/brass_optical_microscope_loupe_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/brass_optical_microscope_loupe_rig_v1/c836835aa533996e2575/record.json"
 }

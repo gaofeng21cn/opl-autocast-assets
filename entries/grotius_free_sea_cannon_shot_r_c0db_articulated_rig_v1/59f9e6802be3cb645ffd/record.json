@@ -56,5 +56,6 @@
   "payload_path": "payloads/59f9e6802be3cb645ffd7787b70360c2af67043edc7c2239456f0729bfa7e2f2.webp",
   "qa_board_path": "qa/boards/grotius_free_sea_cannon_shot_r_c0db_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/grotius_free_sea_cannon_shot_r_c0db_articulated_rig_v1/59f9e6802be3cb645ffd/record.json"
 }

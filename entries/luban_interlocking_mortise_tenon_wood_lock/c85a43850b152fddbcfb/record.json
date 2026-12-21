@@ -54,5 +54,6 @@
   "payload_path": "payloads/c85a43850b152fddbcfb4106d7de0ecbeccc57bf0ceb373acd52efb1a4619a8e.webp",
   "qa_board_path": "qa/boards/luban_interlocking_mortise_tenon_wood_lock_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/luban_interlocking_mortise_tenon_wood_lock/c85a43850b152fddbcfb/record.json"
 }

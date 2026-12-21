@@ -52,5 +52,6 @@
   "payload_path": "payloads/6fc42e3fea95f0acf97e50a6d0a96ed0b4b52442e3f30a24bd2f94612cc43c00.webp",
   "qa_board_path": "qa/boards/shang_inscribed_oracle_scapula_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/shang_inscribed_oracle_scapula_state/6fc42e3fea95f0acf97e/record.json"
 }

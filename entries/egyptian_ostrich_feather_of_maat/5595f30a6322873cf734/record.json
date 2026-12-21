@@ -56,5 +56,6 @@
   "payload_path": "payloads/5595f30a6322873cf734e0fc55ded27ce9cd802498a15e0e700bcebc0e42185c.webp",
   "qa_board_path": "qa/boards/egyptian_ostrich_feather_of_maat_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/egyptian_ostrich_feather_of_maat/5595f30a6322873cf734/record.json"
 }

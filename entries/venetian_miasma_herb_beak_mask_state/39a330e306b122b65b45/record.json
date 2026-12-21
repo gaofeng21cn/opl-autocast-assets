@@ -55,5 +55,6 @@
   "payload_path": "payloads/39a330e306b122b65b4533f5a81ebddb7f527e4c9093d81007d92dab3c9a061d.webp",
   "qa_board_path": "qa/boards/venetian_miasma_herb_beak_mask_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/venetian_miasma_herb_beak_mask_state/39a330e306b122b65b45/record.json"
 }

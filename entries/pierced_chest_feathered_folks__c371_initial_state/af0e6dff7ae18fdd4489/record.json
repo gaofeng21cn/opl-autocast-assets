@@ -53,5 +53,6 @@
   "payload_path": "payloads/af0e6dff7ae18fdd448906a6179d1c4295baa16697387ca7233aad76971f6b58.webp",
   "qa_board_path": "qa/boards/pierced_chest_feathered_folks__c371_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pierced_chest_feathered_folks__c371_initial_state/af0e6dff7ae18fdd4489/record.json"
 }

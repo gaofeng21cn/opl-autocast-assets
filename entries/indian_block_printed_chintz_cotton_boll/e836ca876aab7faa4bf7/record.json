@@ -54,5 +54,6 @@
   "payload_path": "payloads/e836ca876aab7faa4bf7e5ba8f69f851a532f63afef2483ca3ece3ea55c7d295.webp",
   "qa_board_path": "qa/boards/indian_block_printed_chintz_cotton_boll_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/indian_block_printed_chintz_cotton_boll/e836ca876aab7faa4bf7/record.json"
 }

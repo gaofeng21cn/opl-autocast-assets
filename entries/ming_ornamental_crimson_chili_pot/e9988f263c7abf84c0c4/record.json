@@ -54,5 +54,6 @@
   "payload_path": "payloads/e9988f263c7abf84c0c4b982f45425d2827b853d79f057ce7de43402b86fa363.webp",
   "qa_board_path": "qa/boards/ming_ornamental_crimson_chili_pot_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/ming_ornamental_crimson_chili_pot/e9988f263c7abf84c0c4/record.json"
 }

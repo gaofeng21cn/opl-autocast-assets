@@ -54,5 +54,6 @@
   "payload_path": "payloads/7efa122e6e318959d8bcb8955584ef7b35b3db4b183bf607e308f41befa14da0.webp",
   "qa_board_path": "qa/boards/jacquard_punched_card_loom_bin_6aed_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/jacquard_punched_card_loom_bin_6aed_revealed_state/7efa122e6e318959d8bc/record.json"
 }

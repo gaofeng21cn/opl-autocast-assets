@@ -57,5 +57,6 @@
   "payload_path": "payloads/14eed174c04de55d1f37063e08df02f7238b5614e725d05f9037cba30abc06c0.webp",
   "qa_board_path": "qa/boards/saturnalia_sol_invictus_winter_222b_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/saturnalia_sol_invictus_winter_222b_articulated_rig_v1/14eed174c04de55d1f37/record.json"
 }

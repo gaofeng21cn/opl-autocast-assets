@@ -52,5 +52,6 @@
   "payload_path": "payloads/e2889c3143959ebb6fac728dd487a20e816f21602168c6c9f1b74b4511d49759.webp",
   "qa_board_path": "qa/boards/barber_surgeon_pole_humoral_bl_841d_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/barber_surgeon_pole_humoral_bl_841d_revealed_state/e2889c3143959ebb6fac/record.json"
 }

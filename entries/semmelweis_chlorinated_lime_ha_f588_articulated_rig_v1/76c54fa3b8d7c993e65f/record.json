@@ -55,5 +55,6 @@
   "payload_path": "payloads/76c54fa3b8d7c993e65f34854441e7f863fc8348c1c42bbde7fb408c6756540a.webp",
   "qa_board_path": "qa/boards/semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/semmelweis_chlorinated_lime_ha_f588_articulated_rig_v1/76c54fa3b8d7c993e65f/record.json"
 }

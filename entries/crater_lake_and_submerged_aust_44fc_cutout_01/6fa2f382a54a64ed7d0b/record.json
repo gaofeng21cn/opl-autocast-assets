@@ -58,5 +58,6 @@
   "payload_path": "payloads/6fa2f382a54a64ed7d0b747d840e8896c4c14755212baa062a8e7803a0cc49a7.webp",
   "qa_board_path": "qa/boards/crater_lake_and_submerged_aust_44fc_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/crater_lake_and_submerged_aust_44fc_cutout_01/6fa2f382a54a64ed7d0b/record.json"
 }

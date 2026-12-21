@@ -55,5 +55,6 @@
   "payload_path": "payloads/e7b848e647d772a89fd9c736c8cc174a3d10cb87540370a9950bb764b940b9ee.webp",
   "qa_board_path": "qa/boards/pascal_bone_dice_spade_ace_weiqi_bowl_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pascal_bone_dice_spade_ace_weiqi_bowl/e7b848e647d772a89fd9/record.json"
 }

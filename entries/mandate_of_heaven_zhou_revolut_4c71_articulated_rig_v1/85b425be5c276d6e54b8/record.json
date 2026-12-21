@@ -56,5 +56,6 @@
   "payload_path": "payloads/85b425be5c276d6e54b88644011c9996c49b131f90fe0cd5a3ba86e5a17ce501.webp",
   "qa_board_path": "qa/boards/mandate_of_heaven_zhou_revolut_4c71_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mandate_of_heaven_zhou_revolut_4c71_articulated_rig_v1/85b425be5c276d6e54b8/record.json"
 }

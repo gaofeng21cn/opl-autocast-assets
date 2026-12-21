@@ -57,5 +57,6 @@
   "payload_path": "payloads/35ec376085da3355d3d7a53188a482f3a5c760207bd25bc1be35c6a1f11601a3.webp",
   "qa_board_path": "qa/boards/polynesian_outrigger_star_canoe_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/polynesian_outrigger_star_canoe_rig_v1/35ec376085da3355d3d7/record.json"
 }

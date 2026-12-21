@@ -59,5 +59,6 @@
   "payload_path": "payloads/c376baa75524ce05d46ff2a4dc4a1ce1cf1beab6e4b54078cb14244f849ee87a.webp",
   "qa_board_path": "qa/boards/xiwangmu_tiger_teeth_jade_rout_5293_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/xiwangmu_tiger_teeth_jade_rout_5293_cutout_01/c376baa75524ce05d46f/record.json"
 }

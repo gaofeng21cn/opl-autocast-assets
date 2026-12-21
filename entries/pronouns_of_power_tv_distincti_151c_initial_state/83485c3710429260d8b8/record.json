@@ -52,5 +52,6 @@
   "payload_path": "payloads/83485c3710429260d8b8348d7f04342bd7cd8bae0ba6359bbf4056816ed18fa9.webp",
   "qa_board_path": "qa/boards/pronouns_of_power_tv_distincti_151c_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pronouns_of_power_tv_distincti_151c_initial_state/83485c3710429260d8b8/record.json"
 }

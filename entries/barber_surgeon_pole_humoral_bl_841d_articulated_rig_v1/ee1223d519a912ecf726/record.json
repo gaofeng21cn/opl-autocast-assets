@@ -54,5 +54,6 @@
   "payload_path": "payloads/ee1223d519a912ecf726278e4d6ccbee1d7626c63978f73e69d6814c3f370756.webp",
   "qa_board_path": "qa/boards/barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/barber_surgeon_pole_humoral_bl_841d_articulated_rig_v1/ee1223d519a912ecf726/record.json"
 }

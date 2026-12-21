@@ -55,5 +55,6 @@
   "payload_path": "payloads/8a1e08fb2f2c6d9890b838783fedddf6e7c6302a1c253b41d92b3d260426095d.webp",
   "qa_board_path": "qa/boards/egyptian_401_ushabti_afterlife_1873_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/egyptian_401_ushabti_afterlife_1873_articulated_rig_v1/8a1e08fb2f2c6d9890b8/record.json"
 }

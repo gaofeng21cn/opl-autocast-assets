@@ -53,5 +53,6 @@
   "payload_path": "payloads/e07af7b60637873e833e28a6a232a87a946b3781ebec244b788914bd3ff81a0e.webp",
   "qa_board_path": "qa/boards/cold_war_maya_codex_knorozov_d_07eb_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cold_war_maya_codex_knorozov_d_07eb_revealed_state/e07af7b60637873e833e/record.json"
 }

@@ -55,5 +55,6 @@
   "payload_path": "payloads/078b3ae6cbf5a51a8c20aff26810d146831b452a22ba160970e20b46782cbb5c.webp",
   "qa_board_path": "qa/boards/yunnan_compressed_tea_horse_brick_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/yunnan_compressed_tea_horse_brick/078b3ae6cbf5a51a8c20/record.json"
 }

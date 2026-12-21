@@ -52,5 +52,6 @@
   "payload_path": "payloads/162f6c02c6a0b75ef1bbddb1681eb780ee63a125ede37bf8369f1282953e8364.webp",
   "qa_board_path": "qa/boards/nine_tailed_fox_auspicious_tot_a748_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/nine_tailed_fox_auspicious_tot_a748_initial_state/162f6c02c6a0b75ef1bb/record.json"
 }

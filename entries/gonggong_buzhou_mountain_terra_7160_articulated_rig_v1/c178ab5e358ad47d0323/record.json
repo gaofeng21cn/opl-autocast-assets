@@ -54,5 +54,6 @@
   "payload_path": "payloads/c178ab5e358ad47d03231010aa898489c39b2d7b9f24b7726e251d80a3d91bf2.webp",
   "qa_board_path": "qa/boards/gonggong_buzhou_mountain_terra_7160_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/gonggong_buzhou_mountain_terra_7160_articulated_rig_v1/c178ab5e358ad47d0323/record.json"
 }

@@ -57,5 +57,6 @@
   "payload_path": "payloads/5725d339060f7e4c0c6a10de3876dfdb2ef3b286263653cc757fb371e9abc0f0.webp",
   "qa_board_path": "qa/boards/ugarit_baal_lightning_spear_bronze_statuette_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/ugarit_baal_lightning_spear_bronze_statuette/5725d339060f7e4c0c6a/record.json"
 }

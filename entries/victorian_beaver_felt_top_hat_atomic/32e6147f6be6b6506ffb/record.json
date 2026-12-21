@@ -55,5 +55,6 @@
   "payload_path": "payloads/32e6147f6be6b6506ffbf3a2c6a41b6624cb237742e35d0821ddfbd0c9ba1426.webp",
   "qa_board_path": "qa/boards/victorian_beaver_felt_top_hat_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/victorian_beaver_felt_top_hat_atomic/32e6147f6be6b6506ffb/record.json"
 }

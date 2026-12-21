@@ -55,5 +55,6 @@
   "payload_path": "payloads/3a83e9b7f074f05123cd8f2be83e53be9e8531eb36fb4857551e54708f21f8e1.webp",
   "qa_board_path": "qa/boards/boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/boar_bristle_toothbrush_soap_t_a616_articulated_rig_v1/3a83e9b7f074f05123cd/record.json"
 }

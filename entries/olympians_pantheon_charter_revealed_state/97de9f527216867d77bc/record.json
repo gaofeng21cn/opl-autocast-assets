@@ -48,5 +48,6 @@
   "payload_path": "payloads/97de9f527216867d77bc93fcc7ff4010171542befb2b5e8fa42707734a0f3bed.webp",
   "qa_board_path": "qa/boards/olympians_pantheon_charter_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/olympians_pantheon_charter_revealed_state/97de9f527216867d77bc/record.json"
 }

@@ -53,5 +53,6 @@
   "payload_path": "payloads/be09ff609e81a969fd5f0e0e3c71afe8a73bcedf6179a8a095b4793735cb11a9.webp",
   "qa_board_path": "qa/boards/song_jiaozi_paper_money_sycee__5e00_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/song_jiaozi_paper_money_sycee__5e00_initial_state/be09ff609e81a969fd5f/record.json"
 }

@@ -49,5 +49,6 @@
   "payload_path": "payloads/bed926f500d854dce0f64c03b6b479d15525e886e6c080199137cab9674b68a1.webp",
   "qa_board_path": "qa/boards/north_american_willow_hoop_beaver_pelt_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/north_american_willow_hoop_beaver_pelt_atomic/bed926f500d854dce0f6/record.json"
 }

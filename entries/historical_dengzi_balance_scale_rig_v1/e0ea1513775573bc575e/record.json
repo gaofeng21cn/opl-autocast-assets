@@ -62,5 +62,6 @@
   "payload_path": "payloads/e0ea1513775573bc575e5b58d88e0332bd6f2468da88da49b98c7375aff5a6c7.webp",
   "qa_board_path": "qa/boards/historical_dengzi_balance_scale_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/historical_dengzi_balance_scale_rig_v1/e0ea1513775573bc575e/record.json"
 }

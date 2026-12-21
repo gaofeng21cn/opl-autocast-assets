@@ -48,5 +48,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "morph_pair_member",
-  "reuse_policy": "paired_morph"
+  "reuse_policy": "paired_morph",
+  "entry_path": "entries/pandora_pithos_hope/58947d38e06835d5e11d/record.json"
 }

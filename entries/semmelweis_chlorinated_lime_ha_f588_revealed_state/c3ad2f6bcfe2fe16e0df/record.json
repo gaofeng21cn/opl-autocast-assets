@@ -53,5 +53,6 @@
   "payload_path": "payloads/c3ad2f6bcfe2fe16e0dfc33c6dfa5fe0d00d3ab2866616b93f8e5511d1334068.webp",
   "qa_board_path": "qa/boards/semmelweis_chlorinated_lime_ha_f588_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/semmelweis_chlorinated_lime_ha_f588_revealed_state/c3ad2f6bcfe2fe16e0df/record.json"
 }

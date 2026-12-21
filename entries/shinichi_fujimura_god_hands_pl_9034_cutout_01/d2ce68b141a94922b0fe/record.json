@@ -61,5 +61,6 @@
   "payload_path": "payloads/d2ce68b141a94922b0fee76ba6a9c1f1fd04a20e203f994f33fa625a596debb2.webp",
   "qa_board_path": "qa/boards/shinichi_fujimura_god_hands_pl_9034_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/shinichi_fujimura_god_hands_pl_9034_cutout_01/d2ce68b141a94922b0fe/record.json"
 }

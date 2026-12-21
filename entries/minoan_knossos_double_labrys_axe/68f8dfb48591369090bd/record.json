@@ -55,5 +55,6 @@
   "payload_path": "payloads/68f8dfb48591369090bd652aa3c44871557dad32e23035590bd669f23f37d30b.webp",
   "qa_board_path": "qa/boards/minoan_knossos_double_labrys_axe_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/minoan_knossos_double_labrys_axe/68f8dfb48591369090bd/record.json"
 }

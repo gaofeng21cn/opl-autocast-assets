@@ -53,5 +53,6 @@
   "payload_path": "payloads/e4f23215b5b7d58a1c7bd02575e776b9fd5e1ae0d6892f9fa53c65c9dbca6b75.webp",
   "qa_board_path": "qa/boards/roman_pozzolana_marine_concrete_pier_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/roman_pozzolana_marine_concrete_pier/e4f23215b5b7d58a1c7b/record.json"
 }

@@ -55,5 +55,6 @@
   "payload_path": "payloads/bd6a28aed2841000e4465f56c63b186217efd1900604dd7472148a4907eb8f53.webp",
   "qa_board_path": "qa/boards/equal_area_true_scale_africa_greenland_gore_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/equal_area_true_scale_africa_greenland_gore/bd6a28aed2841000e446/record.json"
 }

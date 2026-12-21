@@ -52,5 +52,6 @@
   "payload_path": "payloads/f7e4b9d75a5060838f930b98eacf70156c68e7b092ac947c1413a051ccfb6e0b.webp",
   "qa_board_path": "qa/boards/huangdi_chiyou_zhongtiao_coppe_aaf0_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/huangdi_chiyou_zhongtiao_coppe_aaf0_revealed_state/f7e4b9d75a5060838f93/record.json"
 }

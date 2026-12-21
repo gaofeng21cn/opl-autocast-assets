@@ -58,5 +58,6 @@
   "payload_path": "payloads/163f49def7099806f300f8a38e8c5b24aeb5c0f0883ba1d81aff8ced5456bbca.webp",
   "qa_board_path": "qa/boards/penglai_cinnabar_ganoderma_lucidum_lingzhi_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/penglai_cinnabar_ganoderma_lucidum_lingzhi/163f49def7099806f300/record.json"
 }

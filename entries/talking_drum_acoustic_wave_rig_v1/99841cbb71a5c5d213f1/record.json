@@ -57,5 +57,6 @@
   "payload_path": "payloads/99841cbb71a5c5d213f1e6fc414ed6a53097e5500076da7d62887ed780041b50.webp",
   "qa_board_path": "qa/boards/talking_drum_acoustic_wave_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/talking_drum_acoustic_wave_rig_v1/99841cbb71a5c5d213f1/record.json"
 }

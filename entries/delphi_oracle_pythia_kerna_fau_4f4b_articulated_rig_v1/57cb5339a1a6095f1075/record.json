@@ -56,5 +56,6 @@
   "payload_path": "payloads/57cb5339a1a6095f1075bf4e89f48f7dd8685622a0f66dbc3479788dd2b9e3ce.webp",
   "qa_board_path": "qa/boards/delphi_oracle_pythia_kerna_fau_4f4b_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/delphi_oracle_pythia_kerna_fau_4f4b_articulated_rig_v1/57cb5339a1a6095f1075/record.json"
 }

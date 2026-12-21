@@ -53,5 +53,6 @@
   "payload_path": "payloads/48102a7070eb01633e599eb670c84cbf287540e81b7d6fe3168daca681f21376.webp",
   "qa_board_path": "qa/boards/indra_vrtra_sarasvati_paleocha_9c32_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/indra_vrtra_sarasvati_paleocha_9c32_revealed_state/48102a7070eb01633e59/record.json"
 }

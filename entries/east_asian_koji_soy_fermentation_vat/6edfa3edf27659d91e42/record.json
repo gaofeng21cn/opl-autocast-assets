@@ -58,5 +58,6 @@
   "payload_path": "payloads/6edfa3edf27659d91e42622303f9d1776f2e9736b43c013434c810e52e64d78c.webp",
   "qa_board_path": "qa/boards/east_asian_koji_soy_fermentation_vat_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/east_asian_koji_soy_fermentation_vat/6edfa3edf27659d91e42/record.json"
 }

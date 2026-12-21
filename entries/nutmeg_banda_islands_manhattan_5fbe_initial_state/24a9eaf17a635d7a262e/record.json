@@ -52,5 +52,6 @@
   "payload_path": "payloads/24a9eaf17a635d7a262e9d749e3419077444ef1883706442e8768a42c9b990b2.webp",
   "qa_board_path": "qa/boards/nutmeg_banda_islands_manhattan_5fbe_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/nutmeg_banda_islands_manhattan_5fbe_initial_state/24a9eaf17a635d7a262e/record.json"
 }

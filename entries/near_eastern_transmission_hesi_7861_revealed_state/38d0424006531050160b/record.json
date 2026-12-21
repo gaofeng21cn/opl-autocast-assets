@@ -51,5 +51,6 @@
   "payload_path": "payloads/38d0424006531050160b58e6668bf4f9937ea36fd77f03bac02be0668c6b8cc1.webp",
   "qa_board_path": "qa/boards/near_eastern_transmission_hesi_7861_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/near_eastern_transmission_hesi_7861_revealed_state/38d0424006531050160b/record.json"
 }

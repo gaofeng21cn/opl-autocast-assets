@@ -55,5 +55,6 @@
   "payload_path": "payloads/babf37accc3db249216f3e38298e20b41958a11389cd9332505d947c05afadc0.webp",
   "qa_board_path": "qa/boards/houyi_ten_suns_sanxingdui_sacr_9949_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/houyi_ten_suns_sanxingdui_sacr_9949_articulated_rig_v1/babf37accc3db249216f/record.json"
 }

@@ -53,5 +53,6 @@
   "payload_path": "payloads/751c3c5d6e0922662567dbfb3e7736433c5099a778871ee96933d63779f62d4d.webp",
   "qa_board_path": "qa/boards/near_eastern_transmission_hesi_7861_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/near_eastern_transmission_hesi_7861_articulated_rig_v1/751c3c5d6e0922662567/record.json"
 }

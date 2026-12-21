@@ -55,5 +55,6 @@
   "payload_path": "payloads/7d1278867ba2a99f7e3573f0cf624bbee143cbef65fbfd2aa65b4c9cd1c126de.webp",
   "qa_board_path": "qa/boards/harrison_chronometer_railway_c_e54a_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/harrison_chronometer_railway_c_e54a_revealed_state/7d1278867ba2a99f7e35/record.json"
 }

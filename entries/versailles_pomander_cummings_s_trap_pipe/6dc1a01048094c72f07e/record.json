@@ -56,5 +56,6 @@
   "payload_path": "payloads/6dc1a01048094c72f07e35cfd3a804e5cb47fd7c8bf9488c09de06a47e4d687b.webp",
   "qa_board_path": "qa/boards/versailles_pomander_cummings_s_trap_pipe_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/versailles_pomander_cummings_s_trap_pipe/6dc1a01048094c72f07e/record.json"
 }

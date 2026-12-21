@@ -55,5 +55,6 @@
   "payload_path": "payloads/6153167d565e8a422373afd751de0bc1b8f1269f63977aef5a11b1aa0e8b3cb8.webp",
   "qa_board_path": "qa/boards/tutankhamun_meteoritic_iron_gold_dagger_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/tutankhamun_meteoritic_iron_gold_dagger/6153167d565e8a422373/record.json"
 }

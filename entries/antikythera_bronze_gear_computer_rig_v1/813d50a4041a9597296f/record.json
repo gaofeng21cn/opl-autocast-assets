@@ -49,5 +49,6 @@
   "payload_path": "payloads/813d50a4041a9597296f47149851ed010931a243255af7b0378ab297f94dd7f5.webp",
   "qa_board_path": "qa/boards/antikythera_bronze_gear_computer_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/antikythera_bronze_gear_computer_rig_v1/813d50a4041a9597296f/record.json"
 }

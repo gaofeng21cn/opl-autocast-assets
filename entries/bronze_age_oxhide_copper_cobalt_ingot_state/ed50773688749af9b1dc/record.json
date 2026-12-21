@@ -53,5 +53,6 @@
   "payload_path": "payloads/ed50773688749af9b1dc42e6f8258d16b694e8e0ebb90534e2abc597982108ed.webp",
   "qa_board_path": "qa/boards/bronze_age_oxhide_copper_cobalt_ingot_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/bronze_age_oxhide_copper_cobalt_ingot_state/ed50773688749af9b1dc/record.json"
 }

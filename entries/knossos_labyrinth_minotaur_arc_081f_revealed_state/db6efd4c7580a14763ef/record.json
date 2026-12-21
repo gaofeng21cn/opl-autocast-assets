@@ -51,5 +51,6 @@
   "payload_path": "payloads/db6efd4c7580a14763ef35039b84927f28d0668f941092afb030b5b4249ffb10.webp",
   "qa_board_path": "qa/boards/knossos_labyrinth_minotaur_arc_081f_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/knossos_labyrinth_minotaur_arc_081f_revealed_state/db6efd4c7580a14763ef/record.json"
 }

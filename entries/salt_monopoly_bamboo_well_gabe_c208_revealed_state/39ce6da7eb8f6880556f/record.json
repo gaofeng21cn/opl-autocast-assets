@@ -52,5 +52,6 @@
   "payload_path": "payloads/39ce6da7eb8f6880556f2eaf0138b4d66c905c83aff7d11a4cde318e2af9d767.webp",
   "qa_board_path": "qa/boards/salt_monopoly_bamboo_well_gabe_c208_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/salt_monopoly_bamboo_well_gabe_c208_revealed_state/39ce6da7eb8f6880556f/record.json"
 }

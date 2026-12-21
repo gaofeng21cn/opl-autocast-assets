@@ -53,5 +53,6 @@
   "payload_path": "payloads/5647f368baa894e7459739981312d0136dd15153513b62b12acab6f9eb748e14.webp",
   "qa_board_path": "qa/boards/architeuthis_kraken_giant_squid_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/architeuthis_kraken_giant_squid_rig_v1/5647f368baa894e74597/record.json"
 }

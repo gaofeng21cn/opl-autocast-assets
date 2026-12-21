@@ -54,5 +54,6 @@
   "payload_path": "payloads/0c64d0c1394d45649230f03245fcbdfd9b529a93404ed863d99def65165dfb69.webp",
   "qa_board_path": "qa/boards/shennong_hundred_herbs_tea_det_57aa_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/shennong_hundred_herbs_tea_det_57aa_initial_state/0c64d0c1394d45649230/record.json"
 }

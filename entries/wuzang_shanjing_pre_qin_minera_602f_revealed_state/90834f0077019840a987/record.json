@@ -53,5 +53,6 @@
   "payload_path": "payloads/90834f0077019840a987e82a92e4dad669611094e835bc90175895bb846cb9e4.webp",
   "qa_board_path": "qa/boards/wuzang_shanjing_pre_qin_minera_602f_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/wuzang_shanjing_pre_qin_minera_602f_revealed_state/90834f0077019840a987/record.json"
 }

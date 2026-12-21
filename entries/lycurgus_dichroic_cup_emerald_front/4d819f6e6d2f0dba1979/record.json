@@ -50,5 +50,6 @@
   "payload_path": "payloads/4d819f6e6d2f0dba19796486d11575b4813384ccac65ec87bb2977bf5a37dceb.webp",
   "qa_board_path": "qa/boards/lycurgus_dichroic_cup_emerald_front_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/lycurgus_dichroic_cup_emerald_front/4d819f6e6d2f0dba1979/record.json"
 }

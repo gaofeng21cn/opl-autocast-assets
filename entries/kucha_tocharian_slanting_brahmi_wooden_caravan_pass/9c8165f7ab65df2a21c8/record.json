@@ -1,0 +1,60 @@
+{
+  "asset_id": "kucha_tocharian_slanting_brahmi_wooden_caravan_pass",
+  "revision": "9c8165f7ab65df2a21c8",
+  "sha256": "9c8165f7ab65df2a21c8932544ed1a5c273d819b285dc82d27e1e253d68fdeb3",
+  "size_bytes": 556990,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    41,
+    28,
+    752,
+    766
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "库车绿洲木简过所驼印、斜体婆罗米写本残叶与青铜辐条车轮",
+    "en-US": "Kucha Oasis Wooden Caravan Pass with Camel Clay Seal, Slanting Brahmi Folio & Bronze Spoked Wheel"
+  },
+  "visual_meaning": "丝绸之路吐火罗语写本破译与印欧颚音化悖论：表现塔里木盆地出土斜体婆罗米文献与早期印欧草原车轮迁徙线索",
+  "must_not_imply": "丝路写本语言学破译通识立体剪纸示意，木简与桦树皮笔迹为艺术化婆罗米风格纹样而非特定馆藏文物拓片",
+  "tags": [
+    "tocharian_manuscripts",
+    "kucha_caravan_pass",
+    "slanting_brahmi_script",
+    "centum_satem_paradox",
+    "tarim_silk_road",
+    "库车木简过所",
+    "吐火罗语破译",
+    "青铜车轮印",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/9c8165f7ab65df2a21c8932544ed1a5c273d819b285dc82d27e1e253d68fdeb3.webp",
+  "qa_board_path": "qa/boards/kucha_tocharian_slanting_brahmi_wooden_caravan_pass_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/kucha_tocharian_slanting_brahmi_wooden_caravan_pass/9c8165f7ab65df2a21c8/record.json"
+}

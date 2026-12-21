@@ -54,5 +54,6 @@
   "payload_path": "payloads/778e80b8d1e7bc8a8154aae2249dc5ea9dc418299a571aaded71392c68d0bcf0.webp",
   "qa_board_path": "qa/boards/cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cow_vs_beef_norman_conquest_sp_7f6a_articulated_rig_v1/778e80b8d1e7bc8a8154/record.json"
 }

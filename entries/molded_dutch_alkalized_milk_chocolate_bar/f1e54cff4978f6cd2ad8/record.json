@@ -54,5 +54,6 @@
   "payload_path": "payloads/f1e54cff4978f6cd2ad8ea9eea3da93e99353a037d92948ba2cb36766edb7fde.webp",
   "qa_board_path": "qa/boards/molded_dutch_alkalized_milk_chocolate_bar_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/molded_dutch_alkalized_milk_chocolate_bar/f1e54cff4978f6cd2ad8/record.json"
 }

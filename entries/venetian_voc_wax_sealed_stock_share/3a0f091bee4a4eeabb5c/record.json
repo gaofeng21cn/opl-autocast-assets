@@ -55,5 +55,6 @@
   "payload_path": "payloads/3a0f091bee4a4eeabb5ccf12c3daf565b9b48f3b878dda2deffbd4082d9101c7.webp",
   "qa_board_path": "qa/boards/venetian_voc_wax_sealed_stock_share_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/venetian_voc_wax_sealed_stock_share/3a0f091bee4a4eeabb5c/record.json"
 }

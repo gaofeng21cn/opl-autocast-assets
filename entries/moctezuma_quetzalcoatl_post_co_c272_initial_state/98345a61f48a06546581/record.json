@@ -53,5 +53,6 @@
   "payload_path": "payloads/98345a61f48a06546581c0fce2311a9b4186a0c5638aaeb805f691a8bbc60f61.webp",
   "qa_board_path": "qa/boards/moctezuma_quetzalcoatl_post_co_c272_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/moctezuma_quetzalcoatl_post_co_c272_initial_state/98345a61f48a06546581/record.json"
 }

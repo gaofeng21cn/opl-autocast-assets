@@ -58,5 +58,6 @@
   "payload_path": "payloads/a50760e8c86644821346447b72761cad62cefaae1bf60bdea1e3d01444d1a25f.webp",
   "qa_board_path": "qa/boards/sanxingdui_gilded_bronze_sacred_sun_tree_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sanxingdui_gilded_bronze_sacred_sun_tree/a50760e8c86644821346/record.json"
 }

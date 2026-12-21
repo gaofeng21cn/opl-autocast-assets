@@ -52,5 +52,6 @@
   "payload_path": "payloads/d78ea4ff9a561bf8ba104d4fe50d596355592c12f4220bd667bad53ce4ed25b1.webp",
   "qa_board_path": "qa/boards/grammatical_gender_noun_classe_700c_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/grammatical_gender_noun_classe_700c_initial_state/d78ea4ff9a561bf8ba10/record.json"
 }

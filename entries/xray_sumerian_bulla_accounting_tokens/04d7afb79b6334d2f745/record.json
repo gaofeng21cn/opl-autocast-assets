@@ -54,5 +54,6 @@
   "payload_path": "payloads/04d7afb79b6334d2f745b6103a6236f72bf6a08235602bcddacb2cb809c415d6.webp",
   "qa_board_path": "qa/boards/xray_sumerian_bulla_accounting_tokens_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/xray_sumerian_bulla_accounting_tokens/04d7afb79b6334d2f745/record.json"
 }

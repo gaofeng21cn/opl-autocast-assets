@@ -54,5 +54,6 @@
   "payload_path": "payloads/c0f22674caa93450c972e35acbfeeda81b67f2ae6b8fb11abb68ae1c20729a1c.webp",
   "qa_board_path": "qa/boards/sealed_sumerian_clay_bulla_envelope_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/sealed_sumerian_clay_bulla_envelope/c0f22674caa93450c972/record.json"
 }

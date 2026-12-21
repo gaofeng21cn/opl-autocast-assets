@@ -49,5 +49,6 @@
   "payload_path": "payloads/ab4840f2516e8d20adf6a5e7b3ec7d78db83e91083e011cc6108a6892012c6d4.webp",
   "qa_board_path": "qa/boards/underworld_persephone_orpheus_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/underworld_persephone_orpheus_revealed_state/ab4840f2516e8d20adf6/record.json"
 }

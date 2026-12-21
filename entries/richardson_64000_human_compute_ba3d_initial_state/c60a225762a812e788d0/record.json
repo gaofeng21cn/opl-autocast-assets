@@ -55,5 +55,6 @@
   "payload_path": "payloads/c60a225762a812e788d00482d68655970b02831c185bb1b3d3b2d13e9bbd677e.webp",
   "qa_board_path": "qa/boards/richardson_64000_human_compute_ba3d_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/richardson_64000_human_compute_ba3d_initial_state/c60a225762a812e788d0/record.json"
 }

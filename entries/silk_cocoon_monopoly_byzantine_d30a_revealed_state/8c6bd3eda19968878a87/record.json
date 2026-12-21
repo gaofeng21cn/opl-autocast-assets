@@ -52,5 +52,6 @@
   "payload_path": "payloads/8c6bd3eda19968878a87f18df796a7f8b99540247e869e370c4f7ff5008141e8.webp",
   "qa_board_path": "qa/boards/silk_cocoon_monopoly_byzantine_d30a_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/silk_cocoon_monopoly_byzantine_d30a_revealed_state/8c6bd3eda19968878a87/record.json"
 }

@@ -1,0 +1,60 @@
+{
+  "asset_id": "neolithic_jaw_overbite_caliper_quern_labiodental_gauge",
+  "revision": "939107f11c882a216f89",
+  "sha256": "939107f11c882a216f89c86fe367447bee9798c7b8e00eb6550b3e784971646f",
+  "size_bytes": 514640,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    70,
+    28,
+    723,
+    766
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "新石器鞍形石磨盘、人类上下颌超咬合剖面与唇齿气流黄铜卡尺",
+    "en-US": "Neolithic Saddle Quern, Human Overbite Dental Cutaway & Brass Labiodental Airflow Caliper"
+  },
+  "visual_meaning": "农业革命软食演化与语音生物力学：表现从狩猎采集对刃咬合向农耕超咬合转折及唇齿擦音 f/v 省力发音机制",
+  "must_not_imply": "跨学科语音生物力学通识立体剪纸示意，非临床口腔正畸诊疗器械或特定遗址出土人骨标本复刻",
+  "tags": [
+    "labiodental_fricatives",
+    "neolithic_saddle_quern",
+    "overbite_biomechanics",
+    "speech_evolution",
+    "agricultural_soft_diet",
+    "新石器石磨盘",
+    "咬合游标卡尺",
+    "唇齿音演化",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/939107f11c882a216f89c86fe367447bee9798c7b8e00eb6550b3e784971646f.webp",
+  "qa_board_path": "qa/boards/neolithic_jaw_overbite_caliper_quern_labiodental_gauge_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/neolithic_jaw_overbite_caliper_quern_labiodental_gauge/939107f11c882a216f89/record.json"
+}

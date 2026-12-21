@@ -53,5 +53,6 @@
   "payload_path": "payloads/58204472813065cf7072744e43f742c0e13cf9b91424994d1a696679fe164ef8.webp",
   "qa_board_path": "qa/boards/cardinal_north_rosewood_pocket_compass_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cardinal_north_rosewood_pocket_compass/58204472813065cf7072/record.json"
 }

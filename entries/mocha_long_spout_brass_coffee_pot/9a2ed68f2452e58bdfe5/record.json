@@ -55,5 +55,6 @@
   "payload_path": "payloads/9a2ed68f2452e58bdfe5d03a87c86604b3157f098d1052681d7a92f8c58b8b32.webp",
   "qa_board_path": "qa/boards/mocha_long_spout_brass_coffee_pot_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mocha_long_spout_brass_coffee_pot/9a2ed68f2452e58bdfe5/record.json"
 }

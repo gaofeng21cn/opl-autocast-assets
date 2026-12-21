@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "atomic_cutout",
-  "reuse_policy": "universal_atomic"
+  "reuse_policy": "universal_atomic",
+  "entry_path": "entries/mount_olympus_acropolis/cd97a1d9d9bbe8732a9d/record.json"
 }

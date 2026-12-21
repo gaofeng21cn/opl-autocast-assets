@@ -54,5 +54,6 @@
   "payload_path": "payloads/82b2feed7053b394eef568c3d30442c85149fa32aeba908824f9e669e131882b.webp",
   "qa_board_path": "qa/boards/pidgin_creole_nicaraguan_sign__89e3_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pidgin_creole_nicaraguan_sign__89e3_initial_state/82b2feed7053b394eef5/record.json"
 }

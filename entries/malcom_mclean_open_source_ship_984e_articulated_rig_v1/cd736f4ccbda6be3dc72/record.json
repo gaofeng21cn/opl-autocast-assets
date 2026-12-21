@@ -55,5 +55,6 @@
   "payload_path": "payloads/cd736f4ccbda6be3dc721f83f2b57a27093e6d3a775b7f73035c240302af6de6.webp",
   "qa_board_path": "qa/boards/malcom_mclean_open_source_ship_984e_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/malcom_mclean_open_source_ship_984e_articulated_rig_v1/cd736f4ccbda6be3dc72/record.json"
 }

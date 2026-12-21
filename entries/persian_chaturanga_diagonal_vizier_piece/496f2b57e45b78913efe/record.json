@@ -57,5 +57,6 @@
   "payload_path": "payloads/496f2b57e45b78913efe10250e4636ada0b5165d261fa0b20e53a83055034b4e.webp",
   "qa_board_path": "qa/boards/persian_chaturanga_diagonal_vizier_piece_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/persian_chaturanga_diagonal_vizier_piece/496f2b57e45b78913efe/record.json"
 }

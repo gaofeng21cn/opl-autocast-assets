@@ -51,5 +51,6 @@
   "payload_path": "payloads/70b9bcca7718af0db8527343075df4e62cc97019b0a7c766bebf90509957b3a2.webp",
   "qa_board_path": "qa/boards/zeus_marriages_indo_european_s_3650_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/zeus_marriages_indo_european_s_3650_revealed_state/70b9bcca7718af0db852/record.json"
 }

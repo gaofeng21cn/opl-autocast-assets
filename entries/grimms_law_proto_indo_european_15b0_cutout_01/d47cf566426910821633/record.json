@@ -58,5 +58,6 @@
   "payload_path": "payloads/d47cf56642691082163331583655423003993ecd2e03f0f35dd9be0c0a27356b.webp",
   "qa_board_path": "qa/boards/grimms_law_proto_indo_european_15b0_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/grimms_law_proto_indo_european_15b0_cutout_01/d47cf566426910821633/record.json"
 }

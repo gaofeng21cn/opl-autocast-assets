@@ -54,5 +54,6 @@
   "payload_path": "payloads/67bc76e482e2e10c5b3df6d65e066376dd0da5b43e3a4ee4405a71387d3b353f.webp",
   "qa_board_path": "qa/boards/smoking_tallow_whale_oil_chamber_lamp_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/smoking_tallow_whale_oil_chamber_lamp/67bc76e482e2e10c5b3d/record.json"
 }

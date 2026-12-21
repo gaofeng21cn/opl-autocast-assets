@@ -52,5 +52,6 @@
   "payload_path": "payloads/d97137ee09e8afa401b844a26fb9cb75e88ed1ea807ff8a7aa4557a80f5211fb.webp",
   "qa_board_path": "qa/boards/mesopotamia_flood_tablet_tigri_f257_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/mesopotamia_flood_tablet_tigri_f257_revealed_state/d97137ee09e8afa401b8/record.json"
 }

@@ -1,0 +1,60 @@
+{
+  "asset_id": "al_kindi_cipher_frequency_scroll_vwfa_stroke_prism",
+  "revision": "2aeed3b455b8ef52209e",
+  "sha256": "2aeed3b455b8ef52209e05fea049075c392637127d2a103a037e2118d7071e8b",
+  "size_bytes": 598176,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    29,
+    28,
+    765,
+    766
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "巴格达词频统计卷轴天平与三笔自然遮挡拓扑折射三棱镜",
+    "en-US": "Baghdad Letter-Frequency Bar Scroll Balance & Three-Stroke Topological Junction Prism"
+  },
+  "visual_meaning": "历史统计密码学与文字视觉神经几何学：表现肯迪字母频率破译法及全球文字收敛于三笔 L/T/X 自然轮廓拓扑定律",
+  "must_not_imply": "文字频率分析与视觉拓扑通识立体剪纸示意，卷轴柱状格与装饰笔触并非特定古籍宗教经文原文",
+  "tags": [
+    "al_kindi_cryptanalysis",
+    "letter_frequency_distribution",
+    "three_stroke_script_law",
+    "topological_junctions",
+    "visual_word_form",
+    "肯迪词频卷轴",
+    "三笔拓扑棱镜",
+    "文字几何学",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/2aeed3b455b8ef52209e05fea049075c392637127d2a103a037e2118d7071e8b.webp",
+  "qa_board_path": "qa/boards/al_kindi_cipher_frequency_scroll_vwfa_stroke_prism_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/al_kindi_cipher_frequency_scroll_vwfa_stroke_prism/2aeed3b455b8ef52209e/record.json"
+}

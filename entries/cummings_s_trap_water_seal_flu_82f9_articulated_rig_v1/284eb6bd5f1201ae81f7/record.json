@@ -57,5 +57,6 @@
   "payload_path": "payloads/284eb6bd5f1201ae81f76d32db0c3f352f8dedd54e727096a11663d4d7a03960.webp",
   "qa_board_path": "qa/boards/cummings_s_trap_water_seal_flu_82f9_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cummings_s_trap_water_seal_flu_82f9_articulated_rig_v1/284eb6bd5f1201ae81f7/record.json"
 }

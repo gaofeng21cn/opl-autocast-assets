@@ -60,5 +60,6 @@
   "payload_path": "payloads/cfefc2ac83daf0c0b93881c5700e83eb2901eca7e43f23bf45a9d17c0fc5192a.webp",
   "qa_board_path": "qa/boards/laennec_rolled_paper_stethosco_d34f_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/laennec_rolled_paper_stethosco_d34f_cutout_01/cfefc2ac83daf0c0b938/record.json"
 }

@@ -59,5 +59,6 @@
   "payload_path": "payloads/ad519580ced280e6ff7e3be809584a6057c0d7a91812b89a0c70f55faa29e7bf.webp",
   "qa_board_path": "qa/boards/winged_griffin_fossil_skeleton_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/winged_griffin_fossil_skeleton_rig_v1/ad519580ced280e6ff7e/record.json"
 }

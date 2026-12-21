@@ -56,5 +56,6 @@
   "payload_path": "payloads/24319b58f91dfcb3c6cce5091b2c7e02700e7f662326193de95482b517dafdf5.webp",
   "qa_board_path": "qa/boards/stitched_rag_paper_scholarly_codex_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/stitched_rag_paper_scholarly_codex/24319b58f91dfcb3c6cc/record.json"
 }

@@ -54,5 +54,6 @@
   "payload_path": "payloads/f07e0fe56270bb7d73f650f76e2f99291516eb44641eedf4f784e48a0c2d094a.webp",
   "qa_board_path": "qa/boards/loki_snorri_edda_christian_his_2585_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/loki_snorri_edda_christian_his_2585_revealed_state/f07e0fe56270bb7d73f6/record.json"
 }

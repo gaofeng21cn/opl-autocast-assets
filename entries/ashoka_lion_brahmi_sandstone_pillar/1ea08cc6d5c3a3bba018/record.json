@@ -57,5 +57,6 @@
   "payload_path": "payloads/1ea08cc6d5c3a3bba018d0366eb4e7dc5b2b4d2b0f50d1cd53002876d0354f8c.webp",
   "qa_board_path": "qa/boards/ashoka_lion_brahmi_sandstone_pillar_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/ashoka_lion_brahmi_sandstone_pillar/1ea08cc6d5c3a3bba018/record.json"
 }

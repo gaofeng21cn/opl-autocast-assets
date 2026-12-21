@@ -56,5 +56,6 @@
   "payload_path": "payloads/9131cc80fb7bbf16dd4a68f402c9badab4ec6a4e3eced179b4eecf512081cf9e.webp",
   "qa_board_path": "qa/boards/wood_ash_nixtamalized_golden_masa_pot_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/wood_ash_nixtamalized_golden_masa_pot/9131cc80fb7bbf16dd4a/record.json"
 }

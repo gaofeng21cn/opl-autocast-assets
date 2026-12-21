@@ -53,5 +53,6 @@
   "payload_path": "payloads/5e33149b0ea6f1a38cfc645b3298eb556f78e1de8ca098d94edb1c298832e6d9.webp",
   "qa_board_path": "qa/boards/herculaneum_charred_papyrus_carbon_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/herculaneum_charred_papyrus_carbon_state/5e33149b0ea6f1a38cfc/record.json"
 }

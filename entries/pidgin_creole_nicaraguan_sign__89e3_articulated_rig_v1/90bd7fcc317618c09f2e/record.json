@@ -56,5 +56,6 @@
   "payload_path": "payloads/90bd7fcc317618c09f2e279c005b2d51a0d21d4fd7c56bbc1a36d02e0a735774.webp",
   "qa_board_path": "qa/boards/pidgin_creole_nicaraguan_sign__89e3_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/pidgin_creole_nicaraguan_sign__89e3_articulated_rig_v1/90bd7fcc317618c09f2e/record.json"
 }

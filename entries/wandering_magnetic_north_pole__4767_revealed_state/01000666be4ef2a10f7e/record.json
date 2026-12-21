@@ -54,5 +54,6 @@
   "payload_path": "payloads/01000666be4ef2a10f7e4fb2a023dbc75fce547ca90d686b7df2f690dc1c6e00.webp",
   "qa_board_path": "qa/boards/wandering_magnetic_north_pole__4767_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/wandering_magnetic_north_pole__4767_revealed_state/01000666be4ef2a10f7e/record.json"
 }

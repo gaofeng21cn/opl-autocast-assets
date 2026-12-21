@@ -52,5 +52,6 @@
   "payload_path": "payloads/c73b458816b77a69a97d2c3475f3f2d261e991f152ebee0f49db7f397da74da1.webp",
   "qa_board_path": "qa/boards/green_sahara_swimmers_eden_ari_9b13_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/green_sahara_swimmers_eden_ari_9b13_initial_state/c73b458816b77a69a97d/record.json"
 }

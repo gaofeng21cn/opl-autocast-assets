@@ -54,5 +54,6 @@
   "payload_path": "payloads/c3cedb0b9dddc7ae95c2f4bf5f98af0657776e94522ee6a23051c133f884e11f.webp",
   "qa_board_path": "qa/boards/icao_four_color_chip_modern_passport_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/icao_four_color_chip_modern_passport/c3cedb0b9dddc7ae95c2/record.json"
 }

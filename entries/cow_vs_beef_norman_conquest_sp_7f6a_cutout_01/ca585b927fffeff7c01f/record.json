@@ -56,5 +56,6 @@
   "payload_path": "payloads/ca585b927fffeff7c01fce476d0d571fc2c6d988a3477eada465e44f7b842620.webp",
   "qa_board_path": "qa/boards/cow_vs_beef_norman_conquest_sp_7f6a_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/cow_vs_beef_norman_conquest_sp_7f6a_cutout_01/ca585b927fffeff7c01f/record.json"
 }

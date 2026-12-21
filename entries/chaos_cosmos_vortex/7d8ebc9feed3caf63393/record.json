@@ -46,5 +46,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "atomic_cutout",
-  "reuse_policy": "universal_atomic"
+  "reuse_policy": "universal_atomic",
+  "entry_path": "entries/chaos_cosmos_vortex/7d8ebc9feed3caf63393/record.json"
 }

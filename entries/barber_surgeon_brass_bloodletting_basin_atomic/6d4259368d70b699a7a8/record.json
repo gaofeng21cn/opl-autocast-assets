@@ -54,5 +54,6 @@
   "payload_path": "payloads/6d4259368d70b699a7a8d3b8acac0d846914d4df9ca2bf4c02a54d1ea5e6de4b.webp",
   "qa_board_path": "qa/boards/barber_surgeon_brass_bloodletting_basin_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/barber_surgeon_brass_bloodletting_basin_atomic/6d4259368d70b699a7a8/record.json"
 }

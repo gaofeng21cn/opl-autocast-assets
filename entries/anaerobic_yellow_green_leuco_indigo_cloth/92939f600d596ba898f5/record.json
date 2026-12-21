@@ -54,5 +54,6 @@
   "payload_path": "payloads/92939f600d596ba898f5f970ff3339adf32aba6b425e36634bd3aab7d16f5d65.webp",
   "qa_board_path": "qa/boards/anaerobic_yellow_green_leuco_indigo_cloth_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/anaerobic_yellow_green_leuco_indigo_cloth/92939f600d596ba898f5/record.json"
 }

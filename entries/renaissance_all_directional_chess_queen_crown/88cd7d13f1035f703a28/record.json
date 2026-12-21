@@ -57,5 +57,6 @@
   "payload_path": "payloads/88cd7d13f1035f703a289e5e727df6e687e128477fd24a6e585100f234c0380f.webp",
   "qa_board_path": "qa/boards/renaissance_all_directional_chess_queen_crown_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/renaissance_all_directional_chess_queen_crown/88cd7d13f1035f703a28/record.json"
 }

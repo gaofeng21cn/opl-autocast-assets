@@ -58,5 +58,6 @@
   "payload_path": "payloads/6164f4741b6868313260ccdd8affbbb11e0e208badb071488c36c864735133fe.webp",
   "qa_board_path": "qa/boards/eurasian_spoked_bronze_chariot_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/eurasian_spoked_bronze_chariot_rig_v1/6164f4741b6868313260/record.json"
 }

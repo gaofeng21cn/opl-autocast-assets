@@ -53,5 +53,6 @@
   "payload_path": "payloads/0e11c5ae33b58801b7f49e0bcbccaaa348d7874f7a69f1184b69da764e7dc912.webp",
   "qa_board_path": "qa/boards/muisca_el_dorado_gold_votive_raft_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/muisca_el_dorado_gold_votive_raft/0e11c5ae33b58801b7f4/record.json"
 }

@@ -51,5 +51,6 @@
   "payload_path": "payloads/1547b6a7c9a8b06ea781c753c3172f44bbea39f04d97a01dd74c4f3eb919291b.webp",
   "qa_board_path": "qa/boards/underworld_persephone_orpheus_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/underworld_persephone_orpheus_articulated_rig_v1/1547b6a7c9a8b06ea781/record.json"
 }

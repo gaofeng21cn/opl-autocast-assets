@@ -54,5 +54,6 @@
   "payload_path": "payloads/09c6e55d20cdc350bea1c6d4716326d609bcbd4e101c2f6f037f7d94fc55dbcd.webp",
   "qa_board_path": "qa/boards/chaos_prometheus_pandora_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/chaos_prometheus_pandora_cutout_01/09c6e55d20cdc350bea1/record.json"
 }

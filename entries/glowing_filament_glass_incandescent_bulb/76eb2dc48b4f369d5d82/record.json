@@ -54,5 +54,6 @@
   "payload_path": "payloads/76eb2dc48b4f369d5d82609d52ef9863006adea5f5708fc8dfbedfb538702004.webp",
   "qa_board_path": "qa/boards/glowing_filament_glass_incandescent_bulb_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/glowing_filament_glass_incandescent_bulb/76eb2dc48b4f369d5d82/record.json"
 }

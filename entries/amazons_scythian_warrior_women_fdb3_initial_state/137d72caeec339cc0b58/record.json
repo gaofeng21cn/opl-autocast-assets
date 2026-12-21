@@ -54,5 +54,6 @@
   "payload_path": "payloads/137d72caeec339cc0b58c4b66f334f09882e1d07ee612978e341864c5d5ca5c6.webp",
   "qa_board_path": "qa/boards/amazons_scythian_warrior_women_fdb3_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/amazons_scythian_warrior_women_fdb3_initial_state/137d72caeec339cc0b58/record.json"
 }

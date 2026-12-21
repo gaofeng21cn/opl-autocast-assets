@@ -52,5 +52,6 @@
   "payload_path": "payloads/ba293e814544b3da909ec74ada8c111c3cfe8de8987024a03eb2eaf0c1e10651.webp",
   "qa_board_path": "qa/boards/bronze_one_eyed_cyclops_giant_mask_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/bronze_one_eyed_cyclops_giant_mask_state/ba293e814544b3da909e/record.json"
 }

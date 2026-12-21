@@ -54,5 +54,6 @@
   "payload_path": "payloads/f58a0c80e9f92c7f02db062a2423a666a811d3a7711c529d41e0e7633c1732df.webp",
   "qa_board_path": "qa/boards/hatter_mercury_nitrate_apothecary_jar_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/hatter_mercury_nitrate_apothecary_jar_atomic/f58a0c80e9f92c7f02db/record.json"
 }

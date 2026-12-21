@@ -54,5 +54,6 @@
   "payload_path": "payloads/4e28df5aad91b532e17b203e3b1d41227d2633459dd577ec459ce0920ee976b6.webp",
   "qa_board_path": "qa/boards/persephone_ruby_pomegranate_fruit_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/persephone_ruby_pomegranate_fruit/4e28df5aad91b532e17b/record.json"
 }

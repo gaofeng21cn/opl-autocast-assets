@@ -54,5 +54,6 @@
   "payload_path": "payloads/fbc9b14f6b7ea34dd1354c78a77cf7b74f54d85a54213c3de5a567b781ebc79b.webp",
   "qa_board_path": "qa/boards/northern_song_tiansheng_acupuncture_bronze_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/northern_song_tiansheng_acupuncture_bronze/fbc9b14f6b7ea34dd135/record.json"
 }

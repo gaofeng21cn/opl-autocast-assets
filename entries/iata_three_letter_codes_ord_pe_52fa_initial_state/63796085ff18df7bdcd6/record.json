@@ -53,5 +53,6 @@
   "payload_path": "payloads/63796085ff18df7bdcd6e9cef73691f13154f1ce6c69acd8ea4b2a69aa15963d.webp",
   "qa_board_path": "qa/boards/iata_three_letter_codes_ord_pe_52fa_initial_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/iata_three_letter_codes_ord_pe_52fa_initial_state/63796085ff18df7bdcd6/record.json"
 }

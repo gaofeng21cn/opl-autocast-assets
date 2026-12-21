@@ -57,5 +57,6 @@
   "payload_path": "payloads/2cee230762840eaa4ed3d291afedebe1af7a57d6b49296f6483a758f9097d8c5.webp",
   "qa_board_path": "qa/boards/dutch_drainage_windmill_gate_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/dutch_drainage_windmill_gate_rig_v1/2cee230762840eaa4ed3/record.json"
 }

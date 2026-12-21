@@ -47,5 +47,6 @@
   "status": "approved_direct_use",
   "license": "Apache-2.0",
   "asset_kind": "atomic_cutout",
-  "reuse_policy": "universal_atomic"
+  "reuse_policy": "universal_atomic",
+  "entry_path": "entries/gorgoneion_terracotta_shield_mask/05512207d6286fa6c91b/record.json"
 }

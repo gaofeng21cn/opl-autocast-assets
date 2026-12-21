@@ -56,5 +56,6 @@
   "payload_path": "payloads/e9aa3833ab38b95a0c67b66c9b340aaea5d1303c0c364fce897f4a3230e03c7c.webp",
   "qa_board_path": "qa/boards/angkor_wat_hydraulic_baray_lotus_tower_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/angkor_wat_hydraulic_baray_lotus_tower/e9aa3833ab38b95a0c67/record.json"
 }

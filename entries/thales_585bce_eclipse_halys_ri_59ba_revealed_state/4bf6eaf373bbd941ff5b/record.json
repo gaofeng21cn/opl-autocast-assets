@@ -54,5 +54,6 @@
   "payload_path": "payloads/4bf6eaf373bbd941ff5b2bdc2bc41e7565899eea2926a8e1c1d352c2835e8c7e.webp",
   "qa_board_path": "qa/boards/thales_585bce_eclipse_halys_ri_59ba_revealed_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/thales_585bce_eclipse_halys_ri_59ba_revealed_state/4bf6eaf373bbd941ff5b/record.json"
 }

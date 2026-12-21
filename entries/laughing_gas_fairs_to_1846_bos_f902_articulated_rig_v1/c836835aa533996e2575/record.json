@@ -57,5 +57,6 @@
   "payload_path": "payloads/c836835aa533996e25759a5c7056aa556e88906527b55d8da89e4368557b89d5.webp",
   "qa_board_path": "qa/boards/laughing_gas_fairs_to_1846_bos_f902_articulated_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/laughing_gas_fairs_to_1846_bos_f902_articulated_rig_v1/c836835aa533996e2575/record.json"
 }

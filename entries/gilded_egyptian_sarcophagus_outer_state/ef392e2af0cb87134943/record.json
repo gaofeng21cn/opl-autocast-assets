@@ -54,5 +54,6 @@
   "payload_path": "payloads/ef392e2af0cb871349435cf929d1a544a77edabff54ebff5271b3e59d14e3bf6.webp",
   "qa_board_path": "qa/boards/gilded_egyptian_sarcophagus_outer_state_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/gilded_egyptian_sarcophagus_outer_state/ef392e2af0cb87134943/record.json"
 }

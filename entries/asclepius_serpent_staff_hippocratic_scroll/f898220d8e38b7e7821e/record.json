@@ -55,5 +55,6 @@
   "payload_path": "payloads/f898220d8e38b7e7821e14486e39bbf67973147c3c44b633f3ed33038d61f5dd.webp",
   "qa_board_path": "qa/boards/asclepius_serpent_staff_hippocratic_scroll_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/asclepius_serpent_staff_hippocratic_scroll/f898220d8e38b7e7821e/record.json"
 }

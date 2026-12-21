@@ -60,5 +60,6 @@
   "payload_path": "payloads/e86d12824b0c679d2ba319cc7d32bd950dcfe0999e86f1219e91c2821d59bed8.webp",
   "qa_board_path": "qa/boards/alembic_distillation_furnace_rig_v1_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/alembic_distillation_furnace_rig_v1/e86d12824b0c679d2ba3/record.json"
 }

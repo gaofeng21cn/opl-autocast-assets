@@ -56,5 +56,6 @@
   "payload_path": "payloads/229ea1d74970e9046dee3a197c130f087314bec71c4acbe6e7eb9222f0dca1ad.webp",
   "qa_board_path": "qa/boards/bitter_seville_orange_blue_porcelain_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/bitter_seville_orange_blue_porcelain/229ea1d74970e9046dee/record.json"
 }

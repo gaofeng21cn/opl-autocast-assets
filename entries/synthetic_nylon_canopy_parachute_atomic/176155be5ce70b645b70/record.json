@@ -54,5 +54,6 @@
   "payload_path": "payloads/176155be5ce70b645b70123c16da3c8187654771661df07fa5ed701de8f3c036.webp",
   "qa_board_path": "qa/boards/synthetic_nylon_canopy_parachute_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/synthetic_nylon_canopy_parachute_atomic/176155be5ce70b645b70/record.json"
 }

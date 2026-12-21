@@ -63,5 +63,6 @@
   "payload_path": "payloads/008e1f838f05736edc150c672c8d9648a25b1b4fa38b12d2bc9e0bd7e094b16e.webp",
   "qa_board_path": "qa/boards/dubai_doha_six_hour_flight_rad_eba2_cutout_01_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "entry_path": "entries/dubai_doha_six_hour_flight_rad_eba2_cutout_01/008e1f838f05736edc15/record.json"
 }
