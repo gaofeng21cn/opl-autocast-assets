@@ -1,0 +1,60 @@
+{
+  "asset_id": "bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing",
+  "revision": "801bc724cafeee5b8ccb",
+  "sha256": "801bc724cafeee5b8ccb2af6c5662a8ba9731aa550cba0d13cf4313000ed8826",
+  "size_bytes": 428182,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    31,
+    24,
+    763,
+    770
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "蒲甘1113年四面四语妙泽迪铭文砂岩石柱、金塔缩微模型与乌墨拓卷",
+    "en-US": "1113 Bagan Myazedi Quadrilingual Sandstone Pillar, Gilded Stupa & Ink Rubbing Scroll"
+  },
+  "visual_meaning": "东南亚版罗塞塔石碑：表现公元1113年蒲甘四面并刻巴利语、古孟语、古缅语与骠语的妙泽迪砂岩石柱及失传藏缅古语破译拓本",
+  "must_not_imply": "古文字比较破译史通识立体剪纸示意，石柱表面刻纹为艺术化示意而非妙泽迪原碑逐字拓片",
+  "tags": [
+    "myazedi_inscription",
+    "bagan_1113",
+    "pyu_decipherment",
+    "quadrilingual_pillar",
+    "tibeto_burman_epigraphy",
+    "妙泽迪四语石柱",
+    "蒲甘碑铭",
+    "骠语破译",
+    "古文字破译",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.97
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.03
+      }
+    }
+  },
+  "payload_path": "payloads/801bc724cafeee5b8ccb2af6c5662a8ba9731aa550cba0d13cf4313000ed8826.webp",
+  "qa_board_path": "qa/boards/bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing_qa.jpg",
+  "entry_path": "entries/bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing/801bc724cafeee5b8ccb/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

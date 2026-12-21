@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v2",
   "package_id": "opl-autocast-assets",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -30941,6 +30941,245 @@
       },
       "payload_path": "payloads/629f78e6d84f5be55cfea31ca6bed183073f34a8bf869ab55cdb1c770a9a3c3b.webp",
       "qa_board_path": "qa/boards/thai_consonant_class_tone_engi_0dde_revealed_state_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "danelaw_runestone_swedish_pitch_tuning_fork_vindauga",
+      "revision": "632340483152c3b2f652",
+      "sha256": "632340483152c3b2f65299d686db02116477152368d6b024084bad9cf4a34ed3",
+      "size_bytes": 396266,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        24,
+        68,
+        770,
+        726
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "丹麦法区卢恩绳结石碑、双峰声调黄铜音叉与北欧木风眼窗模型",
+        "en-US": "Danelaw Runestone, Dual-Peak Pitch Brass Tuning Fork & Timber Vindauga Window"
+      },
+      "visual_meaning": "古诺尔斯接触与斯堪的纳维亚高低音调演化：并置丹麦法区卢恩刻石、呈现双峰基频包络的黄铜音叉及词源“风之眼（vindauga）”古木窗纸雕",
+      "must_not_imply": "历史比较语言学与北欧音韵演化通识立体剪纸示意，卢恩装饰纹样非特定单块遗址原碑测绘拓本",
+      "tags": [
+        "old_norse",
+        "danelaw",
+        "runestone",
+        "pitch_accent",
+        "swedish_norwegian_danish",
+        "vindauga_window",
+        "卢恩石刻",
+        "北欧高低音调",
+        "维京借词",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.914
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.086
+          }
+        }
+      },
+      "payload_path": "payloads/632340483152c3b2f65299d686db02116477152368d6b024084bad9cf4a34ed3.webp",
+      "qa_board_path": "qa/boards/danelaw_runestone_swedish_pitch_tuning_fork_vindauga_qa.jpg",
+      "entry_path": "entries/danelaw_runestone_swedish_pitch_tuning_fork_vindauga/632340483152c3b2f652/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "polish_amber_scarab_digraph_typecase_slavic_oak_codex",
+      "revision": "01171cd054676e2c7852",
+      "sha256": "01171cd054676e2c78526e82c80760ddf89465cd46cceecdd4385389d94dd878",
+      "size_bytes": 407666,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        24,
+        124,
+        770,
+        670
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "波罗的海琥珀甲虫、西斯拉夫二合字母与鼻元音活字盘及橡叶古抄本",
+        "en-US": "Baltic Amber Beetle, Polish Digraph & Nasal-Vowel Typecase and Oak-Leaf Codex"
+      },
+      "visual_meaning": "西斯拉夫擦音塞擦音二合字母（SZ / CZ）正字法与原始斯拉夫鼻元音（Ą / Ę，如橡树 dąb）活化石留存机制纸艺展示",
+      "must_not_imply": "斯拉夫历史音韵与正字法演化通识立体剪纸示意，非特定古印刷工坊馆藏实物复刻",
+      "tags": [
+        "polish_phonology",
+        "slavic_nasal_vowels",
+        "digraph_orthography",
+        "baltic_amber",
+        "oak_etymology",
+        "波兰语鼻元音",
+        "斯拉夫语族",
+        "琥珀活字盘",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.844
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.156
+          }
+        }
+      },
+      "payload_path": "payloads/01171cd054676e2c78526e82c80760ddf89465cd46cceecdd4385389d94dd878.webp",
+      "qa_board_path": "qa/boards/polish_amber_scarab_digraph_typecase_slavic_oak_codex_qa.jpg",
+      "entry_path": "entries/polish_amber_scarab_digraph_typecase_slavic_oak_codex/01171cd054676e2c7852/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel",
+      "revision": "4d77ae3a1e41ec66bb10",
+      "sha256": "4d77ae3a1e41ec66bb10b8229b615ef2bb5b5ce937beb6ee092e21b8cb23b53f",
+      "size_bytes": 396406,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        24,
+        767,
+        770
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "朱漆圆体缅文贝叶经束与铁尖刻笔及吴哥红砂岩双铜钟门楣",
+        "en-US": "Circular-Script Palm-Leaf Bundle with Iron Stylus & Angkor Sandstone Bell Lintel"
+      },
+      "visual_meaning": "东南亚大陆书写载体力学与发声态音系：展现防顺纹撕裂的圆形缅文贝叶铁笔刻写工艺，以及高棉语高低双发声态共鸣的砂岩双钟门楣",
+      "must_not_imply": "东南亚文字载体演进与语音发声态通识立体剪纸示意，非宗教礼拜法器或特定古迹建筑测绘图",
+      "tags": [
+        "burmese_circular_script",
+        "palm_leaf_manuscript",
+        "iron_stylus",
+        "khmer_voice_registers",
+        "lao_malay_scripts",
+        "贝叶经圆体字",
+        "铁笔刻写",
+        "吴哥砂岩门楣",
+        "东南亚文字",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.97
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.03
+          }
+        }
+      },
+      "payload_path": "payloads/4d77ae3a1e41ec66bb10b8229b615ef2bb5b5ce937beb6ee092e21b8cb23b53f.webp",
+      "qa_board_path": "qa/boards/burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel_qa.jpg",
+      "entry_path": "entries/burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel/4d77ae3a1e41ec66bb10/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing",
+      "revision": "801bc724cafeee5b8ccb",
+      "sha256": "801bc724cafeee5b8ccb2af6c5662a8ba9731aa550cba0d13cf4313000ed8826",
+      "size_bytes": 428182,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        31,
+        24,
+        763,
+        770
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "蒲甘1113年四面四语妙泽迪铭文砂岩石柱、金塔缩微模型与乌墨拓卷",
+        "en-US": "1113 Bagan Myazedi Quadrilingual Sandstone Pillar, Gilded Stupa & Ink Rubbing Scroll"
+      },
+      "visual_meaning": "东南亚版罗塞塔石碑：表现公元1113年蒲甘四面并刻巴利语、古孟语、古缅语与骠语的妙泽迪砂岩石柱及失传藏缅古语破译拓本",
+      "must_not_imply": "古文字比较破译史通识立体剪纸示意，石柱表面刻纹为艺术化示意而非妙泽迪原碑逐字拓片",
+      "tags": [
+        "myazedi_inscription",
+        "bagan_1113",
+        "pyu_decipherment",
+        "quadrilingual_pillar",
+        "tibeto_burman_epigraphy",
+        "妙泽迪四语石柱",
+        "蒲甘碑铭",
+        "骠语破译",
+        "古文字破译",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.97
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.03
+          }
+        }
+      },
+      "payload_path": "payloads/801bc724cafeee5b8ccb2af6c5662a8ba9731aa550cba0d13cf4313000ed8826.webp",
+      "qa_board_path": "qa/boards/bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing_qa.jpg",
+      "entry_path": "entries/bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing/801bc724cafeee5b8ccb/record.json",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
     }

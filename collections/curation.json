@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 530,
+    "total_assets": 534,
     "by_asset_kind": {
-      "atomic_cutout": 117,
+      "atomic_cutout": 121,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3190,6 +3190,30 @@
       "reuse_policy": "paired_morph",
       "status": "approved_direct_use",
       "revision": "629f78e6d84f5be55cfe"
+    },
+    "danelaw_runestone_swedish_pitch_tuning_fork_vindauga": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "632340483152c3b2f652"
+    },
+    "polish_amber_scarab_digraph_typecase_slavic_oak_codex": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "01171cd054676e2c7852"
+    },
+    "burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4d77ae3a1e41ec66bb10"
+    },
+    "bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "801bc724cafeee5b8ccb"
     }
   }
 }

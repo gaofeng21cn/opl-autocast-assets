@@ -1,0 +1,59 @@
+{
+  "asset_id": "polish_amber_scarab_digraph_typecase_slavic_oak_codex",
+  "revision": "01171cd054676e2c7852",
+  "sha256": "01171cd054676e2c78526e82c80760ddf89465cd46cceecdd4385389d94dd878",
+  "size_bytes": 407666,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    24,
+    124,
+    770,
+    670
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "波罗的海琥珀甲虫、西斯拉夫二合字母与鼻元音活字盘及橡叶古抄本",
+    "en-US": "Baltic Amber Beetle, Polish Digraph & Nasal-Vowel Typecase and Oak-Leaf Codex"
+  },
+  "visual_meaning": "西斯拉夫擦音塞擦音二合字母（SZ / CZ）正字法与原始斯拉夫鼻元音（Ą / Ę，如橡树 dąb）活化石留存机制纸艺展示",
+  "must_not_imply": "斯拉夫历史音韵与正字法演化通识立体剪纸示意，非特定古印刷工坊馆藏实物复刻",
+  "tags": [
+    "polish_phonology",
+    "slavic_nasal_vowels",
+    "digraph_orthography",
+    "baltic_amber",
+    "oak_etymology",
+    "波兰语鼻元音",
+    "斯拉夫语族",
+    "琥珀活字盘",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.844
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.156
+      }
+    }
+  },
+  "payload_path": "payloads/01171cd054676e2c78526e82c80760ddf89465cd46cceecdd4385389d94dd878.webp",
+  "qa_board_path": "qa/boards/polish_amber_scarab_digraph_typecase_slavic_oak_codex_qa.jpg",
+  "entry_path": "entries/polish_amber_scarab_digraph_typecase_slavic_oak_codex/01171cd054676e2c7852/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

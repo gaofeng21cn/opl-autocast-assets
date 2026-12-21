@@ -1,0 +1,60 @@
+{
+  "asset_id": "danelaw_runestone_swedish_pitch_tuning_fork_vindauga",
+  "revision": "632340483152c3b2f652",
+  "sha256": "632340483152c3b2f65299d686db02116477152368d6b024084bad9cf4a34ed3",
+  "size_bytes": 396266,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    24,
+    68,
+    770,
+    726
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "丹麦法区卢恩绳结石碑、双峰声调黄铜音叉与北欧木风眼窗模型",
+    "en-US": "Danelaw Runestone, Dual-Peak Pitch Brass Tuning Fork & Timber Vindauga Window"
+  },
+  "visual_meaning": "古诺尔斯接触与斯堪的纳维亚高低音调演化：并置丹麦法区卢恩刻石、呈现双峰基频包络的黄铜音叉及词源“风之眼（vindauga）”古木窗纸雕",
+  "must_not_imply": "历史比较语言学与北欧音韵演化通识立体剪纸示意，卢恩装饰纹样非特定单块遗址原碑测绘拓本",
+  "tags": [
+    "old_norse",
+    "danelaw",
+    "runestone",
+    "pitch_accent",
+    "swedish_norwegian_danish",
+    "vindauga_window",
+    "卢恩石刻",
+    "北欧高低音调",
+    "维京借词",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.914
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.086
+      }
+    }
+  },
+  "payload_path": "payloads/632340483152c3b2f65299d686db02116477152368d6b024084bad9cf4a34ed3.webp",
+  "qa_board_path": "qa/boards/danelaw_runestone_swedish_pitch_tuning_fork_vindauga_qa.jpg",
+  "entry_path": "entries/danelaw_runestone_swedish_pitch_tuning_fork_vindauga/632340483152c3b2f652/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,60 @@
+{
+  "asset_id": "burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel",
+  "revision": "4d77ae3a1e41ec66bb10",
+  "sha256": "4d77ae3a1e41ec66bb10b8229b615ef2bb5b5ce937beb6ee092e21b8cb23b53f",
+  "size_bytes": 396406,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    24,
+    767,
+    770
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "朱漆圆体缅文贝叶经束与铁尖刻笔及吴哥红砂岩双铜钟门楣",
+    "en-US": "Circular-Script Palm-Leaf Bundle with Iron Stylus & Angkor Sandstone Bell Lintel"
+  },
+  "visual_meaning": "东南亚大陆书写载体力学与发声态音系：展现防顺纹撕裂的圆形缅文贝叶铁笔刻写工艺，以及高棉语高低双发声态共鸣的砂岩双钟门楣",
+  "must_not_imply": "东南亚文字载体演进与语音发声态通识立体剪纸示意，非宗教礼拜法器或特定古迹建筑测绘图",
+  "tags": [
+    "burmese_circular_script",
+    "palm_leaf_manuscript",
+    "iron_stylus",
+    "khmer_voice_registers",
+    "lao_malay_scripts",
+    "贝叶经圆体字",
+    "铁笔刻写",
+    "吴哥砂岩门楣",
+    "东南亚文字",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.97
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.03
+      }
+    }
+  },
+  "payload_path": "payloads/4d77ae3a1e41ec66bb10b8229b615ef2bb5b5ce937beb6ee092e21b8cb23b53f.webp",
+  "qa_board_path": "qa/boards/burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel_qa.jpg",
+  "entry_path": "entries/burmese_circular_palm_leaf_stylus_angkor_sandstone_lintel/4d77ae3a1e41ec66bb10/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
