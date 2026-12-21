@@ -1,0 +1,60 @@
+{
+  "asset_id": "balkan_mountain_caravanserai_sprachbund_grammar_loom",
+  "revision": "e3d0f5006be10ca46158",
+  "sha256": "e3d0f5006be10ca4615851ecd854051887247302d221556377bddc4d4c779e71",
+  "size_bytes": 446770,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    105,
+    28,
+    688,
+    765
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "巴尔干山口石拱驿站、五色语法同化立式织机与后置冠词铜锁",
+    "en-US": "Balkan Mountain Caravanserai Stone Arch, Five-Thread Sprachbund Loom & Postposed Article Brass Padlock"
+  },
+  "visual_meaning": "特鲁别茨科伊巴尔干语言联盟：表现不同语支在千年多语混居市集中词汇各异却底层语法编织趋同、不定式消亡与后置定冠词锁合",
+  "must_not_imply": "区域语言联盟与接触语法学通识立体剪纸示意，表示跨语支句法趋同机制而非政治疆界划分",
+  "tags": [
+    "balkan_sprachbund",
+    "trubetzkoy_areal_linguistics",
+    "infinitive_loss",
+    "postposed_definite_article",
+    "grammar_convergence_loom",
+    "巴尔干语言联盟",
+    "语法同化织机",
+    "后置定冠词",
+    "语言接触",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.97
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.03
+      }
+    }
+  },
+  "payload_path": "payloads/e3d0f5006be10ca4615851ecd854051887247302d221556377bddc4d4c779e71.webp",
+  "qa_board_path": "qa/boards/balkan_mountain_caravanserai_sprachbund_grammar_loom_qa.jpg",
+  "entry_path": "entries/balkan_mountain_caravanserai_sprachbund_grammar_loom/e3d0f5006be10ca46158/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

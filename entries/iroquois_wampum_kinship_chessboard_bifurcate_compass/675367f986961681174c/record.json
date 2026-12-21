@@ -1,0 +1,60 @@
+{
+  "asset_id": "iroquois_wampum_kinship_chessboard_bifurcate_compass",
+  "revision": "675367f986961681174c",
+  "sha256": "675367f986961681174c2347be3eff675d5cb3a9c85800d98d3b48693643e1e6",
+  "size_bytes": 561948,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    55,
+    765,
+    738
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "易洛魁紫白贝珠亲属棋盘、父母双系分叉铜罗盘与谱系枝针",
+    "en-US": "Iroquois Wampum Kinship Chessboard, Bifurcate Genealogical Brass Compass & Lineage Needles"
+  },
+  "visual_meaning": "亲属称谓人类学六大分类模型：表现爱斯基摩直线核心家庭与苏丹/易洛魁父系母系分叉及交叉表亲联姻棋盘结构",
+  "must_not_imply": "跨文化亲属称谓分类通识立体剪纸示意，贝珠经纬格与罗盘刻度为几何关系模型而非特定部落仪式圣物复刻",
+  "tags": [
+    "kinship_terminology",
+    "murdock_six_systems",
+    "iroquois_wampum_grid",
+    "bifurcate_collateral",
+    "cross_cousin_alliance",
+    "亲属称谓棋盘",
+    "双系分叉罗盘",
+    "语言人类学",
+    "亲属制度",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.97
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.03
+      }
+    }
+  },
+  "payload_path": "payloads/675367f986961681174c2347be3eff675d5cb3a9c85800d98d3b48693643e1e6.webp",
+  "qa_board_path": "qa/boards/iroquois_wampum_kinship_chessboard_bifurcate_compass_qa.jpg",
+  "entry_path": "entries/iroquois_wampum_kinship_chessboard_bifurcate_compass/675367f986961681174c/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

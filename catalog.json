@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v2",
   "package_id": "opl-autocast-assets",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -31180,6 +31180,246 @@
       "payload_path": "payloads/801bc724cafeee5b8ccb2af6c5662a8ba9731aa550cba0d13cf4313000ed8826.webp",
       "qa_board_path": "qa/boards/bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing_qa.jpg",
       "entry_path": "entries/bagan_myazedi_quadrilingual_stone_pillar_gilded_stupa_rubbing/801bc724cafeee5b8ccb/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "iroquois_wampum_kinship_chessboard_bifurcate_compass",
+      "revision": "675367f986961681174c",
+      "sha256": "675367f986961681174c2347be3eff675d5cb3a9c85800d98d3b48693643e1e6",
+      "size_bytes": 561948,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        28,
+        55,
+        765,
+        738
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "易洛魁紫白贝珠亲属棋盘、父母双系分叉铜罗盘与谱系枝针",
+        "en-US": "Iroquois Wampum Kinship Chessboard, Bifurcate Genealogical Brass Compass & Lineage Needles"
+      },
+      "visual_meaning": "亲属称谓人类学六大分类模型：表现爱斯基摩直线核心家庭与苏丹/易洛魁父系母系分叉及交叉表亲联姻棋盘结构",
+      "must_not_imply": "跨文化亲属称谓分类通识立体剪纸示意，贝珠经纬格与罗盘刻度为几何关系模型而非特定部落仪式圣物复刻",
+      "tags": [
+        "kinship_terminology",
+        "murdock_six_systems",
+        "iroquois_wampum_grid",
+        "bifurcate_collateral",
+        "cross_cousin_alliance",
+        "亲属称谓棋盘",
+        "双系分叉罗盘",
+        "语言人类学",
+        "亲属制度",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.97
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.03
+          }
+        }
+      },
+      "payload_path": "payloads/675367f986961681174c2347be3eff675d5cb3a9c85800d98d3b48693643e1e6.webp",
+      "qa_board_path": "qa/boards/iroquois_wampum_kinship_chessboard_bifurcate_compass_qa.jpg",
+      "entry_path": "entries/iroquois_wampum_kinship_chessboard_bifurcate_compass/675367f986961681174c/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "sinosphere_woodblock_four_readings_brush_seal_wheel",
+      "revision": "413720095a8b363dfbbc",
+      "sha256": "413720095a8b363dfbbc2bffcb1fab08443d5692bbca526a9e52e8f8d1c29325",
+      "size_bytes": 543360,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        50,
+        28,
+        743,
+        765
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "汉字文化圈一字四读梨木雕版、四方朱砂印章与译词回流铜齿轮",
+        "en-US": "Sinosphere Four-Reading Pearwood Printing Block, Four Cinnabar Seals & Return-Loan Brass Gear Ring"
+      },
+      "visual_meaning": "汉字文化圈跨语系笔谈与音训双轨：表现中日韩越四语系共享方块字入声韵尾化石、训读喃字借壳及近代学术译词双向环流",
+      "must_not_imply": "东亚与东南亚历史语言学通识立体剪纸示意，雕版格纹为装饰性几何刻纹而非具体古籍印版拓片",
+      "tags": [
+        "sinosphere_brushtalk",
+        "sino_xenic_entering_tones",
+        "kunyomi_gugyeol_chunom",
+        "wasei_kango_return_loans",
+        "woodblock_seal_wheel",
+        "汉字文化圈",
+        "一字四读",
+        "入声活化石",
+        "和制汉语回流",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.97
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.03
+          }
+        }
+      },
+      "payload_path": "payloads/413720095a8b363dfbbc2bffcb1fab08443d5692bbca526a9e52e8f8d1c29325.webp",
+      "qa_board_path": "qa/boards/sinosphere_woodblock_four_readings_brush_seal_wheel_qa.jpg",
+      "entry_path": "entries/sinosphere_woodblock_four_readings_brush_seal_wheel/413720095a8b363dfbbc/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "balkan_mountain_caravanserai_sprachbund_grammar_loom",
+      "revision": "e3d0f5006be10ca46158",
+      "sha256": "e3d0f5006be10ca4615851ecd854051887247302d221556377bddc4d4c779e71",
+      "size_bytes": 446770,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        105,
+        28,
+        688,
+        765
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "巴尔干山口石拱驿站、五色语法同化立式织机与后置冠词铜锁",
+        "en-US": "Balkan Mountain Caravanserai Stone Arch, Five-Thread Sprachbund Loom & Postposed Article Brass Padlock"
+      },
+      "visual_meaning": "特鲁别茨科伊巴尔干语言联盟：表现不同语支在千年多语混居市集中词汇各异却底层语法编织趋同、不定式消亡与后置定冠词锁合",
+      "must_not_imply": "区域语言联盟与接触语法学通识立体剪纸示意，表示跨语支句法趋同机制而非政治疆界划分",
+      "tags": [
+        "balkan_sprachbund",
+        "trubetzkoy_areal_linguistics",
+        "infinitive_loss",
+        "postposed_definite_article",
+        "grammar_convergence_loom",
+        "巴尔干语言联盟",
+        "语法同化织机",
+        "后置定冠词",
+        "语言接触",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.97
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.03
+          }
+        }
+      },
+      "payload_path": "payloads/e3d0f5006be10ca4615851ecd854051887247302d221556377bddc4d4c779e71.webp",
+      "qa_board_path": "qa/boards/balkan_mountain_caravanserai_sprachbund_grammar_loom_qa.jpg",
+      "entry_path": "entries/balkan_mountain_caravanserai_sprachbund_grammar_loom/e3d0f5006be10ca46158/record.json",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "khara_khoto_tangut_pearl_glossary_khitan_epitaph_seal",
+      "revision": "d021ce583c339b5aee9d",
+      "sha256": "d021ce583c339b5aee9d35878a1735678e3c0cd2b9d80669779458e86fdcb10e",
+      "size_bytes": 409158,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        28,
+        169,
+        765,
+        623
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "黑水城《番汉合时掌中珠》蝴蝶装双语册页与辽庆陵契丹小字白玉哀册函",
+        "en-US": "Khara-Khoto Tangut 'Pearl in the Palm' Butterfly Codex & Liao Imperial Khitan Epitaph White-Jade Casket"
+      },
+      "visual_meaning": "东亚中世纪仿汉皇室文字破译奇案：表现1190年西夏汉双语对音词典《掌中珠》与契丹小字原字方块嵌合哀册的三重密码破译",
+      "must_not_imply": "西夏文与契丹文字破译史通识立体剪纸示意，书页与玉函纹饰为立体纸艺纹样而非出土文献原字临摹",
+      "tags": [
+        "tangut_pearl_in_the_palm",
+        "khara_khoto_1908",
+        "khitan_small_script",
+        "liao_imperial_epitaph",
+        "siniform_script_decipherment",
+        "番汉合时掌中珠",
+        "西夏文破译",
+        "契丹小字哀册",
+        "黑水城文献",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.97
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.03
+          }
+        }
+      },
+      "payload_path": "payloads/d021ce583c339b5aee9d35878a1735678e3c0cd2b9d80669779458e86fdcb10e.webp",
+      "qa_board_path": "qa/boards/khara_khoto_tangut_pearl_glossary_khitan_epitaph_seal_qa.jpg",
+      "entry_path": "entries/khara_khoto_tangut_pearl_glossary_khitan_epitaph_seal/d021ce583c339b5aee9d/record.json",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
     }

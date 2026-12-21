@@ -1,0 +1,60 @@
+{
+  "asset_id": "sinosphere_woodblock_four_readings_brush_seal_wheel",
+  "revision": "413720095a8b363dfbbc",
+  "sha256": "413720095a8b363dfbbc2bffcb1fab08443d5692bbca526a9e52e8f8d1c29325",
+  "size_bytes": 543360,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    50,
+    28,
+    743,
+    765
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "汉字文化圈一字四读梨木雕版、四方朱砂印章与译词回流铜齿轮",
+    "en-US": "Sinosphere Four-Reading Pearwood Printing Block, Four Cinnabar Seals & Return-Loan Brass Gear Ring"
+  },
+  "visual_meaning": "汉字文化圈跨语系笔谈与音训双轨：表现中日韩越四语系共享方块字入声韵尾化石、训读喃字借壳及近代学术译词双向环流",
+  "must_not_imply": "东亚与东南亚历史语言学通识立体剪纸示意，雕版格纹为装饰性几何刻纹而非具体古籍印版拓片",
+  "tags": [
+    "sinosphere_brushtalk",
+    "sino_xenic_entering_tones",
+    "kunyomi_gugyeol_chunom",
+    "wasei_kango_return_loans",
+    "woodblock_seal_wheel",
+    "汉字文化圈",
+    "一字四读",
+    "入声活化石",
+    "和制汉语回流",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.97
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.03
+      }
+    }
+  },
+  "payload_path": "payloads/413720095a8b363dfbbc2bffcb1fab08443d5692bbca526a9e52e8f8d1c29325.webp",
+  "qa_board_path": "qa/boards/sinosphere_woodblock_four_readings_brush_seal_wheel_qa.jpg",
+  "entry_path": "entries/sinosphere_woodblock_four_readings_brush_seal_wheel/413720095a8b363dfbbc/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

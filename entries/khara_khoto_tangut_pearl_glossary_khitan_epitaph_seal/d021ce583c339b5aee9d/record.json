@@ -1,0 +1,60 @@
+{
+  "asset_id": "khara_khoto_tangut_pearl_glossary_khitan_epitaph_seal",
+  "revision": "d021ce583c339b5aee9d",
+  "sha256": "d021ce583c339b5aee9d35878a1735678e3c0cd2b9d80669779458e86fdcb10e",
+  "size_bytes": 409158,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    28,
+    169,
+    765,
+    623
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "黑水城《番汉合时掌中珠》蝴蝶装双语册页与辽庆陵契丹小字白玉哀册函",
+    "en-US": "Khara-Khoto Tangut 'Pearl in the Palm' Butterfly Codex & Liao Imperial Khitan Epitaph White-Jade Casket"
+  },
+  "visual_meaning": "东亚中世纪仿汉皇室文字破译奇案：表现1190年西夏汉双语对音词典《掌中珠》与契丹小字原字方块嵌合哀册的三重密码破译",
+  "must_not_imply": "西夏文与契丹文字破译史通识立体剪纸示意，书页与玉函纹饰为立体纸艺纹样而非出土文献原字临摹",
+  "tags": [
+    "tangut_pearl_in_the_palm",
+    "khara_khoto_1908",
+    "khitan_small_script",
+    "liao_imperial_epitaph",
+    "siniform_script_decipherment",
+    "番汉合时掌中珠",
+    "西夏文破译",
+    "契丹小字哀册",
+    "黑水城文献",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.97
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.03
+      }
+    }
+  },
+  "payload_path": "payloads/d021ce583c339b5aee9d35878a1735678e3c0cd2b9d80669779458e86fdcb10e.webp",
+  "qa_board_path": "qa/boards/khara_khoto_tangut_pearl_glossary_khitan_epitaph_seal_qa.jpg",
+  "entry_path": "entries/khara_khoto_tangut_pearl_glossary_khitan_epitaph_seal/d021ce583c339b5aee9d/record.json",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
