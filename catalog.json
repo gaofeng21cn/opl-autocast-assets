@@ -1,7 +1,7 @@
 {
   "schema": "opl.autocast_assets.catalog.v2",
   "package_id": "opl-autocast-assets",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "default_style_id": "papercut_theatre",
   "paired_reveal_sets": [
     {
@@ -32158,6 +32158,246 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/kucha_tocharian_slanting_brahmi_wooden_caravan_pass/9c8165f7ab65df2a21c8/record.json"
+    },
+    {
+      "asset_id": "speech_information_rate_39bps_metronome_entropy_balance",
+      "revision": "9851e4a5a05428560c69",
+      "sha256": "9851e4a5a05428560c695199cba6573bc5bc6732e669754ee5426e97248802f6",
+      "size_bytes": 584934,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        29,
+        29,
+        763,
+        764
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "39比特恒定信息速率双速齿轮节拍天平与声波铜钟",
+        "en-US": "39-bps Speech Information-Rate Dual-Gear Metronome Balance & Acoustic Bell"
+      },
+      "visual_meaning": "跨语种言语信息速率常数与语言热力学：表现低熵高速音节齿轮与高熵慢速声调铜钟在信道天平上恒定平衡于约每秒39比特",
+      "must_not_imply": "心理语言学与信息论通识立体剪纸示意，并非特定历史年代的真实物理计时仪器文物",
+      "tags": [
+        "speech_information_rate",
+        "thirty_nine_bits_per_second",
+        "syllable_entropy_tempo",
+        "zipf_brevity_thermodynamics",
+        "metronome_gear_balance",
+        "信息速率天平",
+        "双速音节齿轮",
+        "语言信息论",
+        "语言人类学",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.965
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.035
+          }
+        }
+      },
+      "payload_path": "payloads/9851e4a5a05428560c695199cba6573bc5bc6732e669754ee5426e97248802f6.webp",
+      "qa_board_path": "qa/boards/speech_information_rate_39bps_metronome_entropy_balance_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/speech_information_rate_39bps_metronome_entropy_balance/9851e4a5a05428560c69/record.json"
+    },
+    {
+      "asset_id": "heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet",
+      "revision": "978a646e31f4012597c1",
+      "sha256": "978a646e31f4012597c1757ca1622fec75309135e76b3910dfecbd12033d9876",
+      "size_bytes": 656332,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        29,
+        30,
+        764,
+        763
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "朱金折扇、靛蓝菱格刺绣方帕与几何铜饰雪松木牌联屏",
+        "en-US": "Vermilion Gold-Leaf Folding Fan, Indigo Rhomboid Embroidered Kerchief & Geometric Cedar Tablet"
+      },
+      "visual_meaning": "跨文明女性书写传统与民间母语突围：表现东亚平安女手折扇、菱形女书刺绣帕巾与撒哈拉母系几何木牌的民间书写载体",
+      "must_not_imply": "文字社会学与女性书写史通识立体剪纸示意，扇面与木牌纹饰为抽象装饰几何而非特定人物私密信件原文",
+      "tags": [
+        "womens_writing_traditions",
+        "heian_onnade_hiragana_fan",
+        "nushu_rhomboid_embroidery",
+        "tifinagh_geometric_tablet",
+        "vernacular_literacy",
+        "平安折扇",
+        "菱格绣帕",
+        "提非纳木牌",
+        "语言人类学",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.965
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.035
+          }
+        }
+      },
+      "payload_path": "payloads/978a646e31f4012597c1757ca1622fec75309135e76b3910dfecbd12033d9876.webp",
+      "qa_board_path": "qa/boards/heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet/978a646e31f4012597c1/record.json"
+    },
+    {
+      "asset_id": "gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk",
+      "revision": "018df6ba173b7d6be9d8",
+      "sha256": "018df6ba173b7d6be9d8dba223f42fbc4c0fbb4fba43b882ee104eeb35490f4c",
+      "size_bytes": 606032,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        29,
+        29,
+        764,
+        764
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "耕牛往返犁轨石灰岩石碑、编绳竹简、芦苇墨水与贝叶铁笔工学台",
+        "en-US": "Boustrophedon Ox-Plough Limestone Stele, Cord-Bound Bamboo Slips, Reed Ink Pen & Palm-Leaf Stylus"
+      },
+      "visual_meaning": "书写方向演进与载体人体工学：表现古希腊耕牛往返折返刻铭、先秦竹简竖排编绳、芦苇湿墨防蹭左起及南亚东南亚铁笔刻贝叶的物理力学",
+      "must_not_imply": "文字载体与书写方向人体工学通识立体剪纸示意，石碑犁沟为方向流向示意而非格尔蒂法典逐字拓本",
+      "tags": [
+        "boustrophedon_writing_direction",
+        "ox_plough_stele",
+        "bamboo_slips_vertical_script",
+        "reed_pen_ink_ergonomics",
+        "palm_leaf_iron_stylus",
+        "耕牛往返体",
+        "竹简编绳",
+        "贝叶铁笔",
+        "语言人类学",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.965
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.035
+          }
+        }
+      },
+      "payload_path": "payloads/018df6ba173b7d6be9d8dba223f42fbc4c0fbb4fba43b882ee104eeb35490f4c.webp",
+      "qa_board_path": "qa/boards/gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk/018df6ba173b7d6be9d8/record.json"
+    },
+    {
+      "asset_id": "idalion_bilingual_bronze_tablet_thirty_language_astrolabe",
+      "revision": "b88e58b7f37d293c5a6f",
+      "sha256": "b88e58b7f37d293c5a6f6f89975dd49adbff14f7a2e8eb8e2748bf4c814302e1",
+      "size_bytes": 698266,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        29,
+        29,
+        764,
+        764
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "塞浦路斯提环绿锈青铜铭牌与十一芒日月七曜同源星盘",
+        "en-US": "Cypriot Ringed Verdigris Bronze Tablet & Eleven-Ray Celestial Phylogeny Astrolabe"
+      },
+      "visual_meaning": "古双语铭文破译、古天文七曜历法词源与全球语系演化极限：表现伊达利昂青铜牌与十一大语系同源比较及日月星辰历法齿轮环",
+      "must_not_imply": "历史比较语言学与天文历法词源通识立体剪纸示意，不暗示突破一万年信噪比极限的人类单一祖语已被证实",
+      "tags": [
+        "idalion_bilingual_bronze_tablet",
+        "cypriot_syllabary_decipherment",
+        "seven_planets_weekday_lexicon",
+        "language_family_phylogeny",
+        "celestial_astrolabe_wheel",
+        "伊达利昂青铜牌",
+        "七曜历法星盘",
+        "语系同源树",
+        "语言人类学",
+        "atomic_cutout",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.965
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.035
+          }
+        }
+      },
+      "payload_path": "payloads/b88e58b7f37d293c5a6f6f89975dd49adbff14f7a2e8eb8e2748bf4c814302e1.webp",
+      "qa_board_path": "qa/boards/idalion_bilingual_bronze_tablet_thirty_language_astrolabe_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0",
+      "entry_path": "entries/idalion_bilingual_bronze_tablet_thirty_language_astrolabe/b88e58b7f37d293c5a6f/record.json"
     }
   ],
   "audio": [

@@ -1,0 +1,60 @@
+{
+  "asset_id": "heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet",
+  "revision": "978a646e31f4012597c1",
+  "sha256": "978a646e31f4012597c1757ca1622fec75309135e76b3910dfecbd12033d9876",
+  "size_bytes": 656332,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    29,
+    30,
+    764,
+    763
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "朱金折扇、靛蓝菱格刺绣方帕与几何铜饰雪松木牌联屏",
+    "en-US": "Vermilion Gold-Leaf Folding Fan, Indigo Rhomboid Embroidered Kerchief & Geometric Cedar Tablet"
+  },
+  "visual_meaning": "跨文明女性书写传统与民间母语突围：表现东亚平安女手折扇、菱形女书刺绣帕巾与撒哈拉母系几何木牌的民间书写载体",
+  "must_not_imply": "文字社会学与女性书写史通识立体剪纸示意，扇面与木牌纹饰为抽象装饰几何而非特定人物私密信件原文",
+  "tags": [
+    "womens_writing_traditions",
+    "heian_onnade_hiragana_fan",
+    "nushu_rhomboid_embroidery",
+    "tifinagh_geometric_tablet",
+    "vernacular_literacy",
+    "平安折扇",
+    "菱格绣帕",
+    "提非纳木牌",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/978a646e31f4012597c1757ca1622fec75309135e76b3910dfecbd12033d9876.webp",
+  "qa_board_path": "qa/boards/heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet/978a646e31f4012597c1/record.json"
+}

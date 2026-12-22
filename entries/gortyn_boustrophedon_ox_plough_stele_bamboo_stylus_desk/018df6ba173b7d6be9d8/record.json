@@ -1,0 +1,60 @@
+{
+  "asset_id": "gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk",
+  "revision": "018df6ba173b7d6be9d8",
+  "sha256": "018df6ba173b7d6be9d8dba223f42fbc4c0fbb4fba43b882ee104eeb35490f4c",
+  "size_bytes": 606032,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    29,
+    29,
+    764,
+    764
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "耕牛往返犁轨石灰岩石碑、编绳竹简、芦苇墨水与贝叶铁笔工学台",
+    "en-US": "Boustrophedon Ox-Plough Limestone Stele, Cord-Bound Bamboo Slips, Reed Ink Pen & Palm-Leaf Stylus"
+  },
+  "visual_meaning": "书写方向演进与载体人体工学：表现古希腊耕牛往返折返刻铭、先秦竹简竖排编绳、芦苇湿墨防蹭左起及南亚东南亚铁笔刻贝叶的物理力学",
+  "must_not_imply": "文字载体与书写方向人体工学通识立体剪纸示意，石碑犁沟为方向流向示意而非格尔蒂法典逐字拓本",
+  "tags": [
+    "boustrophedon_writing_direction",
+    "ox_plough_stele",
+    "bamboo_slips_vertical_script",
+    "reed_pen_ink_ergonomics",
+    "palm_leaf_iron_stylus",
+    "耕牛往返体",
+    "竹简编绳",
+    "贝叶铁笔",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/018df6ba173b7d6be9d8dba223f42fbc4c0fbb4fba43b882ee104eeb35490f4c.webp",
+  "qa_board_path": "qa/boards/gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk/018df6ba173b7d6be9d8/record.json"
+}

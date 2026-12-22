@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 538,
+    "total_assets": 542,
     "by_asset_kind": {
-      "atomic_cutout": 125,
+      "atomic_cutout": 129,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3238,6 +3238,30 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "9c8165f7ab65df2a21c8"
+    },
+    "speech_information_rate_39bps_metronome_entropy_balance": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9851e4a5a05428560c69"
+    },
+    "heian_nushu_rhomboid_folding_fan_tifinagh_sand_tablet": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "978a646e31f4012597c1"
+    },
+    "gortyn_boustrophedon_ox_plough_stele_bamboo_stylus_desk": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "018df6ba173b7d6be9d8"
+    },
+    "idalion_bilingual_bronze_tablet_thirty_language_astrolabe": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "b88e58b7f37d293c5a6f"
     }
   }
 }

@@ -1,0 +1,60 @@
+{
+  "asset_id": "speech_information_rate_39bps_metronome_entropy_balance",
+  "revision": "9851e4a5a05428560c69",
+  "sha256": "9851e4a5a05428560c695199cba6573bc5bc6732e669754ee5426e97248802f6",
+  "size_bytes": 584934,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    29,
+    29,
+    763,
+    764
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "39比特恒定信息速率双速齿轮节拍天平与声波铜钟",
+    "en-US": "39-bps Speech Information-Rate Dual-Gear Metronome Balance & Acoustic Bell"
+  },
+  "visual_meaning": "跨语种言语信息速率常数与语言热力学：表现低熵高速音节齿轮与高熵慢速声调铜钟在信道天平上恒定平衡于约每秒39比特",
+  "must_not_imply": "心理语言学与信息论通识立体剪纸示意，并非特定历史年代的真实物理计时仪器文物",
+  "tags": [
+    "speech_information_rate",
+    "thirty_nine_bits_per_second",
+    "syllable_entropy_tempo",
+    "zipf_brevity_thermodynamics",
+    "metronome_gear_balance",
+    "信息速率天平",
+    "双速音节齿轮",
+    "语言信息论",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/9851e4a5a05428560c695199cba6573bc5bc6732e669754ee5426e97248802f6.webp",
+  "qa_board_path": "qa/boards/speech_information_rate_39bps_metronome_entropy_balance_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/speech_information_rate_39bps_metronome_entropy_balance/9851e4a5a05428560c69/record.json"
+}

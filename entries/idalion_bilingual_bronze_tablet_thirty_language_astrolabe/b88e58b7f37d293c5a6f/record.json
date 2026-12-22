@@ -1,0 +1,60 @@
+{
+  "asset_id": "idalion_bilingual_bronze_tablet_thirty_language_astrolabe",
+  "revision": "b88e58b7f37d293c5a6f",
+  "sha256": "b88e58b7f37d293c5a6f6f89975dd49adbff14f7a2e8eb8e2748bf4c814302e1",
+  "size_bytes": 698266,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    29,
+    29,
+    764,
+    764
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "塞浦路斯提环绿锈青铜铭牌与十一芒日月七曜同源星盘",
+    "en-US": "Cypriot Ringed Verdigris Bronze Tablet & Eleven-Ray Celestial Phylogeny Astrolabe"
+  },
+  "visual_meaning": "古双语铭文破译、古天文七曜历法词源与全球语系演化极限：表现伊达利昂青铜牌与十一大语系同源比较及日月星辰历法齿轮环",
+  "must_not_imply": "历史比较语言学与天文历法词源通识立体剪纸示意，不暗示突破一万年信噪比极限的人类单一祖语已被证实",
+  "tags": [
+    "idalion_bilingual_bronze_tablet",
+    "cypriot_syllabary_decipherment",
+    "seven_planets_weekday_lexicon",
+    "language_family_phylogeny",
+    "celestial_astrolabe_wheel",
+    "伊达利昂青铜牌",
+    "七曜历法星盘",
+    "语系同源树",
+    "语言人类学",
+    "atomic_cutout",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/b88e58b7f37d293c5a6f6f89975dd49adbff14f7a2e8eb8e2748bf4c814302e1.webp",
+  "qa_board_path": "qa/boards/idalion_bilingual_bronze_tablet_thirty_language_astrolabe_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0",
+  "entry_path": "entries/idalion_bilingual_bronze_tablet_thirty_language_astrolabe/b88e58b7f37d293c5a6f/record.json"
+}
