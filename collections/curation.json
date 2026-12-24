@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 542,
+    "total_assets": 547,
     "by_asset_kind": {
-      "atomic_cutout": 129,
+      "atomic_cutout": 134,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -1413,7 +1413,7 @@
       "asset_kind": "atomic_cutout",
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
-      "revision": "e2461f1c35d9ee73f4b6"
+      "revision": "75fc9f28d0a0a75fddb6"
     },
     "boston_pine_sawdust_crystal_ice_block": {
       "asset_kind": "atomic_cutout",
@@ -1431,7 +1431,7 @@
       "asset_kind": "atomic_cutout",
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
-      "revision": "40f977d657c74e888fe2"
+      "revision": "9606579af958979e5cd5"
     },
     "british_bs1363_fused_three_pin_brass_plug": {
       "asset_kind": "atomic_cutout",
@@ -3262,6 +3262,36 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "b88e58b7f37d293c5a6f"
+    },
+    "yingxian_timber_pagoda_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9f22c6b51660b74f529d"
+    },
+    "roman_pantheon_coffered_dome_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "f09c61529c433119f825"
+    },
+    "shanhaijing_bronze_mineral_compass_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "ce055592ab22747e82ae"
+    },
+    "culinary_brass_soup_tureen_spices_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9b8f20b2c6b6c4ec0153"
+    },
+    "vintage_office_desk_lamp_clock_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "674d504234162d757813"
     }
   }
 }
