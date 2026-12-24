@@ -1,0 +1,58 @@
+{
+  "asset_id": "vintage_office_desk_lamp_clock_atomic",
+  "revision": "674d504234162d757813",
+  "sha256": "674d504234162d757813070bbfba88c0eac581ba95f0d0b0769837f4979475fe",
+  "size_bytes": 351708,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    74,
+    768,
+    719
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "中世纪复古祖母绿银行家台灯与黄铜打卡钟",
+    "en-US": "Mid-Century Banker's Lamp and Brass Time Clock"
+  },
+  "visual_meaning": "象征现代写字楼工位与考勤纪律的台灯打卡钟组合底座（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非特定工业设计博物馆藏品",
+  "tags": [
+    "office_cubicle",
+    "time_clock",
+    "bankers_lamp",
+    "workplace_anthropology",
+    "写字楼",
+    "格子间",
+    "打卡钟",
+    "银行家台灯",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.906
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.093
+      }
+    }
+  },
+  "payload_path": "payloads/674d504234162d757813070bbfba88c0eac581ba95f0d0b0769837f4979475fe.webp",
+  "qa_board_path": "qa/boards/vintage_office_desk_lamp_clock_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

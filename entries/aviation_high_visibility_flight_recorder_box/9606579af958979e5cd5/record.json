@@ -1,0 +1,57 @@
+{
+  "asset_id": "aviation_high_visibility_flight_recorder_box",
+  "revision": "9606579af958979e5cd5",
+  "sha256": "9606579af958979e5cd5d63b229f6bb3499a0aeb6615f5cc0c24717bc5e57b92",
+  "size_bytes": 388508,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    68,
+    768,
+    725
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "民航耐高温橘红“黑匣子”飞行记录仪",
+    "en-US": "High-Visibility Orange Flight Data Recorder 'Black Box'"
+  },
+  "visual_meaning": "民航耐高温橘红飞行数据记录仪与水下信标（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非具体机型原件测绘图",
+  "tags": [
+    "black_box",
+    "flight_recorder",
+    "aviation_safety",
+    "crm",
+    "黑匣子",
+    "飞行记录仪",
+    "工程刑侦",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.913
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.086
+      }
+    }
+  },
+  "payload_path": "payloads/9606579af958979e5cd5d63b229f6bb3499a0aeb6615f5cc0c24717bc5e57b92.webp",
+  "qa_board_path": "qa/boards/aviation_high_visibility_flight_recorder_box_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

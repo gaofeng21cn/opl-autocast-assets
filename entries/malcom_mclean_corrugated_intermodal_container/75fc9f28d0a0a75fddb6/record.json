@@ -1,0 +1,57 @@
+{
+  "asset_id": "malcom_mclean_corrugated_intermodal_container",
+  "revision": "75fc9f28d0a0a75fddb6",
+  "sha256": "75fc9f28d0a0a75fddb63ce927f511aa4185e424a5369dbf94c1ce669fd8e741",
+  "size_bytes": 417662,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    114,
+    768,
+    679
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "麦克莱恩标准化波纹钢远洋集装箱",
+    "en-US": "Standardized Corrugated Intermodal Shipping Container"
+  },
+  "visual_meaning": "标准化波纹钢多式联运远洋集装箱与黄铜角件锁扣（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非具体航运公司规格测绘图",
+  "tags": [
+    "shipping_container",
+    "malcom_mclean",
+    "intermodal",
+    "border_logistics",
+    "标准集装箱",
+    "多式联运",
+    "现代供应链",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.855
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.144
+      }
+    }
+  },
+  "payload_path": "payloads/75fc9f28d0a0a75fddb63ce927f511aa4185e424a5369dbf94c1ce669fd8e741.webp",
+  "qa_board_path": "qa/boards/malcom_mclean_corrugated_intermodal_container_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "roman_pantheon_coffered_dome_atomic",
+  "revision": "f09c61529c433119f825",
+  "sha256": "f09c61529c433119f8250f987ea00987d5cb77c92a61e25cef657ba2b617a3b3",
+  "size_bytes": 432124,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    68,
+    768,
+    725
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "古罗马万神殿科林斯门廊与混凝土穹顶",
+    "en-US": "Roman Pantheon Portico and Coffered Dome"
+  },
+  "visual_meaning": "古罗马科林斯柱式山花门廊与阶梯式火山灰混凝土穹顶模型（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非古建筑立面测绘图",
+  "tags": [
+    "pantheon",
+    "roman_dome",
+    "pozzolana_concrete",
+    "classical_architecture",
+    "万神殿",
+    "罗马穹顶",
+    "火山灰混凝土",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.913
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.086
+      }
+    }
+  },
+  "payload_path": "payloads/f09c61529c433119f8250f987ea00987d5cb77c92a61e25cef657ba2b617a3b3.webp",
+  "qa_board_path": "qa/boards/roman_pantheon_coffered_dome_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_id": "yingxian_timber_pagoda_atomic",
+  "revision": "9f22c6b51660b74f529d",
+  "sha256": "9f22c6b51660b74f529da9eaf5b0b5c5fdb9741ce81ea5fafb6767ad67a7e0b1",
+  "size_bytes": 288458,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    183,
+    26,
+    611,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "辽代应县佛宫寺释迦八角木塔",
+    "en-US": "Yingxian Octagonal Timber Pagoda"
+  },
+  "visual_meaning": "纯木榫卯斗拱多层抗震八角木塔模型（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非古建筑立面测绘图",
+  "tags": [
+    "yingxian_pagoda",
+    "dougong",
+    "timber_seismic",
+    "east_asian_architecture",
+    "应县木塔",
+    "斗拱",
+    "榫卯抗震",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/9f22c6b51660b74f529da9eaf5b0b5c5fdb9741ce81ea5fafb6767ad67a7e0b1.webp",
+  "qa_board_path": "qa/boards/yingxian_timber_pagoda_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

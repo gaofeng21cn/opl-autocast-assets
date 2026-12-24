@@ -13824,68 +13824,6 @@
       "entry_path": "entries/himalayan_pundit_hundred_bead_survey_rosary/45edf2ffe4bd151fd908/record.json"
     },
     {
-      "asset_id": "malcom_mclean_corrugated_intermodal_container",
-      "revision": "e2461f1c35d9ee73f4b6",
-      "sha256": "e2461f1c35d9ee73f4b6fc09f1f85fd95464cd85edc3d7b639d226c90bb46799",
-      "size_bytes": 297256,
-      "width": 794,
-      "height": 794,
-      "alpha_bounds": [
-        28,
-        26,
-        766,
-        768
-      ],
-      "format": "image/webp",
-      "lossless": true,
-      "style_id": "papercut_theatre",
-      "category": "mechanisms_artifacts",
-      "asset_kind": "atomic_cutout",
-      "reuse_policy": "universal_atomic",
-      "title": {
-        "zh-CN": "麦克莱恩标准化波纹钢远洋集装箱",
-        "en-US": "Standardized Corrugated Intermodal Shipping Container"
-      },
-      "visual_meaning": "麦克莱恩标准化波纹钢远洋集装箱（单主体多层卡纸浮雕剪纸道具）",
-      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
-      "tags": [
-        "shipping_container",
-        "malcom_mclean",
-        "gruen_transfer",
-        "baggage_rfid",
-        "iata_code",
-        "changi_jewel",
-        "标准集装箱",
-        "机场免税迷宫",
-        "行李分拣",
-        "三字代码",
-        "樟宜机场",
-        "papercut_theatre",
-        "atomic_cutout"
-      ],
-      "registration": {
-        "pivot": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "anchors": {
-          "ground": {
-            "x": 0.5,
-            "y": 0.967
-          },
-          "top": {
-            "x": 0.5,
-            "y": 0.033
-          }
-        }
-      },
-      "payload_path": "payloads/e2461f1c35d9ee73f4b6fc09f1f85fd95464cd85edc3d7b639d226c90bb46799.webp",
-      "qa_board_path": "qa/boards/malcom_mclean_corrugated_intermodal_container_qa.jpg",
-      "status": "approved_direct_use",
-      "license": "Apache-2.0",
-      "entry_path": "entries/malcom_mclean_corrugated_intermodal_container/e2461f1c35d9ee73f4b6/record.json"
-    },
-    {
       "asset_id": "boston_pine_sawdust_crystal_ice_block",
       "revision": "77e6baeeb746cfacb731",
       "sha256": "77e6baeeb746cfacb7314819162d18e3b7e71e2de3c505c714364980b0e2581a",
@@ -14002,64 +13940,6 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/medieval_iron_chained_vellum_library_codex/0e29aedad2cde3a0b3ae/record.json"
-    },
-    {
-      "asset_id": "aviation_high_visibility_flight_recorder_box",
-      "revision": "40f977d657c74e888fe2",
-      "sha256": "40f977d657c74e888fe248ac690a1e3d0c48f75d6d885ee6a08324b6743a78ce",
-      "size_bytes": 290426,
-      "width": 794,
-      "height": 794,
-      "alpha_bounds": [
-        28,
-        26,
-        766,
-        768
-      ],
-      "format": "image/webp",
-      "lossless": true,
-      "style_id": "papercut_theatre",
-      "category": "astronomy_calendars",
-      "asset_kind": "atomic_cutout",
-      "reuse_policy": "universal_atomic",
-      "title": {
-        "zh-CN": "民航耐高温橘红“黑匣子”飞行记录仪与圆角舷窗",
-        "en-US": "High-Visibility Orange Flight Data Recorder 'Black Box'"
-      },
-      "visual_meaning": "民航耐高温橘红“黑匣子”飞行记录仪与圆角舷窗（单主体多层卡纸浮雕剪纸道具）",
-      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
-      "tags": [
-        "black_box",
-        "comet_window",
-        "lavatory_ashtray",
-        "evacuation_90s",
-        "黑匣子",
-        "彗星客机方形舷窗",
-        "90秒撤离",
-        "papercut_theatre",
-        "atomic_cutout"
-      ],
-      "registration": {
-        "pivot": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "anchors": {
-          "ground": {
-            "x": 0.5,
-            "y": 0.967
-          },
-          "top": {
-            "x": 0.5,
-            "y": 0.033
-          }
-        }
-      },
-      "payload_path": "payloads/40f977d657c74e888fe248ac690a1e3d0c48f75d6d885ee6a08324b6743a78ce.webp",
-      "qa_board_path": "qa/boards/aviation_high_visibility_flight_recorder_box_qa.jpg",
-      "status": "approved_direct_use",
-      "license": "Apache-2.0",
-      "entry_path": "entries/aviation_high_visibility_flight_recorder_box/40f977d657c74e888fe2/record.json"
     },
     {
       "asset_id": "british_bs1363_fused_three_pin_brass_plug",
@@ -32398,6 +32278,407 @@
       "status": "approved_direct_use",
       "license": "Apache-2.0",
       "entry_path": "entries/idalion_bilingual_bronze_tablet_thirty_language_astrolabe/b88e58b7f37d293c5a6f/record.json"
+    },
+    {
+      "asset_id": "aviation_high_visibility_flight_recorder_box",
+      "revision": "9606579af958979e5cd5",
+      "sha256": "9606579af958979e5cd5d63b229f6bb3499a0aeb6615f5cc0c24717bc5e57b92",
+      "size_bytes": 388508,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        68,
+        768,
+        725
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "民航耐高温橘红“黑匣子”飞行记录仪",
+        "en-US": "High-Visibility Orange Flight Data Recorder 'Black Box'"
+      },
+      "visual_meaning": "民航耐高温橘红飞行数据记录仪与水下信标（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非具体机型原件测绘图",
+      "tags": [
+        "black_box",
+        "flight_recorder",
+        "aviation_safety",
+        "crm",
+        "黑匣子",
+        "飞行记录仪",
+        "工程刑侦",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.913
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.086
+          }
+        }
+      },
+      "payload_path": "payloads/9606579af958979e5cd5d63b229f6bb3499a0aeb6615f5cc0c24717bc5e57b92.webp",
+      "qa_board_path": "qa/boards/aviation_high_visibility_flight_recorder_box_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "roman_pantheon_coffered_dome_atomic",
+      "revision": "f09c61529c433119f825",
+      "sha256": "f09c61529c433119f8250f987ea00987d5cb77c92a61e25cef657ba2b617a3b3",
+      "size_bytes": 432124,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        68,
+        768,
+        725
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "古罗马万神殿科林斯门廊与混凝土穹顶",
+        "en-US": "Roman Pantheon Portico and Coffered Dome"
+      },
+      "visual_meaning": "古罗马科林斯柱式山花门廊与阶梯式火山灰混凝土穹顶模型（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非古建筑立面测绘图",
+      "tags": [
+        "pantheon",
+        "roman_dome",
+        "pozzolana_concrete",
+        "classical_architecture",
+        "万神殿",
+        "罗马穹顶",
+        "火山灰混凝土",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.913
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.086
+          }
+        }
+      },
+      "payload_path": "payloads/f09c61529c433119f8250f987ea00987d5cb77c92a61e25cef657ba2b617a3b3.webp",
+      "qa_board_path": "qa/boards/roman_pantheon_coffered_dome_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "culinary_brass_soup_tureen_spices_atomic",
+      "revision": "9b8f20b2c6b6c4ec0153",
+      "sha256": "9b8f20b2c6b6c4ec0153fc9180679e00a96fbc7caef7e3d69d034bdbc8f90c02",
+      "size_bytes": 368460,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        44,
+        26,
+        749,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "botany_agronomy_foodways",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "十八世纪法式锤纹紫铜与白瓷带盖高汤盅",
+        "en-US": "18th-Century French Copper and Porcelain Broth Tureen"
+      },
+      "visual_meaning": "还原“restaurant 滋补肉汤馆”词源的铜瓷带盖高汤盅（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非特定餐馆器物藏品照片",
+      "tags": [
+        "restaurant_etymology",
+        "bouillon",
+        "soup_tureen",
+        "menu_history",
+        "西餐厅词源",
+        "高汤盅",
+        "饮食史",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/9b8f20b2c6b6c4ec0153fc9180679e00a96fbc7caef7e3d69d034bdbc8f90c02.webp",
+      "qa_board_path": "qa/boards/culinary_brass_soup_tureen_spices_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "malcom_mclean_corrugated_intermodal_container",
+      "revision": "75fc9f28d0a0a75fddb6",
+      "sha256": "75fc9f28d0a0a75fddb63ce927f511aa4185e424a5369dbf94c1ce669fd8e741",
+      "size_bytes": 417662,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        114,
+        768,
+        679
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "麦克莱恩标准化波纹钢远洋集装箱",
+        "en-US": "Standardized Corrugated Intermodal Shipping Container"
+      },
+      "visual_meaning": "标准化波纹钢多式联运远洋集装箱与黄铜角件锁扣（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非具体航运公司规格测绘图",
+      "tags": [
+        "shipping_container",
+        "malcom_mclean",
+        "intermodal",
+        "border_logistics",
+        "标准集装箱",
+        "多式联运",
+        "现代供应链",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.855
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.144
+          }
+        }
+      },
+      "payload_path": "payloads/75fc9f28d0a0a75fddb63ce927f511aa4185e424a5369dbf94c1ce669fd8e741.webp",
+      "qa_board_path": "qa/boards/malcom_mclean_corrugated_intermodal_container_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "yingxian_timber_pagoda_atomic",
+      "revision": "9f22c6b51660b74f529d",
+      "sha256": "9f22c6b51660b74f529da9eaf5b0b5c5fdb9741ce81ea5fafb6767ad67a7e0b1",
+      "size_bytes": 288458,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        183,
+        26,
+        611,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "辽代应县佛宫寺释迦八角木塔",
+        "en-US": "Yingxian Octagonal Timber Pagoda"
+      },
+      "visual_meaning": "纯木榫卯斗拱多层抗震八角木塔模型（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非古建筑立面测绘图",
+      "tags": [
+        "yingxian_pagoda",
+        "dougong",
+        "timber_seismic",
+        "east_asian_architecture",
+        "应县木塔",
+        "斗拱",
+        "榫卯抗震",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/9f22c6b51660b74f529da9eaf5b0b5c5fdb9741ce81ea5fafb6767ad67a7e0b1.webp",
+      "qa_board_path": "qa/boards/yingxian_timber_pagoda_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "shanhaijing_bronze_mineral_compass_atomic",
+      "revision": "ce055592ab22747e82ae",
+      "sha256": "ce055592ab22747e82ae8e6102aa8b9125783001fe686254d9a2357de8fc65f9",
+      "size_bytes": 629518,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        29,
+        26,
+        764,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "先秦《山海经》铜矿山川方位星盘",
+        "en-US": "Pre-Qin Bronze Mineral Terrain & Orientation Medallion"
+      },
+      "visual_meaning": "嵌孔雀石铜矿脉与山川浮雕的青铜方位罗盘圆章（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非传世出土青铜器实物复原",
+      "tags": [
+        "shanhaijing",
+        "mineral_map",
+        "bronze_compass",
+        "pre_qin",
+        "山海经",
+        "五藏山经",
+        "铜矿脉",
+        "方位星盘",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/ce055592ab22747e82ae8e6102aa8b9125783001fe686254d9a2357de8fc65f9.webp",
+      "qa_board_path": "qa/boards/shanhaijing_bronze_mineral_compass_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "vintage_office_desk_lamp_clock_atomic",
+      "revision": "674d504234162d757813",
+      "sha256": "674d504234162d757813070bbfba88c0eac581ba95f0d0b0769837f4979475fe",
+      "size_bytes": 351708,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        74,
+        768,
+        719
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "中世纪复古祖母绿银行家台灯与黄铜打卡钟",
+        "en-US": "Mid-Century Banker's Lamp and Brass Time Clock"
+      },
+      "visual_meaning": "象征现代写字楼工位与考勤纪律的台灯打卡钟组合底座（单主体多层卡纸浮雕剪纸道具）",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非特定工业设计博物馆藏品",
+      "tags": [
+        "office_cubicle",
+        "time_clock",
+        "bankers_lamp",
+        "workplace_anthropology",
+        "写字楼",
+        "格子间",
+        "打卡钟",
+        "银行家台灯",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.906
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.093
+          }
+        }
+      },
+      "payload_path": "payloads/674d504234162d757813070bbfba88c0eac581ba95f0d0b0769837f4979475fe.webp",
+      "qa_board_path": "qa/boards/vintage_office_desk_lamp_clock_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
     }
   ],
   "audio": [

@@ -1,0 +1,58 @@
+{
+  "asset_id": "shanhaijing_bronze_mineral_compass_atomic",
+  "revision": "ce055592ab22747e82ae",
+  "sha256": "ce055592ab22747e82ae8e6102aa8b9125783001fe686254d9a2357de8fc65f9",
+  "size_bytes": 629518,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    29,
+    26,
+    764,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "先秦《山海经》铜矿山川方位星盘",
+    "en-US": "Pre-Qin Bronze Mineral Terrain & Orientation Medallion"
+  },
+  "visual_meaning": "嵌孔雀石铜矿脉与山川浮雕的青铜方位罗盘圆章（单主体多层卡纸浮雕剪纸道具）",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非传世出土青铜器实物复原",
+  "tags": [
+    "shanhaijing",
+    "mineral_map",
+    "bronze_compass",
+    "pre_qin",
+    "山海经",
+    "五藏山经",
+    "铜矿脉",
+    "方位星盘",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/ce055592ab22747e82ae8e6102aa8b9125783001fe686254d9a2357de8fc65f9.webp",
+  "qa_board_path": "qa/boards/shanhaijing_bronze_mineral_compass_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
