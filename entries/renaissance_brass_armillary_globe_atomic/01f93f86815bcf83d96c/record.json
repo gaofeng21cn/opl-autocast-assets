@@ -1,0 +1,51 @@
+{
+  "asset_id": "renaissance_brass_armillary_globe_atomic",
+  "revision": "01f93f86815bcf83d96c",
+  "sha256": "01f93f86815bcf83d96c192ab2293922652962afd22a3003c101c9ec68e1f23f",
+  "size_bytes": 418128,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    111,
+    26,
+    683,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "文艺复兴黄铜浑天地球仪",
+    "en-US": "Renaissance Brass Armillary Sphere Globe"
+  },
+  "visual_meaning": "无字青绿羊皮纸地球仪配黄铜赤道环，象征南方未知大陆与古地图科学革命。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "armillary",
+    "cartography",
+    "bili_037"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/01f93f86815bcf83d96c192ab2293922652962afd22a3003c101c9ec68e1f23f.webp",
+  "qa_board_path": "qa/boards/renaissance_brass_armillary_globe_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

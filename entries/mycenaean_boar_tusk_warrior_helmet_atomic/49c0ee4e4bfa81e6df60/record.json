@@ -1,0 +1,51 @@
+{
+  "asset_id": "mycenaean_boar_tusk_warrior_helmet_atomic",
+  "revision": "49c0ee4e4bfa81e6df60",
+  "sha256": "49c0ee4e4bfa81e6df600777ad79ec4e6d9e3c3dc91594d500266ca2f85c0a1b",
+  "size_bytes": 314622,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    161,
+    26,
+    633,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "迈锡尼交错排列野猪牙头盔",
+    "en-US": "Mycenaean Boar-Tusk Warrior Helmet"
+  },
+  "visual_meaning": "交错弧排象牙白野猪獠牙皮盔与青铜护颊，象征荷马口头格律封存术。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "mycenaean",
+    "homer",
+    "bili_033"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/49c0ee4e4bfa81e6df600777ad79ec4e6d9e3c3dc91594d500266ca2f85c0a1b.webp",
+  "qa_board_path": "qa/boards/mycenaean_boar_tusk_warrior_helmet_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,50 @@
+{
+  "asset_id": "cosmic_hunt_big_dipper_egg_atomic",
+  "revision": "4efa2e2f44c536205eb4",
+  "sha256": "4efa2e2f44c536205eb4905fdd427555647d1ef2797f31ef326e7f49329fa6a3",
+  "size_bytes": 476754,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    26,
+    768,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": "Cosmic Egg in Big Dipper Bronze Cradle",
+  "visual_meaning": "Cracked ivory and gold-leaf cosmic egg cradled inside an antique bronze celestial ring studded with seven gilded star pins arranged in a dipper arc representing global myth motif evolution.",
+  "must_not_imply": "Literal astronomical coordinate chart, modern biology egg diagram, or occult talisman.",
+  "tags": [
+    "myth-motifs",
+    "cosmic-egg",
+    "big-dipper",
+    "phylogenetics",
+    "celestial-ring"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/4efa2e2f44c536205eb4905fdd427555647d1ef2797f31ef326e7f49329fa6a3.webp",
+  "qa_board_path": "qa/boards/cosmic_hunt_big_dipper_egg_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
