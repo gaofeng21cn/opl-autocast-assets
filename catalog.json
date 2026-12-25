@@ -32679,6 +32679,125 @@
       "qa_board_path": "qa/boards/vintage_office_desk_lamp_clock_atomic_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "luban_mortise_tenon_craft_lock_atomic",
+      "revision": "e2a7901bc4cf44f6f1b1",
+      "sha256": "e2a7901bc4cf44f6f1b111dabcc34718d4c6759052da832c754a8d4cb49fdd3f",
+      "size_bytes": 529694,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        32,
+        26,
+        761,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "鲁班榫卯木锁与黄铜曲尺",
+        "en-US": "Interlocking Mortise-and-Tenon Wood Lock & Brass Caliper"
+      },
+      "visual_meaning": "胡桃木与雪松木榫卯鲁班锁配合黄铜木工曲尺，象征古代大木作模数、行会技艺与防盗秘术。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非现代工程施工图纸或机械公差标准件。",
+      "tags": [
+        "luban",
+        "mortise",
+        "tenon",
+        "woodwork",
+        "carpentry",
+        "guild",
+        "caliper",
+        "鲁班锁",
+        "榫卯",
+        "曲尺",
+        "行会",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/e2a7901bc4cf44f6f1b111dabcc34718d4c6759052da832c754a8d4cb49fdd3f.webp",
+      "qa_board_path": "qa/boards/luban_mortise_tenon_craft_lock_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "gandhara_silk_road_winged_guardian_atomic",
+      "revision": "9511b601d393e7459b88",
+      "sha256": "9511b601d393e7459b88cb1f96bcf4eb48b5a5f2a3748e570df429df0cdecc24",
+      "size_bytes": 509830,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        54,
+        26,
+        740,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "丝路翼狮与犍陀罗莲花柱头",
+        "en-US": "Silk Road Winged Guardian Lion & Gandhara Lotus Capital"
+      },
+      "visual_meaning": "砂岩雕刻的有翼神狮与犍陀罗科林斯式莲花柱头并立，象征欧亚丝路造像融合与跨洲神兽演化。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定单一出土文物的精确测绘复原。",
+      "tags": [
+        "gandhara",
+        "bixie",
+        "winged_lion",
+        "silk_road",
+        "lotus_capital",
+        "guardian",
+        "犍陀罗",
+        "辟邪",
+        "翼狮",
+        "丝绸之路",
+        "papercut_theatre"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/9511b601d393e7459b88cb1f96bcf4eb48b5a5f2a3748e570df429df0cdecc24.webp",
+      "qa_board_path": "qa/boards/gandhara_silk_road_winged_guardian_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
     }
   ],
   "audio": [

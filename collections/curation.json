@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 547,
+    "total_assets": 549,
     "by_asset_kind": {
-      "atomic_cutout": 134,
+      "atomic_cutout": 136,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3292,6 +3292,18 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "674d504234162d757813"
+    },
+    "luban_mortise_tenon_craft_lock_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e2a7901bc4cf44f6f1b1"
+    },
+    "gandhara_silk_road_winged_guardian_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9511b601d393e7459b88"
     }
   }
 }
