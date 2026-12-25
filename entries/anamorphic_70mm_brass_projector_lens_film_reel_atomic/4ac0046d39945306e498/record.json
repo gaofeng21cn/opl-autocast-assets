@@ -1,0 +1,54 @@
+{
+  "asset_id": "anamorphic_70mm_brass_projector_lens_film_reel_atomic",
+  "revision": "4ac0046d39945306e498",
+  "sha256": "4ac0046d39945306e4987a79a3ecbc972f3dc9dbf7be02de24e44e4708d783b9",
+  "size_bytes": 448042,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    53,
+    26,
+    741,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "70毫米黄铜变形放映镜头、青蓝光圈与银质胶片盘",
+    "en-US": "70mm Brass Anamorphic Cinema Projector Lens with Teal Aperture & Silver Film Reel"
+  },
+  "visual_meaning": "铸铁声学底座上与拉丝银质胶片卷盘咬合的70毫米黄铜变形宽银幕放映镜头及多层青蓝光学光圈叶片，象征银幕画幅百年演进、影院心理声学与现代造梦空间工程。",
+  "must_not_imply": "某一特定现代商业摄影机型号的工业CAD工程图。",
+  "tags": [
+    "anamorphic-lens",
+    "70mm-film",
+    "cinema-projector",
+    "film-reel",
+    "psychoacoustics",
+    "aspect-ratio"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/4ac0046d39945306e4987a79a3ecbc972f3dc9dbf7be02de24e44e4708d783b9.webp",
+  "qa_board_path": "qa/boards/anamorphic_70mm_brass_projector_lens_film_reel_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

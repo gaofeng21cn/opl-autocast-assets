@@ -1,0 +1,54 @@
+{
+  "asset_id": "maat_ostrich_feather_golden_balance_scale_atomic",
+  "revision": "a5450a82a4b98823bac2",
+  "sha256": "a5450a82a4b98823bac2edc9d67e20b8f836fdc9e6fbf35f7693040d21b454ed",
+  "size_bytes": 387178,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    54,
+    26,
+    740,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "古埃及玛阿特黄金天平、陶心罐与真理鸵鸟羽",
+    "en-US": "Ancient Egyptian Ma'at Golden Balance Scale with Terracotta Heart Vessel & Ostrich Feather"
+  },
+  "visual_meaning": "青金石与砂岩阶梯基座上的古埃及黄金审判天平，左盘置陶土心罐、右盘置象牙色真理鸵鸟羽，象征死后道德称量、神圣秩序与跨文明神话伦理起源。",
+  "must_not_imply": "某一具体陵墓出土文物的等比例三维测绘复原。",
+  "tags": [
+    "maat",
+    "balance-scale",
+    "ostrich-feather",
+    "comparative-mythology",
+    "ancient-egypt",
+    "moral-judgment"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/a5450a82a4b98823bac2edc9d67e20b8f836fdc9e6fbf35f7693040d21b454ed.webp",
+  "qa_board_path": "qa/boards/maat_ostrich_feather_golden_balance_scale_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

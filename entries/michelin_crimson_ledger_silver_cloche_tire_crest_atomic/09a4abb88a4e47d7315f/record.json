@@ -1,0 +1,54 @@
+{
+  "asset_id": "michelin_crimson_ledger_silver_cloche_tire_crest_atomic",
+  "revision": "09a4abb88a4e47d7315f",
+  "sha256": "09a4abb88a4e47d7315febd0e1b39562b283d501aed56660e1a007745af5d621",
+  "size_bytes": 402218,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    62,
+    26,
+    731,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "botany_agronomy_foodways",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "三星金花银质餐罩、朱红美食指南与轮胎花纹基座",
+    "en-US": "Three-Star Silver Dining Cloche atop Crimson Gastronomy Ledger & Tire-Tread Plinth"
+  },
+  "visual_meaning": "顶饰三枚金色星章的拉丝银质西餐保温罩，叠放于朱红皮面指南账册与深灰橡胶轮胎胎纹圆座之上，象征汽车工业催生的现代餐饮评级体系、后厨流水线与餐桌空间礼仪。",
+  "must_not_imply": "受商标保护的商业官方徽标原件。",
+  "tags": [
+    "dining-cloche",
+    "gastronomy-guide",
+    "tire-tread",
+    "culinary-history",
+    "hospitality-ritual",
+    "fine-dining"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/09a4abb88a4e47d7315febd0e1b39562b283d501aed56660e1a007745af5d621.webp",
+  "qa_board_path": "qa/boards/michelin_crimson_ledger_silver_cloche_tire_crest_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

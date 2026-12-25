@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 581,
+    "total_assets": 588,
     "by_asset_kind": {
-      "atomic_cutout": 168,
+      "atomic_cutout": 175,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3496,6 +3496,48 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "e1b2ecce728ff794f5b9"
+    },
+    "maat_ostrich_feather_golden_balance_scale_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "a5450a82a4b98823bac2"
+    },
+    "georgian_gilded_pineapple_pedestal_perfume_flacon_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "83a1bbcb7b9542f7eaed"
+    },
+    "himalayan_prayer_wheel_hidden_compass_beads_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "75b7bd2789a9c507d6ee"
+    },
+    "michelin_crimson_ledger_silver_cloche_tire_crest_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "09a4abb88a4e47d7315f"
+    },
+    "astragalus_knucklebone_brass_caliper_spade_seal_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "388332a9721a574d4650"
+    },
+    "anamorphic_70mm_brass_projector_lens_film_reel_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4ac0046d39945306e498"
+    },
+    "harrison_marine_chronometer_escapement_sundial_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "caaf8312276da7c8d7a3"
     }
   }
 }

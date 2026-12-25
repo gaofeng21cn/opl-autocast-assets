@@ -1,0 +1,54 @@
+{
+  "asset_id": "georgian_gilded_pineapple_pedestal_perfume_flacon_atomic",
+  "revision": "83a1bbcb7b9542f7eaed",
+  "sha256": "83a1bbcb7b9542f7eaed8beaeaf5adf4c45bf559a86e9e8cbad470036bc93581",
+  "size_bytes": 255436,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    234,
+    26,
+    560,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "乔治亚时代鎏金菠萝尊座与黄铜香水气囊",
+    "en-US": "Georgian Gilded Pineapple Trophy Pedestal with Brass Perfume Atomizer"
+  },
+  "visual_meaning": "镶嵌于巴洛克象牙金饰基座上的十八世纪鎏金翠绿菠萝宴席摆件，颈部连接黄铜编织气囊香水喷头，象征近代欧洲贵族炫耀性消费、身份奇观与礼仪荒诞史。",
+  "must_not_imply": "现代植物学菠萝解剖标本或具体品牌香水瓶。",
+  "tags": [
+    "georgian-pineapple",
+    "status-symbol",
+    "perfume-atomizer",
+    "aristocratic-etiquette",
+    "conspicuous-consumption",
+    "social-history"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/83a1bbcb7b9542f7eaed8beaeaf5adf4c45bf559a86e9e8cbad470036bc93581.webp",
+  "qa_board_path": "qa/boards/georgian_gilded_pineapple_pedestal_perfume_flacon_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

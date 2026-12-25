@@ -1,0 +1,54 @@
+{
+  "asset_id": "himalayan_prayer_wheel_hidden_compass_beads_atomic",
+  "revision": "75b7bd2789a9c507d6ee",
+  "sha256": "75b7bd2789a9c507d6eedc63b9e59694478d3cd6886ba7b0776b59ea09e2889c",
+  "size_bytes": 326252,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    139,
+    26,
+    655,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "喜马拉雅潘迪特测绘暗藏罗盘转经筒与百颗记步念珠",
+    "en-US": "Himalayan Pundit Surveyor Cutaway Prayer Wheel with Hidden Compass & Counting Beads"
+  },
+  "visual_meaning": "立于雕花胡桃木支架上的剖视黄铜转经筒，筒腹暗藏精密黄铜磁方位罗盘，底座垂绕琥珀记步念珠，象征十九世纪徒步大地测量、地图投影与人类地平线探索史。",
+  "must_not_imply": "宗教法器使用仪轨示范或现代测绘经纬仪图纸。",
+  "tags": [
+    "pundit-surveyor",
+    "prayer-wheel-compass",
+    "cartography",
+    "counting-beads",
+    "geodesy",
+    "exploration"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/75b7bd2789a9c507d6eedc63b9e59694478d3cd6886ba7b0776b59ea09e2889c.webp",
+  "qa_board_path": "qa/boards/himalayan_prayer_wheel_hidden_compass_beads_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
