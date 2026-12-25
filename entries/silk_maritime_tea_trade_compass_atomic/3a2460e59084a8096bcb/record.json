@@ -1,0 +1,53 @@
+{
+  "asset_id": "silk_maritime_tea_trade_compass_atomic",
+  "revision": "3a2460e59084a8096bcb",
+  "sha256": "3a2460e59084a8096bcbd55a3ce5744f3726968f97e1704fdd39c9a6d1f623d9",
+  "size_bytes": 455614,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    137,
+    26,
+    657,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "青瓷茶罐与黄铜罗盘丝路组合件",
+    "en-US": "Celadon Tea Caddy & Brass Mariner's Compass"
+  },
+  "visual_meaning": "青瓷铜座茶罐与无字黄铜罗盘玫瑰并立，象征陆海双线茶路与人类绝对地理方位感知。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "tea",
+    "compass",
+    "silk_road",
+    "linguistic_anthropology_s01",
+    "bili_018"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/3a2460e59084a8096bcbd55a3ce5744f3726968f97e1704fdd39c9a6d1f623d9.webp",
+  "qa_board_path": "qa/boards/silk_maritime_tea_trade_compass_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

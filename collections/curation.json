@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 549,
+    "total_assets": 559,
     "by_asset_kind": {
-      "atomic_cutout": 136,
+      "atomic_cutout": 146,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3304,6 +3304,66 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "9511b601d393e7459b88"
+    },
+    "silk_maritime_tea_trade_compass_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "3a2460e59084a8096bcb"
+    },
+    "inca_khipu_royal_knotted_cord_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "a9f3c09e94cb5d5408eb"
+    },
+    "yoruba_dundun_talking_drum_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "0581ab984638fca5a0a6"
+    },
+    "behistun_octagonal_clay_prism_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9fea57d9b9fa38dbae4f"
+    },
+    "ashoka_lotus_wheel_pillar_capital_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "05ba1651f59836e20180"
+    },
+    "caxton_wooden_movable_type_press_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "44c8c86a0ee815a20150"
+    },
+    "bagan_gilded_four_sided_stone_pillar_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d9bed9813e5c470318ff"
+    },
+    "xixia_gilded_imperial_stupa_lantern_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "949aa7d568bd75b60104"
+    },
+    "tarim_wooden_camel_caravan_pass_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "2d85a361a321a841fd6f"
+    },
+    "brass_acoustic_metronome_whale_fluke_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "3388415f0e6b4b1228de"
     }
   }
 }

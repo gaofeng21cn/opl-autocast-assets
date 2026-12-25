@@ -1,0 +1,53 @@
+{
+  "asset_id": "ashoka_lotus_wheel_pillar_capital_atomic",
+  "revision": "05ba1651f59836e20180",
+  "sha256": "05ba1651f59836e2018073abb3daf03fd2bfb324896ea248ab23aa604ccce4ed",
+  "size_bytes": 363122,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    209,
+    26,
+    584,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "孔雀王朝砂岩莲座法轮狮柱头",
+    "en-US": "Mauryan Sandstone Lotus & Wheel Lion Pillar Capital"
+  },
+  "visual_meaning": "倒置莲钟、轮辐台座与坐姿砂岩雄狮柱头，象征阿育王婆罗米石柱与亚洲文字大家谱。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "ashoka",
+    "brahmi",
+    "pillar",
+    "linguistic_anthropology_s05",
+    "bili_022"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/05ba1651f59836e2018073abb3daf03fd2bfb324896ea248ab23aa604ccce4ed.webp",
+  "qa_board_path": "qa/boards/ashoka_lotus_wheel_pillar_capital_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
