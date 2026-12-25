@@ -1,0 +1,54 @@
+{
+  "asset_id": "victorian_silver_spoon_brass_loupe_card_atomic",
+  "revision": "aa282747e51f1148cea1",
+  "sha256": "aa282747e51f1148cea1f14303fe8eeec26726d7eecd2c9065e11bf54d7b6b1a",
+  "size_bytes": 471410,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    112,
+    26,
+    681,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "stage_props_audio",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "维多利亚雕花纯银茶勺、黄铜放大镜与折角名帖",
+    "en-US": "Victorian Repousse Silver Teaspoon, Brass Loupe & Dog-Eared Calling Card"
+  },
+  "visual_meaning": "象牙白雕花边右上折角社交名帖上交叉陈列维多利亚浮雕纯银茶勺与复古黄铜放大镜，象征近代中产阶层礼仪焦虑、人造传统与消费主义面子税考古。",
+  "must_not_imply": "贵金属古董真品鉴定结论。",
+  "tags": [
+    "silver-spoon",
+    "calling-card",
+    "brass-loupe",
+    "status-tax",
+    "consumer-history",
+    "victorian-etiquette"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/aa282747e51f1148cea1f14303fe8eeec26726d7eecd2c9065e11bf54d7b6b1a.webp",
+  "qa_board_path": "qa/boards/victorian_silver_spoon_brass_loupe_card_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

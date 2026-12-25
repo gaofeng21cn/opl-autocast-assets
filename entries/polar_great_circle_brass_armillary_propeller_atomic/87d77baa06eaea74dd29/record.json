@@ -1,0 +1,54 @@
+{
+  "asset_id": "polar_great_circle_brass_armillary_propeller_atomic",
+  "revision": "87d77baa06eaea74dd29",
+  "sha256": "87d77baa06eaea74dd29d231508ff94391f3a8bfb354e647eb9c86c15b29613e",
+  "size_bytes": 440898,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    80,
+    26,
+    713,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "极地大圆航线铜环地球仪与复古双叶螺旋桨",
+    "en-US": "Polar Great-Circle Brass Meridian Globe with Vintage Twin Propeller"
+  },
+  "visual_meaning": "覆北极冰冠的石板蓝层叠纸雕地球仪配黄铜子午大圆航线环，轴心横跨铆接拉丝铝双叶螺旋桨，象征国际航权博弈、极地大圆走廊与民航经济学。",
+  "must_not_imply": "现行主权领空边界测绘标准地图。",
+  "tags": [
+    "great-circle",
+    "polar-route",
+    "airspace",
+    "propeller",
+    "aviation-history",
+    "globe"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/87d77baa06eaea74dd29d231508ff94391f3a8bfb354e647eb9c86c15b29613e.webp",
+  "qa_board_path": "qa/boards/polar_great_circle_brass_armillary_propeller_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

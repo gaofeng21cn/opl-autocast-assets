@@ -1,0 +1,54 @@
+{
+  "asset_id": "seismic_timber_cage_plumb_floodgate_gear_atomic",
+  "revision": "4b98b042a5a49128d3ae",
+  "sha256": "4b98b042a5a49128d3ae8307be48c2866b3227d3e040219637b18bf7d955f416",
+  "size_bytes": 505008,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    71,
+    26,
+    723,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "抗震斜撑木格笼架、测震铅锤与潮汐水闸铜齿轮",
+    "en-US": "Pombaline Seismic Timber Cage with Plumb-Bob & Tidal Floodgate Gear"
+  },
+  "visual_meaning": "庞巴尔式交叉斜撑抗震橡木笼架悬垂黄铜阻尼铅锤，底部咬合海浪层上的青铜潮汐防洪大齿轮，象征1755里斯本抗震木构革命与现代城市防灾韧性底盘。",
+  "must_not_imply": "具体建筑结构施工荷载图纸。",
+  "tags": [
+    "seismic-cage",
+    "lisbon-1755",
+    "plumb-bob",
+    "floodgate-gear",
+    "disaster-resilience",
+    "urban-engineering"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/4b98b042a5a49128d3ae8307be48c2866b3227d3e040219637b18bf7d955f416.webp",
+  "qa_board_path": "qa/boards/seismic_timber_cage_plumb_floodgate_gear_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
