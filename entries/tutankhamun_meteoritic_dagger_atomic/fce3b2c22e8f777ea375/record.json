@@ -1,0 +1,51 @@
+{
+  "asset_id": "tutankhamun_meteoritic_dagger_atomic",
+  "revision": "fce3b2c22e8f777ea375",
+  "sha256": "fce3b2c22e8f777ea37580648049212cfdf95c9ec928b2081e5f3c6289d1be33",
+  "size_bytes": 174884,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    251,
+    26,
+    542,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "图坦卡蒙青金石金柄陨铁匕首",
+    "en-US": "Tutankhamun Gold-Hilted Meteoritic Iron Dagger"
+  },
+  "visual_meaning": "深石板蓝天铁刀刃配黄金青金石新月柄，象征青铜时代前的天外陨铁神兵。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "tutankhamun",
+    "meteorite",
+    "bili_034"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/fce3b2c22e8f777ea37580648049212cfdf95c9ec928b2081e5f3c6289d1be33.webp",
+  "qa_board_path": "qa/boards/tutankhamun_meteoritic_dagger_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

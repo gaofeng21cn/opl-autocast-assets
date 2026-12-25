@@ -1,0 +1,51 @@
+{
+  "asset_id": "crater_lake_wizard_island_pleiades_atomic",
+  "revision": "62418ed675926162b943",
+  "sha256": "62418ed675926162b943c78462ad70287277a6d29dea4b54cfe62e1773607c60",
+  "size_bytes": 565468,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    43,
+    26,
+    750,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": "Volcanic Caldera Lake & Pleiades Star Arc",
+  "visual_meaning": "Cerulean-teal layered-paper volcanic caldera basin with a tiny cinder cone island crowned by a seven-star antique brass arc representing geomythology and deep-time catastrophe memory.",
+  "must_not_imply": "Scientific hazard warning map, modern tourism poster, or literal religious iconography.",
+  "tags": [
+    "geomythology",
+    "volcano",
+    "crater-lake",
+    "pleiades",
+    "star-arc",
+    "oral-memory"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/62418ed675926162b943c78462ad70287277a6d29dea4b54cfe62e1773607c60.webp",
+  "qa_board_path": "qa/boards/crater_lake_wizard_island_pleiades_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

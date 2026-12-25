@@ -1,0 +1,54 @@
+{
+  "asset_id": "bermuda_compass_tin_sub_lens_atomic",
+  "revision": "e73c9694ed0db1f23a01",
+  "sha256": "e73c9694ed0db1f23a01baff1a45f6df17434cd8e06ac116f40f360071480c6b",
+  "size_bytes": 348482,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    35,
+    26,
+    759,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "黄铜放大镜与发条玩具潜艇",
+    "en-US": "Vintage Brass Loupe & Toy Submarine"
+  },
+  "visual_meaning": "复古黄铜放大镜框住暗灰青色发条铁皮玩具潜艇剪影，象征以实证视角拆解百慕大三角谣言与1934年尼斯湖摆拍。",
+  "must_not_imply": "真实军用潜艇图纸；阴谋论背书；超自然存在实证",
+  "tags": [
+    "pseudomyths",
+    "urban-legends",
+    "loch-ness",
+    "bermuda",
+    "skepticism",
+    "loupe"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e73c9694ed0db1f23a01baff1a45f6df17434cd8e06ac116f40f360071480c6b.webp",
+  "qa_board_path": "qa/boards/bermuda_compass_tin_sub_lens_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

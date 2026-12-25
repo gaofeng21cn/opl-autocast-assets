@@ -1,0 +1,51 @@
+{
+  "asset_id": "amesbury_alpine_gold_hair_ring_lens_atomic",
+  "revision": "54d1ef90b81533bd7cd8",
+  "sha256": "54d1ef90b81533bd7cd898f12ddc0c61460e3d0a0cab0c4fbff1fc362e58ded9",
+  "size_bytes": 518530,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    74,
+    768,
+    719
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "黄铜放大镜与青铜时代金发饰",
+    "en-US": "Brass Forensic Loupe & Bronze Age Gold Hair Ring"
+  },
+  "visual_meaning": "刑侦黄铜放大镜与金螺旋发环、铜刃残片组合，象征科技考古与牙釉质同位素溯源。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "forensics",
+    "amesbury",
+    "bili_031"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.906
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.093
+      }
+    }
+  },
+  "payload_path": "payloads/54d1ef90b81533bd7cd898f12ddc0c61460e3d0a0cab0c4fbff1fc362e58ded9.webp",
+  "qa_board_path": "qa/boards/amesbury_alpine_gold_hair_ring_lens_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

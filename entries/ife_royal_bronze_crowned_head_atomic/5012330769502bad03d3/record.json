@@ -1,0 +1,51 @@
+{
+  "asset_id": "ife_royal_bronze_crowned_head_atomic",
+  "revision": "5012330769502bad03d3",
+  "sha256": "5012330769502bad03d395d9c3082dccf0c77ff365b0bac020b4809103567a69",
+  "size_bytes": 319720,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    183,
+    26,
+    611,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "伊费风格王室黄铜冠冕头像",
+    "en-US": "Ile-Ife Style Royal Brass Crowned Head Sculpture"
+  },
+  "visual_meaning": "沉静写实的西非王室黄铜头像配红金珠冕，象征撒哈拉以南本土文艺复兴。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "ile_ife",
+    "africa",
+    "bili_039"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/5012330769502bad03d395d9c3082dccf0c77ff365b0bac020b4809103567a69.webp",
+  "qa_board_path": "qa/boards/ife_royal_bronze_crowned_head_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

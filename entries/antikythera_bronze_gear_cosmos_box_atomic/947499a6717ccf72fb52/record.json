@@ -1,0 +1,51 @@
+{
+  "asset_id": "antikythera_bronze_gear_cosmos_box_atomic",
+  "revision": "947499a6717ccf72fb52",
+  "sha256": "947499a6717ccf72fb52c797f1cc3f9a446da6d268efcc0f370f8d3f129a8978",
+  "size_bytes": 636906,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    46,
+    26,
+    747,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "安提基特拉青铜天文齿轮组",
+    "en-US": "Antikythera Bronze Astronomical Gear Mechanism"
+  },
+  "visual_meaning": "带锈色青铜咬合齿轮与萨罗螺旋圈的古代模拟天文机，象征古代机械计算巅峰。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "antikythera",
+    "gears",
+    "bili_029"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/947499a6717ccf72fb52c797f1cc3f9a446da6d268efcc0f370f8d3f129a8978.webp",
+  "qa_board_path": "qa/boards/antikythera_bronze_gear_cosmos_box_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

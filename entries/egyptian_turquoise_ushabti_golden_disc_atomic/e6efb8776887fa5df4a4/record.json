@@ -1,0 +1,51 @@
+{
+  "asset_id": "egyptian_turquoise_ushabti_golden_disc_atomic",
+  "revision": "e6efb8776887fa5df4a4",
+  "sha256": "e6efb8776887fa5df4a488ece81435219eac635247e4c0477e13249d19b10e26",
+  "size_bytes": 372556,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    187,
+    26,
+    607,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "古埃及蓝釉沙布提替身偶与金盘",
+    "en-US": "Egyptian Turquoise Ushabti & Grooved Golden Disc"
+  },
+  "visual_meaning": "持锄蓝釉沙布提替身偶人与金色刻纹圆盘呼应，象征古代陪葬寄情与旅行者金唱片。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "ushabti",
+    "voyager",
+    "bili_032"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e6efb8776887fa5df4a488ece81435219eac635247e4c0477e13249d19b10e26.webp",
+  "qa_board_path": "qa/boards/egyptian_turquoise_ushabti_golden_disc_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

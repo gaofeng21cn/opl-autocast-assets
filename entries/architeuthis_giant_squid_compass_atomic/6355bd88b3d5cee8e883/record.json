@@ -1,0 +1,51 @@
+{
+  "asset_id": "architeuthis_giant_squid_compass_atomic",
+  "revision": "6355bd88b3d5cee8e883",
+  "sha256": "6355bd88b3d5cee8e8831d4b9edc3cc5bdda55f768a3925a98572e8635111f53",
+  "size_bytes": 547958,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    123,
+    26,
+    670,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "深海大王乌贼与生物微光漩涡",
+    "en-US": "Architeuthis Giant Squid & Bioluminescent Coil"
+  },
+  "visual_meaning": "靛蓝与陶红层叠大王乌贼螺旋造型，象征克拉肯海怪与牛奶海海洋物理。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "squid",
+    "kraken",
+    "bili_035"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6355bd88b3d5cee8e8831d4b9edc3cc5bdda55f768a3925a98572e8635111f53.webp",
+  "qa_board_path": "qa/boards/architeuthis_giant_squid_compass_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

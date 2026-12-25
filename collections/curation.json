@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 559,
+    "total_assets": 573,
     "by_asset_kind": {
-      "atomic_cutout": 146,
+      "atomic_cutout": 160,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3364,6 +3364,90 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "3388415f0e6b4b1228de"
+    },
+    "polynesian_wave_stick_chart_moai_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6c310d27583d4a8fd288"
+    },
+    "antikythera_bronze_gear_cosmos_box_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "947499a6717ccf72fb52"
+    },
+    "marquis_yi_dual_tone_bronze_bell_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "22587bf7a02617871542"
+    },
+    "amesbury_alpine_gold_hair_ring_lens_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "54d1ef90b81533bd7cd8"
+    },
+    "egyptian_turquoise_ushabti_golden_disc_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e6efb8776887fa5df4a4"
+    },
+    "mycenaean_boar_tusk_warrior_helmet_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "49c0ee4e4bfa81e6df60"
+    },
+    "tutankhamun_meteoritic_dagger_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "fce3b2c22e8f777ea375"
+    },
+    "architeuthis_giant_squid_compass_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6355bd88b3d5cee8e883"
+    },
+    "afghan_lapis_lazuli_viking_longship_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "740774db5bd7cd76df80"
+    },
+    "renaissance_brass_armillary_globe_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "01f93f86815bcf83d96c"
+    },
+    "ife_royal_bronze_crowned_head_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "5012330769502bad03d3"
+    },
+    "crater_lake_wizard_island_pleiades_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "62418ed675926162b943"
+    },
+    "cosmic_hunt_big_dipper_egg_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4efa2e2f44c536205eb4"
+    },
+    "bermuda_compass_tin_sub_lens_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e73c9694ed0db1f23a01"
     }
   }
 }

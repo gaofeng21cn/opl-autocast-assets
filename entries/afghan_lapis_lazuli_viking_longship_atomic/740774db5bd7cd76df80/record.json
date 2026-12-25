@@ -1,0 +1,51 @@
+{
+  "asset_id": "afghan_lapis_lazuli_viking_longship_atomic",
+  "revision": "740774db5bd7cd76df80",
+  "sha256": "740774db5bd7cd76df80ae884ed41f434d00ecfdae2f4ff6d16ce27c6ffa1dca",
+  "size_bytes": 614444,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    82,
+    26,
+    711,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "巴达赫尚青金石原矿金座标本",
+    "en-US": "Badakhshan Lapis Lazuli Specimen on Gilded Cradle"
+  },
+  "visual_meaning": "带黄铁矿金星的阿富汗午夜蓝青金石原矿，象征四千公里无帝国接力贸易。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+  "tags": [
+    "lapis_lazuli",
+    "afghanistan",
+    "bili_036"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/740774db5bd7cd76df80ae884ed41f434d00ecfdae2f4ff6d16ce27c6ffa1dca.webp",
+  "qa_board_path": "qa/boards/afghan_lapis_lazuli_viking_longship_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

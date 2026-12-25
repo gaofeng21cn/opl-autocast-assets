@@ -33328,6 +33328,728 @@
       "qa_board_path": "qa/boards/brass_acoustic_metronome_whale_fluke_atomic_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "polynesian_wave_stick_chart_moai_atomic",
+      "revision": "6c310d27583d4a8fd288",
+      "sha256": "6c310d27583d4a8fd28850d6ceec9991b72c6b7dfded386a303b61ef8223f8f8",
+      "size_bytes": 802362,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        27,
+        26,
+        767,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "maritime_oceanography",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "波利尼西亚浪纹棒图与骨质鱼钩",
+        "en-US": "Polynesian Wave Stick Chart & Bone Fishhook"
+      },
+      "visual_meaning": "马绍尔群岛贝壳浪纹棒图与骨鱼钩，象征无罗盘星象导航与太平洋航海史。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "polynesia",
+        "stick_chart",
+        "bili_028"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/6c310d27583d4a8fd28850d6ceec9991b72c6b7dfded386a303b61ef8223f8f8.webp",
+      "qa_board_path": "qa/boards/polynesian_wave_stick_chart_moai_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "antikythera_bronze_gear_cosmos_box_atomic",
+      "revision": "947499a6717ccf72fb52",
+      "sha256": "947499a6717ccf72fb52c797f1cc3f9a446da6d268efcc0f370f8d3f129a8978",
+      "size_bytes": 636906,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        46,
+        26,
+        747,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "安提基特拉青铜天文齿轮组",
+        "en-US": "Antikythera Bronze Astronomical Gear Mechanism"
+      },
+      "visual_meaning": "带锈色青铜咬合齿轮与萨罗螺旋圈的古代模拟天文机，象征古代机械计算巅峰。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "antikythera",
+        "gears",
+        "bili_029"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/947499a6717ccf72fb52c797f1cc3f9a446da6d268efcc0f370f8d3f129a8978.webp",
+      "qa_board_path": "qa/boards/antikythera_bronze_gear_cosmos_box_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "egyptian_turquoise_ushabti_golden_disc_atomic",
+      "revision": "e6efb8776887fa5df4a4",
+      "sha256": "e6efb8776887fa5df4a488ece81435219eac635247e4c0477e13249d19b10e26",
+      "size_bytes": 372556,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        187,
+        26,
+        607,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "古埃及蓝釉沙布提替身偶与金盘",
+        "en-US": "Egyptian Turquoise Ushabti & Grooved Golden Disc"
+      },
+      "visual_meaning": "持锄蓝釉沙布提替身偶人与金色刻纹圆盘呼应，象征古代陪葬寄情与旅行者金唱片。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "ushabti",
+        "voyager",
+        "bili_032"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/e6efb8776887fa5df4a488ece81435219eac635247e4c0477e13249d19b10e26.webp",
+      "qa_board_path": "qa/boards/egyptian_turquoise_ushabti_golden_disc_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "mycenaean_boar_tusk_warrior_helmet_atomic",
+      "revision": "49c0ee4e4bfa81e6df60",
+      "sha256": "49c0ee4e4bfa81e6df600777ad79ec4e6d9e3c3dc91594d500266ca2f85c0a1b",
+      "size_bytes": 314622,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        161,
+        26,
+        633,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "迈锡尼交错排列野猪牙头盔",
+        "en-US": "Mycenaean Boar-Tusk Warrior Helmet"
+      },
+      "visual_meaning": "交错弧排象牙白野猪獠牙皮盔与青铜护颊，象征荷马口头格律封存术。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "mycenaean",
+        "homer",
+        "bili_033"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/49c0ee4e4bfa81e6df600777ad79ec4e6d9e3c3dc91594d500266ca2f85c0a1b.webp",
+      "qa_board_path": "qa/boards/mycenaean_boar_tusk_warrior_helmet_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "tutankhamun_meteoritic_dagger_atomic",
+      "revision": "fce3b2c22e8f777ea375",
+      "sha256": "fce3b2c22e8f777ea37580648049212cfdf95c9ec928b2081e5f3c6289d1be33",
+      "size_bytes": 174884,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        251,
+        26,
+        542,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "图坦卡蒙青金石金柄陨铁匕首",
+        "en-US": "Tutankhamun Gold-Hilted Meteoritic Iron Dagger"
+      },
+      "visual_meaning": "深石板蓝天铁刀刃配黄金青金石新月柄，象征青铜时代前的天外陨铁神兵。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "tutankhamun",
+        "meteorite",
+        "bili_034"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/fce3b2c22e8f777ea37580648049212cfdf95c9ec928b2081e5f3c6289d1be33.webp",
+      "qa_board_path": "qa/boards/tutankhamun_meteoritic_dagger_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "architeuthis_giant_squid_compass_atomic",
+      "revision": "6355bd88b3d5cee8e883",
+      "sha256": "6355bd88b3d5cee8e8831d4b9edc3cc5bdda55f768a3925a98572e8635111f53",
+      "size_bytes": 547958,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        123,
+        26,
+        670,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "maritime_oceanography",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "深海大王乌贼与生物微光漩涡",
+        "en-US": "Architeuthis Giant Squid & Bioluminescent Coil"
+      },
+      "visual_meaning": "靛蓝与陶红层叠大王乌贼螺旋造型，象征克拉肯海怪与牛奶海海洋物理。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "squid",
+        "kraken",
+        "bili_035"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/6355bd88b3d5cee8e8831d4b9edc3cc5bdda55f768a3925a98572e8635111f53.webp",
+      "qa_board_path": "qa/boards/architeuthis_giant_squid_compass_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "afghan_lapis_lazuli_viking_longship_atomic",
+      "revision": "740774db5bd7cd76df80",
+      "sha256": "740774db5bd7cd76df80ae884ed41f434d00ecfdae2f4ff6d16ce27c6ffa1dca",
+      "size_bytes": 614444,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        82,
+        26,
+        711,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "巴达赫尚青金石原矿金座标本",
+        "en-US": "Badakhshan Lapis Lazuli Specimen on Gilded Cradle"
+      },
+      "visual_meaning": "带黄铁矿金星的阿富汗午夜蓝青金石原矿，象征四千公里无帝国接力贸易。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "lapis_lazuli",
+        "afghanistan",
+        "bili_036"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/740774db5bd7cd76df80ae884ed41f434d00ecfdae2f4ff6d16ce27c6ffa1dca.webp",
+      "qa_board_path": "qa/boards/afghan_lapis_lazuli_viking_longship_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "renaissance_brass_armillary_globe_atomic",
+      "revision": "01f93f86815bcf83d96c",
+      "sha256": "01f93f86815bcf83d96c192ab2293922652962afd22a3003c101c9ec68e1f23f",
+      "size_bytes": 418128,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        111,
+        26,
+        683,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "astronomy_calendars",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "文艺复兴黄铜浑天地球仪",
+        "en-US": "Renaissance Brass Armillary Sphere Globe"
+      },
+      "visual_meaning": "无字青绿羊皮纸地球仪配黄铜赤道环，象征南方未知大陆与古地图科学革命。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "armillary",
+        "cartography",
+        "bili_037"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/01f93f86815bcf83d96c192ab2293922652962afd22a3003c101c9ec68e1f23f.webp",
+      "qa_board_path": "qa/boards/renaissance_brass_armillary_globe_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ife_royal_bronze_crowned_head_atomic",
+      "revision": "5012330769502bad03d3",
+      "sha256": "5012330769502bad03d395d9c3082dccf0c77ff365b0bac020b4809103567a69",
+      "size_bytes": 319720,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        183,
+        26,
+        611,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "伊费风格王室黄铜冠冕头像",
+        "en-US": "Ile-Ife Style Royal Brass Crowned Head Sculpture"
+      },
+      "visual_meaning": "沉静写实的西非王室黄铜头像配红金珠冕，象征撒哈拉以南本土文艺复兴。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "ile_ife",
+        "africa",
+        "bili_039"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/5012330769502bad03d395d9c3082dccf0c77ff365b0bac020b4809103567a69.webp",
+      "qa_board_path": "qa/boards/ife_royal_bronze_crowned_head_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "marquis_yi_dual_tone_bronze_bell_atomic",
+      "revision": "22587bf7a02617871542",
+      "sha256": "22587bf7a02617871542dd840e3b8b1ef3b7f5e53f99ca5aee3a19ee9d3aa298",
+      "size_bytes": 568410,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        77,
+        26,
+        717,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "stage_props_audio",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "曾侯乙风格合瓦双音青铜编钟",
+        "en-US": "Marquis Yi Dual-Tone Almond-Section Bronze Bell"
+      },
+      "visual_meaning": "扁圆合瓦形青铜编钟悬于木鎏金钟钩，象征古代一钟两音铸造声学。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "bianzhong",
+        "acoustics",
+        "bili_030"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/22587bf7a02617871542dd840e3b8b1ef3b7f5e53f99ca5aee3a19ee9d3aa298.webp",
+      "qa_board_path": "qa/boards/marquis_yi_dual_tone_bronze_bell_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "crater_lake_wizard_island_pleiades_atomic",
+      "revision": "62418ed675926162b943",
+      "sha256": "62418ed675926162b943c78462ad70287277a6d29dea4b54cfe62e1773607c60",
+      "size_bytes": 565468,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        43,
+        26,
+        750,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "astronomy_calendars",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "火山口湖与昴宿七星黄铜弧",
+        "en-US": "Volcanic Caldera Lake & Pleiades Star Arc"
+      },
+      "visual_meaning": "深青蓝色火山口湖浮雕圆盘与中心小火山锥岛，上方缀七颗鎏金星珠黄铜星弧，象征地质神话与远古灾变口述记忆。",
+      "must_not_imply": "现代地质灾害预警图；现代旅游宣传海报；宗教仪式圣物",
+      "tags": [
+        "geomythology",
+        "volcano",
+        "crater-lake",
+        "pleiades",
+        "star-arc",
+        "oral-memory"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/62418ed675926162b943c78462ad70287277a6d29dea4b54cfe62e1773607c60.webp",
+      "qa_board_path": "qa/boards/crater_lake_wizard_island_pleiades_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "cosmic_hunt_big_dipper_egg_atomic",
+      "revision": "4efa2e2f44c536205eb4",
+      "sha256": "4efa2e2f44c536205eb4905fdd427555647d1ef2797f31ef326e7f49329fa6a3",
+      "size_bytes": 476754,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        26,
+        768,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "青铜北斗星摇篮中的宇宙卵",
+        "en-US": "Cosmic Egg in Big Dipper Bronze Cradle"
+      },
+      "visual_meaning": "象牙白金箔裂纹宇宙卵稳托于嵌金星珠的青铜天体弧形摇篮中，象征全球神话母题演化与星宿追踪传说。",
+      "must_not_imply": "精确现代天文坐标图；现代生物学蛋类解剖图；神秘学护身符",
+      "tags": [
+        "myth-motifs",
+        "cosmic-egg",
+        "big-dipper",
+        "phylogenetics",
+        "celestial-ring"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/4efa2e2f44c536205eb4905fdd427555647d1ef2797f31ef326e7f49329fa6a3.webp",
+      "qa_board_path": "qa/boards/cosmic_hunt_big_dipper_egg_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "amesbury_alpine_gold_hair_ring_lens_atomic",
+      "revision": "54d1ef90b81533bd7cd8",
+      "sha256": "54d1ef90b81533bd7cd898f12ddc0c61460e3d0a0cab0c4fbff1fc362e58ded9",
+      "size_bytes": 518530,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        74,
+        768,
+        719
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "黄铜放大镜与青铜时代金发饰",
+        "en-US": "Brass Forensic Loupe & Bronze Age Gold Hair Ring"
+      },
+      "visual_meaning": "刑侦黄铜放大镜与金螺旋发环、铜刃残片组合，象征科技考古与牙釉质同位素溯源。",
+      "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影。",
+      "tags": [
+        "forensics",
+        "amesbury",
+        "bili_031"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.906
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.093
+          }
+        }
+      },
+      "payload_path": "payloads/54d1ef90b81533bd7cd898f12ddc0c61460e3d0a0cab0c4fbff1fc362e58ded9.webp",
+      "qa_board_path": "qa/boards/amesbury_alpine_gold_hair_ring_lens_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "bermuda_compass_tin_sub_lens_atomic",
+      "revision": "e73c9694ed0db1f23a01",
+      "sha256": "e73c9694ed0db1f23a01baff1a45f6df17434cd8e06ac116f40f360071480c6b",
+      "size_bytes": 348482,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        35,
+        26,
+        759,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "黄铜放大镜与发条玩具潜艇",
+        "en-US": "Vintage Brass Loupe & Toy Submarine"
+      },
+      "visual_meaning": "复古黄铜放大镜框住暗灰青色发条铁皮玩具潜艇剪影，象征以实证视角拆解百慕大三角谣言与1934年尼斯湖摆拍。",
+      "must_not_imply": "真实军用潜艇图纸；阴谋论背书；超自然存在实证",
+      "tags": [
+        "pseudomyths",
+        "urban-legends",
+        "loch-ness",
+        "bermuda",
+        "skepticism",
+        "loupe"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/e73c9694ed0db1f23a01baff1a45f6df17434cd8e06ac116f40f360071480c6b.webp",
+      "qa_board_path": "qa/boards/bermuda_compass_tin_sub_lens_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
     }
   ],
   "audio": [
