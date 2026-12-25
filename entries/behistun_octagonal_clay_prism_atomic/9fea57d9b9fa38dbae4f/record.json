@@ -1,0 +1,53 @@
+{
+  "asset_id": "behistun_octagonal_clay_prism_atomic",
+  "revision": "9fea57d9b9fa38dbae4f",
+  "sha256": "9fea57d9b9fa38dbae4f166790e74873f20f385c70cd93d23d7abf3508dfbb16",
+  "size_bytes": 520534,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    166,
+    26,
+    627,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "西亚八棱陶土楔形铭文柱",
+    "en-US": "Mesopotamian Octagonal Clay Foundation Prism"
+  },
+  "visual_meaning": "带几何楔形纹理与金箔日轮拱顶的八棱陶柱，象征贝希斯敦王碑与四学者火漆信盲测破译。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "cuneiform",
+    "behistun",
+    "prism",
+    "linguistic_anthropology_s04",
+    "bili_021"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/9fea57d9b9fa38dbae4f166790e74873f20f385c70cd93d23d7abf3508dfbb16.webp",
+  "qa_board_path": "qa/boards/behistun_octagonal_clay_prism_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,53 @@
+{
+  "asset_id": "tarim_wooden_camel_caravan_pass_atomic",
+  "revision": "2d85a361a321a841fd6f",
+  "sha256": "2d85a361a321a841fd6fa7779a8c0e760c3c5e964db5aa1b1a3219d992f0f7ee",
+  "size_bytes": 759546,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    28,
+    768,
+    765
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "塔里木丝路双峰驼木质过所牌",
+    "en-US": "Tarim Basin Silk Road Wooden Camel Caravan Pass"
+  },
+  "visual_meaning": "雕有双峰驼剪影并系绿松石珠穗与胡杨叶的核桃木通关牌，象征龟兹木简与吐火罗语悖论。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "tarim",
+    "tocharian",
+    "caravan_pass",
+    "linguistic_anthropology_s09",
+    "bili_026"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.963
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.035
+      }
+    }
+  },
+  "payload_path": "payloads/2d85a361a321a841fd6fa7779a8c0e760c3c5e964db5aa1b1a3219d992f0f7ee.webp",
+  "qa_board_path": "qa/boards/tarim_wooden_camel_caravan_pass_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

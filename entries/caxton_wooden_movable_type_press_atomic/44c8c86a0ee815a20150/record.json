@@ -1,0 +1,53 @@
+{
+  "asset_id": "caxton_wooden_movable_type_press_atomic",
+  "revision": "44c8c86a0ee815a20150",
+  "sha256": "44c8c86a0ee815a201504d3c56c9a42f85f9e1631852740cec6911b2b8fff4b9",
+  "size_bytes": 434252,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    98,
+    26,
+    696,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "十五世纪都铎橡木活字印刷机",
+    "en-US": "15th-Century Tudor Wooden Printing Press"
+  },
+  "visual_meaning": "带黄铜螺旋压杆与空白棉纸folio的木制印刷机，象征1476拼写冰封与英语元音大挪移。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "printing_press",
+    "caxton",
+    "english_spelling",
+    "linguistic_anthropology_s06",
+    "bili_023"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/44c8c86a0ee815a201504d3c56c9a42f85f9e1631852740cec6911b2b8fff4b9.webp",
+  "qa_board_path": "qa/boards/caxton_wooden_movable_type_press_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

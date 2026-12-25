@@ -1,0 +1,53 @@
+{
+  "asset_id": "yoruba_dundun_talking_drum_atomic",
+  "revision": "0581ab984638fca5a0a6",
+  "sha256": "0581ab984638fca5a0a609e93a05396e66cebe7e9541c9292bf5a4e83b167467",
+  "size_bytes": 414912,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    126,
+    26,
+    667,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "stage_props_audio",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "西非约鲁巴沙漏形说话鼓",
+    "en-US": "Yoruba Hourglass Dundun Talking Drum"
+  },
+  "visual_meaning": "带皮绳张力索与弯槌的约鲁巴沙漏说话鼓，象征声调物理极限与跨峡谷声学通信。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "talking_drum",
+    "yoruba",
+    "acoustics",
+    "linguistic_anthropology_s03",
+    "bili_020"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/0581ab984638fca5a0a609e93a05396e66cebe7e9541c9292bf5a4e83b167467.webp",
+  "qa_board_path": "qa/boards/yoruba_dundun_talking_drum_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

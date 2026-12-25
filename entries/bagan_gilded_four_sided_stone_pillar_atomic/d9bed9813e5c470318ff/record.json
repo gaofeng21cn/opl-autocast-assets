@@ -1,0 +1,53 @@
+{
+  "asset_id": "bagan_gilded_four_sided_stone_pillar_atomic",
+  "revision": "d9bed9813e5c470318ff",
+  "sha256": "d9bed9813e5c470318ffa2624f2b2e26510927abd576f0682158f066da4014a9",
+  "size_bytes": 361330,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    180,
+    26,
+    614,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "蒲甘鎏金四面塔式石碑",
+    "en-US": "Bagan Gilded Four-Sided Stone Shrine Pillar"
+  },
+  "visual_meaning": "顶部阶梯莲刹与翡翠金箔纹饰的四面石柱，象征妙泽迪四语孝子碑与骠语破译。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "bagan",
+    "myazedi",
+    "pyu",
+    "linguistic_anthropology_s07",
+    "bili_024"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/d9bed9813e5c470318ffa2624f2b2e26510927abd576f0682158f066da4014a9.webp",
+  "qa_board_path": "qa/boards/bagan_gilded_four_sided_stone_pillar_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

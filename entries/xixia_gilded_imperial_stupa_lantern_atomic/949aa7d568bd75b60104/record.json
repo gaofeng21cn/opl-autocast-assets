@@ -1,0 +1,53 @@
+{
+  "asset_id": "xixia_gilded_imperial_stupa_lantern_atomic",
+  "revision": "949aa7d568bd75b60104",
+  "sha256": "949aa7d568bd75b60104ea35c4aee31cef6161500cce6a96f8685f6e1a7aacf8",
+  "size_bytes": 325182,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    185,
+    26,
+    608,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "西夏辽代风格鎏金铜塔灯",
+    "en-US": "Tangut-Liao Imperial Gilded Bronze Stupa Lantern"
+  },
+  "visual_meaning": "带朱漆圆座与暖琥珀纸窗微光的鎏金微型塔灯，象征黑水城佛塔与西夏契丹仿汉天书。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "tangut",
+    "khitan",
+    "stupa",
+    "linguistic_anthropology_s08",
+    "bili_025"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/949aa7d568bd75b60104ea35c4aee31cef6161500cce6a96f8685f6e1a7aacf8.webp",
+  "qa_board_path": "qa/boards/xixia_gilded_imperial_stupa_lantern_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

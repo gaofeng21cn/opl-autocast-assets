@@ -1,0 +1,53 @@
+{
+  "asset_id": "inca_khipu_royal_knotted_cord_atomic",
+  "revision": "a9f3c09e94cb5d5408eb",
+  "sha256": "a9f3c09e94cb5d5408ebc455a3bb5136c2229b656ce609127fd0ae6538e22db8",
+  "size_bytes": 712566,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    52,
+    768,
+    741
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "linguistics_epigraphy",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "印加王室多色奇普结绳档案",
+    "en-US": "Inca Royal Polychrome Khipu Knotted Cord"
+  },
+  "visual_meaning": "安第斯印加多色羊驼毛编织结绳垂饰，象征三维记账体系与未解古文字悬案。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "khipu",
+    "inca",
+    "undeciphered_script",
+    "linguistic_anthropology_s02",
+    "bili_019"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.933
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.065
+      }
+    }
+  },
+  "payload_path": "payloads/a9f3c09e94cb5d5408ebc455a3bb5136c2229b656ce609127fd0ae6538e22db8.webp",
+  "qa_board_path": "qa/boards/inca_khipu_royal_knotted_cord_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

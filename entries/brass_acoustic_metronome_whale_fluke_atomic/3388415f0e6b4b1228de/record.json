@@ -1,0 +1,53 @@
+{
+  "asset_id": "brass_acoustic_metronome_whale_fluke_atomic",
+  "revision": "3388415f0e6b4b1228de",
+  "sha256": "3388415f0e6b4b1228debc51abd6addecde8c541a7fcb5e9d158315dceee4274",
+  "size_bytes": 446986,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    106,
+    26,
+    687,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "stage_props_audio",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "黄铜节拍器与座头鲸尾声波雕塑",
+    "en-US": "Brass Acoustic Metronome & Humpback Whale Fluke"
+  },
+  "visual_meaning": "复古黄铜摆锤节拍器底座与从金箔声波中升起的靛蓝鲸尾，象征每秒39比特常数与齐普夫鲸歌定律。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定真实馆藏摄影或现代文字复制。",
+  "tags": [
+    "metronome",
+    "whale_song",
+    "zipf",
+    "linguistic_anthropology_s10",
+    "bili_027"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/3388415f0e6b4b1228debc51abd6addecde8c541a7fcb5e9d158315dceee4274.webp",
+  "qa_board_path": "qa/boards/brass_acoustic_metronome_whale_fluke_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
