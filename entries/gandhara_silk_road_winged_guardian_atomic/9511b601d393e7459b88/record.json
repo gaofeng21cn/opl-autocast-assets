@@ -1,0 +1,59 @@
+{
+  "asset_id": "gandhara_silk_road_winged_guardian_atomic",
+  "revision": "9511b601d393e7459b88",
+  "sha256": "9511b601d393e7459b88cb1f96bcf4eb48b5a5f2a3748e570df429df0cdecc24",
+  "size_bytes": 509830,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    54,
+    26,
+    740,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "丝路翼狮与犍陀罗莲花柱头",
+    "en-US": "Silk Road Winged Guardian Lion & Gandhara Lotus Capital"
+  },
+  "visual_meaning": "砂岩雕刻的有翼神狮与犍陀罗科林斯式莲花柱头并立，象征欧亚丝路造像融合与跨洲神兽演化。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非特定单一出土文物的精确测绘复原。",
+  "tags": [
+    "gandhara",
+    "bixie",
+    "winged_lion",
+    "silk_road",
+    "lotus_capital",
+    "guardian",
+    "犍陀罗",
+    "辟邪",
+    "翼狮",
+    "丝绸之路",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/9511b601d393e7459b88cb1f96bcf4eb48b5a5f2a3748e570df429df0cdecc24.webp",
+  "qa_board_path": "qa/boards/gandhara_silk_road_winged_guardian_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

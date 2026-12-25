@@ -1,0 +1,60 @@
+{
+  "asset_id": "luban_mortise_tenon_craft_lock_atomic",
+  "revision": "e2a7901bc4cf44f6f1b1",
+  "sha256": "e2a7901bc4cf44f6f1b111dabcc34718d4c6759052da832c754a8d4cb49fdd3f",
+  "size_bytes": 529694,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    32,
+    26,
+    761,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "鲁班榫卯木锁与黄铜曲尺",
+    "en-US": "Interlocking Mortise-and-Tenon Wood Lock & Brass Caliper"
+  },
+  "visual_meaning": "胡桃木与雪松木榫卯鲁班锁配合黄铜木工曲尺，象征古代大木作模数、行会技艺与防盗秘术。",
+  "must_not_imply": "科普博物馆风格剪纸示意，非现代工程施工图纸或机械公差标准件。",
+  "tags": [
+    "luban",
+    "mortise",
+    "tenon",
+    "woodwork",
+    "carpentry",
+    "guild",
+    "caliper",
+    "鲁班锁",
+    "榫卯",
+    "曲尺",
+    "行会",
+    "papercut_theatre"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/e2a7901bc4cf44f6f1b111dabcc34718d4c6759052da832c754a8d4cb49fdd3f.webp",
+  "qa_board_path": "qa/boards/luban_mortise_tenon_craft_lock_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
