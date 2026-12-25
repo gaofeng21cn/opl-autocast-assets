@@ -1,0 +1,54 @@
+{
+  "asset_id": "vintage_brass_airport_compass_medallion_atomic",
+  "revision": "123064ddf1326020bd85",
+  "sha256": "123064ddf1326020bd85a446dd0ecacaea534c5e56021d076c024215258056fc",
+  "size_bytes": 389858,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    84,
+    26,
+    709,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "复古航站黄铜牌章与磁偏角罗盘",
+    "en-US": "Vintage Terminal Brass Crest with Magnetic Declination Compass"
+  },
+  "visual_meaning": "带编织皮绳挂环的古典花边黄铜航站牌章与烤蓝钢针磁偏角刻度罗盘，象征全球机场车站地名源流、航道磁偏角与海空电台呼号演化。",
+  "must_not_imply": "现役航空器实时导航仪表读数。",
+  "tags": [
+    "aviation-hub",
+    "compass",
+    "magnetic-declination",
+    "railway-station",
+    "toponymy",
+    "navigation"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/123064ddf1326020bd85a446dd0ecacaea534c5e56021d076c024215258056fc.webp",
+  "qa_board_path": "qa/boards/vintage_brass_airport_compass_medallion_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

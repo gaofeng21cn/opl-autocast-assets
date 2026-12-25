@@ -1,0 +1,54 @@
+{
+  "asset_id": "samarkand_brass_balance_spice_scale_atomic",
+  "revision": "6ef160b4e904ce0b5a12",
+  "sha256": "6ef160b4e904ce0b5a1251ad8bb7ba73c7e60306c7339e8090d3cf9075f7facb",
+  "size_bytes": 283942,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    39,
+    26,
+    755,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "丝路巴扎黄铜天平与香料丝绸银秤盘",
+    "en-US": "Samarkand Brass Balance Scale with Spice & Silk Pans"
+  },
+  "visual_meaning": "胡桃木底座复古黄铜双盘天平，两侧錾花银秤盘分别盛放番红花丝、青金石香料锥与波斯织锦丝带及无字锤揲银币，象征欧亚集市多语贸易与度量衡行话。",
+  "must_not_imply": "现代金融投资收益承诺或具体法定货币面值。",
+  "tags": [
+    "bazaar",
+    "silk-road",
+    "balance-scale",
+    "saffron",
+    "trade-slang",
+    "numismatics"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/6ef160b4e904ce0b5a1251ad8bb7ba73c7e60306c7339e8090d3cf9075f7facb.webp",
+  "qa_board_path": "qa/boards/samarkand_brass_balance_spice_scale_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

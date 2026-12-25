@@ -1,0 +1,54 @@
+{
+  "asset_id": "murano_glass_blowpipe_wax_guild_signet_atomic",
+  "revision": "d85c76e6271124b12da7",
+  "sha256": "d85c76e6271124b12da7caf43ad4a98417a2dfcab0e158b86b17541f6991cfd1",
+  "size_bytes": 166410,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    30,
+    768,
+    764
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "穆拉诺琉璃吹管、炽热玻璃球与火漆行会印戒",
+    "en-US": "Murano Glassmaker Blowpipe with Molten Bulb & Wax Guild Signet"
+  },
+  "visual_meaning": "威尼斯穆拉诺铁铜吹管顶端凝结琥珀红炽热层叠琉璃球，管身缠绕绯红丝带、几何花窗火漆印与黄铜行会印戒，象征前专利时代行会秘技垄断与跨国技术间谍史。",
+  "must_not_imply": "真实历史行会法定公章拓片。",
+  "tags": [
+    "murano-glass",
+    "blowpipe",
+    "guild-secret",
+    "wax-seal",
+    "signet-ring",
+    "patent-history"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.962
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.038
+      }
+    }
+  },
+  "payload_path": "payloads/d85c76e6271124b12da7caf43ad4a98417a2dfcab0e158b86b17541f6991cfd1.webp",
+  "qa_board_path": "qa/boards/murano_glass_blowpipe_wax_guild_signet_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

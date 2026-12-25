@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 574,
+    "total_assets": 581,
     "by_asset_kind": {
-      "atomic_cutout": 161,
+      "atomic_cutout": 168,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3454,6 +3454,48 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "b95ca0abff9372de3a28"
+    },
+    "samarkand_brass_balance_spice_scale_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "6ef160b4e904ce0b5a12"
+    },
+    "vintage_brass_airport_compass_medallion_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "123064ddf1326020bd85"
+    },
+    "polar_great_circle_brass_armillary_propeller_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "87d77baa06eaea74dd29"
+    },
+    "seismic_timber_cage_plumb_floodgate_gear_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "4b98b042a5a49128d3ae"
+    },
+    "murano_glass_blowpipe_wax_guild_signet_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d85c76e6271124b12da7"
+    },
+    "victorian_silver_spoon_brass_loupe_card_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "aa282747e51f1148cea1"
+    },
+    "silk_road_split_tally_wax_seal_scroll_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "e1b2ecce728ff794f5b9"
     }
   }
 }
