@@ -1,0 +1,54 @@
+{
+  "asset_id": "astragalus_knucklebone_brass_caliper_spade_seal_atomic",
+  "revision": "388332a9721a574d4650",
+  "sha256": "388332a9721a574d4650f4c69e9ec0206a66529dd2bead87a7f24c7df715902b",
+  "size_bytes": 217464,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    195,
+    26,
+    599,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "远古羊距骨骰子、黄铜比例卡尺与黑桃金章博弈台",
+    "en-US": "Ancient Astragalus Knucklebone Die in Brass Proportional Calipers on Spade-Crest Gaming Plinth"
+  },
+  "visual_meaning": "由古董黄铜比例卡尺精密夹持的象牙色羊距骨骰子，立于墨绿呢绒胡桃木博弈基座之上并嵌有鎏金黑桃纹章，象征人类从占卜骨骰走向现代概率论、精算学与风险沙盘的演化。",
+  "must_not_imply": "博彩投注推广或解剖学动物骨骼医学图谱。",
+  "tags": [
+    "astragalus",
+    "knucklebone-dice",
+    "brass-calipers",
+    "probability-theory",
+    "game-history",
+    "spade-emblem"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/388332a9721a574d4650f4c69e9ec0206a66529dd2bead87a7f24c7df715902b.webp",
+  "qa_board_path": "qa/boards/astragalus_knucklebone_brass_caliper_spade_seal_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

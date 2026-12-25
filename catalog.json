@@ -34483,6 +34483,384 @@
       "qa_board_path": "qa/boards/murano_glass_blowpipe_wax_guild_signet_atomic_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "maat_ostrich_feather_golden_balance_scale_atomic",
+      "revision": "a5450a82a4b98823bac2",
+      "sha256": "a5450a82a4b98823bac2edc9d67e20b8f836fdc9e6fbf35f7693040d21b454ed",
+      "size_bytes": 387178,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        54,
+        26,
+        740,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "古埃及玛阿特黄金天平、陶心罐与真理鸵鸟羽",
+        "en-US": "Ancient Egyptian Ma'at Golden Balance Scale with Terracotta Heart Vessel & Ostrich Feather"
+      },
+      "visual_meaning": "青金石与砂岩阶梯基座上的古埃及黄金审判天平，左盘置陶土心罐、右盘置象牙色真理鸵鸟羽，象征死后道德称量、神圣秩序与跨文明神话伦理起源。",
+      "must_not_imply": "某一具体陵墓出土文物的等比例三维测绘复原。",
+      "tags": [
+        "maat",
+        "balance-scale",
+        "ostrich-feather",
+        "comparative-mythology",
+        "ancient-egypt",
+        "moral-judgment"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/a5450a82a4b98823bac2edc9d67e20b8f836fdc9e6fbf35f7693040d21b454ed.webp",
+      "qa_board_path": "qa/boards/maat_ostrich_feather_golden_balance_scale_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "georgian_gilded_pineapple_pedestal_perfume_flacon_atomic",
+      "revision": "83a1bbcb7b9542f7eaed",
+      "sha256": "83a1bbcb7b9542f7eaed8beaeaf5adf4c45bf559a86e9e8cbad470036bc93581",
+      "size_bytes": 255436,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        234,
+        26,
+        560,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "乔治亚时代鎏金菠萝尊座与黄铜香水气囊",
+        "en-US": "Georgian Gilded Pineapple Trophy Pedestal with Brass Perfume Atomizer"
+      },
+      "visual_meaning": "镶嵌于巴洛克象牙金饰基座上的十八世纪鎏金翠绿菠萝宴席摆件，颈部连接黄铜编织气囊香水喷头，象征近代欧洲贵族炫耀性消费、身份奇观与礼仪荒诞史。",
+      "must_not_imply": "现代植物学菠萝解剖标本或具体品牌香水瓶。",
+      "tags": [
+        "georgian-pineapple",
+        "status-symbol",
+        "perfume-atomizer",
+        "aristocratic-etiquette",
+        "conspicuous-consumption",
+        "social-history"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/83a1bbcb7b9542f7eaed8beaeaf5adf4c45bf559a86e9e8cbad470036bc93581.webp",
+      "qa_board_path": "qa/boards/georgian_gilded_pineapple_pedestal_perfume_flacon_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "himalayan_prayer_wheel_hidden_compass_beads_atomic",
+      "revision": "75b7bd2789a9c507d6ee",
+      "sha256": "75b7bd2789a9c507d6eedc63b9e59694478d3cd6886ba7b0776b59ea09e2889c",
+      "size_bytes": 326252,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        139,
+        26,
+        655,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "maritime_oceanography",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "喜马拉雅潘迪特测绘暗藏罗盘转经筒与百颗记步念珠",
+        "en-US": "Himalayan Pundit Surveyor Cutaway Prayer Wheel with Hidden Compass & Counting Beads"
+      },
+      "visual_meaning": "立于雕花胡桃木支架上的剖视黄铜转经筒，筒腹暗藏精密黄铜磁方位罗盘，底座垂绕琥珀记步念珠，象征十九世纪徒步大地测量、地图投影与人类地平线探索史。",
+      "must_not_imply": "宗教法器使用仪轨示范或现代测绘经纬仪图纸。",
+      "tags": [
+        "pundit-surveyor",
+        "prayer-wheel-compass",
+        "cartography",
+        "counting-beads",
+        "geodesy",
+        "exploration"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/75b7bd2789a9c507d6eedc63b9e59694478d3cd6886ba7b0776b59ea09e2889c.webp",
+      "qa_board_path": "qa/boards/himalayan_prayer_wheel_hidden_compass_beads_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "michelin_crimson_ledger_silver_cloche_tire_crest_atomic",
+      "revision": "09a4abb88a4e47d7315f",
+      "sha256": "09a4abb88a4e47d7315febd0e1b39562b283d501aed56660e1a007745af5d621",
+      "size_bytes": 402218,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        62,
+        26,
+        731,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "botany_agronomy_foodways",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "三星金花银质餐罩、朱红美食指南与轮胎花纹基座",
+        "en-US": "Three-Star Silver Dining Cloche atop Crimson Gastronomy Ledger & Tire-Tread Plinth"
+      },
+      "visual_meaning": "顶饰三枚金色星章的拉丝银质西餐保温罩，叠放于朱红皮面指南账册与深灰橡胶轮胎胎纹圆座之上，象征汽车工业催生的现代餐饮评级体系、后厨流水线与餐桌空间礼仪。",
+      "must_not_imply": "受商标保护的商业官方徽标原件。",
+      "tags": [
+        "dining-cloche",
+        "gastronomy-guide",
+        "tire-tread",
+        "culinary-history",
+        "hospitality-ritual",
+        "fine-dining"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/09a4abb88a4e47d7315febd0e1b39562b283d501aed56660e1a007745af5d621.webp",
+      "qa_board_path": "qa/boards/michelin_crimson_ledger_silver_cloche_tire_crest_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "astragalus_knucklebone_brass_caliper_spade_seal_atomic",
+      "revision": "388332a9721a574d4650",
+      "sha256": "388332a9721a574d4650f4c69e9ec0206a66529dd2bead87a7f24c7df715902b",
+      "size_bytes": 217464,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        195,
+        26,
+        599,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "远古羊距骨骰子、黄铜比例卡尺与黑桃金章博弈台",
+        "en-US": "Ancient Astragalus Knucklebone Die in Brass Proportional Calipers on Spade-Crest Gaming Plinth"
+      },
+      "visual_meaning": "由古董黄铜比例卡尺精密夹持的象牙色羊距骨骰子，立于墨绿呢绒胡桃木博弈基座之上并嵌有鎏金黑桃纹章，象征人类从占卜骨骰走向现代概率论、精算学与风险沙盘的演化。",
+      "must_not_imply": "博彩投注推广或解剖学动物骨骼医学图谱。",
+      "tags": [
+        "astragalus",
+        "knucklebone-dice",
+        "brass-calipers",
+        "probability-theory",
+        "game-history",
+        "spade-emblem"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/388332a9721a574d4650f4c69e9ec0206a66529dd2bead87a7f24c7df715902b.webp",
+      "qa_board_path": "qa/boards/astragalus_knucklebone_brass_caliper_spade_seal_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "anamorphic_70mm_brass_projector_lens_film_reel_atomic",
+      "revision": "4ac0046d39945306e498",
+      "sha256": "4ac0046d39945306e4987a79a3ecbc972f3dc9dbf7be02de24e44e4708d783b9",
+      "size_bytes": 448042,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        53,
+        26,
+        741,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "70毫米黄铜变形放映镜头、青蓝光圈与银质胶片盘",
+        "en-US": "70mm Brass Anamorphic Cinema Projector Lens with Teal Aperture & Silver Film Reel"
+      },
+      "visual_meaning": "铸铁声学底座上与拉丝银质胶片卷盘咬合的70毫米黄铜变形宽银幕放映镜头及多层青蓝光学光圈叶片，象征银幕画幅百年演进、影院心理声学与现代造梦空间工程。",
+      "must_not_imply": "某一特定现代商业摄影机型号的工业CAD工程图。",
+      "tags": [
+        "anamorphic-lens",
+        "70mm-film",
+        "cinema-projector",
+        "film-reel",
+        "psychoacoustics",
+        "aspect-ratio"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/4ac0046d39945306e4987a79a3ecbc972f3dc9dbf7be02de24e44e4708d783b9.webp",
+      "qa_board_path": "qa/boards/anamorphic_70mm_brass_projector_lens_film_reel_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "harrison_marine_chronometer_escapement_sundial_atomic",
+      "revision": "caaf8312276da7c8d7a3",
+      "sha256": "caaf8312276da7c8d7a3dc8a0ac6c87d879550d23864d569b7980fbf940d2206",
+      "size_bytes": 441748,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        27,
+        26,
+        766,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "astronomy_calendars",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "哈里森双环万向节航海天文钟、镂空擒纵轮系与日晷弧针",
+        "en-US": "Harrison Gimbaled Marine Chronometer in Mahogany Box with Cutaway Escapement & Sundial Arc"
+      },
+      "visual_meaning": "桃花心木航海木匣内由双层黄铜万向节悬吊的精密航海天文钟，镂空表盘显露咬合黄金擒纵齿轮组，顶部升起古董黄铜日晷晷针弧尺，象征人类从自然日影水滴迈向精密机械钟与现代原子计时的三千年时间度量革命。",
+      "must_not_imply": "格林尼治馆藏H4原件的毫米级机械装配测绘图。",
+      "tags": [
+        "marine-chronometer",
+        "john-harrison",
+        "escapement-gears",
+        "sundial-gnomon",
+        "history-of-timekeeping",
+        "longitude"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/caaf8312276da7c8d7a3dc8a0ac6c87d879550d23864d569b7980fbf940d2206.webp",
+      "qa_board_path": "qa/boards/harrison_marine_chronometer_escapement_sundial_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
     }
   ],
   "audio": [

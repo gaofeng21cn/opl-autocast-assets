@@ -1,0 +1,54 @@
+{
+  "asset_id": "harrison_marine_chronometer_escapement_sundial_atomic",
+  "revision": "caaf8312276da7c8d7a3",
+  "sha256": "caaf8312276da7c8d7a3dc8a0ac6c87d879550d23864d569b7980fbf940d2206",
+  "size_bytes": 441748,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    27,
+    26,
+    766,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "astronomy_calendars",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "哈里森双环万向节航海天文钟、镂空擒纵轮系与日晷弧针",
+    "en-US": "Harrison Gimbaled Marine Chronometer in Mahogany Box with Cutaway Escapement & Sundial Arc"
+  },
+  "visual_meaning": "桃花心木航海木匣内由双层黄铜万向节悬吊的精密航海天文钟，镂空表盘显露咬合黄金擒纵齿轮组，顶部升起古董黄铜日晷晷针弧尺，象征人类从自然日影水滴迈向精密机械钟与现代原子计时的三千年时间度量革命。",
+  "must_not_imply": "格林尼治馆藏H4原件的毫米级机械装配测绘图。",
+  "tags": [
+    "marine-chronometer",
+    "john-harrison",
+    "escapement-gears",
+    "sundial-gnomon",
+    "history-of-timekeeping",
+    "longitude"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/caaf8312276da7c8d7a3dc8a0ac6c87d879550d23864d569b7980fbf940d2206.webp",
+  "qa_board_path": "qa/boards/harrison_marine_chronometer_escapement_sundial_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
