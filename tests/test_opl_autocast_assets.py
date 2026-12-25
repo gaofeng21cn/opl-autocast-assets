@@ -20,6 +20,7 @@ class TestOplAutocastAssets(unittest.TestCase):
         )
         res = json.loads(cp.stdout)
         self.assertTrue(res["ok"])
+        self.assertTrue(res.get("jsonschema_active"))
         self.assertGreaterEqual(res["verified_assets"], 500)
         self.assertGreaterEqual(res["verified_rigs"], 24)
         self.assertGreaterEqual(res["verified_morph_pairs"], 24)
@@ -168,6 +169,24 @@ class TestOplAutocastAssets(unittest.TestCase):
             )
             plan2 = json.loads(cp2.stdout)
             self.assertGreaterEqual(plan2["bespoke_to_create_count"], 1)
+
+    def test_oss_packer_primitives_and_lossless_webp(self) -> None:
+        from PIL import Image
+
+        if str(ROOT / "tools") not in sys.path:
+            sys.path.insert(0, str(ROOT / "tools"))
+        import pack_papercut_asset as packer
+
+        im1 = Image.new("RGBA", (72, 54), (24, 85, 73, 255))
+        im2 = Image.new("RGBA", (54, 72), (200, 81, 60, 255))
+        atlas, placements = packer.pack_sprite_atlas({"part_a": im1, "part_b": im2})
+        self.assertEqual(set(placements.keys()), {"part_a", "part_b"})
+        self.assertGreaterEqual(atlas.width, 54)
+        with tempfile.TemporaryDirectory() as td:
+            webp_p = Path(td) / "test.webp"
+            digest = packer.encode_lossless_webp(im1, webp_p)
+            self.assertEqual(len(digest), 64)
+            self.assertTrue(webp_p.is_file())
 
 
 if __name__ == "__main__":
