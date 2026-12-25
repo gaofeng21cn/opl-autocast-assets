@@ -1,0 +1,54 @@
+{
+  "asset_id": "arctic_narwhal_spiral_ivory_tusk_atomic",
+  "revision": "b95ca0abff9372de3a28",
+  "sha256": "b95ca0abff9372de3a28e36597012f38e13b254557177db55e553f2d5316455a",
+  "size_bytes": 610616,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    27,
+    768,
+    766
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "historical_characters_creatures",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "北极独角鲸与螺旋象牙长牙",
+    "en-US": "Arctic Narwhal with Spiral Ivory Tusk"
+  },
+  "visual_meaning": "深灰蓝色北极独角鲸游过层叠海浪，额前伸出螺旋状象牙金箔长牙，象征中世纪维京海商独角兽角骗局与动物学考证。",
+  "must_not_imply": "神话魔法生物实证或现代捕鲸宣传。",
+  "tags": [
+    "narwhal",
+    "unicorn-myth",
+    "arctic",
+    "viking-trade",
+    "zoology",
+    "ivory-tusk"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.965
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.034
+      }
+    }
+  },
+  "payload_path": "payloads/b95ca0abff9372de3a28e36597012f38e13b254557177db55e553f2d5316455a.webp",
+  "qa_board_path": "qa/boards/arctic_narwhal_spiral_ivory_tusk_atomic_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
