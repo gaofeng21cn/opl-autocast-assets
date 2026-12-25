@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 573,
+    "total_assets": 574,
     "by_asset_kind": {
-      "atomic_cutout": 160,
+      "atomic_cutout": 161,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3448,6 +3448,12 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "e73c9694ed0db1f23a01"
+    },
+    "arctic_narwhal_spiral_ivory_tusk_atomic": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "b95ca0abff9372de3a28"
     }
   }
 }
