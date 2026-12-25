@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Full catalog, v2 schema, SHA-256 payload, articulated rig, QA-board, link, and privacy audit for opl-autocast-assets."""
+"""Full catalog, Draft 2020-12 JSON Schema, SHA-256 payload, articulated rig, QA-board, link, and privacy audit."""
 from __future__ import annotations
 
 import hashlib
@@ -7,6 +7,11 @@ import json
 import re
 import wave
 from pathlib import Path
+
+try:
+    from jsonschema import Draft202012Validator  # type: ignore[import-untyped]
+except ImportError:
+    Draft202012Validator = None
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -44,13 +49,23 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def _load_schema_validator(schema_path: Path):
+    assert schema_path.is_file(), f"Missing schema file {schema_path.relative_to(ROOT)}"
+    schema_doc = json.loads(schema_path.read_text(encoding="utf-8"))
+    if Draft202012Validator is not None:
+        Draft202012Validator.check_schema(schema_doc)
+        return Draft202012Validator(schema_doc)
+    return None
+
+
 def verify_all() -> dict:
     pkg = json.loads((ROOT / "opl-package.json").read_text(encoding="utf-8"))
     assert pkg["schema_version"] == "opl.package.v2"
     assert pkg["identity"]["id"] == "opl-autocast-assets"
 
-    for s_name in ("asset-record.schema.json", "articulated-rig.schema.json", "assembly.schema.json"):
-        assert (ROOT / "schemas" / s_name).is_file(), f"Missing schema file schemas/{s_name}"
+    asset_validator = _load_schema_validator(ROOT / "schemas/asset-record.schema.json")
+    rig_validator = _load_schema_validator(ROOT / "schemas/articulated-rig.schema.json")
+    asm_validator = _load_schema_validator(ROOT / "schemas/assembly.schema.json")
 
     taxonomy = json.loads((ROOT / "collections/taxonomy.json").read_text(encoding="utf-8"))
     valid_cats = {c["id"] for c in taxonomy["categories"]}
@@ -66,6 +81,8 @@ def verify_all() -> dict:
 
     for item in assets:
         aid = item["asset_id"]
+        if asset_validator is not None:
+            asset_validator.validate(item)
         assert aid not in seen_ids, f"Duplicate asset_id: {aid}"
         seen_ids.add(aid)
         assert item["category"] in valid_cats, f"Unknown category {item['category']} for {aid}"
@@ -90,6 +107,8 @@ def verify_all() -> dict:
             rig_rel = reg.get("rig_path")
             assert rig_rel and (ROOT / rig_rel).is_file(), f"Missing rig.json for articulated_rig {aid}"
             rig_doc = json.loads((ROOT / rig_rel).read_text(encoding="utf-8"))
+            if rig_validator is not None:
+                rig_validator.validate(rig_doc)
             assert rig_doc.get("schema") == "opl.autocast_assets.articulated_rig.v1"
             parts = rig_doc.get("parts") or {}
             nodes = rig_doc.get("nodes") or []
@@ -104,7 +123,6 @@ def verify_all() -> dict:
                 assert (ROOT / pose_rel).is_file(), f"Missing pose QA sheet for {aid}: {pose_rel}"
             verified_rigs += 1
 
-    # Verify collections registries
     for col_name in ("curation.json", "rigs.json", "assemblies.json", "morph-pairs.json", "audio.json"):
         assert (ROOT / "collections" / col_name).is_file(), f"Missing collections/{col_name}"
 
@@ -115,6 +133,11 @@ def verify_all() -> dict:
 
     asm_doc = json.loads((ROOT / "collections/assemblies.json").read_text(encoding="utf-8"))
     for asm in asm_doc.get("assemblies") or []:
+        if asm_validator is not None:
+            asm_validator.validate(asm)
+        for slot in asm.get("slots") or []:
+            if slot.get("asset_id"):
+                assert slot["asset_id"] in seen_ids, f"Assembly {asm['assembly_id']} slot references unknown asset {slot['asset_id']}"
         for slot_aid in (asm.get("default_bindings") or {}).values():
             assert slot_aid in seen_ids, f"Assembly {asm['assembly_id']} references unknown asset {slot_aid}"
 
@@ -128,7 +151,6 @@ def verify_all() -> dict:
             assert wf.getnchannels() == aud["channels"]
             assert wf.getframerate() == aud["sample_rate_hz"]
 
-    # Check Markdown relative links and zero private/persona leaks across tracked text files
     for p in sorted(ROOT.rglob("*")):
         if ".git" in p.parts or "__pycache__" in p.parts or ".pytest_cache" in p.parts or p.is_dir():
             continue
@@ -151,6 +173,7 @@ def verify_all() -> dict:
     return {
         "ok": True,
         "version": pkg["identity"]["version"],
+        "jsonschema_active": asset_validator is not None,
         "verified_assets": len(assets),
         "verified_rigs": verified_rigs,
         "verified_morph_pairs": len(mp_doc.get("pairs") or []),

@@ -12,9 +12,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install lightweight validation & packing dependencies
+        run: python3 -m pip install "jsonschema>=4.20,<5" "Pillow>=10,<13" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
-      - name: Verify catalog, SHA-256 payloads, links, and zero-leak guardrails
+      - name: Verify catalog, JSON Schemas, SHA-256 payloads, links, and zero-leak guardrails
         run: |
           python3 tools/verify_catalog.py
           python3 tools/query_assets.py --verify

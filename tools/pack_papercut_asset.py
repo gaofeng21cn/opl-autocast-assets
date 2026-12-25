@@ -1,20 +1,15 @@
 #!/usr/bin/env python3
 """Pack, defringe, QA-render, losslessly encode, and atomically register 2.5D papercut assets.
 
-Supports four composable asset paradigms for `opl-autocast-assets` (v2):
-  1. `atomic_cutout`: Single coherent artifact/landmark/plant/prop (blocks multi-object Franken-platters).
-  2. `morph_pair`: 1:1 silhouette-locked (`IoU` measured) transformation pair (`from` -> `to`) sharing a joint frame.
-  3. `articulated_rig`: Multi-part hierarchical skeletal/kinetic rig (`atlas.webp` + `rig.json` + 4-pose seam QA board)
-     for ancient mechanisms (gears, pendulums, scales), ships (hull + sails + oars), creatures (tentacles, wings),
-     and generic historical archetypes.
-  4. `modular_part`: Snap-together component with explicit `anchors` and `sockets` for `collections/assemblies.json`.
+Uses mature lightweight libraries (`scipy.ndimage` for connected-component labeling & morphology,
+`rectpack` MaxRects for sprite-atlas bin packing, and `Pillow` built-in exact lossless WebP)
+with clean pure-NumPy/Pillow fallbacks when optional build-host packages are absent.
 
 All shared JSON writes obey `SM-R2` (sibling temp file + flush + fsync + atomic `os.replace`).
 """
 from __future__ import annotations
 
 import argparse
-from collections import deque
 import hashlib
 import io
 import json
@@ -23,7 +18,6 @@ import os
 from pathlib import Path
 import re
 import shutil
-import subprocess
 import tempfile
 import uuid
 from typing import Any
@@ -31,8 +25,17 @@ from typing import Any
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-PACK_ROOT = Path(__file__).resolve().parents[1]
+try:
+    from scipy import ndimage as _ndi  # type: ignore[import-untyped]
+except ImportError:
+    _ndi = None
 
+try:
+    import rectpack as _rectpack  # type: ignore[import-untyped]
+except ImportError:
+    _rectpack = None
+
+PACK_ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN_ID_PREFIXES = ("host_persona_", "private_author_", "papercut_fullbody")
 
 
@@ -68,6 +71,7 @@ def load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
         "/System/Library/Fonts/PingFang.ttc",
         "/System/Library/Fonts/Hiragino Sans GB.ttc",
         "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
     ):
         if Path(fp).exists():
             try:
@@ -81,7 +85,6 @@ def detect_background_mode(arr: np.ndarray) -> str:
     corners = [arr[0, 0], arr[0, -1], arr[-1, 0], arr[-1, -1]]
     if all(int(c[3]) <= 12 for c in corners) and float((arr[..., 3] <= 12).mean()) > 0.12:
         return "rgba"
-    # Check light/white uniform background vs chroma magenta
     rgb_corners = np.array([c[:3] for c in corners], dtype=np.float32)
     r_c, g_c, b_c = rgb_corners[:, 0], rgb_corners[:, 1], rgb_corners[:, 2]
     mag_c = np.maximum(0.0, np.minimum(r_c, b_c) - g_c) / 255.0
@@ -94,6 +97,38 @@ def detect_background_mode(arr: np.ndarray) -> str:
     return "magenta"
 
 
+def _border_seed_propagation(seed: np.ndarray, mask: np.ndarray) -> np.ndarray:
+    if _ndi is not None:
+        return _ndi.binary_propagation(seed, mask=mask)
+    cur = seed & mask
+    while True:
+        nxt = cur.copy()
+        nxt[1:, :] |= cur[:-1, :]
+        nxt[:-1, :] |= cur[1:, :]
+        nxt[:, 1:] |= cur[:, :-1]
+        nxt[:, :-1] |= cur[:, 1:]
+        nxt &= mask
+        if np.array_equal(nxt, cur):
+            return cur
+        cur = nxt
+
+
+def _manhattan_distance_capped(bg: np.ndarray, max_dist: int = 4) -> np.ndarray:
+    if _ndi is not None:
+        dt = _ndi.distance_transform_cdt(~bg, metric="taxicab")
+        return np.clip(dt, 0, max_dist).astype(np.int16)
+    dist = np.where(bg, 0, max_dist).astype(np.int16)
+    for d in range(1, max_dist):
+        prev = dist == (d - 1)
+        nbr = np.zeros_like(prev)
+        nbr[1:, :] |= prev[:-1, :]
+        nbr[:-1, :] |= prev[1:, :]
+        nbr[:, 1:] |= prev[:, :-1]
+        nbr[:, :-1] |= prev[:, 1:]
+        dist[(dist > d) & nbr] = d
+    return dist
+
+
 def extract_foreground_rgba(
     src_im: Image.Image,
     *,
@@ -103,7 +138,6 @@ def extract_foreground_rgba(
     """Extract clean zero-fringe RGBA from native transparent PNG, #FF00FF magenta, #00FF00 green, or pure white."""
     arr = np.array(src_im.convert("RGBA"))
     mode = detect_background_mode(arr)
-    h, w, _ = arr.shape
 
     if mode == "rgba":
         out = arr.copy()
@@ -120,64 +154,28 @@ def extract_foreground_rgba(
     elif mode == "green":
         chroma = np.maximum(0.0, g - np.maximum(r, b))
         start_th, step_th = 0.24, 0.18
-    else:  # uniform pure white studio background fallback
+    else:
         max_ch = np.maximum(np.maximum(r, g), b)
         min_ch = np.minimum(np.minimum(r, g), b)
         chroma = np.where((min_ch > 0.91) & ((max_ch - min_ch) < 0.065), min_ch, 0.0)
         start_th, step_th = 0.92, 0.90
 
-    bg = np.zeros((h, w), dtype=bool)
-    q: deque[tuple[int, int]] = deque()
-    for x in range(w):
-        for y in (0, h - 1):
-            if chroma[y, x] > start_th and not bg[y, x]:
-                bg[y, x] = True
-                q.append((x, y))
-    for y in range(h):
-        for x in (0, w - 1):
-            if chroma[y, x] > start_th and not bg[y, x]:
-                bg[y, x] = True
-                q.append((x, y))
-
-    while q:
-        cx, cy = q.popleft()
-        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nx, ny = cx + dx, cy + dy
-            if 0 <= nx < w and 0 <= ny < h and not bg[ny, nx] and chroma[ny, nx] > step_th:
-                bg[ny, nx] = True
-                q.append((nx, ny))
+    border = np.zeros_like(chroma, dtype=bool)
+    border[0, :] = border[-1, :] = border[:, 0] = border[:, -1] = True
+    bg = _border_seed_propagation(border & (chroma > start_th), chroma > step_th)
 
     if clear_interior_chroma and mode == "magenta":
-        neon_mag = (~bg) & (r > 0.72) & (b > 0.72) & (g < 0.28) & (np.abs(r - b) < 0.22)
-        bg = bg | neon_mag
+        bg = bg | ((~bg) & (r > 0.72) & (b > 0.72) & (g < 0.28) & (np.abs(r - b) < 0.22))
     elif clear_interior_chroma and mode == "green":
-        neon_grn = (~bg) & (g > 0.72) & (r < 0.28) & (b < 0.28)
-        bg = bg | neon_grn
+        bg = bg | ((~bg) & (g > 0.72) & (r < 0.28) & (b < 0.28))
 
-    dist = np.full((h, w), 4, dtype=np.int16)
-    dq: deque[tuple[int, int]] = deque()
-    ys, xs = np.where(bg)
-    dist[ys, xs] = 0
-    for y, x in zip(ys.tolist(), xs.tolist()):
-        dq.append((x, y))
-    while dq:
-        cx, cy = dq.popleft()
-        cd = int(dist[cy, cx])
-        if cd >= 3:
-            continue
-        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nx, ny = cx + dx, cy + dy
-            if 0 <= nx < w and 0 <= ny < h and dist[ny, nx] > cd + 1:
-                dist[ny, nx] = cd + 1
-                dq.append((nx, ny))
-
+    dist = _manhattan_distance_capped(bg, max_dist=4)
     alpha = np.where(bg, 0.0, 1.0)
     if mode in ("magenta", "green"):
         for d_val, scale_f in ((1, 0.85), (2, 0.96)):
             m_e = dist == d_val
             t = np.clip((chroma[m_e] - 0.05) / 0.22, 0.0, 1.0)
-            s = t * t * (3.0 - 2.0 * t)
-            alpha[m_e] = (1.0 - s) * scale_f
+            alpha[m_e] = (1.0 - t * t * (3.0 - 2.0 * t)) * scale_f
 
         bd = (dist >= 1) & (dist <= 3)
         a_safe = np.maximum(alpha[bd], 0.25)
@@ -185,26 +183,23 @@ def extract_foreground_rgba(
         rgb_out = rgb.copy()
         if mode == "magenta":
             rr = np.clip((r[bd] - bg_w * 0.94) / a_safe, 0.0, 1.0)
-            gg = g[bd]
             bb = np.clip((b[bd] - bg_w * 0.94) / a_safe, 0.0, 1.0)
-            spill = np.maximum(0.0, np.minimum(rr, bb) - gg)
+            spill = np.maximum(0.0, np.minimum(rr, bb) - g[bd])
             rgb_out[bd, 0] = np.maximum(0.0, rr - spill * 1.12)
-            rgb_out[bd, 1] = gg
+            rgb_out[bd, 1] = g[bd]
             rgb_out[bd, 2] = np.maximum(0.0, bb - spill * 1.12)
         else:
-            rr = r[bd]
             gg = np.clip((g[bd] - bg_w * 0.94) / a_safe, 0.0, 1.0)
-            bb = b[bd]
-            spill = np.maximum(0.0, gg - np.maximum(rr, bb))
-            rgb_out[bd, 0] = rr
+            spill = np.maximum(0.0, gg - np.maximum(r[bd], b[bd]))
+            rgb_out[bd, 0] = r[bd]
             rgb_out[bd, 1] = np.maximum(0.0, gg - spill * 1.12)
-            rgb_out[bd, 2] = bb
+            rgb_out[bd, 2] = b[bd]
     else:
         rgb_out = rgb.copy()
         alpha[dist == 1] = 0.78
 
     rgb_out[bg] = 0.0
-    out = np.zeros((h, w, 4), dtype=np.uint8)
+    out = np.zeros((*bg.shape, 4), dtype=np.uint8)
     out[..., :3] = np.clip(rgb_out * 255.0, 0, 255).astype(np.uint8)
     a_u8 = np.clip(alpha * 255.0, 0, 255).astype(np.uint8)
     a_u8[a_u8 <= 10] = 0
@@ -226,34 +221,30 @@ def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
             sy0, sy1 = max(0, -dy), min(h, h - dy)
             sx0, sx1 = max(0, -dx), min(w, w - dx)
             dy0, dx0 = max(0, dy), max(0, dx)
-            src_v = cur_valid[sy0:sy1, sx0:sx1]
-            dst_need = ~next_valid[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)]
-            upd = src_v & dst_need
+            upd = cur_valid[sy0:sy1, sx0:sx1] & ~next_valid[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)]
             if np.any(upd):
-                dst_sl = rgb[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)]
-                src_sl = rgb[sy0:sy1, sx0:sx1]
-                dst_sl[upd] = src_sl[upd]
+                rgb[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)][upd] = rgb[sy0:sy1, sx0:sx1][upd]
                 next_valid[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= upd
         cur_valid = next_valid
 
     if trim_px > 0:
         inner = a >= 80
         for _ in range(trim_px):
-            eroded = inner.copy()
-            for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-                sy0, sy1 = max(0, -dy), min(h, h - dy)
-                sx0, sx1 = max(0, -dx), min(w, w - dx)
-                dy0, dx0 = max(0, dy), max(0, dx)
-                eroded[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] &= inner[sy0:sy1, sx0:sx1]
-            outside = ~eroded
-            a = np.where(outside, a * 0.25, a)
+            if _ndi is not None:
+                eroded = _ndi.binary_erosion(inner, border_value=0)
+            else:
+                eroded = inner.copy()
+                eroded[1:, :] &= inner[:-1, :]
+                eroded[:-1, :] &= inner[1:, :]
+                eroded[:, 1:] &= inner[:, :-1]
+                eroded[:, :-1] &= inner[:, 1:]
+            a = np.where(~eroded, a * 0.25, a)
             a = np.where(a < 28, 0.0, a)
             inner = eroded
 
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
-    bd = (a > 0) & (~opaque)
     mag = np.maximum(0.0, np.minimum(r, b) - g)
-    spill = bd & (mag > 10.0)
+    spill = (a > 0) & (~opaque) & (mag > 10.0)
     rgb[spill, 0] = np.clip(rgb[spill, 0] - mag[spill] * 1.15, 0, 255)
     rgb[spill, 2] = np.clip(rgb[spill, 2] - mag[spill] * 1.15, 0, 255)
 
@@ -267,40 +258,64 @@ def defringe_cutout_edge(im: Image.Image, trim_px: int = 1) -> Image.Image:
 
 
 def find_alpha_components(im: Image.Image, min_area: int = 900) -> list[dict[str, Any]]:
-    arr = np.array(im.convert("RGBA"))
-    fg = arr[..., 3] >= 25
-    h, w = fg.shape
-    visited = np.zeros_like(fg, dtype=bool)
+    """Label 4-connected foreground components via `scipy.ndimage.label` (with numpy fallback)."""
+    fg = np.array(im.convert("RGBA"))[..., 3] >= 25
     comps: list[dict[str, Any]] = []
-    for y in range(h):
-        for x in range(w):
-            if fg[y, x] and not visited[y, x]:
-                q = deque([(x, y)])
-                visited[y, x] = True
-                pts_y: list[int] = []
-                pts_x: list[int] = []
-                while q:
-                    cx, cy = q.popleft()
-                    pts_x.append(cx)
-                    pts_y.append(cy)
-                    for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-                        nx, ny = cx + dx, cy + dy
-                        if 0 <= nx < w and 0 <= ny < h and fg[ny, nx] and not visited[ny, nx]:
-                            visited[ny, nx] = True
-                            q.append((nx, ny))
-                area = len(pts_x)
-                if area >= min_area:
-                    x0, x1 = min(pts_x), max(pts_x) + 1
-                    y0, y1 = min(pts_y), max(pts_y) + 1
-                    local_mask = np.zeros((y1 - y0, x1 - x0), dtype=bool)
-                    local_mask[np.array(pts_y) - y0, np.array(pts_x) - x0] = True
-                    comps.append({
-                        "area": area,
-                        "bbox": (x0, y0, x1, y1),
-                        "cx": float(np.mean(pts_x)),
-                        "cy": float(np.mean(pts_y)),
-                        "mask": local_mask,
-                    })
+    if _ndi is not None:
+        labels, num = _ndi.label(fg)
+        if num == 0:
+            return []
+        slices = _ndi.find_objects(labels)
+        for idx, slc in enumerate(slices, start=1):
+            if slc is None:
+                continue
+            ys_sl, xs_sl = slc
+            sub = labels[ys_sl, xs_sl] == idx
+            area = int(sub.sum())
+            if area < min_area:
+                continue
+            ly, lx = np.nonzero(sub)
+            y0, y1 = int(ys_sl.start), int(ys_sl.stop)
+            x0, x1 = int(xs_sl.start), int(xs_sl.stop)
+            comps.append({
+                "area": area,
+                "bbox": (x0, y0, x1, y1),
+                "cx": float(lx.mean() + x0),
+                "cy": float(ly.mean() + y0),
+                "mask": sub,
+            })
+    else:
+        from collections import deque
+        h, w = fg.shape
+        visited = np.zeros_like(fg, dtype=bool)
+        for y in range(h):
+            for x in range(w):
+                if fg[y, x] and not visited[y, x]:
+                    q = deque([(x, y)])
+                    visited[y, x] = True
+                    pts_x: list[int] = []
+                    pts_y: list[int] = []
+                    while q:
+                        cx, cy = q.popleft()
+                        pts_x.append(cx)
+                        pts_y.append(cy)
+                        for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                            nx, ny = cx + dx, cy + dy
+                            if 0 <= nx < w and 0 <= ny < h and fg[ny, nx] and not visited[ny, nx]:
+                                visited[ny, nx] = True
+                                q.append((nx, ny))
+                    if len(pts_x) >= min_area:
+                        x0, x1 = min(pts_x), max(pts_x) + 1
+                        y0, y1 = min(pts_y), max(pts_y) + 1
+                        local_mask = np.zeros((y1 - y0, x1 - x0), dtype=bool)
+                        local_mask[np.array(pts_y) - y0, np.array(pts_x) - x0] = True
+                        comps.append({
+                            "area": len(pts_x),
+                            "bbox": (x0, y0, x1, y1),
+                            "cx": float(np.mean(pts_x)),
+                            "cy": float(np.mean(pts_y)),
+                            "mask": local_mask,
+                        })
     comps.sort(key=lambda c: c["area"], reverse=True)
     return comps
 
@@ -333,15 +348,18 @@ def normalize_cutout_canvas(
     for c in kept:
         x0, y0, x1, y1 = c["bbox"]
         keep_mask[y0:y1, x0:x1] |= c["mask"]
-    # Dilate 2px to preserve soft anti-aliased scissor border
-    dil = keep_mask.copy()
-    h_g, w_g = dil.shape
-    for dy in (-2, -1, 0, 1, 2):
-        for dx in (-2, -1, 0, 1, 2):
-            sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
-            sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
-            dy0, dx0 = max(0, dy), max(0, dx)
-            dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_mask[sy0:sy1, sx0:sx1]
+
+    if _ndi is not None:
+        dil = _ndi.binary_dilation(keep_mask, structure=np.ones((5, 5), dtype=bool))
+    else:
+        dil = keep_mask.copy()
+        h_g, w_g = dil.shape
+        for dy in (-2, -1, 0, 1, 2):
+            for dx in (-2, -1, 0, 1, 2):
+                sy0, sy1 = max(0, -dy), min(h_g, h_g - dy)
+                sx0, sx1 = max(0, -dx), min(w_g, w_g - dx)
+                dy0, dx0 = max(0, dy), max(0, dx)
+                dil[dy0 : dy0 + (sy1 - sy0), dx0 : dx0 + (sx1 - sx0)] |= keep_mask[sy0:sy1, sx0:sx1]
     arr[~dil] = 0
     cleaned = Image.fromarray(arr, "RGBA")
 
@@ -358,9 +376,7 @@ def normalize_cutout_canvas(
     nh = max(1, int(round(cropped.height * scale)))
     resized = cropped.resize((nw, nh), Image.Resampling.LANCZOS)
     canvas = Image.new("RGBA", (canvas_size, canvas_size), (0, 0, 0, 0))
-    ox = (canvas_size - nw) // 2
-    oy = (canvas_size - nh) // 2
-    canvas.paste(resized, (ox, oy))
+    canvas.paste(resized, ((canvas_size - nw) // 2, (canvas_size - nh) // 2))
     c_arr = np.array(canvas)
     c_arr[c_arr[..., 3] <= 10] = 0
     ys2, xs2 = np.where(c_arr[..., 3] >= 25)
@@ -369,31 +385,19 @@ def normalize_cutout_canvas(
 
 
 def encode_lossless_webp(im: Image.Image, out_webp: Path) -> str:
-    """Encode RGBA image to exact lossless WebP and verify bit-identical RGBA readback."""
+    """Encode RGBA image via Pillow built-in exact lossless WebP (`exact=True`) + bit-identical readback."""
     out_webp.parent.mkdir(parents=True, exist_ok=True)
-    cwebp = shutil.which("cwebp") or "/opt/homebrew/bin/cwebp"
-    with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as tf:
-        tmp_png = Path(tf.name)
     tmp_webp = out_webp.with_name(f".{out_webp.name}.tmp.{os.getpid()}.{uuid.uuid4().hex[:8]}")
+    rgba = im.convert("RGBA")
     try:
-        im.save(tmp_png, format="PNG")
-        if Path(cwebp).is_file():
-            subprocess.run(
-                [cwebp, "-quiet", "-m", "4", "-lossless", "-exact", "-q", "100", str(tmp_png), "-o", str(tmp_webp)],
-                check=True,
-                capture_output=True,
-                timeout=120,
-            )
-        else:
-            im.save(tmp_webp, format="WEBP", lossless=True, exact=True, quality=100)
+        rgba.save(tmp_webp, format="WEBP", lossless=True, exact=True, quality=100, method=4)
         with Image.open(tmp_webp) as verify_im:
-            if verify_im.convert("RGBA").tobytes() != im.convert("RGBA").tobytes():
+            if verify_im.convert("RGBA").tobytes() != rgba.tobytes():
                 raise RuntimeError("Lossless WebP RGBA byte readback mismatch")
         with tmp_webp.open("rb") as fh:
             os.fsync(fh.fileno())
         os.replace(tmp_webp, out_webp)
     finally:
-        tmp_png.unlink(missing_ok=True)
         tmp_webp.unlink(missing_ok=True)
     return sha256_file(out_webp)
 
@@ -401,8 +405,7 @@ def encode_lossless_webp(im: Image.Image, out_webp: Path) -> str:
 def render_tri_background_qa_board(asset_id: str, im: Image.Image, digest: str, out_jpg: Path) -> None:
     """Render standardized 3-background (#F6EFE0 ivory, #193732 deep pine, #362B31 dark walnut) QA board."""
     bgs = [(246, 239, 224), (25, 55, 50), (54, 43, 49)]
-    tile_w, tile_h = 330, 270
-    footer_h = 34
+    tile_w, tile_h, footer_h = 330, 270, 34
     board = Image.new("RGB", (tile_w * 3, tile_h + footer_h), (255, 255, 255))
     rgba = im.convert("RGBA")
     arr = np.array(rgba)
@@ -419,9 +422,8 @@ def render_tri_background_qa_board(asset_id: str, im: Image.Image, digest: str, 
         board.paste(panel.convert("RGB"), (idx * tile_w, 0))
 
     draw = ImageDraw.Draw(board)
-    font = load_font(13)
     w0, h0 = im.size
-    draw.text((14, tile_h + 9), f"{asset_id} ({w0}x{h0}, lossless WebP, sha={digest[:12]})", fill=(35, 35, 35), font=font)
+    draw.text((14, tile_h + 9), f"{asset_id} ({w0}x{h0}, lossless WebP, sha={digest[:12]})", fill=(35, 35, 35), font=load_font(13))
     out_jpg.parent.mkdir(parents=True, exist_ok=True)
     buf = io.BytesIO()
     board.save(buf, format="JPEG", quality=86, optimize=True)
@@ -429,9 +431,32 @@ def render_tri_background_qa_board(asset_id: str, im: Image.Image, digest: str, 
 
 
 def pack_sprite_atlas(parts: dict[str, Image.Image], max_width: int = 1480, padding: int = 16) -> tuple[Image.Image, dict[str, tuple[int, int, int, int]]]:
+    """Pack RGBA sprite parts into a compact non-overlapping atlas using `rectpack` MaxRects (with shelf fallback)."""
+    placements: dict[str, tuple[int, int, int, int]] = {}
+    if _rectpack is not None and parts:
+        packer = _rectpack.newPacker(rotation=False)
+        for name, im in sorted(parts.items()):
+            packer.add_rect(im.width + padding, im.height + padding, rid=name)
+        max_h = sum(im.height + padding * 2 for im in parts.values()) + padding * 2
+        bin_w = max(max_width, max(im.width + padding * 2 for im in parts.values()))
+        packer.add_bin(bin_w - padding, max_h)
+        packer.pack()
+        rects = packer.rect_list()
+        if len(rects) == len(parts):
+            used_w, used_h = 0, 0
+            for _, rx, ry, rw, rh, rid in rects:
+                pw, ph = rw - padding, rh - padding
+                px, py = rx + padding, ry + padding
+                placements[str(rid)] = (px, py, pw, ph)
+                used_w = max(used_w, px + pw + padding)
+                used_h = max(used_h, py + ph + padding)
+            atlas = Image.new("RGBA", (max(512, used_w), max(64, used_h)), (0, 0, 0, 0))
+            for name, (px, py, _, _) in placements.items():
+                atlas.paste(parts[name], (px, py))
+            return atlas, placements
+
     ordered = sorted(parts.items(), key=lambda kv: (-kv[1].height, kv[0]))
     x, y, row_h, used_w = padding, padding, 0, 0
-    placements: dict[str, tuple[int, int, int, int]] = {}
     for name, im in ordered:
         if x + im.width + padding > max_width and x > padding:
             x = padding
@@ -441,9 +466,7 @@ def pack_sprite_atlas(parts: dict[str, Image.Image], max_width: int = 1480, padd
         x += im.width + padding
         row_h = max(row_h, im.height)
         used_w = max(used_w, x)
-    atlas_w = min(max_width, max(512, used_w))
-    atlas_h = y + row_h + padding
-    atlas = Image.new("RGBA", (atlas_w, atlas_h), (0, 0, 0, 0))
+    atlas = Image.new("RGBA", (min(max_width, max(512, used_w)), y + row_h + padding), (0, 0, 0, 0))
     for name, (px, py, _, _) in placements.items():
         atlas.paste(parts[name], (px, py))
     return atlas, placements
@@ -475,15 +498,12 @@ def evaluate_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict[str, tuple[
             t0 = float(m.get("startAt", 0.2))
             dur = max(0.1, float(m.get("duration", 1.0)))
             u = max(0.0, min(1.0, (t_sec - t0) / dur))
-            u_s = 0.5 - 0.5 * math.cos(u * math.pi)
-            d_rot = u_s * amp
+            d_rot = (0.5 - 0.5 * math.cos(u * math.pi)) * amp
         elif kind == "slide":
             u = 0.5 - 0.5 * math.cos(min(1.0, max(0.0, t_sec * spd)) * math.pi)
-            dx = float(m.get("dx", 0.0)) * u
-            dy = float(m.get("dy", 0.0)) * u
+            dx, dy = float(m.get("dx", 0.0)) * u, float(m.get("dy", 0.0)) * u
 
-        local_x = float(node["x"]) + dx
-        local_y = float(node["y"]) + dy
+        local_x, local_y = float(node["x"]) + dx, float(node["y"]) + dy
         local_rot = float(node.get("restRot", 0.0)) + d_rot
         local_sc = float(node.get("scale", 1.0))
 
@@ -494,9 +514,7 @@ def evaluate_rig_pose(rig_doc: dict[str, Any], t_sec: float) -> dict[str, tuple[
             rel_x = (local_x - float(p_node["x"])) * psc
             rel_y = (local_y - float(p_node["y"])) * psc
             cr, sr = math.cos(prot), math.sin(prot)
-            wx = px + rel_x * cr - rel_y * sr
-            wy = py + rel_x * sr + rel_y * cr
-            res = (wx, wy, prot + local_rot, psc * local_sc)
+            res = (px + rel_x * cr - rel_y * sr, py + rel_x * sr + rel_y * cr, prot + local_rot, psc * local_sc)
         else:
             res = (local_x, local_y, local_rot, local_sc)
         solved[nid] = res
@@ -517,8 +535,7 @@ def render_articulated_rig_pose_sheet(atlas: Image.Image, rig_doc: dict[str, Any
     ]
     tw, th = 420, 340
     sheet = Image.new("RGB", (tw * 2, th * 2), (245, 239, 226))
-    lw = max(1.0, float(rig_doc["logical_width"]))
-    lh = max(1.0, float(rig_doc["logical_height"]))
+    lw, lh = max(1.0, float(rig_doc["logical_width"])), max(1.0, float(rig_doc["logical_height"]))
     ox, oy = float(rig_doc["origin"][0]), float(rig_doc["origin"][1])
     font = load_font(14)
 
@@ -526,32 +543,24 @@ def render_articulated_rig_pose_sheet(atlas: Image.Image, rig_doc: dict[str, Any
         tile = Image.new("RGBA", (tw, th), (*bg_rgb, 255))
         layer = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
         scale = min((tw * 0.76) / lw, (th * 0.76) / lh)
-        cx = tw * 0.5 + (lw * 0.5 - ox) * scale * 0.0
-        cy = th * 0.54 + (oy - lh * 0.5) * scale
-
+        cx, cy = tw * 0.5, th * 0.54 + (oy - lh * 0.5) * scale
         poses = evaluate_rig_pose(rig_doc, t_sec)
-        ordered_nodes = sorted(rig_doc["nodes"], key=lambda n: int(n.get("zIndex", 0)))
         pivot_pts: list[tuple[float, float]] = []
 
-        for node in ordered_nodes:
+        for node in sorted(rig_doc["nodes"], key=lambda n: int(n.get("zIndex", 0))):
             p_meta = rig_doc["parts"][node["part"]]
             wx_l, wy_l, w_rot, w_sc = poses[node["id"]]
-            sx = cx + (wx_l - ox) * scale
-            sy = cy + (wy_l - oy) * scale
+            sx, sy = cx + (wx_l - ox) * scale, cy + (wy_l - oy) * scale
             pivot_pts.append((sx, sy))
 
             part_im = atlas.crop((int(p_meta["x"]), int(p_meta["y"]), int(p_meta["x"] + p_meta["w"]), int(p_meta["y"] + p_meta["h"])))
             s_eff = scale * w_sc
-            sw = max(1, int(round(part_im.width * s_eff)))
-            sh = max(1, int(round(part_im.height * s_eff)))
+            sw, sh = max(1, int(round(part_im.width * s_eff))), max(1, int(round(part_im.height * s_eff)))
             scaled = part_im.resize((sw, sh), Image.Resampling.LANCZOS)
-            piv_x = float(p_meta["pivotX"]) * sw
-            piv_y = float(p_meta["pivotY"]) * sh
             pad_r = int(math.ceil(math.hypot(sw, sh))) + 4
             canv = Image.new("RGBA", (pad_r * 2, pad_r * 2), (0, 0, 0, 0))
-            canv.paste(scaled, (int(round(pad_r - piv_x)), int(round(pad_r - piv_y))))
-            total_deg = -math.degrees(w_rot + float(p_meta.get("baseRot", 0.0)))
-            rot_im = canv.rotate(total_deg, resample=Image.Resampling.BICUBIC)
+            canv.paste(scaled, (int(round(pad_r - float(p_meta["pivotX"]) * sw)), int(round(pad_r - float(p_meta["pivotY"]) * sh))))
+            rot_im = canv.rotate(-math.degrees(w_rot + float(p_meta.get("baseRot", 0.0))), resample=Image.Resampling.BICUBIC)
             layer.alpha_composite(rot_im, (int(round(sx - pad_r)), int(round(sy - pad_r))))
 
         tile.alpha_composite(layer, (0, 0))
@@ -585,8 +594,7 @@ def upsert_catalog_record(
     morph_pair_entry: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Atomically write `entries/<id>/<rev>/record.json`, update `catalog.json` and `collections/*.json`."""
-    aid = record["asset_id"]
-    rev = record["revision"]
+    aid, rev = record["asset_id"], record["revision"]
     entry_dir = root / "entries" / aid / rev
     entry_dir.mkdir(parents=True, exist_ok=True)
     if rig_doc is not None:
@@ -595,37 +603,22 @@ def upsert_catalog_record(
         record.setdefault("registration", {})["rig_path"] = rig_rel
     atomic_write_json(entry_dir / "record.json", record)
 
-    # Update root catalog.json
     cat_p = root / "catalog.json"
     cat_doc = json.loads(cat_p.read_text(encoding="utf-8"))
-    assets = [a for a in (cat_doc.get("assets") or []) if a.get("asset_id") != aid]
-    assets.append(record)
-    cat_doc["assets"] = assets
+    cat_doc["assets"] = [a for a in (cat_doc.get("assets") or []) if a.get("asset_id") != aid] + [record]
 
     if morph_pair_entry is not None:
-        pairs = [
-            p for p in (cat_doc.get("paired_reveal_sets") or [])
-            if p.get("pair_id") != morph_pair_entry["pair_id"]
-        ]
-        pairs.append(morph_pair_entry)
-        cat_doc["paired_reveal_sets"] = pairs
-
+        cat_doc["paired_reveal_sets"] = [
+            p for p in (cat_doc.get("paired_reveal_sets") or []) if p.get("pair_id") != morph_pair_entry["pair_id"]
+        ] + [morph_pair_entry]
         mp_p = root / "collections/morph-pairs.json"
-        mp_doc = (
-            json.loads(mp_p.read_text(encoding="utf-8"))
-            if mp_p.is_file()
-            else {"schema": "opl.autocast_assets.morph_pairs.v1", "pairs": []}
-        )
+        mp_doc = json.loads(mp_p.read_text(encoding="utf-8")) if mp_p.is_file() else {"schema": "opl.autocast_assets.morph_pairs.v1", "pairs": []}
         mp_doc["pairs"] = [p for p in mp_doc.get("pairs", []) if p.get("pair_id") != morph_pair_entry["pair_id"]] + [morph_pair_entry]
         atomic_write_json(mp_p, mp_doc)
 
     if rig_doc is not None:
         rigs_p = root / "collections/rigs.json"
-        rigs_doc = (
-            json.loads(rigs_p.read_text(encoding="utf-8"))
-            if rigs_p.is_file()
-            else {"schema": "opl.autocast_assets.rigs_index.v1", "rigs": []}
-        )
+        rigs_doc = json.loads(rigs_p.read_text(encoding="utf-8")) if rigs_p.is_file() else {"schema": "opl.autocast_assets.rigs_index.v1", "rigs": []}
         rig_summary = {
             "rig_id": rig_doc["rig_id"],
             "rig_family": rig_doc["rig_family"],
@@ -642,7 +635,6 @@ def upsert_catalog_record(
         rigs_doc["rigs"] = [r for r in rigs_doc.get("rigs", []) if r.get("rig_id") != rig_doc["rig_id"]] + [rig_summary]
         atomic_write_json(rigs_p, rigs_doc)
 
-    # Update collections/curation.json
     cur_p = root / "collections/curation.json"
     if cur_p.is_file():
         cur_doc = json.loads(cur_p.read_text(encoding="utf-8"))
@@ -672,8 +664,7 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
     for item in spec.get("assets", [spec]):
         mode = item.get("mode", "atomic_cutout")
         if mode in ("atomic_cutout", "modular_part"):
-            aid = item["asset_id"]
-            cat = item["category"]
+            aid, cat = item["asset_id"], item["category"]
             if cat not in valid_cats:
                 raise ValueError(f"Unknown category {cat!r} for {aid}")
             _validate_public_safety(aid, json.dumps(item, ensure_ascii=False))
@@ -692,9 +683,11 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
                 keep_secondary_ratio=float(item.get("keep_secondary_ratio", 0.06)),
                 reject_multi_platter=bool(item.get("reject_multi_platter", True)),
             )
-            tmp_webp = Path(tempfile.mktemp(suffix=".webp"))
+            with tempfile.NamedTemporaryFile(suffix=".webp", delete=False) as tf:
+                tmp_webp = Path(tf.name)
             digest = encode_lossless_webp(norm_im, tmp_webp)
             dst_webp = root / "payloads" / f"{digest}.webp"
+            dst_webp.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(tmp_webp), str(dst_webp))
             qa_rel = f"qa/boards/{aid}_qa.jpg"
             render_tri_background_qa_board(aid, norm_im, digest, root / qa_rel)
@@ -731,22 +724,15 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
             results.append(rec)
 
         elif mode == "morph_pair":
-            pair_id = item["pair_id"]
-            from_cfg = item["from"]
-            to_cfg = item["to"]
-            p_from = Path(from_cfg["source"])
-            p_to = Path(to_cfg["source"])
-            if not p_from.is_absolute():
-                p_from = (base_dir / p_from).resolve()
-            if not p_to.is_absolute():
-                p_to = (base_dir / p_to).resolve()
+            pair_id, from_cfg, to_cfg = item["pair_id"], item["from"], item["to"]
+            p_from = Path(from_cfg["source"]) if Path(from_cfg["source"]).is_absolute() else (base_dir / from_cfg["source"]).resolve()
+            p_to = Path(to_cfg["source"]) if Path(to_cfg["source"]).is_absolute() else (base_dir / to_cfg["source"]).resolve()
 
             im_a = extract_foreground_rgba(Image.open(p_from), trim_px=int(item.get("trim_px", 1)))
             im_b = extract_foreground_rgba(Image.open(p_to), trim_px=int(item.get("trim_px", 1)))
             if im_a.size == im_b.size:
-                arr_a, arr_b = np.array(im_a), np.array(im_b)
-                ya, xa = np.where(arr_a[..., 3] >= 25)
-                yb, xb = np.where(arr_b[..., 3] >= 25)
+                ya, xa = np.where(np.array(im_a)[..., 3] >= 25)
+                yb, xb = np.where(np.array(im_b)[..., 3] >= 25)
                 joint_crop: tuple[int, int, int, int] | None = (
                     min(int(xa.min()), int(xb.min())),
                     min(int(ya.min()), int(yb.min())),
@@ -757,17 +743,10 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
                 joint_crop = None
 
             csz = int(item.get("canvas_size", 794))
-            norm_a, bounds_a = normalize_cutout_canvas(
-                im_a, canvas_size=csz, reject_multi_platter=False, fixed_crop_box=joint_crop
-            )
-            norm_b, bounds_b = normalize_cutout_canvas(
-                im_b, canvas_size=csz, reject_multi_platter=False, fixed_crop_box=joint_crop
-            )
-            mask_a = np.array(norm_a)[..., 3] >= 25
-            mask_b = np.array(norm_b)[..., 3] >= 25
-            inter = int((mask_a & mask_b).sum())
-            union = max(1, int((mask_a | mask_b).sum()))
-            iou = round(inter / union, 4)
+            norm_a, bounds_a = normalize_cutout_canvas(im_a, canvas_size=csz, reject_multi_platter=False, fixed_crop_box=joint_crop)
+            norm_b, bounds_b = normalize_cutout_canvas(im_b, canvas_size=csz, reject_multi_platter=False, fixed_crop_box=joint_crop)
+            mask_a, mask_b = np.array(norm_a)[..., 3] >= 25, np.array(norm_b)[..., 3] >= 25
+            iou = round(int((mask_a & mask_b).sum()) / max(1, int((mask_a | mask_b).sum())), 4)
 
             pair_entry = {
                 "pair_id": pair_id,
@@ -776,18 +755,17 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
                 "silhouette_alpha_iou": iou,
                 "narrative_transition": item.get("narrative_transition", ""),
             }
-            for sub_cfg, norm_im, bounds, attach_pair in (
-                (from_cfg, norm_a, bounds_a, None),
-                (to_cfg, norm_b, bounds_b, pair_entry),
-            ):
+            for sub_cfg, norm_im, bounds, attach_pair in ((from_cfg, norm_a, bounds_a, None), (to_cfg, norm_b, bounds_b, pair_entry)):
                 aid = sub_cfg["asset_id"]
                 cat = sub_cfg.get("category", item["category"])
                 if cat not in valid_cats:
                     raise ValueError(f"Unknown category {cat!r} for {aid}")
                 _validate_public_safety(aid, json.dumps(sub_cfg, ensure_ascii=False))
-                tmp_webp = Path(tempfile.mktemp(suffix=".webp"))
+                with tempfile.NamedTemporaryFile(suffix=".webp", delete=False) as tf:
+                    tmp_webp = Path(tf.name)
                 digest = encode_lossless_webp(norm_im, tmp_webp)
                 dst_webp = root / "payloads" / f"{digest}.webp"
+                dst_webp.parent.mkdir(parents=True, exist_ok=True)
                 shutil.move(str(tmp_webp), str(dst_webp))
                 qa_rel = f"qa/boards/{aid}_qa.jpg"
                 render_tri_background_qa_board(aid, norm_im, digest, root / qa_rel)
@@ -824,8 +802,7 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
                 results.append(rec)
 
         elif mode == "articulated_rig":
-            aid = item["asset_id"]
-            cat = item["category"]
+            aid, cat = item["asset_id"], item["category"]
             if cat not in valid_cats:
                 raise ValueError(f"Unknown category {cat!r} for {aid}")
             _validate_public_safety(aid, json.dumps(item, ensure_ascii=False))
@@ -833,21 +810,12 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
             part_images: dict[str, Image.Image] = {}
             part_pivots: dict[str, tuple[float, float, float]] = {}
             for p_name, p_cfg in item["parts"].items():
-                p_src = Path(p_cfg["source"])
-                if not p_src.is_absolute():
-                    p_src = (base_dir / p_src).resolve()
+                p_src = Path(p_cfg["source"]) if Path(p_cfg["source"]).is_absolute() else (base_dir / p_cfg["source"]).resolve()
                 p_im = extract_foreground_rgba(Image.open(p_src), trim_px=int(p_cfg.get("trim_px", 1)))
-                arr_p = np.array(p_im)
-                ys, xs = np.where(arr_p[..., 3] >= 25)
+                ys, xs = np.where(np.array(p_im)[..., 3] >= 25)
                 if not len(xs):
                     raise ValueError(f"Empty alpha on rig part {p_name}")
-                pad_p = 4
-                crop_p = p_im.crop((
-                    max(0, int(xs.min()) - pad_p),
-                    max(0, int(ys.min()) - pad_p),
-                    min(p_im.width, int(xs.max()) + 1 + pad_p),
-                    min(p_im.height, int(ys.max()) + 1 + pad_p),
-                ))
+                crop_p = p_im.crop((max(0, int(xs.min()) - 4), max(0, int(ys.min()) - 4), min(p_im.width, int(xs.max()) + 5), min(p_im.height, int(ys.max()) + 5)))
                 max_span = int(p_cfg.get("max_span", 480))
                 if max(crop_p.size) > max_span:
                     sc = max_span / max(crop_p.size)
@@ -859,9 +827,11 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
                 part_pivots[p_name] = (float(piv[0]), float(piv[1]), float(p_cfg.get("baseRot", 0.0)))
 
             atlas_im, placements = pack_sprite_atlas(part_images)
-            tmp_webp = Path(tempfile.mktemp(suffix=".webp"))
+            with tempfile.NamedTemporaryFile(suffix=".webp", delete=False) as tf:
+                tmp_webp = Path(tf.name)
             digest = encode_lossless_webp(atlas_im, tmp_webp)
             dst_webp = root / "payloads" / f"{digest}.webp"
+            dst_webp.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(tmp_webp), str(dst_webp))
 
             qa_rel = f"qa/boards/{aid}_qa.jpg"
@@ -889,8 +859,7 @@ def pack_from_spec(spec: dict[str, Any], base_dir: Path, root: Path = PACK_ROOT)
             pose_rel = f"qa/rigs/{aid}_poses.jpg"
             render_articulated_rig_pose_sheet(atlas_im, rig_doc, root / pose_rel)
 
-            a_arr = np.array(atlas_im)
-            ys_a, xs_a = np.where(a_arr[..., 3] >= 25)
+            ys_a, xs_a = np.where(np.array(atlas_im)[..., 3] >= 25)
             bounds = [int(xs_a.min()), int(ys_a.min()), int(xs_a.max()) + 1, int(ys_a.max()) + 1]
             rev = digest[:20]
             rec = {

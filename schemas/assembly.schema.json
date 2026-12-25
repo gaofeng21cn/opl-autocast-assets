@@ -1,4 +1,5 @@
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "schema_id": "opl.autocast_assets.assembly.v1",
   "title": "OPL AutoCast Composable Modular Papercut Assembly v1",
   "type": "object",
@@ -6,8 +7,7 @@
     "assembly_id",
     "title",
     "category",
-    "slots",
-    "default_bindings"
+    "slots"
   ],
   "properties": {
     "assembly_id": {
@@ -18,22 +18,32 @@
       "type": "object",
       "required": ["zh-CN", "en-US"],
       "properties": {
-        "zh-CN": { "type": "string" },
-        "en-US": { "type": "string" }
+        "zh-CN": { "type": "string", "minLength": 2 },
+        "en-US": { "type": "string", "minLength": 2 }
       }
     },
     "category": { "type": "string" },
     "description": { "type": "string" },
+    "logical_width": { "type": "number", "minimum": 32 },
+    "logical_height": { "type": "number", "minimum": 32 },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
     "slots": {
       "type": "array",
       "minItems": 2,
       "items": {
         "type": "object",
-        "required": ["slot_id", "role", "anchor", "zIndex"],
+        "required": ["slot_id", "zIndex"],
         "properties": {
           "slot_id": { "type": "string" },
+          "asset_id": { "type": "string" },
           "role": { "type": "string" },
           "parent_slot": { "type": ["string", "null"] },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "rot": { "type": "number" },
           "anchor": {
             "type": "object",
             "required": ["x", "y"],
