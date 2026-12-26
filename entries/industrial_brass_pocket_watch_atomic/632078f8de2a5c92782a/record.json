@@ -1,14 +1,14 @@
 {
   "asset_id": "industrial_brass_pocket_watch_atomic",
-  "revision": "ab9a3f666171e44a56f6",
-  "sha256": "ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d",
-  "size_bytes": 225530,
+  "revision": "632078f8de2a5c92782a",
+  "sha256": "632078f8de2a5c92782a6327df46beca471aa6bd5c81a932137516460f7b1195",
+  "size_bytes": 377732,
   "width": 794,
   "height": 794,
   "alpha_bounds": [
-    83,
-    28,
-    712,
+    123,
+    26,
+    670,
     768
   ],
   "format": "image/webp",
@@ -47,13 +47,12 @@
       },
       "top": {
         "x": 0.5,
-        "y": 0.035
+        "y": 0.033
       }
     }
   },
-  "payload_path": "payloads/ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d.webp",
+  "payload_path": "payloads/632078f8de2a5c92782a6327df46beca471aa6bd5c81a932137516460f7b1195.webp",
   "qa_board_path": "qa/boards/industrial_brass_pocket_watch_atomic_qa.jpg",
   "status": "approved_direct_use",
-  "license": "Apache-2.0",
-  "entry_path": "entries/industrial_brass_pocket_watch_atomic/ab9a3f666171e44a56f6/record.json"
+  "license": "Apache-2.0"
 }
