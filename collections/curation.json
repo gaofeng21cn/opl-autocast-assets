@@ -705,13 +705,13 @@
       "asset_kind": "atomic_cutout",
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
-      "revision": "ab9a3f666171e44a56f6"
+      "revision": "632078f8de2a5c92782a"
     },
     "greenwich_meridian_brass_globe_atomic": {
       "asset_kind": "atomic_cutout",
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
-      "revision": "dc0ba7207d3fa9b4283e"
+      "revision": "4f801e7a1102a00c66cc"
     },
     "london_broad_street_cholera_pump_atomic": {
       "asset_kind": "atomic_cutout",

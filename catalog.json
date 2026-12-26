@@ -6712,125 +6712,6 @@
       "entry_path": "entries/barber_surgeon_brass_bloodletting_basin_atomic/6d4259368d70b699a7a8/record.json"
     },
     {
-      "asset_id": "industrial_brass_pocket_watch_atomic",
-      "revision": "ab9a3f666171e44a56f6",
-      "sha256": "ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d",
-      "size_bytes": 225530,
-      "width": 794,
-      "height": 794,
-      "alpha_bounds": [
-        83,
-        28,
-        712,
-        768
-      ],
-      "format": "image/webp",
-      "lossless": true,
-      "style_id": "papercut_theatre",
-      "category": "mechanisms_artifacts",
-      "asset_kind": "atomic_cutout",
-      "reuse_policy": "universal_atomic",
-      "title": {
-        "zh-CN": "工业时代黄铜机械怀表（单主体）",
-        "en-US": "Industrial Brass Mechanical Pocket Watch (Atomic Cutout)"
-      },
-      "visual_meaning": "工业时代黄铜机械怀表（单主体）",
-      "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
-      "tags": [
-        "clock",
-        "pocket_watch",
-        "time_discipline",
-        "factory",
-        "timezone",
-        "机械钟",
-        "怀表",
-        "时间",
-        "papercut_theatre",
-        "atomic_cutout"
-      ],
-      "registration": {
-        "pivot": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "anchors": {
-          "ground": {
-            "x": 0.5,
-            "y": 0.967
-          },
-          "top": {
-            "x": 0.5,
-            "y": 0.035
-          }
-        }
-      },
-      "payload_path": "payloads/ab9a3f666171e44a56f6d23d69f4543d2bf299683db5a6cd5fda24539e708c2d.webp",
-      "qa_board_path": "qa/boards/industrial_brass_pocket_watch_atomic_qa.jpg",
-      "status": "approved_direct_use",
-      "license": "Apache-2.0",
-      "entry_path": "entries/industrial_brass_pocket_watch_atomic/ab9a3f666171e44a56f6/record.json"
-    },
-    {
-      "asset_id": "greenwich_meridian_brass_globe_atomic",
-      "revision": "dc0ba7207d3fa9b4283e",
-      "sha256": "dc0ba7207d3fa9b4283e97638cb9d9cecfc3f8450a72b1dc7c05f960eb8838c4",
-      "size_bytes": 305370,
-      "width": 794,
-      "height": 794,
-      "alpha_bounds": [
-        60,
-        26,
-        733,
-        768
-      ],
-      "format": "image/webp",
-      "lossless": true,
-      "style_id": "papercut_theatre",
-      "category": "maritime_oceanography",
-      "asset_kind": "atomic_cutout",
-      "reuse_policy": "universal_atomic",
-      "title": {
-        "zh-CN": "格林尼治二十四时区经线黄铜地球仪（单主体）",
-        "en-US": "Greenwich 24-Timezone Brass Meridian Globe (Atomic Cutout)"
-      },
-      "visual_meaning": "格林尼治二十四时区经线黄铜地球仪（单主体）",
-      "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
-      "tags": [
-        "meridian",
-        "timezone",
-        "longitude",
-        "chronometer",
-        "globe",
-        "cartography",
-        "时区",
-        "经度",
-        "地球仪",
-        "papercut_theatre",
-        "atomic_cutout"
-      ],
-      "registration": {
-        "pivot": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "anchors": {
-          "ground": {
-            "x": 0.5,
-            "y": 0.967
-          },
-          "top": {
-            "x": 0.5,
-            "y": 0.033
-          }
-        }
-      },
-      "payload_path": "payloads/dc0ba7207d3fa9b4283e97638cb9d9cecfc3f8450a72b1dc7c05f960eb8838c4.webp",
-      "qa_board_path": "qa/boards/greenwich_meridian_brass_globe_atomic_qa.jpg",
-      "status": "approved_direct_use",
-      "license": "Apache-2.0",
-      "entry_path": "entries/greenwich_meridian_brass_globe_atomic/dc0ba7207d3fa9b4283e/record.json"
-    },
-    {
       "asset_id": "london_broad_street_cholera_pump_atomic",
       "revision": "b0e66e1950407637ef27",
       "sha256": "b0e66e1950407637ef27d33b5eb04983261d2945d4952d1ccfe5787a9f0e37e8",
@@ -34859,6 +34740,123 @@
       },
       "payload_path": "payloads/caaf8312276da7c8d7a3dc8a0ac6c87d879550d23864d569b7980fbf940d2206.webp",
       "qa_board_path": "qa/boards/harrison_marine_chronometer_escapement_sundial_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "greenwich_meridian_brass_globe_atomic",
+      "revision": "4f801e7a1102a00c66cc",
+      "sha256": "4f801e7a1102a00c66cc46531ed568eb6058d8724a136cca5a0fb979e7fa6c8f",
+      "size_bytes": 392366,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        60,
+        26,
+        734,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "maritime_oceanography",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "格林尼治二十四时区经线黄铜地球仪（单主体）",
+        "en-US": "Greenwich 24-Timezone Brass Meridian Globe (Atomic Cutout)"
+      },
+      "visual_meaning": "格林尼治二十四时区经线黄铜地球仪（单主体）",
+      "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+      "tags": [
+        "meridian",
+        "timezone",
+        "longitude",
+        "chronometer",
+        "globe",
+        "cartography",
+        "时区",
+        "经度",
+        "地球仪",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/4f801e7a1102a00c66cc46531ed568eb6058d8724a136cca5a0fb979e7fa6c8f.webp",
+      "qa_board_path": "qa/boards/greenwich_meridian_brass_globe_atomic_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "industrial_brass_pocket_watch_atomic",
+      "revision": "632078f8de2a5c92782a",
+      "sha256": "632078f8de2a5c92782a6327df46beca471aa6bd5c81a932137516460f7b1195",
+      "size_bytes": 377732,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        123,
+        26,
+        670,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "工业时代黄铜机械怀表（单主体）",
+        "en-US": "Industrial Brass Mechanical Pocket Watch (Atomic Cutout)"
+      },
+      "visual_meaning": "工业时代黄铜机械怀表（单主体）",
+      "must_not_imply": "跨学科科普单主体立体剪纸示意，非馆藏原件摄影",
+      "tags": [
+        "clock",
+        "pocket_watch",
+        "time_discipline",
+        "factory",
+        "timezone",
+        "机械钟",
+        "怀表",
+        "时间",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/632078f8de2a5c92782a6327df46beca471aa6bd5c81a932137516460f7b1195.webp",
+      "qa_board_path": "qa/boards/industrial_brass_pocket_watch_atomic_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
     }
