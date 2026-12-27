@@ -1,0 +1,60 @@
+{
+  "asset_id": "ta_hero_mayday_croydon_radio_v1",
+  "revision": "01b494a99d735e534ffb",
+  "sha256": "01b494a99d735e534ffb6801c09fef077d925b32f6e4eb4f26f987348f3b6a0b",
+  "size_bytes": 476456,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    31,
+    26,
+    763,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "1923克罗伊登机场航空无线电与双翼机求救电波",
+    "en-US": "1923 Croydon Airport Aviation Radio & Biplane Distress Waves"
+  },
+  "visual_meaning": "1920年代胡桃木黄铜航空无线电收发机、螺旋话筒、橙金色电波弧与复古双翼机立体剪纸，展现Mayday国际求救口令起源",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "mayday",
+    "croydon",
+    "radio",
+    "aviation",
+    "distress",
+    "biplane",
+    "求救",
+    "无线电",
+    "克罗伊登",
+    "航空",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/01b494a99d735e534ffb6801c09fef077d925b32f6e4eb4f26f987348f3b6a0b.webp",
+  "qa_board_path": "qa/boards/ta_hero_mayday_croydon_radio_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
