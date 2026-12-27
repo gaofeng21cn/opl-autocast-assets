@@ -34859,6 +34859,419 @@
       "qa_board_path": "qa/boards/industrial_brass_pocket_watch_atomic_qa.jpg",
       "status": "approved_direct_use",
       "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_istanbul_silk_gate_v1",
+      "revision": "9fd6898adc0c8c355b46",
+      "sha256": "9fd6898adc0c8c355b4645e9a29f567e015100c719a3ecd82644e850187f4cc2",
+      "size_bytes": 485232,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        72,
+        26,
+        722,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "linguistics_epigraphy",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "伊斯坦布尔丝路拱门与红蜡羊皮路引",
+        "en-US": "Istanbul Silk Road Gate & Wax-Sealed Scroll"
+      },
+      "visual_meaning": "伊斯坦布尔丝路拱门与红蜡羊皮路引立体剪纸，展现跨语境商旅驿站、多语碑铭与古代通关文书意象",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+      "tags": [
+        "istanbul",
+        "silk_road",
+        "byzantine",
+        "伊斯坦布尔",
+        "丝路",
+        "驿站",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/9fd6898adc0c8c355b4645e9a29f567e015100c719a3ecd82644e850187f4cc2.webp",
+      "qa_board_path": "qa/boards/ta_hero_istanbul_silk_gate_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_financial_bubble_tulip_v1",
+      "revision": "7493520ba61826b46ef4",
+      "sha256": "7493520ba61826b46ef440b3c87155caba6dd8014c26e6ff71e50f04e4cce1bf",
+      "size_bytes": 378446,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        73,
+        26,
+        721,
+        768
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mechanisms_artifacts",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "荷兰郁金香泡沫与黄铜天平金币",
+        "en-US": "Tulip Mania Bubble & Brass Balance Coins"
+      },
+      "visual_meaning": "荷兰郁金香球茎花朵与黄铜天平金币立体剪纸，展现近代早期金融泡沫、契约估值与货币衡器意象",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+      "tags": [
+        "tulip",
+        "financial_bubble",
+        "economic_history",
+        "coin",
+        "郁金香",
+        "金融泡沫",
+        "天平",
+        "金币",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.967
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.033
+          }
+        }
+      },
+      "payload_path": "payloads/7493520ba61826b46ef440b3c87155caba6dd8014c26e6ff71e50f04e4cce1bf.webp",
+      "qa_board_path": "qa/boards/ta_hero_financial_bubble_tulip_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_four_passports_globe_v1",
+      "revision": "d19f610a32bd2133ecf1",
+      "sha256": "d19f610a32bd2133ecf13fd705bf5d7a1e7ae7eda29cff6a86825bef8fbaf11d",
+      "size_bytes": 474004,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        52,
+        768,
+        741
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "maritime_oceanography",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "四色精装护照、黄铜地球仪与领海铁炮",
+        "en-US": "Four-Color Passports, Brass Globe & Cannon"
+      },
+      "visual_meaning": "四色精装护照、黄铜地球仪与三海里领海铁炮立体剪纸，展现现代国界通行制度、领海主权与地缘边界演化",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+      "tags": [
+        "passport",
+        "border",
+        "border_anthropology",
+        "globe",
+        "cannon",
+        "护照",
+        "领海",
+        "边界",
+        "地球仪",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.933
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.065
+          }
+        }
+      },
+      "payload_path": "payloads/d19f610a32bd2133ecf13fd705bf5d7a1e7ae7eda29cff6a86825bef8fbaf11d.webp",
+      "qa_board_path": "qa/boards/ta_hero_four_passports_globe_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_jiahu_crane_bone_flute_v1",
+      "revision": "40f9d70ca6d17d660b21",
+      "sha256": "40f9d70ca6d17d660b21fdcc86df3fa75f44e8d6db9211a777d0da4b72e0666c",
+      "size_bytes": 382842,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        46,
+        768,
+        748
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "archaeology_material_evidence",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "贾湖九千年鹤骨笛与伶伦黄钟竹律管",
+        "en-US": "9000-Year Jiahu Crane Bone Flute & Linglun Bamboo Pitch Pipes"
+      },
+      "visual_meaning": "贾湖史前鹤骨七孔笛与伶伦截竹黄钟律管立体剪纸，展现早期人类声学考古、七声音阶与古代音律起源",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+      "tags": [
+        "jiahu",
+        "bone_flute",
+        "archaeoacoustics",
+        "linglun",
+        "yellow_bell",
+        "贾湖骨笛",
+        "鹤骨笛",
+        "黄钟",
+        "律管",
+        "声学考古",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.942
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.058
+          }
+        }
+      },
+      "payload_path": "payloads/40f9d70ca6d17d660b21fdcc86df3fa75f44e8d6db9211a777d0da4b72e0666c.webp",
+      "qa_board_path": "qa/boards/ta_hero_jiahu_crane_bone_flute_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_kamal_stick_chart_v1",
+      "revision": "235eee2a04f16c08d008",
+      "sha256": "235eee2a04f16c08d008ca31e9fe354cbb8c76c9ca5055212c2b727a5316ff2e",
+      "size_bytes": 274048,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        200,
+        768,
+        594
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "maritime_oceanography",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "郑和乌木牵星板与太平洋海浪木棍海图",
+        "en-US": "Zheng He Ebony Kamal Star Plates & Polynesian Wave Stick Chart"
+      },
+      "visual_meaning": "明代乌木牵星过洋天文测板与太平洋波利尼西亚贝壳木棍海浪图立体剪纸，展现无卫星时代跨洋天文与洋流导航智慧",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+      "tags": [
+        "kamal",
+        "stick_chart",
+        "navigation",
+        "zheng_he",
+        "polynesia",
+        "牵星板",
+        "木棍海图",
+        "航海",
+        "海浪",
+        "郑和",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.748
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.252
+          }
+        }
+      },
+      "payload_path": "payloads/235eee2a04f16c08d008ca31e9fe354cbb8c76c9ca5055212c2b727a5316ff2e.webp",
+      "qa_board_path": "qa/boards/ta_hero_kamal_stick_chart_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_newgrange_megalith_mound_v1",
+      "revision": "3baca63fccce774d530c",
+      "sha256": "3baca63fccce774d530c16e484cc5de4cc1e44648e6ac8e4f549dba1aa80f381",
+      "size_bytes": 286432,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        206,
+        768,
+        588
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "mythology_antiquity",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "爱尔兰纽格兰奇新石器巨石古冢与冬至光道",
+        "en-US": "Newgrange Neolithic Passage Tomb & Winter Solstice Shaft"
+      },
+      "visual_meaning": "爱尔兰纽格兰奇新石器螺旋纹巨石古冢与冬至曙光通道立体剪纸，展现凯尔特仙丘神话与史前巨石天文纪念碑记忆",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件遗址原貌测绘图",
+      "tags": [
+        "newgrange",
+        "megalith",
+        "celtic",
+        "sidhe",
+        "solstice",
+        "纽格兰奇",
+        "巨石古墓",
+        "仙丘",
+        "冬至",
+        "凯尔特神话",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.741
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.259
+          }
+        }
+      },
+      "payload_path": "payloads/3baca63fccce774d530c16e484cc5de4cc1e44648e6ac8e4f549dba1aa80f381.webp",
+      "qa_board_path": "qa/boards/ta_hero_newgrange_megalith_mound_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
+    },
+    {
+      "asset_id": "ta_hero_yakhchal_ice_pit_v1",
+      "revision": "35c51deb69f87678a4a5",
+      "sha256": "35c51deb69f87678a4a5e37e36e42f2056f3e596a9de15240a9e74db421f128a",
+      "size_bytes": 254438,
+      "width": 794,
+      "height": 794,
+      "alpha_bounds": [
+        26,
+        207,
+        768,
+        587
+      ],
+      "format": "image/webp",
+      "lossless": true,
+      "style_id": "papercut_theatre",
+      "category": "civilization_architecture",
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "title": {
+        "zh-CN": "波斯沙漠夜空造冰尖塔与唐宋深井冰窖",
+        "en-US": "Persian Yakhchal Desert Ice Dome & Tang-Song Underground Ice Pit"
+      },
+      "visual_meaning": "波斯亚赫查尔辐射制冷造冰穹顶与中国古代深井藏冰窖立体剪纸，展现东西方古代无电制冰与储冰建筑工程智慧",
+      "must_not_imply": "科普戏剧化立体纸艺示意，非单件建筑原貌测绘图",
+      "tags": [
+        "yakhchal",
+        "ice_pit",
+        "persia",
+        "tang_song",
+        "passive_cooling",
+        "亚赫查尔",
+        "冰窖",
+        "沙漠造冰",
+        "建筑工程",
+        "波斯",
+        "papercut_theatre",
+        "atomic_cutout"
+      ],
+      "registration": {
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchors": {
+          "ground": {
+            "x": 0.5,
+            "y": 0.739
+          },
+          "top": {
+            "x": 0.5,
+            "y": 0.261
+          }
+        }
+      },
+      "payload_path": "payloads/35c51deb69f87678a4a5e37e36e42f2056f3e596a9de15240a9e74db421f128a.webp",
+      "qa_board_path": "qa/boards/ta_hero_yakhchal_ice_pit_v1_qa.jpg",
+      "status": "approved_direct_use",
+      "license": "Apache-2.0"
     }
   ],
   "audio": [

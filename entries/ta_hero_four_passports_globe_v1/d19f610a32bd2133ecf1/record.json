@@ -1,0 +1,59 @@
+{
+  "asset_id": "ta_hero_four_passports_globe_v1",
+  "revision": "d19f610a32bd2133ecf1",
+  "sha256": "d19f610a32bd2133ecf13fd705bf5d7a1e7ae7eda29cff6a86825bef8fbaf11d",
+  "size_bytes": 474004,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    52,
+    768,
+    741
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "四色精装护照、黄铜地球仪与领海铁炮",
+    "en-US": "Four-Color Passports, Brass Globe & Cannon"
+  },
+  "visual_meaning": "四色精装护照、黄铜地球仪与三海里领海铁炮立体剪纸，展现现代国界通行制度、领海主权与地缘边界演化",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "passport",
+    "border",
+    "border_anthropology",
+    "globe",
+    "cannon",
+    "护照",
+    "领海",
+    "边界",
+    "地球仪",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.933
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.065
+      }
+    }
+  },
+  "payload_path": "payloads/d19f610a32bd2133ecf13fd705bf5d7a1e7ae7eda29cff6a86825bef8fbaf11d.webp",
+  "qa_board_path": "qa/boards/ta_hero_four_passports_globe_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

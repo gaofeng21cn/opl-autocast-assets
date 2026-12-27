@@ -1,0 +1,58 @@
+{
+  "asset_id": "ta_hero_financial_bubble_tulip_v1",
+  "revision": "7493520ba61826b46ef4",
+  "sha256": "7493520ba61826b46ef440b3c87155caba6dd8014c26e6ff71e50f04e4cce1bf",
+  "size_bytes": 378446,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    73,
+    26,
+    721,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mechanisms_artifacts",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "荷兰郁金香泡沫与黄铜天平金币",
+    "en-US": "Tulip Mania Bubble & Brass Balance Coins"
+  },
+  "visual_meaning": "荷兰郁金香球茎花朵与黄铜天平金币立体剪纸，展现近代早期金融泡沫、契约估值与货币衡器意象",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "tulip",
+    "financial_bubble",
+    "economic_history",
+    "coin",
+    "郁金香",
+    "金融泡沫",
+    "天平",
+    "金币",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/7493520ba61826b46ef440b3c87155caba6dd8014c26e6ff71e50f04e4cce1bf.webp",
+  "qa_board_path": "qa/boards/ta_hero_financial_bubble_tulip_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
