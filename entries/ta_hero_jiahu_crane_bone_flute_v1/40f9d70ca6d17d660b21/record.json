@@ -1,0 +1,60 @@
+{
+  "asset_id": "ta_hero_jiahu_crane_bone_flute_v1",
+  "revision": "40f9d70ca6d17d660b21",
+  "sha256": "40f9d70ca6d17d660b21fdcc86df3fa75f44e8d6db9211a777d0da4b72e0666c",
+  "size_bytes": 382842,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    46,
+    768,
+    748
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "archaeology_material_evidence",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "贾湖九千年鹤骨笛与伶伦黄钟竹律管",
+    "en-US": "9000-Year Jiahu Crane Bone Flute & Linglun Bamboo Pitch Pipes"
+  },
+  "visual_meaning": "贾湖史前鹤骨七孔笛与伶伦截竹黄钟律管立体剪纸，展现早期人类声学考古、七声音阶与古代音律起源",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "jiahu",
+    "bone_flute",
+    "archaeoacoustics",
+    "linglun",
+    "yellow_bell",
+    "贾湖骨笛",
+    "鹤骨笛",
+    "黄钟",
+    "律管",
+    "声学考古",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.942
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.058
+      }
+    }
+  },
+  "payload_path": "payloads/40f9d70ca6d17d660b21fdcc86df3fa75f44e8d6db9211a777d0da4b72e0666c.webp",
+  "qa_board_path": "qa/boards/ta_hero_jiahu_crane_bone_flute_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

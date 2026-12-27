@@ -1,0 +1,60 @@
+{
+  "asset_id": "ta_hero_newgrange_megalith_mound_v1",
+  "revision": "3baca63fccce774d530c",
+  "sha256": "3baca63fccce774d530c16e484cc5de4cc1e44648e6ac8e4f549dba1aa80f381",
+  "size_bytes": 286432,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    206,
+    768,
+    588
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "mythology_antiquity",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "爱尔兰纽格兰奇新石器巨石古冢与冬至光道",
+    "en-US": "Newgrange Neolithic Passage Tomb & Winter Solstice Shaft"
+  },
+  "visual_meaning": "爱尔兰纽格兰奇新石器螺旋纹巨石古冢与冬至曙光通道立体剪纸，展现凯尔特仙丘神话与史前巨石天文纪念碑记忆",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件遗址原貌测绘图",
+  "tags": [
+    "newgrange",
+    "megalith",
+    "celtic",
+    "sidhe",
+    "solstice",
+    "纽格兰奇",
+    "巨石古墓",
+    "仙丘",
+    "冬至",
+    "凯尔特神话",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.741
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.259
+      }
+    }
+  },
+  "payload_path": "payloads/3baca63fccce774d530c16e484cc5de4cc1e44648e6ac8e4f549dba1aa80f381.webp",
+  "qa_board_path": "qa/boards/ta_hero_newgrange_megalith_mound_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

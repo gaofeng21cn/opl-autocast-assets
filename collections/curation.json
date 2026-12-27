@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 588,
+    "total_assets": 595,
     "by_asset_kind": {
-      "atomic_cutout": 175,
+      "atomic_cutout": 182,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3538,6 +3538,48 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "caaf8312276da7c8d7a3"
+    },
+    "ta_hero_istanbul_silk_gate_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "9fd6898adc0c8c355b46"
+    },
+    "ta_hero_financial_bubble_tulip_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "7493520ba61826b46ef4"
+    },
+    "ta_hero_four_passports_globe_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "d19f610a32bd2133ecf1"
+    },
+    "ta_hero_jiahu_crane_bone_flute_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "40f9d70ca6d17d660b21"
+    },
+    "ta_hero_kamal_stick_chart_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "235eee2a04f16c08d008"
+    },
+    "ta_hero_newgrange_megalith_mound_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "3baca63fccce774d530c"
+    },
+    "ta_hero_yakhchal_ice_pit_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "35c51deb69f87678a4a5"
     }
   }
 }

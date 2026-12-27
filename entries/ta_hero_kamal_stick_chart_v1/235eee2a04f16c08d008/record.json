@@ -1,0 +1,60 @@
+{
+  "asset_id": "ta_hero_kamal_stick_chart_v1",
+  "revision": "235eee2a04f16c08d008",
+  "sha256": "235eee2a04f16c08d008ca31e9fe354cbb8c76c9ca5055212c2b727a5316ff2e",
+  "size_bytes": 274048,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    200,
+    768,
+    594
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "maritime_oceanography",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "郑和乌木牵星板与太平洋海浪木棍海图",
+    "en-US": "Zheng He Ebony Kamal Star Plates & Polynesian Wave Stick Chart"
+  },
+  "visual_meaning": "明代乌木牵星过洋天文测板与太平洋波利尼西亚贝壳木棍海浪图立体剪纸，展现无卫星时代跨洋天文与洋流导航智慧",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "kamal",
+    "stick_chart",
+    "navigation",
+    "zheng_he",
+    "polynesia",
+    "牵星板",
+    "木棍海图",
+    "航海",
+    "海浪",
+    "郑和",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.748
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.252
+      }
+    }
+  },
+  "payload_path": "payloads/235eee2a04f16c08d008ca31e9fe354cbb8c76c9ca5055212c2b727a5316ff2e.webp",
+  "qa_board_path": "qa/boards/ta_hero_kamal_stick_chart_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,60 @@
+{
+  "asset_id": "ta_hero_yakhchal_ice_pit_v1",
+  "revision": "35c51deb69f87678a4a5",
+  "sha256": "35c51deb69f87678a4a5e37e36e42f2056f3e596a9de15240a9e74db421f128a",
+  "size_bytes": 254438,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    207,
+    768,
+    587
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "波斯沙漠夜空造冰尖塔与唐宋深井冰窖",
+    "en-US": "Persian Yakhchal Desert Ice Dome & Tang-Song Underground Ice Pit"
+  },
+  "visual_meaning": "波斯亚赫查尔辐射制冷造冰穹顶与中国古代深井藏冰窖立体剪纸，展现东西方古代无电制冰与储冰建筑工程智慧",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件建筑原貌测绘图",
+  "tags": [
+    "yakhchal",
+    "ice_pit",
+    "persia",
+    "tang_song",
+    "passive_cooling",
+    "亚赫查尔",
+    "冰窖",
+    "沙漠造冰",
+    "建筑工程",
+    "波斯",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.739
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.261
+      }
+    }
+  },
+  "payload_path": "payloads/35c51deb69f87678a4a5e37e36e42f2056f3e596a9de15240a9e74db421f128a.webp",
+  "qa_board_path": "qa/boards/ta_hero_yakhchal_ice_pit_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
