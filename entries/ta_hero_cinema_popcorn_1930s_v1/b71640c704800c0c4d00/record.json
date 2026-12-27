@@ -1,0 +1,58 @@
+{
+  "asset_id": "ta_hero_cinema_popcorn_1930s_v1",
+  "revision": "b71640c704800c0c4d00",
+  "sha256": "b71640c704800c0c4d00f950ed61e5d2087f3274aaf36817c3bdd5fb78cc5e18",
+  "size_bytes": 461436,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    40,
+    26,
+    753,
+    768
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "stage_props_audio",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "1930年代电影院条纹爆米花盒与35毫米胶片卷",
+    "en-US": "1930s Art Deco Theater Popcorn Box, 35mm Film Reel & Ticket Stub"
+  },
+  "visual_meaning": "1930年代大萧条时期影院红白条纹爆米花盒、古董黄铜35毫米电影胶片卷与金色票根立体剪纸，展现五美分爆米花如何拯救早期电影院",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "popcorn",
+    "cinema",
+    "movie_theater",
+    "great_depression",
+    "film_reel",
+    "爆米花",
+    "电影院",
+    "大萧条",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.967
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.033
+      }
+    }
+  },
+  "payload_path": "payloads/b71640c704800c0c4d00f950ed61e5d2087f3274aaf36817c3bdd5fb78cc5e18.webp",
+  "qa_board_path": "qa/boards/ta_hero_cinema_popcorn_1930s_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}

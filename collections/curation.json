@@ -2,9 +2,9 @@
   "schema": "opl.autocast_assets.curation.v1",
   "policy": "Only universal_atomic, composable_rig, paired_morph, and modular_kit_part assets are eligible for cross-episode reuse. Legacy composite_platter entries are restricted to exact_source_episode_only.",
   "summary": {
-    "total_assets": 595,
+    "total_assets": 598,
     "by_asset_kind": {
-      "atomic_cutout": 182,
+      "atomic_cutout": 185,
       "composite_platter": 89,
       "morph_pair_member": 210,
       "articulated_rig": 114
@@ -3580,6 +3580,24 @@
       "reuse_policy": "universal_atomic",
       "status": "approved_direct_use",
       "revision": "35c51deb69f87678a4a5"
+    },
+    "ta_hero_cinema_popcorn_1930s_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "b71640c704800c0c4d00"
+    },
+    "ta_hero_uk_window_tax_brick_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "27ac963c098645e94a85"
+    },
+    "ta_hero_mayday_croydon_radio_v1": {
+      "asset_kind": "atomic_cutout",
+      "reuse_policy": "universal_atomic",
+      "status": "approved_direct_use",
+      "revision": "01b494a99d735e534ffb"
     }
   }
 }

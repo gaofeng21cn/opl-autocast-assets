@@ -1,0 +1,60 @@
+{
+  "asset_id": "ta_hero_uk_window_tax_brick_v1",
+  "revision": "27ac963c098645e94a85",
+  "sha256": "27ac963c098645e94a8536462d3c32ab78b833a0073b5710f498a6f5511a12bd",
+  "size_bytes": 566252,
+  "width": 794,
+  "height": 794,
+  "alpha_bounds": [
+    26,
+    56,
+    768,
+    737
+  ],
+  "format": "image/webp",
+  "lossless": true,
+  "style_id": "papercut_theatre",
+  "category": "civilization_architecture",
+  "asset_kind": "atomic_cutout",
+  "reuse_policy": "universal_atomic",
+  "title": {
+    "zh-CN": "英国1696年窗户税乔治亚砖墙与封砌假窗",
+    "en-US": "Georgian London Brick Facade with Sunlit & Bricked-Up Blind Window"
+  },
+  "visual_meaning": "乔治亚式伦敦红砖立面左侧透光玻璃拱窗与右侧砖砌封死假窗（配常春藤）立体剪纸，展现1696年英国窗户税历史印记",
+  "must_not_imply": "科普戏剧化立体纸艺示意，非单件文物原貌测绘图",
+  "tags": [
+    "window_tax",
+    "blind_window",
+    "brick",
+    "london",
+    "georgian",
+    "1696",
+    "窗户税",
+    "假窗户",
+    "砖墙",
+    "伦敦",
+    "papercut_theatre",
+    "atomic_cutout"
+  ],
+  "registration": {
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchors": {
+      "ground": {
+        "x": 0.5,
+        "y": 0.928
+      },
+      "top": {
+        "x": 0.5,
+        "y": 0.071
+      }
+    }
+  },
+  "payload_path": "payloads/27ac963c098645e94a8536462d3c32ab78b833a0073b5710f498a6f5511a12bd.webp",
+  "qa_board_path": "qa/boards/ta_hero_uk_window_tax_brick_v1_qa.jpg",
+  "status": "approved_direct_use",
+  "license": "Apache-2.0"
+}
