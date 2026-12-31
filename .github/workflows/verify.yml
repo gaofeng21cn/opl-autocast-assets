@@ -1,21 +1,37 @@
 name: Verify assets and discovery
+
 on:
   push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: gaofeng21cn/opl-release/.github/actions/setup-python-uv@943fecae21a5fcce7ca5a0720b8f6ec28b8389d9
         with:
           python-version: '3.11'
+
       - name: Install lightweight validation & packing dependencies
-        run: python3 -m pip install "jsonschema>=4.20,<5" "Pillow>=10,<13" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
+        run: uv pip install --system "jsonschema>=4.20,<5" "Pillow>=10,<13" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
+
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
+
       - name: Verify catalog, JSON Schemas, SHA-256 payloads, links, and zero-leak guardrails
         run: |
           python3 tools/verify_catalog.py
