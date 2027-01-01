@@ -49,13 +49,26 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def _resolve_confined(root: Path, rel_path: str, label: str) -> Path:
+    assert isinstance(rel_path, str) and rel_path.strip(), f"Empty {label} path"
+    raw = rel_path.strip()
+    assert not raw.startswith(("/", "\\", "~")), f"Absolute {label} path forbidden: {raw!r}"
+    assert ".." not in Path(raw).parts, f"Traversal {label} path forbidden: {raw!r}"
+    canon_root = root.resolve()
+    resolved = (canon_root / raw).resolve()
+    assert resolved.is_relative_to(canon_root), f"Path escapes repo root ({label}): {raw!r}"
+    return resolved
+
+
 def _load_schema_validator(schema_path: Path):
     assert schema_path.is_file(), f"Missing schema file {schema_path.relative_to(ROOT)}"
+    if Draft202012Validator is None:
+        raise RuntimeError(
+            "jsonschema is required for catalog verification (install with `pip install jsonschema>=4.20,<5`)"
+        )
     schema_doc = json.loads(schema_path.read_text(encoding="utf-8"))
-    if Draft202012Validator is not None:
-        Draft202012Validator.check_schema(schema_doc)
-        return Draft202012Validator(schema_doc)
-    return None
+    Draft202012Validator.check_schema(schema_doc)
+    return Draft202012Validator(schema_doc)
 
 
 def verify_all() -> dict:
@@ -92,23 +105,25 @@ def verify_all() -> dict:
         assert rp in VALID_REUSE_POLICIES, f"Invalid reuse_policy {rp!r} on {aid}"
         by_kind[ak] = by_kind.get(ak, 0) + 1
 
-        payload = ROOT / item["payload_path"]
+        payload = _resolve_confined(ROOT, item["payload_path"], f"payload:{aid}")
         assert payload.is_file(), f"Missing payload for {aid}: {payload}"
         assert sha256_file(payload) == item["sha256"], f"SHA-256 mismatch for {aid}"
         raw = payload.read_bytes()
         assert raw[:4] == b"RIFF" and raw[8:12] == b"WEBP", f"Invalid WebP header for {aid}"
         if item.get("qa_board_path"):
-            assert (ROOT / item["qa_board_path"]).is_file(), f"Missing QA board for {aid}"
-        entry_dir = ROOT / "entries" / aid / item["revision"]
+            qa_p = _resolve_confined(ROOT, item["qa_board_path"], f"qa_board:{aid}")
+            assert qa_p.is_file(), f"Missing QA board for {aid}"
+        entry_dir = _resolve_confined(ROOT, f"entries/{aid}/{item['revision']}", f"entry:{aid}")
         assert (entry_dir / "record.json").is_file(), f"Missing canonical record.json for {aid}"
 
         if ak == "articulated_rig":
             reg = item.get("registration") or {}
             rig_rel = reg.get("rig_path")
-            assert rig_rel and (ROOT / rig_rel).is_file(), f"Missing rig.json for articulated_rig {aid}"
-            rig_doc = json.loads((ROOT / rig_rel).read_text(encoding="utf-8"))
-            if rig_validator is not None:
-                rig_validator.validate(rig_doc)
+            assert rig_rel, f"Missing rig.json for articulated_rig {aid}"
+            rig_path = _resolve_confined(ROOT, rig_rel, f"rig:{aid}")
+            assert rig_path.is_file(), f"Missing rig.json for articulated_rig {aid}"
+            rig_doc = json.loads(rig_path.read_text(encoding="utf-8"))
+            rig_validator.validate(rig_doc)
             assert rig_doc.get("schema") == "opl.autocast_assets.articulated_rig.v1"
             parts = rig_doc.get("parts") or {}
             nodes = rig_doc.get("nodes") or []
@@ -120,7 +135,8 @@ def verify_all() -> dict:
                     assert n["parentId"] in node_ids, f"Rig {aid} node {n['id']} references unknown parent {n['parentId']}"
             pose_rel = reg.get("pose_board_path")
             if pose_rel:
-                assert (ROOT / pose_rel).is_file(), f"Missing pose QA sheet for {aid}: {pose_rel}"
+                pose_p = _resolve_confined(ROOT, pose_rel, f"pose_board:{aid}")
+                assert pose_p.is_file(), f"Missing pose QA sheet for {aid}: {pose_rel}"
             verified_rigs += 1
 
     for col_name in ("curation.json", "rigs.json", "assemblies.json", "morph-pairs.json", "audio.json"):
@@ -144,7 +160,7 @@ def verify_all() -> dict:
     audios = catalog.get("audio") or []
     assert len(audios) >= 1, "Expected >= 1 stage BGM loop"
     for aud in audios:
-        ap = ROOT / aud["payload_path"]
+        ap = _resolve_confined(ROOT, aud["payload_path"], f"audio:{aud['audio_id']}")
         assert ap.is_file(), f"Missing audio payload: {ap}"
         assert sha256_file(ap) == aud["sha256"], f"Audio SHA-256 mismatch: {aud['audio_id']}"
         with wave.open(str(ap), "rb") as wf:
