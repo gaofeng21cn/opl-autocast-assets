@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import wave
 from pathlib import Path
@@ -39,6 +40,33 @@ VALID_REUSE_POLICIES = {
     "modular_kit_part",
     "exact_source_episode_only",
 }
+IGNORED_SCAN_DIRS = {
+    ".git",
+    "__pycache__",
+    ".pytest_cache",
+    ".venv",
+    ".ruff_cache",
+    ".staging",
+    ".staging_raw",
+}
+IGNORED_SCAN_NAMES = {".DS_Store"}
+IGNORED_SCAN_SUFFIXES = {".webp", ".png", ".jpg", ".wav", ".pyc"}
+
+
+def _iter_public_text_files(root: Path) -> list[Path]:
+    """Return non-ignored text files under root while pruning local env and cache dirs."""
+    files: list[Path] = []
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = sorted(d for d in dirnames if d not in IGNORED_SCAN_DIRS)
+        base = Path(dirpath)
+        for name in sorted(filenames):
+            if name in IGNORED_SCAN_NAMES:
+                continue
+            p = base / name
+            if p.suffix.lower() in IGNORED_SCAN_SUFFIXES:
+                continue
+            files.append(p)
+    return files
 
 
 def sha256_file(path: Path) -> str:
@@ -167,11 +195,7 @@ def verify_all() -> dict:
             assert wf.getnchannels() == aud["channels"]
             assert wf.getframerate() == aud["sample_rate_hz"]
 
-    for p in sorted(ROOT.rglob("*")):
-        if ".git" in p.parts or "__pycache__" in p.parts or ".pytest_cache" in p.parts or p.is_dir():
-            continue
-        if p.suffix.lower() in {".webp", ".png", ".jpg", ".wav", ".pyc"}:
-            continue
+    for p in _iter_public_text_files(ROOT):
         if p.resolve() == Path(__file__).resolve():
             continue
         text = p.read_text(encoding="utf-8")

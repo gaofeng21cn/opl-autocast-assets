@@ -48,6 +48,25 @@ class TestVerifyCatalogInvariants(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 vc._load_schema_validator(REPO_ROOT / "schemas/asset-record.schema.json")
 
+    def test_iter_public_text_files_skips_local_venv_and_caches(self) -> None:
+        vc = _load_verify()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            sample_home = "/Us" + "ers/demo"
+            (root / ".venv" / "bin").mkdir(parents=True)
+            (root / ".venv" / "bin" / "activate").write_text(f"VIRTUAL_ENV='{sample_home}/repo/.venv'\n", encoding="utf-8")
+            (root / ".ruff_cache").mkdir()
+            (root / ".ruff_cache" / "state.json").write_text("{}", encoding="utf-8")
+            (root / ".staging").mkdir()
+            (root / ".staging" / "draft.txt").write_text(f"{sample_home}\n", encoding="utf-8")
+            (root / ".DS_Store").write_bytes(b"\x00\x01")
+            (root / "img.webp").write_bytes(b"RIFF")
+            readme = root / "README.md"
+            readme.write_text("# Clean\n", encoding="utf-8")
+
+            found = vc._iter_public_text_files(root)
+            self.assertEqual(found, [readme])
+
 
 if __name__ == "__main__":
     unittest.main()
