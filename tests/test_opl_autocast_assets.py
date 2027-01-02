@@ -231,6 +231,49 @@ class TestOplAutocastAssets(unittest.TestCase):
             self.assertTrue((proj / "qa" / "asset_reviews" / f"{aid}.json").is_file())
             self.assertEqual(list(proj.rglob("*.tmp")), [])
 
+    def test_contract_verifier_allows_additive_upstream_and_blocks_breaking_drift(self) -> None:
+        import os
+
+        if str(ROOT / "tools") not in sys.path:
+            sys.path.insert(0, str(ROOT / "tools"))
+        import _kit
+
+        with tempfile.TemporaryDirectory() as td:
+            fake_up = Path(td) / "runtime"
+            (fake_up / "asset_kit").mkdir(parents=True)
+            vendor_src = (ROOT / "tools/_vendor/asset_kit/tooling.py").read_text(encoding="utf-8")
+
+            (fake_up / "asset_kit/tooling.py").write_text(
+                vendor_src + "\n\ndef upstream_only_future_helper(x: int = 1) -> int:\n    return x\n",
+                encoding="utf-8",
+            )
+            rep_ok = _kit.verify_runtime_contract(fake_up)
+            self.assertTrue(rep_ok["ok"], rep_ok)
+            self.assertFalse(rep_ok["byte_identical"])
+
+            broken_src = vendor_src.replace(
+                "def sha256_file(path: Path) -> str:",
+                "def sha256_file(path: Path, mandatory_salt: str) -> str:",
+            )
+            (fake_up / "asset_kit/tooling.py").write_text(broken_src, encoding="utf-8")
+            rep_bad = _kit.verify_runtime_contract(fake_up)
+            self.assertFalse(rep_bad["ok"])
+            self.assertIn("upstream_added_required_param:sha256_file:mandatory_salt", rep_bad["errors"])
+
+        cp_force = subprocess.run(
+            [
+                sys.executable,
+                "-c",
+                "import sys; sys.path.insert(0, 'tools'); import _kit, asset_kit.tooling as t; print(t.__file__)",
+            ],
+            cwd=ROOT,
+            env={**os.environ, "OPL_AUTOCAST_FORCE_VENDOR": "1"},
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        self.assertIn("_vendor", cp_force.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()
