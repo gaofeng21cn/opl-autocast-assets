@@ -17,9 +17,19 @@ jobs:
   verify:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 15
+    env:
+      PYTHONPATH: ${{ github.workspace }}/.ci-deps/opl-autocast/runtime
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
+
+      - name: Checkout public opl-autocast asset_kit runtime
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: gaofeng21cn/opl-autocast
+          ref: main
+          path: .ci-deps/opl-autocast
           persist-credentials: false
 
       - uses: gaofeng21cn/opl-release/.github/actions/setup-python-uv@0b87eee7b185917533473217f0bb26ea679e9298
@@ -27,7 +37,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install lightweight validation & packing dependencies
-        run: uv pip install --system pytest pytest-xdist "jsonschema>=4.20,<5" "Pillow>=10,<13" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1"
+        run: uv pip install --system pytest pytest-xdist "jsonschema>=4.20,<5" "Pillow>=10,<13" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1" "PyYAML>=6,<7"
 
       - name: Run unit tests
         run: python3 -m pytest -n auto --dist loadfile -q tests
