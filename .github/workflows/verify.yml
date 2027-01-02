@@ -39,12 +39,14 @@ jobs:
       - name: Install lightweight validation & packing dependencies
         run: uv pip install --system pytest pytest-xdist "jsonschema>=4.20,<5" "Pillow>=10,<13" "numpy>=1.26,<3" "scipy>=1.11,<2" "rectpack>=0.2.2,<1" "PyYAML>=6,<7"
 
-      - name: Run unit tests
-        run: python3 -m pytest -n auto --dist loadfile -q tests
-
-      - name: Verify catalog, JSON Schemas, SHA-256 payloads, links, and zero-leak guardrails
+      - name: Verify upstream-to-vendor API contract & run live upstream test pass
         run: |
-          cmp -s tools/_vendor/asset_kit/tooling.py .ci-deps/opl-autocast/runtime/asset_kit/tooling.py
+          python3 tools/_kit.py --verify-contract --upstream .ci-deps/opl-autocast/runtime
+          python3 -m pytest -n auto --dist loadfile -q tests
+
+      - name: Run bundled vendor standalone test pass & catalog verification
+        run: |
+          env -u PYTHONPATH -u OPL_AUTOCAST_RUNTIME_DIR OPL_AUTOCAST_FORCE_VENDOR=1 python3 -m pytest -n auto --dist loadfile -q tests
           python3 tools/verify_catalog.py
           python3 tools/query_assets.py --verify
 
