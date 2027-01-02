@@ -188,6 +188,49 @@ class TestOplAutocastAssets(unittest.TestCase):
             self.assertEqual(len(digest), 64)
             self.assertTrue(webp_p.is_file())
 
+    def test_standalone_package_store_bootstrap_and_atomic_stage(self) -> None:
+        import os
+        import shutil
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            pkg_dir = base / "packages" / "opl-autocast-assets" / "1.7.1"
+            pkg_dir.mkdir(parents=True)
+            for name in ("catalog.json", "opl-package.json", "tools", "collections", "schemas", "payloads", "qa", "entries"):
+                shutil.copytree(ROOT / name, pkg_dir / name) if (ROOT / name).is_dir() else shutil.copy2(ROOT / name, pkg_dir / name)
+            env = {k: v for k, v in os.environ.items() if k not in ("PYTHONPATH", "OPL_AUTOCAST_RUNTIME_DIR")}
+            cp = subprocess.run(
+                [sys.executable, "tools/query_assets.py", "--app-review"],
+                cwd=pkg_dir,
+                env=env,
+                input="{}",
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            data = json.loads(cp.stdout)
+            self.assertTrue(data["ok"])
+            self.assertGreater(data["total_assets"], 0)
+
+            cat = json.loads((pkg_dir / "catalog.json").read_text(encoding="utf-8"))
+            aid = cat["assets"][0]["asset_id"]
+            proj = base / "proj"
+            proj.mkdir()
+            cp_stage = subprocess.run(
+                [sys.executable, "tools/query_assets.py", "--asset-id", aid, "--stage-to-project", str(proj)],
+                cwd=pkg_dir,
+                env=env,
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            staged = json.loads(cp_stage.stdout)
+            self.assertTrue(staged["ok"])
+            self.assertEqual(staged["staged_count"], 1)
+            self.assertTrue((proj / "asset_manifest.json").is_file())
+            self.assertTrue((proj / "qa" / "asset_reviews" / f"{aid}.json").is_file())
+            self.assertEqual(list(proj.rglob("*.tmp")), [])
+
 
 if __name__ == "__main__":
     unittest.main()

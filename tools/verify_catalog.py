@@ -7,10 +7,10 @@ from pathlib import Path
 try: from jsonschema import Draft202012Validator  # type: ignore[import-untyped]
 except ImportError: Draft202012Validator = None
 
-ROOT = Path(__file__).resolve().parents[1]
-for _rt in (ROOT / ".ci-deps/opl-autocast/runtime", ROOT.parent / "opl-autocast/runtime"):
-    if _rt.is_dir() and str(_rt) not in sys.path: sys.path.insert(0, str(_rt))
-from asset_kit.tooling import IGNORED_SCAN_DIRS, IGNORED_SCAN_SUFFIXES, verify_catalog_core  # noqa: E402
+_TOOLS_DIR = str(Path(__file__).resolve().parent)
+if _TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TOOLS_DIR)
+from _kit import IGNORED_SCAN_DIRS, IGNORED_SCAN_SUFFIXES, PACK_ROOT as ROOT, verify_catalog_core  # noqa: E402
 
 FORBIDDEN_PUBLIC_PATTERNS = [re.compile(r"192\.168\.\d+\.\d+"), re.compile(r"100\.\d+\.\d+\.\d+"), re.compile(r"/Users/[A-Za-z0-9_-]+"), re.compile(r"/Volumes/[A-Za-z0-9_-]+"), re.compile(r"traveling[_-]anthropologist", re.IGNORECASE), re.compile(r"旅行中的人类学家"), re.compile(r"Dr\.咩")]
 

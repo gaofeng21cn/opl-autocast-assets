@@ -44,5 +44,18 @@ jobs:
 
       - name: Verify catalog, JSON Schemas, SHA-256 payloads, links, and zero-leak guardrails
         run: |
+          cmp -s tools/_vendor/asset_kit/tooling.py .ci-deps/opl-autocast/runtime/asset_kit/tooling.py
           python3 tools/verify_catalog.py
           python3 tools/query_assets.py --verify
+
+      - name: Standalone OPL package store sandbox smoke test
+        run: |
+          tmp_root="$(mktemp -d)"
+          trap 'rm -rf "$tmp_root"' EXIT
+          pkg_dir="$tmp_root/packages/opl-autocast-assets/1.7.1"
+          mkdir -p "$pkg_dir"
+          cp -a catalog.json opl-package.json tools collections schemas payloads qa entries "$pkg_dir/"
+          printf '{}\n' | (
+            cd "$pkg_dir"
+            env -u PYTHONPATH -u OPL_AUTOCAST_RUNTIME_DIR python3 tools/query_assets.py --app-review
+          ) | python3 -c 'import json, sys; d = json.load(sys.stdin); assert d.get("ok") is True and d.get("total_assets", 0) > 0, d'
