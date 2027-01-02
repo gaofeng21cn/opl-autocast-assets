@@ -8,14 +8,20 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
-PACK_ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN_ID_PREFIXES = ("host_persona_", "private_author_", "papercut_fullbody")
-for _rt in (PACK_ROOT / ".ci-deps/opl-autocast/runtime", PACK_ROOT.parent / "opl-autocast/runtime"):
-    if _rt.is_dir() and str(_rt) not in sys.path: sys.path.insert(0, str(_rt))
-from asset_kit.tooling import (  # noqa: E402
-    atomic_write_json, encode_lossless_webp as _encode_webp, extract_foreground_rgba,
-    find_alpha_components, normalize_cutout_canvas as _norm_canvas, pack_sprite_atlas,
-    render_rig_pose_sheet as render_articulated_rig_pose_sheet, render_tri_background_qa_board,
+_TOOLS_DIR = str(Path(__file__).resolve().parent)
+if _TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TOOLS_DIR)
+from _kit import (  # noqa: E402
+    PACK_ROOT,
+    atomic_write_json,
+    encode_lossless_webp as _encode_webp,
+    extract_foreground_rgba,
+    find_alpha_components,
+    normalize_cutout_canvas as _norm_canvas,
+    pack_sprite_atlas,
+    render_rig_pose_sheet as render_articulated_rig_pose_sheet,
+    render_tri_background_qa_board,
 )
 
 encode_lossless_webp = lambda im, out_webp: str(_encode_webp(im, out_webp)["sha256"])

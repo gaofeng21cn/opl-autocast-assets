@@ -6,10 +6,10 @@ import argparse, json, shutil, sys
 from pathlib import Path
 from typing import Any
 
-PACK_ROOT = Path(__file__).resolve().parents[1]
-for _rt in (PACK_ROOT / ".ci-deps/opl-autocast/runtime", PACK_ROOT.parent / "opl-autocast/runtime"):
-    if _rt.is_dir() and str(_rt) not in sys.path: sys.path.insert(0, str(_rt))
-from asset_kit.tooling import query_assets_core, sha256_file  # noqa: E402
+_TOOLS_DIR = str(Path(__file__).resolve().parent)
+if _TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TOOLS_DIR)
+from _kit import PACK_ROOT, atomic_write_json, query_assets_core, sha256_file  # noqa: E402
 
 
 def stage_into_project(asset_ids: list[str], project_dir: Path, overlay_dir: Path | None = None) -> dict[str, Any]:
@@ -26,11 +26,11 @@ def stage_into_project(asset_ids: list[str], project_dir: Path, overlay_dir: Pat
             shutil.copy2(root / str(reg["rig_path"]), imp / f"{aid}.rig.json"); srig = reg["staged_rig_path"] = f"assets/imported/{aid}.rig.json"
         if rec.get("qa_board_path") and (root / rec["qa_board_path"]).is_file(): shutil.copy2(root / rec["qa_board_path"], qa / f"{aid}_qa.jpg")
         rev, ev_rel = str(rec.get("revision") or got[:20]), f"qa/asset_reviews/{aid}.json"
-        (project_dir / ev_rel).write_text(json.dumps({"schema": "opl_asset_visual_review/v1", "asset_id": aid, "asset_ref": f"assets/imported/{aid}.webp", "revision": rev, "sha256": rec["sha256"], "status": "passed", "visual_review": "passed", "tri_background_qa": "passed_zero_fringe"}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        atomic_write_json(project_dir / ev_rel, {"schema": "opl_asset_visual_review/v1", "asset_id": aid, "asset_ref": f"assets/imported/{aid}.webp", "revision": rev, "sha256": rec["sha256"], "status": "passed", "visual_review": "passed", "tri_background_qa": "passed_zero_fringe"})
         entry = {"id": aid, "asset_id": aid, "path": f"assets/imported/{aid}.webp", "width": rec.get("width"), "height": rec.get("height"), "alpha_bounds": rec.get("alpha_bounds"), "asset_kind": rec.get("asset_kind", "atomic_cutout"), "reuse_policy": rec.get("reuse_policy", "universal_atomic"), "source_type": "reviewed_library", "source": f"{'persona-overlay' if rec.get('_overlay_root') else 'opl-autocast-assets'}:{aid}@{rev}", "sha256": rec["sha256"], "visual_meaning": rec.get("visual_meaning", ""), "must_not_imply": rec.get("must_not_imply", ""), "status": "approved_direct_use", "medical": False, "requires_alpha": True, "visual_layer": "articulated_rig" if srig else "prop_or_diagram", "registration": reg, "visual_review": {"status": "passed", "evidence_ref": ev_rel}}
         manifest["assets"] = ([entry if (a.get("asset_id") or a.get("id")) == aid else a for a in manifest["assets"]] if aid in seen else manifest["assets"] + [entry]); seen.add(aid)
         staged.append({"asset_id": aid, "revision": rev, "path": entry["path"], "rig_path": srig})
-    mp.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); return {"ok": True, "project": str(project_dir), "staged_count": len(staged), "staged": staged}
+    atomic_write_json(mp, manifest); return {"ok": True, "project": str(project_dir), "staged_count": len(staged), "staged": staged}
 
 
 def main() -> int:
